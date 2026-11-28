@@ -125,3 +125,20 @@ the prompts (e.g. THE GUY with a topic-themed tablet, pointing at a Follow butto
 This replaces the "most dramatic image" rule above. Scene 1 should be clear and intriguing at a glance
 and show the reel's core idea directly. No forced danger, blood-red skies, explosions or storms unless
 the story itself is about that.
+
+## CURRENT REEL PIPELINE (user, Nov 28 2026): copy the "shovels" reel for every new reel
+
+projects/shovels is the template. For every new things__explained reel:
+- Script: refine for a US audience; simple curious hook; end with the Things Explained follow CTA.
+- Voice: Fish Audio model 8ee27f84226c4a15881fa68e7b9a2b2a (Brian-style), via the Composio CLI.
+- Prompts: the creamy stick-figure storybook style of projects/shovels/image_prompts.md, the full
+  style block repeated in EVERY prompt, one scene per voiceover phrase, each prompt in its own ``` box,
+  headed `### N. "line"`. Text in images only for key numbers/words (hand-lettered label); every other
+  prompt ends "No text or letters anywhere in the image."
+- Images: remove_marks.py once, then crop the cream/white borders (gentle plain-border trim, see the
+  shovels commit), look at every image and the corners.
+- settings.json: {"captions": "yellow", "music": "start", "speech_check": false}. Defaults now give
+  speed 1.13, pause cap 0.13 s, yellow captions at caption_scale 0.625 with caption_stroke 0.5, voice 150%.
+- Title: a curiosity title (e.g. HOW HE GOT RICH WITHOUT FINDING *GOLD*).
+- Music: pick the track that suits the topic from music/ (paris, can_you_hear, girlfriends, cornfield,
+  me_and_the_devil, track_avoid, track_catholic, track_bulldozer) and copy it to projects/<name>/music.mp3.

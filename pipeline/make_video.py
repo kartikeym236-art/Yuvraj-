@@ -559,7 +559,7 @@ def main():
     print(f"aligned {len(al)} words")
     if a.align_only:
         return
-    max_gap = a.max_gap if a.max_gap is not None else settings.get("max_gap", 0.3 if LONGFORM else 0.10)
+    max_gap = a.max_gap if a.max_gap is not None else settings.get("max_gap", 0.3 if LONGFORM else 0.13)
     if max_gap > 0:
         voice, al, cut = tighten(voice, al, out, max_gap)
         print(f"trimmed {cut:.1f}s of pauses (max gap {max_gap}s)")
@@ -572,8 +572,8 @@ def main():
     speed = a.speed or settings.get("speed", 1.0 if LONGFORM else 1.13)
     dur = duration(voice) / speed
     rows = timeline(scenes, al, duration(voice), out)   # original-audio seconds; setpts speeds video
-    os.environ["CAP_SCALE"] = str(settings.get("caption_scale", 1))
-    os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1))  # outline width multiplier
+    os.environ["CAP_SCALE"] = str(settings.get("caption_scale", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.625))
+    os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.5))  # outline width multiplier
     ass = build_ass(title, script, al, speed, dur, out, settings.get("captions", "classic"), settings.get("font"), settings.get("caption_position"))
     music_from = a.music_from or settings.get("music", "start")
     mp4 = render(rows, clean_dir, voice, music, ass, speed, dur, out, proj.name, music_from, settings.get("layout", "short"))

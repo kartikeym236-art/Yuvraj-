@@ -106,9 +106,9 @@ export async function buildShots(E) {
   add({ id: 'C01', at: cut(4), transition: { type: 'dissolve', dur: 0.3 }, note: 'prostaglandins flood', draw(lt, d, t, blit) { cHide(); U2.group.visible = true;
     const kp = eio(seg(t, Wd('floods', 4) - 0.2, Wd('prostaglandins', 4) + 0.6)), ks = eo(seg(t, Wd('squeeze', 4) - 0.05, Wd('squeeze', 4) + 0.3));
     U2.update(t, { cut: 1, lining: 0.6, pg: kp, pgCount: 0.12 + 0.3 * kp, squeeze: ks * (0.9 + 0.1 * Math.sin(t * 10)), flow: 1 - 0.3 * ks, pain: ks * 0.6 });
-    pgTag.group.visible = true; pgTag.show(eo(seg(t, Wd('prostaglandins', 4) - 0.1, Wd('prostaglandins', 4) + 0.25)), cam); pgTag.group.scale.multiplyScalar(0.58); inFront(pgTag.group, 0, 0.3, 1.6);
-    sq.group.visible = true; inFront(sq.group, 0, 0.14, 1.6); sq.slam(ks); sq.group.scale.multiplyScalar(0.48);
     const f = shot(cam, { target: V3(0, 1.28, 0), dist: 1.9, yaw: -0.05, pitch: 0, fov: 30 }, { target: V3(0, 1.3, 0), dist: 1.45, yaw: 0.1, pitch: -0.02, fov: 30 }, lt, d, t, { hand: 0 });
+    pgTag.group.visible = true; pgTag.show(eo(seg(t, Wd('prostaglandins', 4) - 0.1, Wd('prostaglandins', 4) + 0.25)), cam); pgTag.group.scale.multiplyScalar(0.4); inFront(pgTag.group, 0, 0.2, 1.1);
+    sq.group.visible = true; inFront(sq.group, 0, 0.1, 1.1); sq.slam(ks); sq.group.scale.multiplyScalar(0.33);
     R(C.scene, LOOK, f); blit(); } });
   cue(Wd('squeeze', 4), 'slam', { gain: 0.45 }); cue(Wd('prostaglandins', 4) - 0.1, 'sparkle', { gain: 0.3 });
   // ===== L5 "The uterus squeezes | as hard as your heart | pumps blood, | so hard that it pinches | its own blood vessels shut."

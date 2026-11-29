@@ -75,3 +75,5 @@ the audience follows easily.** Two looks, one grammar:
   to the body, palms in. To carry something: `actor.carry('R').play('walk', t)` - the arm hangs a little away from
   the leg and grips; place the prop at `actor.at('RightHand')` with only a small downward offset. Check walkers AND
   background extras by eye - every visible person counts, not just the hero.
+- **Camera-relative text/labels: place them AFTER the camera move for that frame** (after `shot()`/`frame()`), and
+  close to the camera (~1-1.2 m) with depthTest off, or a push-in can slide the object in front of the text.

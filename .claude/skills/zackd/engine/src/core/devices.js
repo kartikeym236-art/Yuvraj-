@@ -72,7 +72,7 @@ export function whiteboard(w = 1.6, h = 1.0, { strokes = [], texts = [], ink = '
 
 export function nameTag(text, { color = '#e3262d', w = 0.7 } = {}) {
   const { t } = canvasTex(1024, 220, (x, W, H) => { x.fillStyle = color; x.beginPath(); x.roundRect(20, 30, W - 40, H - 60, 24); x.fill(); x.fillStyle = '#fff'; x.font = '800 96px Inter, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text, W / 2, H / 2 + 4); });
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, (w * 220) / 1024), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, toneMapped: false }));
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, (w * 220) / 1024), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, depthTest: false, toneMapped: false })); m.renderOrder = 40;   // labels always readable
   const g = new THREE.Group(); g.add(m);
   return { group: g, show(k, cam) { g.visible = k > 0.01; g.scale.setScalar(Math.max(0.001, k < 0.7 ? (k / 0.7) * 1.1 : 1.1 - 0.1 * ((k - 0.7) / 0.3))); if (cam) g.quaternion.copy(cam.quaternion); } };
 }

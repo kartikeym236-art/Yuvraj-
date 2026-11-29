@@ -1,0 +1,65 @@
+{
+ "title": "Why Period Cramps Hurt So Much",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.28,
+ "music": "girlfriends",
+ "cover": 1.0,
+ "sources": [
+  "Dawood MY (2006), 'Primary dysmenorrhea: advances in pathogenesis and management', Obstetrics & Gynecology 108(2) - prostaglandin-driven contractions, uterine ischemia",
+  "Iacovides S, Avidon I, Baker FC (2015), 'What we know about primary dysmenorrhea today', Human Reproduction Update 21(6) - intrauterine pressures up to ~150+ mmHg, reduced blood flow",
+  "Marjoribanks J et al. (2015), Cochrane review: NSAIDs for dysmenorrhoea - NSAIDs reduce prostaglandin production"
+ ],
+ "lines": [
+  {
+   "text": "Why do period cramps hurt so much?",
+   "caps": "Why do period cramps | hurt so much?"
+  },
+  {
+   "text": "It's not your stomach, it's a muscle choking itself!",
+   "caps": "It's not your stomach, | it's a muscle | choking itself!"
+  },
+  {
+   "text": "Every month, your uterus builds a soft, thick lining ready for a baby.",
+   "caps": "Every month, | your uterus builds | a soft, thick lining | ready for a baby."
+  },
+  {
+   "text": "No baby? Then that lining has to come out.",
+   "caps": "No baby? | Then that lining | has to come out."
+  },
+  {
+   "text": "So it floods the uterus with tiny messengers called prostaglandins, and they give one order: squeeze!",
+   "caps": "So it floods the uterus | with tiny messengers | called prostaglandins, | and they give one order: | squeeze!"
+  },
+  {
+   "text": "The uterus squeezes as hard as your heart pumps blood, so hard that it pinches its own blood vessels shut.",
+   "caps": "The uterus squeezes | as hard as your heart | pumps blood, | so hard that it pinches | its own blood vessels shut."
+  },
+  {
+   "text": "No blood means no oxygen, and a muscle without oxygen hurts.",
+   "caps": "No blood | means no oxygen, | and a muscle | without oxygen | hurts."
+  },
+  {
+   "text": "Squeeze your fist as hard as you can for a minute, and it starts to burn.",
+   "caps": "Squeeze your fist | as hard as you can | for a minute, | and it starts to burn."
+  },
+  {
+   "text": "Now imagine that deep inside your belly, again and again, for days.",
+   "caps": "Now imagine that | deep inside your belly, | again and again, | for days."
+  },
+  {
+   "text": "Some bodies make about 10 times more prostaglandins, so their cramps are way worse.",
+   "caps": "Some bodies make | about 10 times more | prostaglandins, | so their cramps | are way worse."
+  },
+  {
+   "text": "That's why ibuprofen helps, it stops the messengers before the squeeze.",
+   "caps": "That's why ibuprofen helps, | it stops the messengers | before the squeeze."
+  },
+  {
+   "text": "So cramps aren't your stomach, they're your uterus squeezing so hard it chokes itself.",
+   "caps": "So cramps | aren't your stomach, | they're your uterus | squeezing so hard | it chokes itself."
+  }
+ ]
+}

@@ -186,10 +186,10 @@ const q = new THREE.Quaternion(), e = new THREE.Euler();
       return F;
     },
     /** curl the fingers of 'L' / 'R' hand by k (0 open .. 1 fist); thumb k2. axis: local curl axis of Mixamo finger bones */
-    grip(side = 'R', k = 1, { thumb = 0.6, axis = 'z' } = {}) {
-      const S = side === 'L' ? 'Left' : 'Right', sg = (side === 'L' ? 1 : -1) * (axis === 'x' ? -1 : 1);
+    grip(side = 'R', k = 1, { thumb = 0.6, axis = F.gripAxis || 'z', flip = F.gripFlip || false } = {}) {
+      const S = side === 'L' ? 'Left' : 'Right', sg = (side === 'L' ? 1 : -1) * (axis === 'x' ? -1 : 1) * (flip ? -1 : 1);
       for (const f of ['Index', 'Middle', 'Ring', 'Pinky']) for (let j = 1; j <= 3; j++) {
-        const a = k * (j === 1 ? 1.0 : 1.2) * sg; rot(`${S}Hand${f}${j}`, axis === 'x' ? a : 0, 0, axis === 'z' ? a : 0); }
+        const a = k * (j === 1 ? 1.0 : 1.2) * sg; rot(`${S}Hand${f}${j}`, axis === 'x' ? a : 0, axis === 'y' ? a : 0, axis === 'z' ? a : 0); }
       for (let j = 1; j <= 3; j++) rot(`${S}HandThumb${j}`, 0, thumb * 0.5 * -sg, 0);
       return F;
     },

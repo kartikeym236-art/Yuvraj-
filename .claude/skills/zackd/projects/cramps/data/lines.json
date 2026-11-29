@@ -1,0 +1,79 @@
+{
+ "duration": 56.584,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why do period cramps hurt so much?",
+   "start": 0.3,
+   "end": 2.431
+  },
+  {
+   "i": 1,
+   "text": "It's not your stomach, it's a muscle choking itself!",
+   "start": 2.711,
+   "end": 5.691
+  },
+  {
+   "i": 2,
+   "text": "Every month, your uterus builds a soft, thick lining ready for a baby.",
+   "start": 5.971,
+   "end": 10.247
+  },
+  {
+   "i": 3,
+   "text": "No baby? Then that lining has to come out.",
+   "start": 10.527,
+   "end": 13.124
+  },
+  {
+   "i": 4,
+   "text": "So it floods the uterus with tiny messengers called prostaglandins, and they give one order: squeeze!",
+   "start": 13.404,
+   "end": 19.74
+  },
+  {
+   "i": 5,
+   "text": "The uterus squeezes as hard as your heart pumps blood, so hard that it pinches its own blood vessels shut.",
+   "start": 20.02,
+   "end": 26.577
+  },
+  {
+   "i": 6,
+   "text": "No blood means no oxygen, and a muscle without oxygen hurts.",
+   "start": 26.857,
+   "end": 31.174
+  },
+  {
+   "i": 7,
+   "text": "Squeeze your fist as hard as you can for a minute, and it starts to burn.",
+   "start": 31.454,
+   "end": 35.558
+  },
+  {
+   "i": 8,
+   "text": "Now imagine that deep inside your belly, again and again, for days.",
+   "start": 35.838,
+   "end": 40.029
+  },
+  {
+   "i": 9,
+   "text": "Some bodies make about 10 times more prostaglandins, so their cramps are way worse.",
+   "start": 40.309,
+   "end": 45.657
+  },
+  {
+   "i": 10,
+   "text": "That's why ibuprofen helps, it stops the messengers before the squeeze.",
+   "start": 45.937,
+   "end": 50.372
+  },
+  {
+   "i": 11,
+   "text": "So cramps aren't your stomach, they're your uterus squeezing so hard it chokes itself.",
+   "start": 50.652,
+   "end": 55.504
+  }
+ ]
+}

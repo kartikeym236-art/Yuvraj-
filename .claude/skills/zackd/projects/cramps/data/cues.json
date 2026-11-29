@@ -1,0 +1,85 @@
+{
+ "duration": 56.584,
+ "cues": [
+  {
+   "t": 3.3,
+   "type": "tock",
+   "gain": 0.35
+  },
+  {
+   "t": 19.4,
+   "type": "slam",
+   "gain": 0.45
+  },
+  {
+   "t": 16,
+   "type": "sparkle",
+   "gain": 0.3
+  },
+  {
+   "t": 21.98,
+   "type": "heartbeat",
+   "gain": 0.3
+  },
+  {
+   "t": 22.75,
+   "type": "heartbeat",
+   "gain": 0.3
+  },
+  {
+   "t": 23.52,
+   "type": "heartbeat",
+   "gain": 0.3
+  },
+  {
+   "t": 24.29,
+   "type": "heartbeat",
+   "gain": 0.3
+  },
+  {
+   "t": 26.22,
+   "type": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 30.66,
+   "type": "slam",
+   "gain": 0.35
+  },
+  {
+   "t": 36.218,
+   "type": "thud",
+   "gain": 0.2
+  },
+  {
+   "t": 37.318,
+   "type": "thud",
+   "gain": 0.2
+  },
+  {
+   "t": 38.418,
+   "type": "thud",
+   "gain": 0.2
+  },
+  {
+   "t": 39.518,
+   "type": "thud",
+   "gain": 0.2
+  },
+  {
+   "t": 41.54,
+   "type": "slam",
+   "gain": 0.35
+  },
+  {
+   "t": 46.74,
+   "type": "fizz",
+   "gain": 0.35
+  },
+  {
+   "t": 54.7,
+   "type": "heartbeat",
+   "gain": 0.3
+  }
+ ]
+}

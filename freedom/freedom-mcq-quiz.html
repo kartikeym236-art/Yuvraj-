@@ -1,0 +1,264 @@
+<title>Freedom and Swaraj MCQs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one centred column like a chalkboard slate; header stats, then one question card at a time. */
+:root{
+  --bg:#f3f5f1; --panel:#ffffff; --panel-2:#eef2ec; --line:#d6ddd3; --fg:#18231f; --muted:#5d6b64;
+  --accent:#1f6b4f; --accent-fg:#ffffff; --chalk:#b8860b;
+  --good:#1d7a4a; --good-bg:#e3f4ea; --bad:#b4233a; --bad-bg:#fbe7ea;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1714; --panel:#16211c; --panel-2:#1c2a24; --line:#2b3b34; --fg:#e8efe9; --muted:#9db0a6;
+  --accent:#5fd4a0; --accent-fg:#0b1511; --chalk:#f2c94c;
+  --good:#5fd4a0; --good-bg:#123326; --bad:#ff7a8c; --bad-bg:#3a1820; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1714; --panel:#16211c; --panel-2:#1c2a24; --line:#2b3b34; --fg:#e8efe9; --muted:#9db0a6;
+  --accent:#5fd4a0; --accent-fg:#0b1511; --chalk:#f2c94c;
+  --good:#5fd4a0; --good-bg:#123326; --bad:#ff7a8c; --bad-bg:#3a1820; color-scheme:dark}
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.head{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.eyebrow{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--chalk);border:1px solid currentColor;border-radius:999px;padding:3px 10px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(22px,5vw,30px);line-height:1.15;margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:-8px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stat{background:var(--panel-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.stat b{color:var(--fg)} .stat.g b{color:var(--good)} .stat.r b{color:var(--bad)}
+.icon-btn{margin-left:auto;background:var(--panel-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.bar{height:6px;background:var(--panel-2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.btn{border:1px solid var(--line);background:var(--panel-2);border-radius:10px;padding:8px 14px;font-weight:600}
+.btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.btn.danger{color:var(--bad);border-color:var(--bad)}
+.btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.chip{white-space:nowrap;border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 12px;font-size:13px;color:var(--muted)}
+.chip[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px}
+.tag{border-radius:8px;padding:4px 10px;background:var(--panel-2);border:1px solid var(--line)}
+.tag.q{color:var(--accent);border-color:var(--accent);font-weight:600}
+.star{color:var(--chalk);font-weight:600}
+.count{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+.question{font-family:var(--display);font-weight:600;font-size:clamp(18px,4.2vw,22px);line-height:1.35;margin:0}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;width:100%;background:var(--panel-2);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:56px}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt:disabled{cursor:default}
+.letter{flex:none;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;font-weight:700;background:var(--panel);border:1px solid var(--line)}
+.opt .txt{flex:1;min-width:0}
+.opt .flag{flex:none;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:3px 8px}
+.opt.right{border-color:var(--good);background:var(--good-bg)} .opt.right .letter{background:var(--good);color:var(--accent-fg);border-color:var(--good)} .opt.right .flag{color:var(--good)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-bg)} .opt.wrong .letter{background:var(--bad);color:#fff;border-color:var(--bad)} .opt.wrong .flag{color:var(--bad)}
+.opt.dim{opacity:.55}
+.feedback{border-radius:12px;padding:12px 14px;font-weight:500}
+.feedback.ok{background:var(--good-bg);color:var(--good)} .feedback.no{background:var(--bad-bg);color:var(--bad)}
+.nav{display:flex;gap:10px;justify-content:space-between}
+.nav .btn{flex:1;max-width:200px}
+.hint{color:var(--muted);font-size:12px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.cell{height:40px;border-radius:8px;border:1px solid var(--line);background:var(--panel-2);font-size:13px;font-variant-numeric:tabular-nums}
+.cell.ok{background:var(--good-bg);border-color:var(--good);color:var(--good);font-weight:600}
+.cell.no{background:var(--bad-bg);border-color:var(--bad);color:var(--bad);font-weight:600}
+.cell.cur{outline:2px solid var(--accent);outline-offset:1px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--panel-2);border:1px solid var(--line)}
+.legend .lo::before{background:var(--good-bg);border-color:var(--good)} .legend .ln::before{background:var(--bad-bg);border-color:var(--bad)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tile{border-radius:12px;border:1px solid var(--line);background:var(--panel-2);padding:14px;text-align:center}
+.tile b{display:block;font-family:var(--display);font-size:clamp(22px,6vw,32px);font-variant-numeric:tabular-nums}
+.tile small{color:var(--muted)}
+.tile.g b{color:var(--good)} .tile.r b{color:var(--bad)}
+.sec{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.sec-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600}
+.sec-top span:last-child{font-variant-numeric:tabular-nums}
+.sec small{color:var(--muted)}
+.sec .bar i{background:var(--good)}
+h2{font-family:var(--display);font-size:20px;margin:0}
+@media (max-width:440px){.tiles{gap:6px}.tile{padding:10px 6px}.nav .btn{max-width:none}}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+
+<div class="wrap">
+  <header class="head">
+    <span class="eyebrow">Political Theory · 100 MCQs</span>
+    <h1>Freedom, Emancipation and Swaraj</h1>
+    <p class="sub">Tap an answer to check it. Your progress is saved on this device.</p>
+    <div class="stats">
+      <span class="stat">Answered <b id="sAns">0/100</b></span>
+      <span class="stat g">Correct <b id="sOk">0</b></span>
+      <span class="stat r">Incorrect <b id="sNo">0</b></span>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme">Theme</button>
+    </div>
+    <div class="tools">
+      <button class="btn" id="palBtn" type="button" aria-pressed="false">Palette</button>
+      <button class="btn primary" id="sumBtn" type="button">Summary</button>
+      <button class="btn danger" id="resetBtn" type="button">Reset</button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Choose a section"></div>
+    <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+  </header>
+
+  <section class="card" id="palette" hidden>
+    <h2>Jump to a question</h2>
+    <div class="legend"><span>Not answered</span><span class="lo">Correct</span><span class="ln">Incorrect</span></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="card" id="summary" hidden></section>
+
+  <section class="card" id="qcard">
+    <div class="meta">
+      <span class="tag q" id="qNum"></span>
+      <span class="tag" id="qSec"></span>
+      <span class="star" id="qStar" hidden>★ Often asked</span>
+      <span class="count" id="qPos"></span>
+    </div>
+    <p class="question" id="qText"></p>
+    <div class="opts" id="opts"></div>
+    <div id="fb" hidden></div>
+    <div class="nav">
+      <button class="btn" id="prevBtn" type="button">← Previous</button>
+      <button class="btn primary" id="nextBtn" type="button">Next →</button>
+    </div>
+    <p class="hint">Keys: A–D or 1–4 to answer, ← → to move</p>
+  </section>
+</div>
+
+<script>
+const QS = [{"n":1,"star":true,"q":"The core idea of freedom is:","o":["living without any rules at all","doing whatever the ruler orders","being able to make choices and live by them","having more money than others"],"a":2},{"n":2,"star":false,"q":"Thinkers disagree on whether freedom means no interference or:","o":["obedience to tradition","rule by the wise","equal income for all","real ability and self-mastery"],"a":3},{"n":3,"star":true,"q":"Freedom understood as \"no interference\" is called:","o":["positive liberty","negative liberty","swaraj","emancipation"],"a":1},{"n":4,"star":true,"q":"Freedom understood as \"real ability and self-mastery\" is called:","o":["legal liberty","natural liberty","positive liberty","negative liberty"],"a":2},{"n":5,"star":false,"q":"Which is a feature of freedom listed in the notes?","o":["absence of the state","absence of arbitrary restraint","absence of all laws","absence of duties"],"a":1},{"n":6,"star":false,"q":"Which is a feature of freedom listed in the notes?","o":["capacity to avoid all work","capacity to break laws","capacity for choice and self-development","capacity to rule others"],"a":2},{"n":7,"star":false,"q":"Freedom works within the:","o":["rule of the strongest","rule of chance","rule of the mob","rule of law"],"a":3},{"n":8,"star":false,"q":"Freedom also involves responsibility and:","o":["fear of others","mutual respect","total isolation","blind obedience"],"a":1},{"n":9,"star":false,"q":"Which is NOT a feature of freedom in the notes?","o":["absence of arbitrary restraint","rule of law","unlimited power over others","responsibility and mutual respect"],"a":2},{"n":10,"star":false,"q":"Freedom is described as being able to make choices and:","o":["hide them","give them to the state","change them every day","live by them"],"a":3},{"n":11,"star":true,"q":"\"Two Concepts of Liberty\" was written by:","o":["Charles Taylor","Isaiah Berlin","J. S. Mill","T. H. Green"],"a":1},{"n":12,"star":true,"q":"Isaiah Berlin's \"Two Concepts of Liberty\" was given in the year:","o":["1999","1859","1909","1958"],"a":3},{"n":13,"star":true,"q":"The question asked by negative liberty is:","o":["\"Who is my ruler's master?\"","\"Equality of what?\"","\"How large is the area in which I am free?\"","\"Who governs me? Am I my own master?\""],"a":2},{"n":14,"star":true,"q":"The question asked by positive liberty is:","o":["\"How large is the area in which I am free?\"","\"Who owns the land?\"","\"Who governs me? Am I my own master?\"","\"How much do I earn?\""],"a":2},{"n":15,"star":true,"q":"Negative liberty means:","o":["freedom to act through self-mastery","freedom of the nation","freedom from caste","freedom from coercion (absence of external interference)"],"a":3},{"n":16,"star":true,"q":"Positive liberty means:","o":["freedom to act: self-mastery and self-realisation","freedom from coercion only","absence of the state","freedom from duty"],"a":0},{"n":17,"star":false,"q":"\"Freedom FROM\" is linked with:","o":["negative liberty","emancipation","positive liberty","Swaraj"],"a":0},{"n":18,"star":false,"q":"\"Freedom TO\" is linked with:","o":["the offence principle","positive liberty","negative liberty","the harm principle"],"a":1},{"n":19,"star":true,"q":"Which group of thinkers supports negative liberty?","o":["Fanon, Wollstonecraft, Beauvoir","Hobbes, Locke, Bentham, J. S. Mill, Berlin, Hayek","Gandhi, Tilak, Ambedkar","Rousseau, Kant, Hegel, T. H. Green, Marx, Sen"],"a":1},{"n":20,"star":true,"q":"Which group of thinkers supports positive liberty?","o":["Locke, Hobbes, Berlin","Hobbes, Locke, Bentham, Mill, Hayek","Berlin, Hayek, Bentham","Rousseau, Kant, Hegel, T. H. Green, Marx, Sen"],"a":3},{"n":21,"star":false,"q":"Which of these thinkers is on the NEGATIVE liberty side?","o":["Hayek","T. H. Green","Hegel","Rousseau"],"a":0},{"n":22,"star":false,"q":"Which of these thinkers is on the POSITIVE liberty side?","o":["Hobbes","Kant","Hayek","Bentham"],"a":1},{"n":23,"star":false,"q":"Bentham is associated with:","o":["anti-colonial emancipation","positive liberty","Swaraj","negative liberty"],"a":3},{"n":24,"star":false,"q":"Hegel is associated with:","o":["minimal state","positive liberty","the harm principle","negative liberty"],"a":1},{"n":25,"star":false,"q":"Amartya Sen is placed on the side of:","o":["minimal state","positive liberty","negative liberty","sedition law"],"a":1},{"n":26,"star":false,"q":"J. S. Mill is placed on the side of:","o":["welfare state only","positive liberty","totalitarianism","negative liberty"],"a":3},{"n":27,"star":true,"q":"The role of the state under negative liberty is:","o":["minimal","welfare","absolute","totalitarian"],"a":0},{"n":28,"star":true,"q":"The role of the state under positive liberty is:","o":["welfare","minimal","none","only police"],"a":0},{"n":29,"star":false,"q":"The strength of negative liberty is that it:","o":["removes all laws","takes poverty seriously","makes the state bigger","protects the individual against tyranny"],"a":3},{"n":30,"star":false,"q":"The strength of positive liberty is that it:","o":["protects only property","takes real poverty and inequality seriously","keeps the state minimal","ignores poverty"],"a":1},{"n":31,"star":true,"q":"The danger of negative liberty is that it:","o":["splits the self","can become authoritarian","needs a welfare state","ignores poverty"],"a":3},{"n":32,"star":true,"q":"The danger of positive liberty is that it:","o":["can become authoritarian","keeps the state too small","ignores poverty","protects tyranny"],"a":0},{"n":33,"star":true,"q":"\"Freedom for the pike is death for the minnows\" was said by:","o":["Gandhi","Isaiah Berlin","R. H. Tawney","J. S. Mill"],"a":2},{"n":34,"star":false,"q":"Tawney's \"pike and minnows\" line criticises:","o":["positive liberty, for authoritarianism","feminism","negative liberty, for ignoring poverty and power","Swaraj"],"a":2},{"n":35,"star":false,"q":"In Tawney's line, the \"pike\" stands for the:","o":["poor and weak","state","strong and powerful","teacher"],"a":2},{"n":36,"star":false,"q":"Which pair is correctly matched?","o":["Negative liberty : welfare state","Positive liberty : no state","Negative liberty : minimal state","Positive liberty : minimal state"],"a":2},{"n":37,"star":false,"q":"Which pair is correctly matched?","o":["Positive liberty : self-realisation","Negative liberty : self-realisation","Positive liberty : absence of interference only","Negative liberty : welfare"],"a":0},{"n":38,"star":false,"q":"A government that gives free school meals so poor children can really study follows which idea?","o":["laissez-faire","negative liberty","totalitarianism","positive liberty"],"a":3},{"n":39,"star":false,"q":"\"Leave me alone; the state should not interfere in my life\" expresses:","o":["negative liberty","positive liberty","emancipation","Gram Swaraj"],"a":0},{"n":40,"star":false,"q":"Berlin himself mainly favoured:","o":["negative liberty","totalitarianism","communism","positive liberty"],"a":0},{"n":41,"star":true,"q":"Mill's harm principle is found in:","o":["On Liberty (1859)","Hind Swaraj (1909)","Two Concepts of Liberty (1958)","Development as Freedom (1999)"],"a":0},{"n":42,"star":true,"q":"According to Mill's harm principle, the only reason to restrict a person's liberty against their will is to:","o":["make people moral","protect tradition","prevent harm to others","prevent harm to oneself"],"a":2},{"n":43,"star":true,"q":"Mill said that over himself, over his own body and mind, the individual is:","o":["a minor","a subject of the state","sovereign","a servant"],"a":2},{"n":44,"star":false,"q":"\"On Liberty\" was published in:","o":["1909","1958","1859","1858"],"a":2},{"n":45,"star":true,"q":"T. H. Green defined freedom as:","o":["\"a positive power or capacity of doing or enjoying something worth doing\"","\"English rule without the Englishman\"","\"X is free from Y to do Z\"","\"absence of external interference\""],"a":0},{"n":46,"star":true,"q":"T. H. Green's example to show that freedom needs real capacity is:","o":["a crowded theatre","a pike eating minnows","a dead dogma","a starving person isn't really free"],"a":3},{"n":47,"star":true,"q":"Berlin's worry about positive liberty is that it splits the self into:","o":["a \"higher\" rational self and a lower empirical self","a rich self and a poor self","an Indian self and an English self","a public self and a private self"],"a":0},{"n":48,"star":false,"q":"According to Berlin, rulers misuse positive liberty by claiming to represent:","o":["the minority","the higher self","the empirical self","the lower self"],"a":1},{"n":49,"star":true,"q":"Berlin warned that rulers coerce people \"for their own good\", which leads to:","o":["totalitarianism","anarchy","democracy","emancipation"],"a":0},{"n":50,"star":false,"q":"In Berlin's worry, the \"lower\" self is the:","o":["empirical self","moral self","rational self","higher self"],"a":0},{"n":51,"star":true,"q":"MacCallum replied that there are not two liberties but:","o":["one negative concept only","no liberty at all","three separate liberties","one triadic concept"],"a":3},{"n":52,"star":true,"q":"MacCallum's formula of freedom is:","o":["\"Who governs me?\"","\"Equality of what?\"","\"Swaraj is my birthright\"","\"X is free from Y to do or become Z\""],"a":3},{"n":53,"star":false,"q":"MacCallum's concept is called \"triadic\" because it has:","o":["three countries","three parts: an agent, a restraint and a goal","three rights","three thinkers"],"a":1},{"n":54,"star":false,"q":"In MacCallum's formula, \"Y\" stands for:","o":["the goal","the state's welfare","the person","the restraint or interference"],"a":3},{"n":55,"star":true,"q":"Charles Taylor called negative liberty an:","o":["\"exercise concept\"","\"triadic concept\"","\"capability concept\"","\"opportunity concept\""],"a":3},{"n":56,"star":true,"q":"Charles Taylor called positive liberty an:","o":["\"harm concept\"","\"dead dogma\"","\"opportunity concept\"","\"exercise concept\""],"a":3},{"n":57,"star":false,"q":"Taylor says positive liberty matters because we need:","o":["a minimal state","only open doors","more laws","inner capacity, not just open doors"],"a":3},{"n":58,"star":false,"q":"In Taylor's language, \"open doors\" refers to:","o":["negative liberty (opportunities)","emancipation","Swaraj","positive liberty"],"a":0},{"n":59,"star":true,"q":"For Amartya Sen, freedom is:","o":["real capability: what a person is actually able to do and be","absence of interference only","rule over the self only","obeying the higher self"],"a":0},{"n":60,"star":true,"q":"Sen's book on freedom is:","o":["On Liberty (1859)","Two Concepts of Liberty (1958)","Development as Freedom (1999)","Hind Swaraj (1909)"],"a":2},{"n":61,"star":false,"q":"\"Development as Freedom\" was published in:","o":["1999","1979","1958","2009"],"a":0},{"n":62,"star":false,"q":"Sen's view of freedom is known as the:","o":["offence principle","capability approach","harm principle","triadic concept"],"a":1},{"n":63,"star":false,"q":"Which thinker is matched correctly?","o":["Green : triadic concept","Mill : capability approach","Taylor : opportunity vs exercise concept","MacCallum : harm principle"],"a":2},{"n":64,"star":false,"q":"Which thinker is matched correctly?","o":["Sen : higher self","MacCallum : X is free from Y to do Z","Berlin : capability","Taylor : harm principle"],"a":1},{"n":65,"star":false,"q":"The harm principle belongs to which side of the liberty debate?","o":["totalitarianism","positive liberty","emancipation","negative liberty"],"a":3},{"n":66,"star":true,"q":"Emancipation means:","o":["winning an election","being freed from structures of domination","being free from all laws","getting a government job"],"a":1},{"n":67,"star":false,"q":"Which is a structure of domination named in the notes?","o":["school, family, friends","slavery, caste, patriarchy, colonialism, class","music, art, dance","trade, travel, sport"],"a":1},{"n":68,"star":true,"q":"Emancipation is mainly:","o":["collective and structural, not individual","individual only","only economic","only legal"],"a":0},{"n":69,"star":true,"q":"For Marx, political emancipation (equal legal rights, a secular state) is:","o":["useless","progress but incomplete","the final goal","complete freedom"],"a":1},{"n":70,"star":true,"q":"For Marx, human emancipation requires:","o":["only equal voting rights","ending class exploitation and alienation in a communist society","more private property","a minimal state"],"a":1},{"n":71,"star":false,"q":"Marx's two kinds of emancipation are:","o":["legal and moral","national and local","political and human","negative and positive"],"a":2},{"n":72,"star":false,"q":"\"Alienation\" is a key term of:","o":["Isaiah Berlin","Gandhi","Karl Marx","J. S. Mill"],"a":2},{"n":73,"star":true,"q":"Feminist emancipation means freedom from:","o":["colonialism only","patriarchy","caste only","class only"],"a":1},{"n":74,"star":true,"q":"Which thinkers are named for feminist emancipation?","o":["Berlin and Hayek","Fanon and Tilak","Hobbes and Locke","Mary Wollstonecraft and Simone de Beauvoir"],"a":3},{"n":75,"star":true,"q":"Ambedkar fought for the emancipation of:","o":["women from patriarchy only","workers from factories only","Dalits from caste","India from Britain only"],"a":2},{"n":76,"star":true,"q":"Ambedkar said that without social equality, political liberty is:","o":["hollow","complete","enough","dangerous"],"a":0},{"n":77,"star":true,"q":"For Ambedkar, liberty, equality and fraternity form a:","o":["hierarchy","triadic concept","trinity","contract"],"a":2},{"n":78,"star":true,"q":"Anti-colonial emancipation is linked with:","o":["Isaiah Berlin","Mary Wollstonecraft","Jeremy Bentham","Frantz Fanon and national movements"],"a":3},{"n":79,"star":false,"q":"Freedom from colonialism is called:","o":["negative liberty","anti-colonial emancipation","political emancipation","feminist emancipation"],"a":1},{"n":80,"star":false,"q":"Which pair is correctly matched?","o":["Ambedkar : colonialism | Fanon : caste","Ambedkar : caste | Beauvoir : patriarchy | Fanon : colonialism","Marx : patriarchy | Beauvoir : class","Fanon : caste | Marx : colonialism"],"a":1},{"n":81,"star":true,"q":"Gandhi explained Swaraj in his book:","o":["Hind Swaraj (1909)","On Liberty (1859)","Development as Freedom (1999)","Two Concepts of Liberty (1958)"],"a":0},{"n":82,"star":true,"q":"\"Hind Swaraj\" was written in:","o":["1859","1958","1947","1909"],"a":3},{"n":83,"star":true,"q":"\"Swaraj\" literally means:","o":["self-defence","self-rule","world rule","village rule"],"a":1},{"n":84,"star":true,"q":"Gandhi's Swaraj has two levels: political independence of India and, more importantly:","o":["rule by the rich","rule over other nations","rule over the self","rule by machines"],"a":2},{"n":85,"star":false,"q":"\"Rule over the self\" in Swaraj means:","o":["using more machines","owning more land","self-control, moral discipline and freedom from greed","winning elections"],"a":2},{"n":86,"star":true,"q":"Gandhi said Swaraj without moral self-rule is:","o":["\"dead dogma\"","\"English rule without the Englishman\"","\"freedom for the pike\"","\"a positive power\""],"a":1},{"n":87,"star":true,"q":"In Hind Swaraj, Gandhi criticised modern civilisation because railways, lawyers, doctors and machines:","o":["reduce greed","help villages","make people dependent","make people self-reliant"],"a":2},{"n":88,"star":false,"q":"Which of these did Gandhi NOT criticise in Hind Swaraj?","o":["lawyers","railways","machines","village self-sufficiency"],"a":3},{"n":89,"star":true,"q":"The means of Swaraj include:","o":["satyagraha, ahimsa, swadeshi, village self-sufficiency, decentralised power","a strong central army","more factories and railways","violence and revolution"],"a":0},{"n":90,"star":false,"q":"Village self-sufficiency in Gandhi's thought is called:","o":["Purna Swaraj","Sarvodaya","Gram Swaraj","Swadeshi"],"a":2},{"n":91,"star":false,"q":"\"Ahimsa\" means:","o":["truth force","self-rule","home-made goods","non-violence"],"a":3},{"n":92,"star":false,"q":"\"Swadeshi\" means:","o":["rule over the self","using goods made in one's own country","village council","non-violence"],"a":1},{"n":93,"star":false,"q":"Gandhi wanted power to be:","o":["held by one leader","given to machines","decentralised","centralised"],"a":2},{"n":94,"star":true,"q":"Swaraj is close to which kind of liberty?","o":["no liberty","positive liberty (self-mastery)","economic liberty only","negative liberty"],"a":1},{"n":95,"star":true,"q":"Unlike Western positive liberty, Swaraj is rooted in:","o":["duty and ethics rather than rights","law rather than morality","rights rather than duty","money rather than ethics"],"a":0},{"n":96,"star":true,"q":"\"Swaraj is my birthright and I shall have it\" was said by:","o":["B. R. Ambedkar","Jawaharlal Nehru","Bal Gangadhar Tilak","Mahatma Gandhi"],"a":2},{"n":97,"star":false,"q":"For Gandhi, the MORE important level of Swaraj is:","o":["rule over the self","political independence","economic growth","military power"],"a":0},{"n":98,"star":false,"q":"Swaraj links to Berlin's positive liberty through the idea of:","o":["alienation","self-mastery","non-interference","minimal state"],"a":1},{"n":99,"star":false,"q":"Which statement about Gandhi's Swaraj is TRUE?","o":["it is only about political independence","it rejects non-violence","it praises machines and railways","it values duty, ethics and village self-reliance"],"a":3},{"n":100,"star":false,"q":"Which pair is correctly matched?","o":["Hind Swaraj : 1958 | On Liberty : 1909","On Liberty : 1999 | Two Concepts : 1859","Development as Freedom : 1909 | Hind Swaraj : 1999","Hind Swaraj : 1909 | On Liberty : 1859 | Two Concepts : 1958 | Development as Freedom : 1999"],"a":3}];
+const SECTIONS = [
+  {id:"A", name:"Part A: Freedom: core idea and features", from:1, to:10},
+  {id:"B", name:"Part B: Berlin: negative vs positive liberty", from:11, to:40},
+  {id:"C", name:"Part C: Key explainers: Mill, Green, Berlin, MacCallum, Taylor, Sen", from:41, to:65},
+  {id:"D", name:"Part D: Emancipation", from:66, to:80},
+  {id:"E", name:"Part E: Swaraj", from:81, to:100}
+];
+const secOf = n => SECTIONS.find(s => n >= s.from && n <= s.to);
+const KEY = "freedom-mcq-v1";
+let st = {ans:{}, perm:{}, filter:"all", only:"", cur:0};
+try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.ans) st = Object.assign(st, s); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e) {} };
+const $ = id => document.getElementById(id);
+
+function permFor(n){
+  if (!st.perm[n]) { const p=[0,1,2,3]; for (let i=3;i>0;i--){const j=Math.floor(Math.random()*(i+1));[p[i],p[j]]=[p[j],p[i]];} st.perm[n]=p; save(); }
+  return st.perm[n];
+}
+function list(){
+  let l = QS;
+  if (st.filter !== "all") { const s = SECTIONS.find(x => x.id === st.filter); l = l.filter(q => q.n >= s.from && q.n <= s.to); }
+  if (st.only) { const set = st.only.split(",").map(Number); l = l.filter(q => set.includes(q.n)); }
+  return l;
+}
+const isOk = q => st.ans[q.n] === q.a;
+
+function renderChips(){
+  const c = $("chips"); c.innerHTML = "";
+  [{id:"all", name:"All "+QS.length}].concat(SECTIONS.map(s => ({id:s.id, name:s.name.replace(/^Part .: /,"") + " (" + s.from + "–" + s.to + ")"}))).forEach(s => {
+    const b = document.createElement("button"); b.type="button"; b.className="chip"; b.textContent=s.name;
+    b.setAttribute("aria-pressed", String(st.filter===s.id && !st.only));
+    b.onclick = () => { st.filter=s.id; st.only=""; st.cur=0; save(); hidePanels(); render(); };
+    c.appendChild(b);
+  });
+  if (st.only) { const b=document.createElement("button"); b.type="button"; b.className="chip"; b.setAttribute("aria-pressed","true"); b.textContent="Retrying wrong ones · show all"; b.onclick=()=>{st.only="";st.cur=0;save();render();}; c.appendChild(b); }
+}
+function renderStats(){
+  const done = Object.keys(st.ans).length, ok = QS.filter(isOk).length;
+  $("sAns").textContent = done + "/"+QS.length; $("sOk").textContent = ok; $("sNo").textContent = done - ok;
+  $("prog").style.width = (done/QS.length*100) + "%";
+}
+function renderQ(){
+  const l = list(); if (!l.length) { st.only=""; st.filter="all"; return render(); }
+  st.cur = Math.min(Math.max(st.cur,0), l.length-1);
+  const q = l[st.cur], p = permFor(q.n), chosen = st.ans[q.n], done = chosen !== undefined;
+  $("qNum").textContent = "Question " + q.n + " of "+QS.length;
+  $("qSec").textContent = secOf(q.n).name;
+  $("qStar").hidden = !q.star;
+  $("qPos").textContent = (st.cur+1) + " / " + l.length;
+  $("qText").textContent = q.q;
+  const box = $("opts"); box.innerHTML = "";
+  p.forEach((oi, k) => {
+    const b = document.createElement("button"); b.type="button"; b.className="opt"; b.id="opt-"+k;
+    b.innerHTML = '<span class="letter">'+"ABCD"[k]+'</span><span class="txt"></span>';
+    b.querySelector(".txt").textContent = q.o[oi];
+    if (done) {
+      b.disabled = true;
+      if (oi === q.a) { b.classList.add("right"); b.insertAdjacentHTML("beforeend",'<span class="flag">Correct</span>'); }
+      else if (oi === chosen) { b.classList.add("wrong"); b.insertAdjacentHTML("beforeend",'<span class="flag">Your answer</span>'); }
+      else b.classList.add("dim");
+    } else b.onclick = () => answer(q, oi);
+    box.appendChild(b);
+  });
+  const fb = $("fb");
+  if (done) {
+    fb.hidden = false; fb.className = "feedback " + (chosen===q.a ? "ok" : "no");
+    fb.textContent = chosen===q.a ? "Correct! " + q.o[q.a] + "." : "Not quite. The right answer is: " + q.o[q.a] + ".";
+  } else fb.hidden = true;
+  $("prevBtn").disabled = st.cur === 0;
+  $("nextBtn").textContent = st.cur === l.length-1 ? "See summary" : "Next →";
+}
+function answer(q, oi){ st.ans[q.n] = oi; save(); renderStats(); renderQ(); renderGrid(); }
+function renderGrid(){
+  const g = $("grid"); if ($("palette").hidden) return; g.innerHTML = "";
+  const l = list();
+  l.forEach((q, i) => {
+    const b = document.createElement("button"); b.type="button"; b.className="cell"; b.textContent=q.n;
+    if (st.ans[q.n] !== undefined) b.classList.add(isOk(q) ? "ok" : "no");
+    if (i === st.cur) b.classList.add("cur");
+    b.setAttribute("aria-label","Question "+q.n);
+    b.onclick = () => { st.cur=i; save(); hidePanels(); render(); $("qcard").scrollIntoView({block:"start"}); };
+    g.appendChild(b);
+  });
+}
+function renderSummary(){
+  const done = Object.keys(st.ans).length, ok = QS.filter(isOk).length, wrongN = QS.filter(q => st.ans[q.n]!==undefined && !isOk(q));
+  const acc = done ? Math.round(ok/done*100) : 0;
+  let h = '<h2>Your score</h2><div class="tiles"><div class="tile"><b>'+ok+' / '+QS.length+'</b><small>Total score</small></div><div class="tile g"><b>'+acc+'%</b><small>Accuracy on answered</small></div><div class="tile r"><b>'+wrongN.length+'</b><small>Wrong answers</small></div></div>';
+  SECTIONS.forEach(s => {
+    const qs = QS.filter(q => q.n>=s.from && q.n<=s.to), a = qs.filter(q => st.ans[q.n]!==undefined).length, c = qs.filter(isOk).length;
+    const pct = a ? Math.round(c/a*100) : 0;
+    h += '<div class="sec"><div class="sec-top"><span>'+s.name+' <small>(Q'+s.from+'–'+s.to+')</small></span><span>'+c+'/'+qs.length+(a?' ('+pct+'%)':'')+'</span></div><div class="bar"><i style="width:'+(c/qs.length*100)+'%"></i></div><small>Attempted: '+a+'/'+qs.length+' · Incorrect: '+(a-c)+'</small></div>';
+  });
+  h += '<div class="tools"><button class="btn primary" type="button" id="retryBtn"'+(wrongN.length?'':' disabled')+'>Retry my '+wrongN.length+' wrong answers</button><button class="btn" type="button" id="backBtn">Back to questions</button></div>';
+  const el = $("summary"); el.innerHTML = h;
+  $("retryBtn").onclick = () => { const ids = wrongN.map(q => q.n); ids.forEach(n => { delete st.ans[n]; delete st.perm[n]; }); st.only = ids.join(","); st.filter="all"; st.cur=0; save(); hidePanels(); render(); };
+  $("backBtn").onclick = () => { hidePanels(); render(); };
+}
+function hidePanels(){ $("palette").hidden = true; $("summary").hidden = true; $("qcard").hidden = false; $("palBtn").setAttribute("aria-pressed","false"); }
+function render(){ renderChips(); renderStats(); renderQ(); renderGrid(); }
+
+$("prevBtn").onclick = () => { st.cur--; save(); renderQ(); renderGrid(); };
+$("nextBtn").onclick = () => { if (st.cur >= list().length-1) return showSummary(); st.cur++; save(); renderQ(); renderGrid(); };
+function showSummary(){ $("palette").hidden = true; $("palBtn").setAttribute("aria-pressed","false"); $("qcard").hidden = true; $("summary").hidden = false; renderSummary(); $("summary").scrollIntoView({block:"start"}); }
+$("sumBtn").onclick = showSummary;
+$("palBtn").onclick = () => { const open = $("palette").hidden; hidePanels(); $("palette").hidden = !open; $("palBtn").setAttribute("aria-pressed", String(open)); renderGrid(); };
+let armed = null;
+$("resetBtn").onclick = () => {
+  const b = $("resetBtn");
+  if (!armed) { b.textContent = "Tap again to clear all answers"; armed = setTimeout(() => { armed=null; b.textContent="Reset"; }, 3000); return; }
+  clearTimeout(armed); armed=null; b.textContent="Reset";
+  st = {ans:{}, perm:{}, filter:"all", only:"", cur:0}; save(); hidePanels(); render();
+};
+$("themeBtn").onclick = () => {
+  const r = document.documentElement, cur = r.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  r.dataset.theme = cur === "dark" ? "light" : "dark";
+};
+document.addEventListener("keydown", e => {
+  if ($("qcard").hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.toLowerCase(), idx = "abcd".indexOf(k) >= 0 ? "abcd".indexOf(k) : "1234".indexOf(k);
+  if (idx >= 0) { const b = $("opt-"+idx); if (b && !b.disabled) b.click(); }
+  else if (e.key === "ArrowRight") $("nextBtn").click();
+  else if (e.key === "ArrowLeft" && !$("prevBtn").disabled) $("prevBtn").click();
+});
+render();
+</script>

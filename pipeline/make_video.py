@@ -574,7 +574,7 @@ def main():
     rows = timeline(scenes, al, duration(voice), out)   # original-audio seconds; setpts speeds video
     os.environ["CAP_SCALE"] = str(settings.get("caption_scale", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.625))
     os.environ["CAP_COLOR"] = "&H00FFFFFF" if settings.get("caption_color") == "white" else "&H001BE0FF"
-    os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.5))  # outline width multiplier
+    os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.55))  # outline width multiplier
     ass = build_ass(title, script, al, speed, dur, out, settings.get("captions", "classic"), settings.get("font"), settings.get("caption_position"))
     music_from = a.music_from or settings.get("music", "start")
     mp4 = render(rows, clean_dir, voice, music, ass, speed, dur, out, proj.name, music_from, settings.get("layout", "short"))

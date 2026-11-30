@@ -46,6 +46,10 @@ Ask Claude to "make today's video" (or `/news24`) and it follows
   "outro": {"say": "Follow for your daily world briefing."}
 }
 ```
+**Captions**: the intro line gets word-synced captions (2-3 words at a time, white bold
+with outline, lower third). Turn them off with `"intro": {"captions": false}`, or add
+`"captions": true` to any beat to caption that line too.
+
 Elements (all accept `delay` seconds after the beat starts, and `beats` = how many beats
 to stay; map things default to the rest of the story, cards to their own beat):
 

@@ -338,6 +338,43 @@ def bell_patch():
     return cached("bell", make)
 
 
+# ------------------------------------------------------------------ word captions
+def caption_chunks(words, max_words=3, max_chars=20):
+    """Group word timings into short on-screen chunks: [(t0, t1, text), ...]."""
+    chunks, cur = [], []
+    for w in words:
+        txt = " ".join(x[2] for x in cur + [w])
+        if cur and (len(cur) >= max_words or len(txt) > max_chars):
+            chunks.append(cur)
+            cur = []
+        cur.append(w)
+    if cur:
+        chunks.append(cur)
+    out = []
+    for i, c in enumerate(chunks):
+        t0 = c[0][0]
+        t1 = chunks[i + 1][0][0] if i + 1 < len(chunks) else c[-1][1] + 0.35
+        text = " ".join(x[2] for x in c).strip(" .,;:!?")
+        out.append((t0, t1, text))
+    return out
+
+
+def caption_patch(text):
+    def make():
+        f = ImageFont.truetype(os.path.join(FONT_DIR, "DejaVuSans-Bold.ttf"), 44)
+        w = int(f.getlength(text)) + 20
+        img = Image.new("RGBA", (w, 64), (0, 0, 0, 0))
+        ImageDraw.Draw(img).text((10, 4), text, font=f, fill=(255, 255, 255),
+                                 stroke_width=2, stroke_fill=(0, 0, 0))
+        return shadowed(img, 5, 260)
+    return cached(("cap_w", text), make)
+
+
+def add_captions(tl, t, words):
+    for (c0, c1, text) in caption_chunks(words):
+        tl.items.append(dict(type="caption", text=text, t0=t + c0, t1=t + c1))
+
+
 # ------------------------------------------------------------------ timeline
 class Timeline:
     def __init__(self, spec, work):
@@ -434,7 +471,11 @@ def build_timeline(spec, work):
     g0 = Cam(lon_start, 18, 445, H * 0.60)
     tl.cam_keys.append((0.0, g0, g0, 0.0))
     say = intro.get("say", "Here's what happened in the world in the last 24 hours.")
-    path, d = tts.synth(say)
+    if intro.get("captions", True):
+        path, d, words = tts.synth_words(say)
+        add_captions(tl, t, words)
+    else:
+        path, d = tts.synth(say)
     tl.audio.append((t, path))
     intro_end = t + d + 0.5
     # spin the globe across the pins while the intro line plays
@@ -455,7 +496,11 @@ def build_timeline(spec, work):
         tl.whoosh.append(t - 0.1)
         beat_times = []
         for bi, b in enumerate(s["beats"]):
-            path, d = tts.synth(b["say"])
+            if b.get("captions"):
+                path, d, words = tts.synth_words(b["say"])
+                add_captions(tl, t, words)
+            else:
+                path, d = tts.synth(b["say"])
             tl.audio.append((t, path))
             beat_times.append((t, t + d))
             if b.get("camera"):
@@ -732,6 +777,11 @@ def draw_frame(tl: Timeline, t: float) -> np.ndarray:
         draw_header(img, tl, t, ga)
     if out_it:
         draw_outro(img, tl, t - out_it["t0"])
+
+    for it in items:
+        if it["type"] == "caption" and it["t0"] <= t < it["t1"]:
+            p, pad = caption_patch(it["text"])
+            paste(img, p, W / 2 - p.width / 2, H * it.get("y", 0.78) - p.height / 2)
 
     return np.asarray(img.convert("RGB"))
 

@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import asyncio
 import hashlib
+import json
 import os
 import subprocess
 
@@ -34,6 +35,50 @@ def _edge(text, out):
         except Exception:  # noqa: BLE001
             if attempt == 3:
                 raise
+
+
+def _edge_words(text, out):
+    """Synthesize and return word timings [(start_s, end_s, word), ...]."""
+    import edge_tts
+    proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+
+    async def go():
+        words, audio = [], bytearray()
+        c = edge_tts.Communicate(text, VOICE, rate=RATE, proxy=proxy, boundary="WordBoundary")
+        async for ch in c.stream():
+            if ch["type"] == "audio":
+                audio.extend(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                st = ch["offset"] / 1e7
+                words.append((st, st + ch["duration"] / 1e7, ch["text"]))
+        with open(out, "wb") as f:
+            f.write(audio)
+        return words
+
+    for attempt in range(4):
+        try:
+            words = asyncio.run(go())
+            if os.path.getsize(out) > 0 and words:
+                return words
+        except Exception:  # noqa: BLE001
+            if attempt == 3:
+                raise
+    raise RuntimeError("no word timings returned")
+
+
+def synth_words(text: str):
+    """Like synth() but also returns word timings (cached alongside the audio)."""
+    os.makedirs(CACHE, exist_ok=True)
+    h = hashlib.sha1(f"{VOICE}|{RATE}|{text}|w".encode()).hexdigest()[:16]
+    out = os.path.join(CACHE, f"{h}.mp3")
+    meta = out + ".words.json"
+    if not (os.path.exists(out) and os.path.exists(meta)):
+        words = _edge_words(text, out)
+        with open(meta, "w") as f:
+            json.dump(words, f)
+    with open(meta) as f:
+        words = [tuple(w) for w in json.load(f)]
+    return out, duration(out), words
 
 
 def duration(path) -> float:

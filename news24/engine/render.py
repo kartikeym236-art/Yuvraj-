@@ -282,6 +282,19 @@ def photo_caption_patch(archive, title, place, tag):
     return cached(("cap", archive, title, place, tag), make)
 
 
+def caption_band(yfrac):
+    def make():
+        y = np.arange(H, dtype=np.float32)
+        c = H * yfrac + 60
+        a = np.exp(-((y - c) / 170) ** 2) * 0.62
+        arr = np.zeros((H, W, 4), np.uint8)
+        arr[..., 0], arr[..., 1], arr[..., 2] = 4, 7, 16
+        xs = np.clip(1.25 - np.arange(W) / W, 0.35, 1.0)
+        arr[..., 3] = (a[:, None] * xs[None, :] * 255).astype(np.uint8)
+        return Image.fromarray(arr, "RGBA")
+    return cached(("band", yfrac), make)
+
+
 _photos = {}
 
 
@@ -617,6 +630,7 @@ def draw_frame(tl: Timeline, t: float) -> np.ndarray:
         l = (ph.width - cw_) // 2; tp = (ph.height - ch_) // 2
         frame = ph.crop((l, tp, l + cw_, tp + ch_)).resize((W, H), Image.BILINEAR).convert("RGBA")
         img = Image.blend(img, frame, photo_a)
+        paste(img, caption_band(photo_it.get("y", 0.50)), 0, 0, photo_a)
 
     if photo_a < 0.999:
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -651,23 +665,27 @@ def draw_frame(tl: Timeline, t: float) -> np.ndarray:
                 continue
             x, y = float(x[0]), float(y[0])
         if typ == "ring":
-            d = ImageDraw.Draw(img)
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            d = ImageDraw.Draw(lay)
             ph = ((t - it["t0"]) % 1.5) / 1.5
             r0 = 9 + 16 * ph
             d.ellipse((x - r0, y - r0, x + r0, y + r0), outline=RED + (int(220 * a * (1 - ph)),), width=3)
             d.ellipse((x - 14, y - 14, x + 14, y + 14), outline=RED + (int(255 * a),), width=3)
             d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=RED + (int(255 * a),))
+            img.alpha_composite(lay)
         elif typ == "label":
             p, pad = label_patch(it["text"], it.get("size", 30))
             dy = 10 * (1 - ease_out((t - it["t0"]) / 0.4))
             paste(img, p, x - p.width / 2, y - p.height / 2 + dy, a)
         elif typ == "pin":
-            d = ImageDraw.Draw(img)
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            d = ImageDraw.Draw(lay)
             ph = ((t - it["t0"]) % 1.6) / 1.6
             r0 = 7 + 20 * ph
             col = COLORS.get(it.get("color", "yellow"), YELLOW)
             d.ellipse((x - r0, y - r0, x + r0, y + r0), outline=col + (int(200 * a * (1 - ph)),), width=2)
             d.ellipse((x - 7, y - 7, x + 7, y + 7), fill=col + (int(255 * a),), outline=(255, 255, 255, int(255 * a)), width=2)
+            img.alpha_composite(lay)
             p, pad = pin_text_patch(it["name"], it.get("sub", ""))
             paste(img, p, x - p.width / 2, y - 66 - pad + 10, a)
         elif typ == "badge":
@@ -740,8 +758,9 @@ def draw_header(img, tl, t, ga):
             sp = sub_patch(sub)
             dx = 10 * (1 - ease_out((t - s0) / 0.35))
             paste(img, sp, MARGIN + 10 + dx, sy, sa)
-    d = ImageDraw.Draw(img)
-    d.rectangle((MARGIN - 6, y0 + 2, MARGIN - 2, sy + 30), fill=RED + (int(255 * a),))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(lay).rectangle((MARGIN - 6, y0 + 2, MARGIN - 2, sy + 30), fill=RED + (int(255 * a),))
+    img.alpha_composite(lay)
 
 
 def draw_outro(img, tl, u):
@@ -758,7 +777,8 @@ def draw_outro(img, tl, u):
     b = bell.rotate(ang, resample=Image.BICUBIC, center=(75, 10))
     drop = -40 * (1 - ease_back(u / 0.5))
     paste(img, b, W / 2 - 75, cy - 150 + drop, a)
-    d = ImageDraw.Draw(img)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
     na = ease_back((u - 0.5) / 0.35)
     if na > 0:
         r = 15 * na
@@ -786,6 +806,7 @@ def draw_outro(img, tl, u):
         d.rounded_rectangle((x0, y0, x0 + w_, y0 + h_), radius=h_ / 2, fill=(225, 30, 40), outline=(255, 255, 255), width=2)
         if fa > 0.85:
             draw_spaced(d, (W / 2 - tw / 2, y0 + h_ / 2 - 16), "FOLLOW", f3, (255, 255, 255), 3)
+    img.alpha_composite(lay)
 
 
 def _txt(s, f):

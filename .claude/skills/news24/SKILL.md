@@ -12,8 +12,9 @@ Read `news24/README.md` for the full spec format before writing one.
 ```bash
 pip install -q edge-tts
 ```
-Network needs `gibs.earthdata.nasa.gov` (NASA map imagery) and `speech.platform.bing.com`
-(voice). The "Yuvraj- news videos" cloud environment allows both. If either is refused,
+Network needs `gibs.earthdata.nasa.gov` (NASA map imagery), `speech.platform.bing.com`
+(voice) and arbitrary news-site hosts (photos). The "Yuvraj- news videos" cloud
+environment has unrestricted network for this. If either is refused,
 read the environment docs (read_documentation) rather than working around it.
 First render downloads ~200 imagery tiles into `news24/assets/cache/` (gitignored, ~20 s).
 
@@ -39,10 +40,22 @@ First render downloads ~200 imagery tiles into `news24/assets/cache/` (gitignore
 - Never put an exact location you don't know: if reports say "eastern Afghanistan",
   label the region, don't invent a town.
 
-## 4. Photos (optional)
-Photo cards (`{"type":"photo", "path":"img/x.jpg", ...}`) need image files on disk.
-Image hosts are blocked from the sandbox, so only use photos the user uploaded or files
-already in the repo. Don't add photos you can't verify are of the right subject.
+## 4. Photos from Google Images
+The user wants Google Images photos and handles copyright themselves. Add 2-4 photo
+beats per video (a person in the news, a building, a scene), like the reference style.
+- Search with Composio `SERPER_SEARCH_IMAGES` (Google Images; `query` like
+  "Rodrigo Duterte ICC courtroom", `time_filter` "week" for fresh events, omit for
+  people or buildings). Batch all queries in one COMPOSIO_MULTI_EXECUTE_TOOL call.
+- Download with the helper, passing the top 5-6 `imageUrl`s (largest first):
+  `python3 engine/images.py days/<date>/img/<name>.jpg URL1 URL2 ...`
+  Some news sites refuse bots; the helper skips to the next URL.
+- Look at each saved image (Read it) to confirm it shows the right subject and has
+  no big watermark or embedded text. If not, try the next results.
+- Use it in a beat: `{"type":"photo","path":"img/<name>.jpg","archive":"Archive · The Hague",
+  "title":"Rodrigo Duterte","place":"Former Philippine president","tag":"On trial at the ICC"}`.
+  Photos stay up for their beat only; put them on a beat whose line is about that subject.
+- If the Composio wallet is out of credits, the search returns an error with a top-up link:
+  tell the user and render the video without photos rather than scraping Google directly.
 
 ## 5. Check, then render
 ```bash

@@ -1,0 +1,184 @@
+{
+  "date_label": "Monday, 30 November 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "stories": [
+    {
+      "kicker": "Europe · Spain",
+      "title": "Spain ousts Sánchez",
+      "focus": ["ESP"],
+      "location": [-3.7, 40.4],
+      "beats": [
+        {
+          "say": "Spain has voted out Prime Minister Pedro Sánchez.",
+          "sub": "Sánchez [ousted] in Sunday's vote",
+          "show": [
+            {"type": "highlight", "country": "ESP"},
+            {"type": "label", "text": "SPAIN", "at": [-4.3, 39.2], "delay": 1.0}
+          ]
+        },
+        {
+          "say": "A right-wing bloc of the People's Party and far-right Vox won more than the 175 seats needed for a majority.",
+          "sub": "Right-wing bloc wins a [majority]",
+          "show": [
+            {"type": "pin", "name": "Madrid", "sub": "capital", "at": [-3.70, 40.42]},
+            {"type": "panel", "stats": [["PP + Vox", "right-wing bloc"], ["175+", "seats won"]], "footer": "Majority in the 350-seat Congress", "y": 0.78, "delay": 0.8}
+          ]
+        },
+        {
+          "say": "Alberto Núñez Feijóo is now set to become prime minister.",
+          "sub": "[Feijóo] set to take over",
+          "show": [
+            {"type": "badge", "text": "New government", "at": [-3.70, 40.42], "dy": -110}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Philippines",
+      "title": "Duterte trial opens",
+      "focus": ["PHL"],
+      "camera": {"focus": ["PHL"], "mainland": false, "zoom": 0.95},
+      "location": [121.0, 14.6],
+      "beats": [
+        {
+          "say": "Former Philippine president Rodrigo Duterte has gone on trial at the International Criminal Court.",
+          "sub": "Trial opens at the [ICC]",
+          "show": [
+            {"type": "highlight", "country": "PHL"},
+            {"type": "pin", "name": "Manila", "sub": "capital", "at": [120.98, 14.60], "delay": 1.0}
+          ]
+        },
+        {
+          "say": "He faces three charges of crimes against humanity over killings in his so-called war on drugs.",
+          "sub": "Over his [war on drugs]",
+          "camera": {"center": [63, 38], "R": 380, "cy": 740, "dur": 1.8},
+          "show": [
+            {"type": "arc", "from": [120.98, 14.60], "to": [4.30, 52.08], "delay": 1.2, "draw": 1.6},
+            {"type": "pin", "name": "The Hague", "sub": "International Criminal Court", "at": [4.30, 52.08], "delay": 2.4},
+            {"type": "stat", "value": "3", "caption": "Counts of crimes against humanity", "y": 0.78, "delay": 1.0}
+          ]
+        },
+        {
+          "say": "Duterte pleaded not guilty.",
+          "sub": "He pleads [not guilty]",
+          "show": [
+            {"type": "badge", "text": "Not guilty plea", "y": 0.80}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Trade",
+      "title": "New US tariff threat",
+      "focus": ["USA"],
+      "camera": {"center": [-98, 39], "span": 62},
+      "location": [-77.0, 38.9],
+      "beats": [
+        {
+          "say": "The Trump administration has unveiled plans for new tariffs on 14 major trading partners.",
+          "sub": "Tariffs on [14] trading partners",
+          "show": [
+            {"type": "highlight", "country": "USA", "fill": 0.3},
+            {"type": "stat", "value": "14", "from": 0, "caption": "Trading partners targeted", "y": 0.74, "delay": 1.2}
+          ]
+        },
+        {
+          "say": "Duties could reach up to 40 percent, hitting China, India, Japan and the European Union.",
+          "sub": "Duties of up to [40%]",
+          "camera": {"center": [-45, 38], "R": 520, "cy": 760, "dur": 1.6},
+          "show": [
+            {"type": "arc", "from": [-77.0, 38.9], "to": [4.35, 50.85], "delay": 1.0},
+            {"type": "pin", "name": "European Union", "sub": "", "at": [4.35, 50.85], "delay": 2.0, "color": "yellow"},
+            {"type": "stat", "value": "40%", "from": 0, "caption": "Possible top tariff rate", "y": 0.78, "delay": 0.9}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Saudi Arabia",
+      "title": "Pakistan sends troops to Saudi",
+      "focus": ["SAU", "YEM", "PAK"],
+      "camera": {"focus": ["SAU", "PAK", "YEM"], "zoom": 1.0},
+      "location": [46.7, 24.7],
+      "beats": [
+        {
+          "say": "Pakistan's military says it will send troops to Saudi Arabia.",
+          "sub": "Troops [heading] to Saudi Arabia",
+          "show": [
+            {"type": "highlight", "country": "SAU", "color": "blue", "fill": 0.32},
+            {"type": "highlight", "country": "PAK", "color": "yellow", "fill": 0.25, "delay": 0.4},
+            {"type": "label", "text": "SAUDI ARABIA", "at": [44.0, 23.0], "size": 24, "delay": 1.0},
+            {"type": "label", "text": "PAKISTAN", "at": [69.0, 29.0], "size": 24, "delay": 1.2},
+            {"type": "arc", "from": [73.05, 33.69], "to": [46.72, 24.71], "delay": 1.4, "color": "yellow"}
+          ]
+        },
+        {
+          "say": "The Saudi-led coalition is still fighting the Houthis in neighbouring Yemen.",
+          "sub": "Coalition still fighting the [Houthis]",
+          "show": [
+            {"type": "highlight", "country": "YEM"},
+            {"type": "label", "text": "YEMEN", "at": [47.5, 15.6], "size": 24, "delay": 0.8},
+            {"type": "badge", "text": "War in Yemen", "at": [47.5, 15.6], "dy": 70, "delay": 1.2}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Afghanistan",
+      "title": "Deadly school blast",
+      "focus": ["AFG"],
+      "location": [69.2, 34.5],
+      "beats": [
+        {
+          "say": "In eastern Afghanistan, an explosion tore through a school.",
+          "sub": "Explosion at a [school]",
+          "show": [
+            {"type": "highlight", "country": "AFG"},
+            {"type": "label", "text": "AFGHANISTAN", "at": [65.5, 33.3], "delay": 1.0},
+            {"type": "badge", "text": "School blast", "at": [70.3, 34.6], "dy": -60, "delay": 1.6}
+          ]
+        },
+        {
+          "say": "At least ten people were killed, and more than a hundred were wounded.",
+          "sub": "[10] killed, [110] wounded",
+          "show": [
+            {"type": "panel", "stats": [["10", "killed"], ["110", "wounded"]], "footer": "Eastern Afghanistan", "y": 0.78}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · North Korea",
+      "title": "Kim to visit China",
+      "camera": {"center": [121.5, 39.5], "span": 22},
+      "location": [125.75, 39.02],
+      "beats": [
+        {
+          "say": "And North Korea's Kim Jong Un will pay a state visit to China, at Xi Jinping's invitation.",
+          "sub": "[State visit] at Xi's invitation",
+          "show": [
+            {"type": "highlight", "country": "PRK"},
+            {"type": "highlight", "country": "CHN", "color": "yellow", "fill": 0.18, "delay": 0.6},
+            {"type": "pin", "name": "Pyongyang", "sub": "North Korea", "at": [125.75, 39.02], "delay": 1.0},
+            {"type": "pin", "name": "Beijing", "sub": "China", "at": [116.40, 39.90], "delay": 1.6},
+            {"type": "arc", "from": [125.75, 39.02], "to": [116.40, 39.90], "delay": 2.0, "color": "yellow", "lift": 0.35}
+          ]
+        },
+        {
+          "say": "Beijing is Pyongyang's most important ally.",
+          "sub": "Closest [ally] and trade partner",
+          "show": [
+            {"type": "badge", "text": "State visit", "y": 0.80}
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for your daily world briefing."
+  }
+}

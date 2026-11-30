@@ -1,0 +1,63 @@
+---
+name: news24
+description: Make today's "World in 24h" vertical news video (satellite globe + map animations synced to narration). Use when the user asks for today's / a day's world news video, "last 24 hours" video, or types /news24.
+---
+
+# Make the daily "World in 24h" video
+
+Everything lives in `news24/`. The engine renders a 720x1280 30fps MP4 from a JSON spec.
+Read `news24/README.md` for the full spec format before writing one.
+
+## 1. Setup (fresh container)
+```bash
+pip install -q edge-tts
+```
+Network needs `gibs.earthdata.nasa.gov` (NASA map imagery) and `speech.platform.bing.com`
+(voice). The "Yuvraj- news videos" cloud environment allows both. If either is refused,
+read the environment docs (read_documentation) rather than working around it.
+First render downloads ~200 imagery tiles into `news24/assets/cache/` (gitignored, ~20 s).
+
+## 2. Research the last 24 hours
+- Run several WebSearch queries (mode "extended") for today's date: "world news <date>",
+  "international news today <date> Reuters AP", plus regional ones if coverage is thin.
+- If the user's Composio wallet has credits, `SERPER_SEARCH_NEWS` (time_filter "day") is a good
+  extra source. If it says the wallet is empty, skip it and tell the user.
+- Pick 5-7 stories with geographic variety. Each fact (numbers, names, who did what)
+  must appear in at least two independent sources; drop or soften anything that doesn't.
+  Prefer stories with a clear place on the map.
+- Write `news24/days/<YYYY-MM-DD>/sources.md`: one bullet per story with source links.
+
+## 3. Write the spec
+`news24/days/<YYYY-MM-DD>/spec.json` (copy the most recent day as a template).
+- Narration: short, punchy, broadcast style; one idea per beat; about 70-90 s in total.
+  Spell numbers the way they should be spoken if TTS could misread them.
+- Every beat gets a `sub` line (5-7 words, key word in [brackets] → yellow).
+- Visuals follow the words: highlight the country when it's named, a stat card when a
+  number is spoken, an arc when movement between places is described, a badge for the
+  one-word framing ("NOT GUILTY PLEA", "STATE VISIT").
+- Coordinates: use real lon/lat for cities. Country codes: ISO A3 (ESP, PHL, PRK...).
+- Never put an exact location you don't know: if reports say "eastern Afghanistan",
+  label the region, don't invent a town.
+
+## 4. Photos (optional)
+Photo cards (`{"type":"photo", "path":"img/x.jpg", ...}`) need image files on disk.
+Image hosts are blocked from the sandbox, so only use photos the user uploaded or files
+already in the repo. Don't add photos you can't verify are of the right subject.
+
+## 5. Check, then render
+```bash
+cd news24
+python3 engine/render.py days/<date>/spec.json /tmp/prev --preview 2,6,10,...   # key moments
+```
+Look at the preview PNGs (stitch them into a contact sheet) and fix overlaps, off-screen
+pins or arcs, bad framing (`camera.zoom`, `camera.center`/`R`, `shift`, `mainland:false`
+for island nations). Then the full render (~6-8 min on 4 cores):
+```bash
+python3 engine/render.py days/<date>/spec.json days/<date>/world-in-24h-<date>.mp4 --workers 4
+```
+Extract 6-8 frames from the final MP4 and check them before delivering.
+
+## 6. Deliver
+Commit `days/<date>/` (spec, sources.md, mp4) on the session's working branch and push.
+Send the MP4 to the user with SendUserFile and list the stories with their sources.
+Remind them to check the facts before posting. Never post to social accounts unless asked.

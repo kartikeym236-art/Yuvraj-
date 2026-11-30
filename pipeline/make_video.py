@@ -425,7 +425,7 @@ WrapStyle: 2
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 {f"Style: Cap,{font or 'Inter Black'},{64 if font else 49},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,{0 if font else 1},0,1,4,2,5,0,0,0,1" if classic else
-  f"Style: Cap,Montserrat ExtraBold,{round(62*float(os.environ.get('CAP_SCALE','1')))},&H001BE0FF,&H001BE0FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,{5*float(os.environ.get('CAP_SCALE','1'))*float(os.environ.get('CAP_STROKE','1')):.2f},2,5,0,0,0,1" if yellow else
+  f"Style: Cap,Montserrat ExtraBold,{round(62*float(os.environ.get('CAP_SCALE','1')))},{os.environ.get('CAP_COLOR','&H001BE0FF')},{os.environ.get('CAP_COLOR','&H001BE0FF')},&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,{5*float(os.environ.get('CAP_SCALE','1'))*float(os.environ.get('CAP_STROKE','1')):.2f},2,5,0,0,0,1" if yellow else
   f"Style: Cap,Montserrat ExtraBold,{cap_size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,{'3,2' if centre else '5,4'},5,0,0,0,1"}
 Style: Title,{font or "Inter Display Black"},66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,{0 if font else -1},0,1,0,4,2,0,0,0,1
 
@@ -573,6 +573,7 @@ def main():
     dur = duration(voice) / speed
     rows = timeline(scenes, al, duration(voice), out)   # original-audio seconds; setpts speeds video
     os.environ["CAP_SCALE"] = str(settings.get("caption_scale", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.625))
+    os.environ["CAP_COLOR"] = "&H00FFFFFF" if settings.get("caption_color") == "white" else "&H001BE0FF"
     os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.5))  # outline width multiplier
     ass = build_ass(title, script, al, speed, dur, out, settings.get("captions", "classic"), settings.get("font"), settings.get("caption_position"))
     music_from = a.music_from or settings.get("music", "start")

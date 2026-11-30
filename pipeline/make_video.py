@@ -569,7 +569,7 @@ def main():
     missing = [s["image"] for s in scenes if not (proj / "images" / s["image"]).exists()]
     if missing:
         raise SystemExit(f"scenes.json references missing images: {missing}")
-    speed = a.speed or settings.get("speed", 1.0 if LONGFORM else 1.13)
+    speed = a.speed or settings.get("speed", 1.0 if LONGFORM else 1.15)
     dur = duration(voice) / speed
     rows = timeline(scenes, al, duration(voice), out)   # original-audio seconds; setpts speeds video
     os.environ["CAP_SCALE"] = str(settings.get("caption_scale", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.625))

@@ -32,7 +32,7 @@ P=projects/<name>; mkdir -p $P/images prompts/<name>
 ```
 - `$P/script_tts.txt`: the script exactly as it should be spoken (fix only typos and dashes; keep the user's wording).
 - `$P/title.txt`, e.g. `DARK TRUTH BEHIND JENSEN HUANG *RESIGNATION*`
-- `$P/settings.json`: `{"watermark": false, "captions": "yellow", "music": "start", "speed": 1.13, "max_gap": 0.10}`
+- `$P/settings.json`: `{"watermark": false, "captions": "yellow", "music": "start", "speed": 1.15, "max_gap": 0.13}`
   (switch `"watermark"` to true/omit when the user's images come from the Gemini app, which adds the sparkle).
 - `$P/music.mp3`
 
@@ -138,7 +138,7 @@ projects/shovels is the template. For every new things__explained reel:
 - Images: remove_marks.py once, then crop the cream/white borders (gentle plain-border trim, see the
   shovels commit), look at every image and the corners.
 - settings.json: {"captions": "yellow", "music": "start", "speech_check": false}. Defaults now give
-  speed 1.13, pause cap 0.13 s, yellow captions at caption_scale 0.625 with caption_stroke 0.55, voice 150%.
+  speed 1.15, pause cap 0.13 s, yellow captions at caption_scale 0.625 with caption_stroke 0.55, voice 150%.
 - Title: a curiosity title (e.g. HOW HE GOT RICH WITHOUT FINDING *GOLD*).
 - Music: pick the track that suits the topic from music/ (paris, can_you_hear, girlfriends, cornfield,
   me_and_the_devil, track_avoid, track_catholic, track_bulldozer) and copy it to projects/<name>/music.mp3.

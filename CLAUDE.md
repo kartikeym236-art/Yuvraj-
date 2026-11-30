@@ -88,7 +88,7 @@ images have no sparkle: set {"watermark": false}.
 
 ## Posting to Instagram (via Composio, when asked)
 
-Accounts: things__explained (English, account id instagram_teet-agama) and
+Accounts: things__explained (English, account id instagram_shend-figged; ig_user_id 29157435047217554) and
 chize_samjho (Hindi, instagram_bar-inca); pass `account=` to pick one.
 
 Stage the MP4 in the Composio workbench (download the raw GitHub URL of the

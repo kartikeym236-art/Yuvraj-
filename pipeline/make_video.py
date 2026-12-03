@@ -415,6 +415,8 @@ def build_ass(title, script, al, speed, dur, out, captions="classic", font=None,
         ev.append(f"Dialogue: 0,{ass_time(0)},{ass_time(dur + 1)},Title,,0,0,0,,"
                   f"{{\\pos({W//2},{IMG_Y + 8 if font else IMG_Y - 28})\\fs{size}}}{t}")
     (out / "words.srt").write_text("\n".join(srt))
+    if captions == "none":   # {"captions": "none"}: title only, no word captions
+        ev = [e for e in ev if ",Cap," not in e]
     ass = out / "subs.ass"
     ass.write_text(f"""[Script Info]
 ScriptType: v4.00+

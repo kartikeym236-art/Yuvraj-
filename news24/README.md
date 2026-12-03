@@ -46,6 +46,14 @@ Ask Claude to "make today's video" (or `/news24`) and it follows
   "outro": {"say": "Follow for your daily world briefing."}
 }
 ```
+**Your own voiceover**: add `"voiceover": "voiceover.m4a"` to the spec (or pass
+`--voiceover file`). The recording is transcribed (faster-whisper) and every script line
+is matched to when it's actually said, so visuals, subtitles and captions follow your
+delivery — pauses, pace, retakes (last clean take wins) and small wording changes are fine.
+The render prints each line's time and match %; anything under 60% is flagged to check.
+`--tts` ignores the voiceover and uses the built-in voice (for a guide/draft video).
+Print the script for recording from `days/<date>/SCRIPT.md`.
+
 **Captions**: the intro line gets word-synced captions (2-3 words at a time, white bold
 with outline, lower third). Turn them off with `"intro": {"captions": false}`, or add
 `"captions": true` to any beat to caption that line too.

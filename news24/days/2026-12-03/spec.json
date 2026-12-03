@@ -1,0 +1,180 @@
+{
+  "date_label": "Thursday, 3 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "voiceover": "voiceover.m4a",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "stories": [
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Russian strike hits Kyiv mall",
+      "focus": ["UKR"],
+      "location": [30.52, 50.45],
+      "beats": [
+        {
+          "say": "A Russian strike has hit a shopping mall in Kyiv.",
+          "sub": "Shopping mall [hit] in Kyiv",
+          "show": [
+            {"type": "highlight", "country": "UKR"},
+            {"type": "label", "text": "UKRAINE", "at": [31.5, 48.6], "delay": 1.0},
+            {"type": "pin", "name": "Kyiv", "sub": "capital", "at": [30.52, 50.45], "delay": 1.4},
+            {"type": "badge", "text": "Missile strike", "at": [30.52, 50.45], "dy": -110, "delay": 1.8}
+          ]
+        },
+        {
+          "say": "At least four people were killed, the city's mayor says.",
+          "sub": "At least [4] killed",
+          "show": [
+            {"type": "photo", "path": "img/kyiv_mall.jpg", "archive": "Obolon district · Kyiv",
+             "title": "Shopping mall hit", "place": "Kyiv, Ukraine · Thursday", "tag": "At least 4 killed"}
+          ]
+        },
+        {
+          "say": "A day earlier, a wave of Russian attacks across Ukraine killed at least 21.",
+          "sub": "[21] killed on Wednesday",
+          "show": [
+            {"type": "stat", "value": "21", "from": 0, "caption": "Killed in Wednesday's attacks", "y": 0.76, "delay": 0.6}
+          ]
+        },
+        {
+          "say": "Those strikes damaged the German embassy, and Berlin has now summoned Russia's ambassador.",
+          "sub": "Germany [summons] Russian envoy",
+          "camera": {"center": [22, 51.5], "span": 26, "dur": 1.6},
+          "show": [
+            {"type": "highlight", "country": "DEU", "color": "yellow", "fill": 0.22, "delay": 0.6},
+            {"type": "pin", "name": "Berlin", "sub": "Germany", "at": [13.40, 52.52], "delay": 1.2},
+            {"type": "arc", "from": [13.40, 52.52], "to": [30.52, 50.45], "delay": 1.6, "color": "yellow"},
+            {"type": "badge", "text": "Ambassador summoned", "y": 0.80, "delay": 2.2}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Iran",
+      "title": "Tanker hits sea mine",
+      "camera": {"center": [56.4, 26.3], "span": 7.5},
+      "location": [56.5, 26.4],
+      "beats": [
+        {
+          "say": "In the Strait of Hormuz, an oil tanker exploded and caught fire after hitting a sea mine.",
+          "sub": "Tanker [explodes] after sea mine",
+          "show": [
+            {"type": "highlight", "country": "IRN", "fill": 0.25},
+            {"type": "label", "text": "IRAN", "at": [57.2, 27.6], "size": 26, "delay": 1.0},
+            {"type": "label", "text": "STRAIT OF HORMUZ", "at": [56.45, 26.05], "size": 18, "delay": 1.2},
+            {"type": "ring", "at": [56.75, 26.25], "delay": 1.8},
+            {"type": "badge", "text": "Sea mine", "at": [56.75, 26.25], "dy": 80, "delay": 2.2}
+          ]
+        },
+        {
+          "say": "That's according to Iran's Revolutionary Guards, who say the ship was using an unauthorised route.",
+          "sub": "IRGC: an [unauthorised] route",
+          "show": [
+            {"type": "photo", "path": "img/tanker.jpg", "archive": "Strait of Hormuz · this week",
+             "title": "Tanker ablaze", "place": "One of several ships hit", "tag": "IRGC statement"}
+          ]
+        },
+        {
+          "say": "It's the latest in a string of tankers hit there this week.",
+          "sub": "Latest in a [string] of hits",
+          "show": [
+            {"type": "badge", "text": "Shipping at risk", "y": 0.80}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Syria",
+      "title": "US clears military aid for Syria",
+      "focus": ["SYR"],
+      "camera": {"focus": ["SYR"], "zoom": 0.85},
+      "location": [36.29, 33.51],
+      "beats": [
+        {
+          "say": "President Trump has declared Syria eligible to receive American military assistance.",
+          "sub": "Syria [eligible] for US military aid",
+          "show": [
+            {"type": "highlight", "country": "SYR"},
+            {"type": "label", "text": "SYRIA", "at": [38.8, 35.2], "delay": 1.0},
+            {"type": "pin", "name": "Damascus", "sub": "capital", "at": [36.29, 33.51], "delay": 1.4},
+            {"type": "badge", "text": "US military aid", "y": 0.80, "delay": 2.0}
+          ]
+        },
+        {
+          "say": "It's another step towards normal ties, two years after the fall of Bashar al-Assad.",
+          "sub": "Two years after [Assad's] fall",
+          "show": [
+            {"type": "photo", "path": "img/sharaa.jpg", "archive": "Archive · Damascus",
+             "title": "Ahmed al-Sharaa", "place": "Syria's president", "tag": "Ties with Washington"}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Mauritania",
+      "title": "Deadly shipwreck off Mauritania",
+      "camera": {"center": [-16.0, 21.5], "span": 19},
+      "location": [-17.03, 20.94],
+      "beats": [
+        {
+          "say": "Off the coast of Mauritania, a boat carrying migrants to Spain's Canary Islands has capsized.",
+          "sub": "Migrant boat [capsizes]",
+          "show": [
+            {"type": "highlight", "country": "MRT", "fill": 0.3},
+            {"type": "highlight", "country": "SEN", "color": "yellow", "fill": 0.2, "delay": 0.4},
+            {"type": "label", "text": "MAURITANIA", "at": [-11.5, 20.5], "size": 24, "delay": 0.9},
+            {"type": "pin", "name": "Canary Islands", "sub": "Spain", "at": [-15.6, 28.1], "delay": 1.2},
+            {"type": "arc", "from": [-17.23, 14.69], "to": [-15.6, 28.1], "delay": 1.5, "color": "yellow", "lift": 0.08},
+            {"type": "ring", "at": [-17.6, 20.9], "delay": 2.4}
+          ]
+        },
+        {
+          "say": "Senegalese officials say 224 people are presumed dead.",
+          "sub": "[224] presumed dead",
+          "show": [
+            {"type": "stat", "value": "224", "from": 0, "caption": "Presumed dead", "y": 0.76, "delay": 0.4}
+          ]
+        },
+        {
+          "say": "The boat had left Senegal with nearly 400 people on board.",
+          "sub": "Nearly [400] on board",
+          "show": [
+            {"type": "photo", "path": "img/migrants.jpg", "archive": "Senegal · this week",
+             "title": "The Atlantic route", "place": "Boats on the Senegalese coast", "tag": "395 on board"}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Norway",
+      "title": "Nobel Peace Prize chair ousted",
+      "focus": ["NOR"],
+      "camera": {"center": [14.5, 63.5], "span": 24},
+      "location": [10.75, 59.91],
+      "beats": [
+        {
+          "say": "And in Norway, the head of the Nobel Peace Prize committee has been removed by the governing Labour party.",
+          "sub": "Committee chair [removed]",
+          "show": [
+            {"type": "highlight", "country": "NOR"},
+            {"type": "label", "text": "NORWAY", "at": [13.8, 65.6], "delay": 1.0},
+            {"type": "pin", "name": "Oslo", "sub": "capital", "at": [10.75, 59.91], "delay": 1.4}
+          ]
+        },
+        {
+          "say": "Jørgen Watne Frydnes is the first chair denied a new term in the Nobel Foundation's 125-year history.",
+          "sub": "A first in [125 years]",
+          "show": [
+            {"type": "photo", "path": "img/frydnes.jpg", "archive": "Archive · Oslo",
+             "title": "Jørgen Watne Frydnes", "place": "Nobel Committee chair", "tag": "First ever ousted"}
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for your daily world briefing."
+  }
+}

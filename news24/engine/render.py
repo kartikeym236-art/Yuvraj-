@@ -451,9 +451,59 @@ def story_cam(cfg, fallback=None):
     return fallback
 
 
+class Voice:
+    """Narration source: built-in TTS (lines laid out back to back) or a human
+    voiceover recording aligned to the script (lines at their recorded times)."""
+
+    LEAD = 0.35  # seconds of picture before the recording starts
+
+    def __init__(self, spec, tl):
+        self.tl = tl
+        self.lines = [spec.get("intro", {}).get("say", DEFAULT_INTRO)]
+        for s in spec["stories"]:
+            self.lines += [b["say"] for b in s["beats"]]
+        self.lines.append(spec.get("outro", {}).get("say", DEFAULT_OUTRO))
+        self.i = 0
+        self.vo = spec.get("voiceover")
+        self.al = None
+        if self.vo:
+            import voiceover
+            self.al = voiceover.align(self.vo, self.lines)
+            tl.audio.append((self.LEAD, self.vo))
+            for line, a in zip(self.lines, self.al):
+                flag = "" if a["matched"] >= 0.6 else "   <-- check: weak match"
+                print(f"  {a['start'] + self.LEAD:6.2f}s  {int(a['matched'] * 100):3d}%  {line[:60]}{flag}", flush=True)
+
+    def start(self, t):
+        """When the next line begins (VO: its recorded time; TTS: t)."""
+        if self.al:
+            return self.al[self.i]["start"] + self.LEAD
+        return t
+
+    def speak(self, text, t, words=False):
+        """Returns (duration, word timings relative to the line start or None)."""
+        if self.al:
+            a = self.al[self.i]
+            self.i += 1
+            rel = [(w0 - a["start"], w1 - a["start"], w) for (w0, w1, w) in a["words"]]
+            return a["end"] - a["start"], (rel if words else None)
+        self.i += 1
+        if words:
+            path, d, wl = tts.synth_words(text)
+        else:
+            (path, d), wl = tts.synth(text), None
+        self.tl.audio.append((t, path))
+        return d, wl
+
+
+DEFAULT_INTRO = "Here's what happened in the world in the last 24 hours."
+DEFAULT_OUTRO = "Follow for your daily world briefing."
+
+
 def build_timeline(spec, work):
     tl = Timeline(spec, work)
-    t = 0.35
+    voice = Voice(spec, tl)
+    t = voice.start(0.35)
     gap, sgap = 0.22, 0.4
 
     # intro --------------------------------------------------------------
@@ -470,14 +520,13 @@ def build_timeline(spec, work):
     lon_start = intro.get("start_lon", max(p[0] for p in pins) + 35)
     g0 = Cam(lon_start, 18, 445, H * 0.60)
     tl.cam_keys.append((0.0, g0, g0, 0.0))
-    say = intro.get("say", "Here's what happened in the world in the last 24 hours.")
-    if intro.get("captions", True):
-        path, d, words = tts.synth_words(say)
+    say = intro.get("say", DEFAULT_INTRO)
+    d, words = voice.speak(say, t, words=intro.get("captions", True))
+    if words:
         add_captions(tl, t, words)
-    else:
-        path, d = tts.synth(say)
-    tl.audio.append((t, path))
     intro_end = t + d + 0.5
+    if voice.al:  # never let the intro run into the first story's line
+        intro_end = min(intro_end, voice.start(0) - 0.05)
     # spin the globe across the pins while the intro line plays
     g1 = Cam(first_cam.lon + 25, max(min(first_cam.lat, 35), -10), 470, H * 0.60)
     tl.cam_keys.append((0.0, g0, g1, intro_end))
@@ -485,7 +534,7 @@ def build_timeline(spec, work):
     tl.subs.append((0, intro_end, "[" + spec.get("date_label", "") + "]"))
     for i, p in enumerate(pins):
         tl.items.append(dict(type="ring", at=p, t0=0.5 + i * 0.35, t1=intro_end + 0.6))
-    t = intro_end
+    t = voice.start(intro_end)
 
     # stories ------------------------------------------------------------
     prev_cam = g1
@@ -496,12 +545,10 @@ def build_timeline(spec, work):
         tl.whoosh.append(t - 0.1)
         beat_times = []
         for bi, b in enumerate(s["beats"]):
-            if b.get("captions"):
-                path, d, words = tts.synth_words(b["say"])
+            t = voice.start(t)
+            d, words = voice.speak(b["say"], t, words=bool(b.get("captions")))
+            if words:
                 add_captions(tl, t, words)
-            else:
-                path, d = tts.synth(b["say"])
-            tl.audio.append((t, path))
             beat_times.append((t, t + d))
             if b.get("camera"):
                 c2 = story_cam(b["camera"], cam)
@@ -509,6 +556,8 @@ def build_timeline(spec, work):
                 cam = c2
             t += d + gap
         s_t1 = t - gap + 0.25
+        if voice.al:
+            s_t1 = max(beat_times[-1][1] + 0.05, voice.start(0) - 0.15)
         tl.headers.append((s_t0, s_t1, s.get("kicker", ""), s["title"]))
         for bi, b in enumerate(s["beats"]):
             b0, b1 = beat_times[bi]
@@ -530,14 +579,22 @@ def build_timeline(spec, work):
                 tl.items.append(it)
         prev_cam = cam
         t = s_t1 + sgap - 0.25
+        if voice.al:  # next story starts when its first line is spoken
+            t = voice.start(t)
 
     # outro --------------------------------------------------------------
     outro = spec.get("outro", {})
-    say = outro.get("say", "Follow for your daily world briefing.")
-    path, d = tts.synth(say)
-    tl.audio.append((t + 0.3, path))
+    say = outro.get("say", DEFAULT_OUTRO)
+    if voice.al:
+        t_line = voice.start(t)
+        t = t_line - 0.3
+    else:
+        t_line = t + 0.3
+    d, _ = voice.speak(say, t_line)
     tl.items.append(dict(type="outro", t0=t, t1=1e9))
-    tl.total = t + 0.3 + d + 1.6
+    tl.total = t_line + d + 1.6
+    if voice.al:
+        tl.total = max(tl.total, Voice.LEAD + tts.duration(voice.vo) + 0.3)
     return tl
 
 
@@ -941,6 +998,8 @@ def main():
     ap.add_argument("--preview", help="comma separated times; writes PNGs instead of a video")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     ap.add_argument("--music")
+    ap.add_argument("--voiceover", help="human narration recording; overrides the built-in voice")
+    ap.add_argument("--tts", action="store_true", help="ignore the spec's voiceover; use the built-in voice (guide/draft)")
     args = ap.parse_args()
     with open(args.spec) as f:
         spec = json.load(f)
@@ -950,6 +1009,12 @@ def main():
             for it in b.get("show", []):
                 if it["type"] == "photo" and not os.path.isabs(it["path"]):
                     it["path"] = os.path.join(spec_dir, it["path"])
+    if spec.get("voiceover") and not os.path.isabs(spec["voiceover"]):
+        spec["voiceover"] = os.path.join(spec_dir, spec["voiceover"])
+    if args.voiceover:
+        spec["voiceover"] = os.path.abspath(args.voiceover)
+    if args.tts:
+        spec.pop("voiceover", None)
     work = tempfile.mkdtemp(prefix="news24_")
     tl = build_timeline(spec, work)
     print(f"duration {tl.total:.1f}s, {int(tl.total * FPS)} frames", flush=True)

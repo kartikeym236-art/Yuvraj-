@@ -73,6 +73,15 @@ python3 engine/render.py days/<date>/spec.json days/<date>/world-in-24h-<date>.m
 ```
 Extract 6-8 frames from the final MP4 and check them before delivering.
 
+## 5b. When the user records the voiceover
+If the user says they'll narrate: after step 3, write `days/<date>/SCRIPT.md`
+(numbered lines grouped by story, recording tips, pronunciations of hard names), set
+`"voiceover": "voiceover.m4a"` in the spec, render a guide with `--tts`, and send both.
+When the recording arrives, copy it to `days/<date>/voiceover.<ext>` (update the spec
+path), then render normally. Check the printed alignment: any line flagged
+"weak match" means it was skipped or reworded; look at its preview frame. The first run
+downloads the speech model (~500 MB, cached).
+
 ## 6. Deliver
 Commit `days/<date>/` (spec, sources.md, mp4) on the session's working branch and push.
 Send the MP4 to the user with SendUserFile and list the stories with their sources.

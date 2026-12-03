@@ -1045,7 +1045,7 @@ def main():
     if not args.no_music and os.path.exists(music):
         from add_music import add_music
         out_m = os.path.splitext(args.out)[0] + "-music.mp4"
-        add_music(args.out, music, out_m)
+        add_music(args.out, music, out_m, start=float(spec.get("music_start", 10)))
         print("wrote", out_m)
 
 

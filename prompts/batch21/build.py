@@ -103,6 +103,11 @@ R["fastwalk"]=("Fast Walkers Brain","everyday city scene (sidewalks, crowded hal
 ("is the frustration of having to move through the world","A stick figure walking slowly in a crowd, while a faint bright copy of its brain races far ahead along the street."),
 ("slower than your mind can process it.","A stick figure stands still on a busy sidewalk, a pale brain above its head with tiny gears spinning fast, the crowd moving slowly around it."),
 ])
+CTA={"wife":("relationships","two small hearts joined together"),"marsfossil":("space","Mars and a small rocket"),"fastwalk":("psychology","a pale brain with tiny gears")}
+for k,(t,p) in CTA.items():
+    R[k][3].extend([(f"If you want updates related to {t}",f"A stick figure holds a tablet showing a simple drawing of {p}, looking at it with interest."),
+    ("then make sure to follow our page,","A stick figure points at a big rounded Follow button floating beside it, smiling.","Follow"),
+    ("Things Explained.","A stick figure stands proudly next to a small wooden sign, waving happily at the viewer.","THINGS EXPLAINED")])
 for key,(title,setting,mood,scenes) in R.items():
     out=[f"# {title}: Image Prompts ({len(scenes)} scenes)\n\nEach prompt is complete on its own. Copy the whole box.\n"]
     for i,s in enumerate(scenes,1):

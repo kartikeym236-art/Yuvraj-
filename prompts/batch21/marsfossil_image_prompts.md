@@ -1,4 +1,4 @@
-# Mars Fossil Great Filter: Image Prompts (30 scenes)
+# Mars Fossil Great Filter: Image Prompts (33 scenes)
 
 Each prompt is complete on its own. Copy the whole box.
 
@@ -180,4 +180,22 @@ Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, pl
 
 ```
 Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly cosmic and planetary scene (Mars deserts, starry skies, planets, galaxies, rocket labs) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, eerie, thoughtful mood. No watermark. A huge faint question mark made of stars hangs in the night sky over a tiny stick figure looking up. No text or letters anywhere in the image.
+```
+
+### 31. "If you want updates related to space"
+
+```
+Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly cosmic and planetary scene (Mars deserts, starry skies, planets, galaxies, rocket labs) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, eerie, thoughtful mood. No watermark. A stick figure holds a tablet showing a simple drawing of Mars and a small rocket, looking at it with interest. No text or letters anywhere in the image.
+```
+
+### 32. "then make sure to follow our page,"
+
+```
+Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly cosmic and planetary scene (Mars deserts, starry skies, planets, galaxies, rocket labs) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, eerie, thoughtful mood. No watermark. A stick figure points at a big rounded Follow button floating beside it, smiling. The only text in the image is the small hand-lettered label "Follow", and no title or heading.
+```
+
+### 33. "Things Explained."
+
+```
+Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly cosmic and planetary scene (Mars deserts, starry skies, planets, galaxies, rocket labs) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, eerie, thoughtful mood. No watermark. A stick figure stands proudly next to a small wooden sign, waving happily at the viewer. The only text in the image is the small hand-lettered label "THINGS EXPLAINED", and no title or heading.
 ```

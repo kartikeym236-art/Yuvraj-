@@ -958,10 +958,6 @@ def build_audio(tl, path, music=None):
         a = decode(p)
         i = int(t * SR)
         mix[i:i + len(a)] += a[: n - i]
-    w = whoosh_sound()
-    for t in tl.whoosh:
-        i = max(0, int((t - 0.25) * SR))
-        mix[i:i + len(w)] += w[: n - i]
     if music and os.path.exists(music):
         m = decode(music)
         reps = int(math.ceil(n / len(m)))

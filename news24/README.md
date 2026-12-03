@@ -13,7 +13,7 @@ Every render writes two files: `out.mp4` (voice only) and `out-music.mp4` (same 
 the music bed under the voice, ducked while someone speaks). The bed is
 `assets/music/default.mp3` (currently "A Good Man with a Broken Heart"); override with
 `--music file.mp3` or `"music"` in the spec, skip with `--no-music`. The song starts 10 s in (`"music_start"` in the spec to change). To add music to an
-existing video without re-rendering: `python3 engine/add_music.py in.mp4 music.mp3 out.mp4 [--level -20] [--start 10]`.
+existing video without re-rendering: `python3 engine/add_music.py in.mp4 music.mp3 out.mp4 [--level -16] [--start 10]`.
 
 Ask Claude to "make today's video" (or `/news24`) and it follows
 `.claude/skills/news24/SKILL.md`: research → spec → preview → render → deliver.

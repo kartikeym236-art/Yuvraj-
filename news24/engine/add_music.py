@@ -1,6 +1,6 @@
 """Add a music bed under a finished video's narration (video stream copied, no re-render).
 
-    python3 engine/add_music.py in.mp4 music.mp3 out.mp4 [--level -20] [--start 10]
+    python3 engine/add_music.py in.mp4 music.mp3 out.mp4 [--level -16] [--start 10]
 
 The music is set `level` dB below the narration's average loudness, ducks a further
 few dB while someone is speaking (sidechain), starts `start` s into the song (default 10), fades in over 1 s and out over the last 3 s.
@@ -19,7 +19,7 @@ def duration(path):
                                 capture_output=True, text=True, check=True).stdout)
 
 
-def add_music(video, music, out, level=-20.0, start=10.0):
+def add_music(video, music, out, level=-16.0, start=10.0):
     gain = mean_db(video) + level - mean_db(music)
     d = duration(video)
     fc = (f"[1:a]volume={gain:.2f}dB,afade=t=in:d=1,afade=t=out:st={max(0, d - 3):.2f}:d=3,"
@@ -35,7 +35,7 @@ def add_music(video, music, out, level=-20.0, start=10.0):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("video"); ap.add_argument("music"); ap.add_argument("out")
-    ap.add_argument("--level", type=float, default=-20.0, help="music dB relative to narration")
+    ap.add_argument("--level", type=float, default=-16.0, help="music dB relative to narration")
     ap.add_argument("--start", type=float, default=10.0, help="start the song this many seconds in")
     a = ap.parse_args()
     add_music(a.video, a.music, a.out, a.level, a.start)

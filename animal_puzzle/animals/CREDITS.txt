@@ -1,0 +1,13 @@
+fox: (c) Drew Avery, some rights reserved (CC BY) - https://www.inaturalist.org/photos/9202
+lion: (c) David Knox, some rights reserved (CC BY-SA) - https://www.inaturalist.org/photos/300761357
+cow: (c) Karim Haddad, some rights reserved (CC BY) - https://www.inaturalist.org/photos/156967259
+sheep: (c) Christopher Stephens, some rights reserved (CC BY-SA) - https://www.inaturalist.org/photos/632127409
+goat: (c) Mourad Harzallah, some rights reserved (CC BY) - https://www.inaturalist.org/photos/262088806
+duck: (c) Michel Langeveld, some rights reserved (CC BY) - https://www.inaturalist.org/photos/116793572
+squirrel: (c) Donsky, some rights reserved (CC BY) - https://www.inaturalist.org/photos/716667492
+elephant: (c) Fábio Olmos, some rights reserved (CC BY) - https://www.inaturalist.org/photos/405618934
+zebra: (c) ecovore, some rights reserved (CC BY) - https://www.inaturalist.org/photos/401471433
+hedgehog: (c) Frank Sengpiel, some rights reserved (CC BY) - https://www.inaturalist.org/photos/11950016
+alpaca: (c) Nicolás Villaseca Merino, some rights reserved (CC BY-SA) - https://www.inaturalist.org/photos/354725654
+capybara: (c) Dean Hester, some rights reserved (CC BY) - https://www.inaturalist.org/photos/598573864
+bear: (c) Nathan Ruser, some rights reserved (CC BY) - https://www.inaturalist.org/photos/334287109

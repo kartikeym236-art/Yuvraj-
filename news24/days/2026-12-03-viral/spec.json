@@ -1,0 +1,437 @@
+{
+  "date_label": "Thursday, 3 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "voiceover": "voiceover.mp3",
+  "intro": {
+    "say": "Here's what went viral in the world in the last 24 hours."
+  },
+  "stories": [
+    {
+      "kicker": "USA · New York",
+      "title": "Swift & Kelce's wedding secret",
+      "camera": {
+        "center": [
+          -74.2,
+          40.8
+        ],
+        "span": 7
+      },
+      "location": [
+        -73.99,
+        40.75
+      ],
+      "beats": [
+        {
+          "say": "Taylor Swift and Travis Kelce sang a duet at their own wedding.",
+          "sub": "Swift and Kelce's wedding [duet]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "NEW YORK",
+              "at": [
+                -75.3,
+                41.9
+              ],
+              "size": 24,
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Madison Square Garden",
+              "sub": "wedding venue",
+              "at": [
+                -73.99,
+                40.75
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "badge",
+              "text": "Wedding duet",
+              "at": [
+                -73.99,
+                40.75
+              ],
+              "dy": -110,
+              "delay": 1.8
+            }
+          ]
+        },
+        {
+          "say": "That's according to former Patriots star Julian Edelman, who was one of the guests.",
+          "sub": "Revealed by [Julian Edelman]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/swift_kelce.jpg",
+              "archive": "Archive",
+              "title": "Taylor Swift & Travis Kelce",
+              "place": "Married July 3 · New York",
+              "tag": "Duet revealed"
+            }
+          ]
+        },
+        {
+          "say": "The couple married in July at Madison Square Garden, with around a thousand guests.",
+          "sub": "About [1,000] guests at MSG",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1,000",
+              "from": 0,
+              "caption": "Wedding guests",
+              "y": 0.76,
+              "delay": 0.6
+            }
+          ]
+        },
+        {
+          "say": "And Swift has now opened up about the big day for the first time.",
+          "sub": "Swift [opens up] about the day",
+          "show": [
+            {
+              "type": "badge",
+              "text": "First interview",
+              "y": 0.8,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Caribbean · Puerto Rico",
+      "title": "Bad Bunny tops Spotify again",
+      "camera": {
+        "center": [
+          -66.4,
+          18.2
+        ],
+        "span": 5
+      },
+      "location": [
+        -66.1,
+        18.47
+      ],
+      "beats": [
+        {
+          "say": "Bad Bunny is Spotify's most-streamed artist in the world, for a record fifth time.",
+          "sub": "A record [fifth] year at No. 1",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PRI"
+            },
+            {
+              "type": "label",
+              "text": "PUERTO RICO",
+              "at": [
+                -66.45,
+                17.75
+              ],
+              "size": 22,
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "San Juan",
+              "sub": "his home island",
+              "at": [
+                -66.11,
+                18.47
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "badge",
+              "text": "Spotify Wrapped",
+              "y": 0.8,
+              "delay": 1.8
+            }
+          ]
+        },
+        {
+          "say": "He racked up more than nineteen and a half billion streams this year.",
+          "sub": "[19.5 billion] streams",
+          "show": [
+            {
+              "type": "stat",
+              "value": "19.5B",
+              "from": 0,
+              "caption": "Streams in 2026",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Drake and Taylor Swift came next, and the year's top song was End of Beginning by Djo.",
+          "sub": "Top song: [End of Beginning]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/bad_bunny.jpg",
+              "archive": "Archive · Grammys",
+              "title": "Bad Bunny",
+              "place": "Spotify's top artist",
+              "tag": "5th time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Los Angeles",
+      "title": "Dune: Part Three premieres",
+      "camera": {
+        "center": [
+          -118.3,
+          34.2
+        ],
+        "span": 6
+      },
+      "location": [
+        -118.24,
+        34.05
+      ],
+      "beats": [
+        {
+          "say": "In Los Angeles, Dune: Part Three has had its premiere, and the first reactions are in.",
+          "sub": "First [reactions] are in",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "CALIFORNIA",
+              "at": [
+                -117.0,
+                35.4
+              ],
+              "size": 22,
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Los Angeles",
+              "sub": "premiere",
+              "at": [
+                -118.24,
+                34.05
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "badge",
+              "text": "World premiere",
+              "at": [
+                -118.24,
+                34.05
+              ],
+              "dy": -110,
+              "delay": 1.7
+            }
+          ]
+        },
+        {
+          "say": "Critics are calling it a show-stopping spectacle, with Oscar buzz for Timothée Chalamet and Zendaya.",
+          "sub": "[Oscar] buzz for the stars",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/dune.jpg",
+              "archive": "This week · Dune: Part Three",
+              "title": "Timothée Chalamet & Zendaya",
+              "place": "Dune: Part Three",
+              "tag": "Oscar buzz"
+            }
+          ]
+        },
+        {
+          "say": "It hits cinemas on December eighteenth, the same day as Avengers: Doomsday.",
+          "sub": "Out [December 18]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Same day as Avengers: Doomsday",
+              "y": 0.8,
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Seattle",
+      "title": "AI avatar's creepy meltdown",
+      "camera": {
+        "center": [
+          -122.3,
+          47.5
+        ],
+        "span": 6
+      },
+      "location": [
+        -122.33,
+        47.61
+      ],
+      "beats": [
+        {
+          "say": "A hyperrealistic AI avatar called Emma, made by Seattle's Nuance Labs, has gone viral.",
+          "sub": "AI avatar [Emma] goes viral",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "WASHINGTON",
+              "at": [
+                -120.9,
+                47.0
+              ],
+              "size": 22,
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Seattle",
+              "sub": "Nuance Labs",
+              "at": [
+                -122.33,
+                47.61
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "badge",
+              "text": "AI glitch",
+              "at": [
+                -122.33,
+                47.61
+              ],
+              "dy": -110,
+              "delay": 1.8
+            }
+          ]
+        },
+        {
+          "say": "A user asked her to say the letter A one hundred times without pausing.",
+          "sub": "Say [A] a hundred times",
+          "show": [
+            {
+              "type": "stat",
+              "value": "100",
+              "from": 0,
+              "caption": "Times to say the letter A",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Her voice broke into what viewers compared to screams and laughter.",
+          "sub": "[Screams] and laughter",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/emma.jpg",
+              "archive": "Video still · Nuance Labs",
+              "title": "Emma",
+              "place": "AI avatar",
+              "tag": "Viral meltdown"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Nepal",
+      "title": "Teacher's dance wins hearts",
+      "focus": [
+        "NPL"
+      ],
+      "camera": {
+        "focus": [
+          "NPL"
+        ],
+        "zoom": 0.9
+      },
+      "location": [
+        84.43,
+        27.6
+      ],
+      "beats": [
+        {
+          "say": "And in Nepal, a teacher's dance with her students has won hearts online.",
+          "sub": "Teacher's dance [wins hearts]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "NPL"
+            },
+            {
+              "type": "label",
+              "text": "NEPAL",
+              "at": [
+                83.6,
+                28.7
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Chitwan",
+              "sub": "district",
+              "at": [
+                84.43,
+                27.6
+              ],
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "Seema, from Chitwan district, led the schoolchildren in a street routine to the Hindi song Dilruba Dilnasheen.",
+          "sub": "Dancing to [Dilruba Dilnasheen]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/seema.jpg",
+              "archive": "Video still · Chitwan",
+              "title": "Teacher Seema",
+              "place": "Everest Academy, Nepal",
+              "tag": "Viral dance"
+            }
+          ]
+        },
+        {
+          "say": "Even the song's lyricist has praised her moves.",
+          "sub": "Even the [lyricist] reacted",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Lyricist reacts",
+              "y": 0.8,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for your daily world briefing."
+  }
+}

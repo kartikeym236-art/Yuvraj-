@@ -71,7 +71,11 @@ for island nations). Then the full render (~6-8 min on 4 cores):
 ```bash
 python3 engine/render.py days/<date>/spec.json days/<date>/world-in-24h-<date>.mp4 --workers 4
 ```
-Extract 6-8 frames from the final MP4 and check them before delivering.
+This writes two files: `world-in-24h-<date>.mp4` (voice only) and
+`world-in-24h-<date>-music.mp4` (same, with the music bed from `assets/music/default.mp3`).
+The user wants BOTH delivered every time. Extract 6-8 frames from the final MP4 and check
+them before delivering. If you re-compress the voice-only MP4 afterwards, regenerate the
+music one from it with `engine/add_music.py`.
 
 ## 5b. When the user records the voiceover
 If the user says they'll narrate: after step 3, write `days/<date>/SCRIPT.md`
@@ -83,6 +87,6 @@ path), then render normally. Check the printed alignment: any line flagged
 downloads the speech model (~500 MB, cached).
 
 ## 6. Deliver
-Commit `days/<date>/` (spec, sources.md, mp4) on the session's working branch and push.
-Send the MP4 to the user with SendUserFile and list the stories with their sources.
+Commit `days/<date>/` (spec, sources.md, both mp4s) on the session's working branch and push.
+Send both MP4s (voice-only and -music) to the user with SendUserFile and list the stories with their sources.
 Remind them to check the facts before posting. Never post to social accounts unless asked.

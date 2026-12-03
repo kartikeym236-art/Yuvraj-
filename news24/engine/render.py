@@ -18,6 +18,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import geo  # noqa: E402
 import tts  # noqa: E402
 from geo import Cam, H, W, D2R  # noqa: E402
@@ -993,7 +994,8 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--preview", help="comma separated times; writes PNGs instead of a video")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
-    ap.add_argument("--music")
+    ap.add_argument("--music", help="music bed; also writes <out>-music.mp4 (default: assets/music/default.mp3 if present)")
+    ap.add_argument("--no-music", action="store_true", help="only the voice-only video")
     ap.add_argument("--voiceover", help="human narration recording; overrides the built-in voice")
     ap.add_argument("--tts", action="store_true", help="ignore the spec's voiceover; use the built-in voice (guide/draft)")
     args = ap.parse_args()
@@ -1022,7 +1024,7 @@ def main():
         return
 
     wav = os.path.join(work, "audio.wav")
-    build_audio(tl, wav, args.music or spec.get("music"))
+    build_audio(tl, wav)
     nframes = int(tl.total * FPS)
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                             "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "22",
@@ -1037,6 +1039,14 @@ def main():
     enc.stdin.close()
     enc.wait()
     print("wrote", args.out)
+    music = args.music or spec.get("music") or os.path.join(ROOT_DIR, "assets", "music", "default.mp3")
+    if spec.get("music") and not os.path.isabs(spec["music"]) and not args.music:
+        music = os.path.join(spec_dir, spec["music"])
+    if not args.no_music and os.path.exists(music):
+        from add_music import add_music
+        out_m = os.path.splitext(args.out)[0] + "-music.mp4"
+        add_music(args.out, music, out_m)
+        print("wrote", out_m)
 
 
 if __name__ == "__main__":

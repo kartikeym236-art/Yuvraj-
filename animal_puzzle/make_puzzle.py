@@ -16,7 +16,8 @@ It writes two images:
                        the total count written at the bottom
 
 Usage:
-  python make_puzzle.py dog.png
+  python make_puzzle.py dog.png                     # random total 12-20
+  python make_puzzle.py animals/ --out puzzles/      # every PNG in a folder
   python make_puzzle.py dog.png --hidden 6 --bg "#FDDFB0" --seed 7
   python make_puzzle.py photo.jpg --remove-white      # for white-background images
 
@@ -95,10 +96,19 @@ def build(animal, size=1080, grid=3, hidden=6, bg="#FDDFB0", seed=None,
     answers = []  # (box, kind)
 
     n_cells = grid * grid
-    hidden = max(0, min(hidden, n_cells))
-    hidden_cells = rng.sample(range(n_cells), hidden)
-    n_twin = round(hidden * twin_ratio)
-    kinds = {c: ("twin" if i < n_twin else "baby") for i, c in enumerate(hidden_cells)}
+    hidden = max(0, min(hidden, 2 * n_cells))
+    # each cell can hold one twin and/or one baby (so up to 18 hidden)
+    n_twin = min(n_cells, round(hidden * twin_ratio))
+    n_baby = hidden - n_twin
+    if n_baby > n_cells:
+        n_twin, n_baby = hidden - n_cells, n_cells
+    twin_cells = set(rng.sample(range(n_cells), n_twin))
+    # put babies in cells without a twin first, so they are spread out
+    free = [c for c in range(n_cells) if c not in twin_cells]
+    rng.shuffle(free)
+    busy = list(twin_cells)
+    rng.shuffle(busy)
+    baby_cells = set((free + busy)[:n_baby])
 
     for idx in range(n_cells):
         row, col = divmod(idx, grid)
@@ -111,8 +121,8 @@ def build(animal, size=1080, grid=3, hidden=6, bg="#FDDFB0", seed=None,
         cy = row * cell + cell / 2 + rng.uniform(-cell * 0.03, cell * 0.03)
         mx, my = round(cx - main.width / 2), round(cy - main.height / 2)
 
-        kind = kinds.get(idx)
-        if kind == "twin":
+        if idx in twin_cells:
+            kind = "twin"
             # twin hides right behind: small upward + sideways shift
             side = rng.choice([-1, 1])
             dx = round(side * main.width * rng.uniform(0.05, 0.08))
@@ -125,7 +135,8 @@ def build(animal, size=1080, grid=3, hidden=6, bg="#FDDFB0", seed=None,
 
         canvas.alpha_composite(main, (mx, my))
 
-        if kind == "baby":
+        if idx in baby_cells:
+            kind = "baby"
             baby, (bx, by) = place_baby(main, rng.uniform(0.20, 0.27), rng)
             canvas.alpha_composite(baby, (mx + bx, my + by))
             answers.append(((mx + bx, my + by, mx + bx + baby.width, my + by + baby.height), kind))
@@ -165,33 +176,53 @@ def draw_answer(puzzle, answers, total):
 
 # -------------------------------------------------------------------- cli ---
 
-def main():
-    p = argparse.ArgumentParser(description="Make a 'how many animals?' hidden-copy puzzle.")
-    p.add_argument("image", help="PNG of an animal (transparent background preferred)")
-    p.add_argument("--hidden", type=int, default=6, help="number of hidden extra animals (0-9, default 6 -> 15 total)")
-    p.add_argument("--twins", type=float, default=0.5, help="share of hidden ones that are 'twins behind' (rest are babies), default 0.5")
-    p.add_argument("--bg", default="#FDDFB0", help="background colour (default peach #FDDFB0)")
-    p.add_argument("--size", type=int, default=1080, help="output size in px (square, default 1080)")
-    p.add_argument("--seed", type=int, default=None, help="random seed for a repeatable layout")
-    p.add_argument("--remove-white", action="store_true", help="make a white background transparent")
-    p.add_argument("--out", default=None, help="output folder (default: next to the input image)")
-    a = p.parse_args()
-
-    animal = load_animal(a.image, remove_white=a.remove_white)
-    puzzle, answers, total = build(animal, size=a.size, hidden=a.hidden, bg=a.bg,
+def make_one(path, out_dir, hidden, a):
+    animal = load_animal(path, remove_white=a.remove_white)
+    puzzle, answers, total = build(animal, size=a.size, hidden=hidden, bg=a.bg,
                                    seed=a.seed, twin_ratio=a.twins)
     answer = draw_answer(puzzle, answers, total)
-
-    out_dir = a.out or os.path.dirname(os.path.abspath(a.image))
     os.makedirs(out_dir, exist_ok=True)
-    base = os.path.splitext(os.path.basename(a.image))[0]
+    base = os.path.splitext(os.path.basename(path))[0]
     pz = os.path.join(out_dir, f"{base}_puzzle.png")
     an = os.path.join(out_dir, f"{base}_answer.png")
     puzzle.save(pz)
     answer.save(an)
-    print(f"Puzzle : {pz}")
-    print(f"Answer : {an}")
-    print(f"Total animals: {total}  (9 visible + {a.hidden} hidden)")
+    print(f"{base:>12}: {total:2d} animals  ->  {pz}")
+    return total
+
+
+BG_COLORS = ["#FDDFB0", "#CDEAC0", "#BFE3F2", "#F9C9D4", "#E3D5F5", "#FFF1A8", "#FFD3B5", "#D4F0E8"]
+
+
+def main():
+    p = argparse.ArgumentParser(description="Make a 'how many animals?' hidden-copy puzzle.")
+    p.add_argument("images", nargs="+", help="PNG(s) of animals, or a folder of PNGs")
+    p.add_argument("--hidden", type=int, default=None,
+                   help="exact number of hidden animals (0-18). Default: random so the total is 12-20")
+    p.add_argument("--min-total", type=int, default=12, help="lowest random total (default 12)")
+    p.add_argument("--max-total", type=int, default=20, help="highest random total (default 20)")
+    p.add_argument("--twins", type=float, default=0.5, help="share of hidden ones that are 'twins behind' (rest are babies), default 0.5")
+    p.add_argument("--bg", default=None, help="background colour (default: random pastel)")
+    p.add_argument("--size", type=int, default=1080, help="output size in px (square, default 1080)")
+    p.add_argument("--seed", type=int, default=None, help="random seed for a repeatable layout")
+    p.add_argument("--remove-white", action="store_true", help="make a white background transparent")
+    p.add_argument("--out", default=None, help="output folder (default: next to each input image)")
+    a = p.parse_args()
+
+    paths = []
+    for item in a.images:
+        if os.path.isdir(item):
+            paths += sorted(os.path.join(item, f) for f in os.listdir(item) if f.lower().endswith(".png"))
+        else:
+            paths.append(item)
+
+    rng = random.Random(a.seed)
+    fixed_bg = a.bg
+    for path in paths:
+        hidden = a.hidden if a.hidden is not None else rng.randint(a.min_total, a.max_total) - 9
+        a.bg = fixed_bg or rng.choice(BG_COLORS)
+        out_dir = a.out or os.path.dirname(os.path.abspath(path))
+        make_one(path, out_dir, hidden, a)
 
 
 if __name__ == "__main__":

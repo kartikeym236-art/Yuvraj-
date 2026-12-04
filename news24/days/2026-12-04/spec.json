@@ -1,0 +1,194 @@
+{
+  "date_label": "Friday, 4 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "voiceover": "voiceover.mp3",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "stories": [
+    {
+      "kicker": "Europe · Russia",
+      "title": "Deadly blast at nuclear centre",
+      "camera": {"center": [42.5, 55.2], "span": 14},
+      "location": [43.35, 54.93],
+      "beats": [
+        {
+          "say": "Five workers have been killed at a top Russian nuclear weapons research centre.",
+          "sub": "Five [killed] at nuclear centre",
+          "show": [
+            {"type": "highlight", "country": "RUS", "fill": 0.15},
+            {"type": "label", "text": "RUSSIA", "at": [46.5, 57.2], "delay": 1.0},
+            {"type": "pin", "name": "Moscow", "sub": "capital", "at": [37.62, 55.75], "delay": 1.2},
+            {"type": "ring", "at": [43.35, 54.93], "delay": 1.6},
+            {"type": "badge", "text": "Nuclear research centre", "at": [43.35, 54.93], "dy": 90, "delay": 2.0}
+          ]
+        },
+        {
+          "say": "Officials say a fire broke out in the town of Sarov, but radiation levels are normal.",
+          "sub": "Radiation levels [normal]",
+          "show": [
+            {"type": "pin", "name": "Sarov", "sub": "Nizhny Novgorod region", "at": [43.35, 54.93], "delay": 0.5},
+            {"type": "stat", "value": "5", "from": 0, "caption": "Workers killed", "y": 0.76, "delay": 0.8}
+          ]
+        },
+        {
+          "say": "Sarov is where the Soviet Union built its first atomic bomb.",
+          "sub": "Birthplace of the [Soviet bomb]",
+          "show": [
+            {"type": "badge", "text": "Once called Arzamas-16", "y": 0.80, "delay": 0.6}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Philippines",
+      "title": "Sara Duterte takes the stand",
+      "focus": ["PHL"],
+      "camera": {"focus": ["PHL"], "mainland": false, "zoom": 0.9},
+      "location": [120.98, 14.6],
+      "beats": [
+        {
+          "say": "In the Philippines, Vice President Sara Duterte has testified at her own impeachment trial for the first time.",
+          "sub": "Duterte [testifies] at her trial",
+          "show": [
+            {"type": "highlight", "country": "PHL"},
+            {"type": "label", "text": "PHILIPPINES", "at": [123.0, 11.8], "size": 24, "delay": 1.0},
+            {"type": "pin", "name": "Manila", "sub": "Senate", "at": [120.98, 14.6], "delay": 1.4},
+            {"type": "badge", "text": "Impeachment trial", "y": 0.80, "delay": 2.0}
+          ]
+        },
+        {
+          "say": "She's accused of having unexplained wealth, and called the case political persecution.",
+          "sub": "She calls it [persecution]",
+          "show": [
+            {"type": "photo", "path": "img/duterte.jpg", "archive": "Senate · Manila · Friday",
+             "title": "Sara Duterte", "place": "Vice President of the Philippines", "tag": "Unexplained wealth charge"}
+          ]
+        },
+        {
+          "say": "A guilty verdict could block her bid for the presidency in 2028.",
+          "sub": "Her [2028] bid at stake",
+          "show": [
+            {"type": "badge", "text": "2028 at stake", "y": 0.80, "delay": 0.5}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Surprise rate hike in India",
+      "camera": {"focus": ["IND"], "zoom": 0.85},
+      "location": [72.83, 18.93],
+      "beats": [
+        {
+          "say": "India's central bank has surprised markets with a big interest rate hike.",
+          "sub": "A [surprise] rate hike",
+          "show": [
+            {"type": "highlight", "country": "IND"},
+            {"type": "label", "text": "INDIA", "at": [79.0, 22.5], "delay": 1.0},
+            {"type": "pin", "name": "Mumbai", "sub": "Reserve Bank of India", "at": [72.83, 18.93], "delay": 1.4}
+          ]
+        },
+        {
+          "say": "The Reserve Bank raised its key rate by half a percentage point, to six percent, as inflation risks grow.",
+          "sub": "Repo rate up to [6%]",
+          "show": [
+            {"type": "photo", "path": "img/rbi.jpg", "archive": "Mumbai · Reserve Bank of India",
+             "title": "Reserve Bank of India", "place": "Mumbai", "tag": "Up 0.5 points to 6%"}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Ethiopia",
+      "title": "Abiy to become president",
+      "focus": ["ETH"],
+      "camera": {"focus": ["ETH"], "zoom": 0.85},
+      "location": [38.74, 9.03],
+      "beats": [
+        {
+          "say": "Ethiopia's lawmakers have voted to switch the country to a presidential system.",
+          "sub": "Switch to a [presidential] system",
+          "show": [
+            {"type": "highlight", "country": "ETH"},
+            {"type": "label", "text": "ETHIOPIA", "at": [40.0, 7.6], "delay": 1.0},
+            {"type": "pin", "name": "Addis Ababa", "sub": "capital", "at": [38.74, 9.03], "delay": 1.4},
+            {"type": "badge", "text": "Constitution changed", "y": 0.80, "delay": 2.0}
+          ]
+        },
+        {
+          "say": "Prime Minister Abiy Ahmed will be sworn in as president next April, for a six-year term.",
+          "sub": "Abiy [president] from April",
+          "show": [
+            {"type": "photo", "path": "img/abiy.jpg", "archive": "Archive · Addis Ababa",
+             "title": "Abiy Ahmed", "place": "Prime Minister of Ethiopia", "tag": "Six-year term"}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Caribbean · Haiti",
+      "title": "Gangs pushed back in Haiti",
+      "camera": {"center": [-80.5, 16.5], "span": 26},
+      "location": [-72.34, 18.54],
+      "beats": [
+        {
+          "say": "In Haiti, troops from El Salvador have helped take back key sites from gangs near the capital.",
+          "sub": "Key sites [retaken] from gangs",
+          "show": [
+            {"type": "highlight", "country": "HTI"},
+            {"type": "highlight", "country": "SLV", "color": "yellow", "fill": 0.25, "delay": 0.4},
+            {"type": "label", "text": "HAITI", "at": [-72.0, 21.0], "size": 22, "delay": 0.9},
+            {"type": "pin", "name": "Port-au-Prince", "sub": "capital", "at": [-72.34, 18.54], "delay": 1.2},
+            {"type": "pin", "name": "San Salvador", "sub": "El Salvador", "at": [-89.19, 13.69], "delay": 1.5},
+            {"type": "arc", "from": [-89.19, 13.69], "to": [-72.34, 18.54], "delay": 1.8, "color": "yellow"}
+          ]
+        },
+        {
+          "say": "Working with Haitian forces, they secured a power facility and the coast guard headquarters.",
+          "sub": "Power site and [coast guard] HQ",
+          "show": [
+            {"type": "photo", "path": "img/haiti.jpg", "archive": "Archive · Port-au-Prince",
+             "title": "Salvadoran troops in Haiti", "place": "Near Port-au-Prince", "tag": "Gang-held area"}
+          ]
+        },
+        {
+          "say": "President Nayib Bukele sent 2,500 troops after four Salvadoran personnel went missing in October.",
+          "sub": "[2,500] Salvadoran troops",
+          "show": [
+            {"type": "stat", "value": "2,500", "from": 0, "caption": "Troops sent by El Salvador", "y": 0.76, "delay": 0.6}
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Switzerland",
+      "title": "Billionaires pass 3,000",
+      "camera": {"center": [8.3, 46.8], "span": 9},
+      "location": [8.54, 47.37],
+      "beats": [
+        {
+          "say": "And finally, the world now has more than 3,000 billionaires for the first time.",
+          "sub": "Over [3,000] billionaires",
+          "show": [
+            {"type": "highlight", "country": "CHE"},
+            {"type": "label", "text": "SWITZERLAND", "at": [8.2, 46.55], "size": 22, "delay": 0.9},
+            {"type": "pin", "name": "Zurich", "sub": "UBS headquarters", "at": [8.54, 47.37], "delay": 1.3},
+            {"type": "badge", "text": "A first", "y": 0.80, "delay": 1.8}
+          ]
+        },
+        {
+          "say": "Swiss bank UBS counted 3,302 of them, holding a record 19.7 trillion dollars.",
+          "sub": "A record [$19.7 trillion]",
+          "show": [
+            {"type": "panel", "stats": [["3,302", "Billionaires"], ["$19.7T", "Combined wealth"]], "footer": "UBS Billionaire Ambitions Report", "y": 0.72, "delay": 0.5}
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for your daily world briefing."
+  }
+}

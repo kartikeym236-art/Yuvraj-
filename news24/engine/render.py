@@ -30,6 +30,8 @@ RED = (255, 59, 59)
 COLORS = {"red": (255, 59, 59), "blue": (95, 165, 255), "yellow": (255, 197, 49),
           "green": (70, 220, 140), "orange": (255, 140, 40), "white": (240, 240, 245)}
 MARGIN = 52
+DEFAULT_FLAGS = ["in", "us", "gb", "jp", "fr", "de", "it", "es", "br", "ca", "au", "kr", "ae", "mx"]
+FLAG_DIR = os.path.join(ROOT_DIR, "assets", "flags")
 
 
 # ------------------------------------------------------------------ easing
@@ -340,6 +342,50 @@ def bell_patch():
 
 
 # ------------------------------------------------------------------ word captions
+def flag_patch(code, d):
+    """Round flag icon with a white rim and soft shadow (cached per size)."""
+    def make():
+        src = Image.open(os.path.join(FLAG_DIR, code + ".png")).convert("RGBA").resize((d, d), Image.LANCZOS)
+        rim = 3
+        out = Image.new("RGBA", (d + 2 * rim, d + 2 * rim), (0, 0, 0, 0))
+        ImageDraw.Draw(out).ellipse((0, 0, out.width - 1, out.height - 1), fill=(255, 255, 255, 255))
+        out.alpha_composite(src, (rim, rim))
+        return shadowed(out, 7, 150)
+    return cached(("flag", code, d), make)
+
+
+def draw_flags(img, it, t):
+    """Intro ticker: round flags pop in from the centre, glide left, and the one
+    passing the centre swells slightly; edges fade out."""
+    codes = it["codes"]
+    n = len(codes)
+    gap, d0 = 100, 78
+    y = it.get("y", 272)
+    out = clamp((t - (it["t1"] - 0.35)) / 0.35)
+    if out >= 1:
+        return
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    shift = (t - it["t0"]) * it.get("speed", 105)
+    span = n * gap
+    left = W / 2 - span / 2
+    for i, c in enumerate(codes):
+        k = i if i <= n // 2 else i - n  # first flag starts in the centre, the rest fan out both ways
+        x = (W / 2 + k * gap - shift - left) % span + left
+        if x < -gap or x > W + gap:
+            continue
+        pop = ease_back(clamp((t - it["t0"] - 0.08 * abs(k)) / 0.45))
+        if pop <= 0.01:
+            continue
+        focus = max(0.0, 1 - abs(x - W / 2) / 130)
+        d = max(8, int(d0 * pop * (1 + 0.16 * focus * focus)))
+        d -= d % 2
+        p, pad = flag_patch(c, d)
+        edge = clamp(min(x, W - x) / 110)
+        a = edge * clamp(pop) * (1 - out)
+        paste(lay, p, x - p.width / 2, y - p.height / 2 - 14 * out, a)
+    img.alpha_composite(lay)
+
+
 def caption_chunks(words, max_words=3, max_chars=20):
     """Group word timings into short on-screen chunks: [(t0, t1, text), ...]."""
     chunks, cur = [], []
@@ -535,6 +581,9 @@ def build_timeline(spec, work):
     tl.subs.append((0, intro_end, "[" + spec.get("date_label", "") + "]"))
     for i, p in enumerate(pins):
         tl.items.append(dict(type="ring", at=p, t0=0.5 + i * 0.35, t1=intro_end + 0.6))
+    flags = intro.get("flags", DEFAULT_FLAGS)
+    if flags:
+        tl.items.append(dict(type="flags", codes=[c.lower() for c in flags], t0=0.25, t1=intro_end))
     t = voice.start(intro_end)
 
     # stories ------------------------------------------------------------
@@ -833,6 +882,9 @@ def draw_frame(tl: Timeline, t: float) -> np.ndarray:
         ga = 1.0 if not out_it else 1 - clamp((t - out_it["t0"]) / 0.6)
         paste(img, gradients(), 0, 0, ga)
         draw_header(img, tl, t, ga)
+    for it in items:
+        if it["type"] == "flags" and it["t0"] <= t <= it["t1"]:
+            draw_flags(img, it, t)
     if out_it:
         draw_outro(img, tl, t - out_it["t0"])
 

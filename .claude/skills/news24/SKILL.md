@@ -32,6 +32,7 @@ First render downloads ~200 imagery tiles into `news24/assets/cache/` (gitignore
 `news24/days/<YYYY-MM-DD>/spec.json` (copy the most recent day as a template).
 - Narration: short, punchy, broadcast style; one idea per beat; about 70-90 s in total.
   Spell numbers the way they should be spoken if TTS could misread them.
+- The intro shows a strip of popular country flags automatically (see README, "Intro flags").
 - The intro line always shows word-synced captions (on by default). Keep it in the form
   "Here's what happened in the world in the last 24 hours." Don't caption other beats
   unless the user asks.

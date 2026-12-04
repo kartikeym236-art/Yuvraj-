@@ -58,6 +58,12 @@ The render prints each line's time and match %; anything under 60% is flagged to
 `--tts` ignores the voiceover and uses the built-in voice (for a guide/draft video).
 Print the script for recording from `days/<date>/SCRIPT.md`.
 
+**Intro flags**: a strip of round country flags (India, USA, UK, Japan, France, Germany,
+Italy, Spain, Brazil, Canada, Australia, South Korea, UAE, Mexico) pops in under the
+title and glides across during the intro. Change them with `"intro": {"flags": ["in", "us", ...]}`
+(ISO 2-letter codes; icons live in `assets/flags/`, from the MIT-licensed HatScripts
+circle-flags set; add more with the same naming), or turn them off with `"flags": false`.
+
 **Captions**: the intro line gets word-synced captions (2-3 words at a time, white bold
 with outline, lower third). Turn them off with `"intro": {"captions": false}`, or add
 `"captions": true` to any beat to caption that line too.

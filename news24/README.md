@@ -9,11 +9,11 @@ the narration line by line → follow outro.
 python3 engine/render.py days/2026-11-30/spec.json out.mp4 --workers 4
 python3 engine/render.py days/2026-11-30/spec.json previews/ --preview 2,6.5,14   # PNG stills
 ```
-Every render writes two files: `out.mp4` (voice only) and `out-music.mp4` (same video with
-the music bed under the voice, ducked while someone speaks). The bed is
-`assets/music/default.mp3` (currently "A Good Man with a Broken Heart"); override with
-`--music file.mp3` or `"music"` in the spec, skip with `--no-music`. The song starts 10 s in (`"music_start"` in the spec to change). To add music to an
-existing video without re-rendering: `python3 engine/add_music.py in.mp4 music.mp3 out.mp4 [--level -16] [--start 10]`.
+Each day is delivered as two voice-only videos (no music): `world-in-24h-<date>.mp4`
+(ends "Follow…", FOLLOW button) and `world-in-24h-<date>-subscribe.mp4` (the user's
+"subscribe" recording spliced over the outro with `engine/cta_swap.py`, rendered with
+`--cta SUBSCRIBE`). A music bed is opt-in only: `--music file.mp3` or `"music"` in the spec
+(`engine/add_music.py` adds one to an existing video).
 
 Ask Claude to "make today's video" (or `/news24`) and it follows
 `.claude/skills/news24/SKILL.md`: research → spec → preview → render → deliver.

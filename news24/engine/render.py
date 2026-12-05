@@ -545,6 +545,7 @@ class Voice:
 
 DEFAULT_INTRO = "Here's what happened in the world in the last 24 hours."
 DEFAULT_OUTRO = "Follow for your daily world briefing."
+CTA = "FOLLOW"  # end-card button text; set by --cta (e.g. SUBSCRIBE)
 
 
 def build_timeline(spec, work):
@@ -960,12 +961,12 @@ def draw_outro(img, tl, u):
     fa = ease_back((u - 1.4) / 0.45)
     if fa > 0.02:
         f3 = font(22, "Bold")
-        tw = text_w("FOLLOW", f3, 3)
+        tw = text_w(CTA, f3, 3)
         w_, h_ = (tw + 64) * fa, 50 * fa
         x0, y0 = W / 2 - w_ / 2, cy + 175 - h_ / 2 + 25
         d.rounded_rectangle((x0, y0, x0 + w_, y0 + h_), radius=h_ / 2, fill=(225, 30, 40), outline=(255, 255, 255), width=2)
         if fa > 0.85:
-            draw_spaced(d, (W / 2 - tw / 2, y0 + h_ / 2 - 16), "FOLLOW", f3, (255, 255, 255), 3)
+            draw_spaced(d, (W / 2 - tw / 2, y0 + h_ / 2 - 16), CTA, f3, (255, 255, 255), 3)
     img.alpha_composite(lay)
 
 
@@ -1046,8 +1047,9 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--preview", help="comma separated times; writes PNGs instead of a video")
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
-    ap.add_argument("--music", help="music bed; also writes <out>-music.mp4 (default: assets/music/default.mp3 if present)")
-    ap.add_argument("--no-music", action="store_true", help="only the voice-only video")
+    ap.add_argument("--music", help="music bed; also writes <out>-music.mp4 (off unless given or set in the spec)")
+    ap.add_argument("--no-music", action="store_true", help="ignore a music bed set in the spec")
+    ap.add_argument("--cta", help="end-card button text (default FOLLOW, or the spec's \"cta\")")
     ap.add_argument("--voiceover", help="human narration recording; overrides the built-in voice")
     ap.add_argument("--tts", action="store_true", help="ignore the spec's voiceover; use the built-in voice (guide/draft)")
     args = ap.parse_args()
@@ -1065,6 +1067,8 @@ def main():
         spec["voiceover"] = os.path.abspath(args.voiceover)
     if args.tts:
         spec.pop("voiceover", None)
+    global CTA
+    CTA = (args.cta or spec.get("cta") or CTA).upper()
     work = tempfile.mkdtemp(prefix="news24_")
     tl = build_timeline(spec, work)
     print(f"duration {tl.total:.1f}s, {int(tl.total * FPS)} frames", flush=True)
@@ -1091,10 +1095,10 @@ def main():
     enc.stdin.close()
     enc.wait()
     print("wrote", args.out)
-    music = args.music or spec.get("music") or os.path.join(ROOT_DIR, "assets", "music", "default.mp3")
+    music = args.music or spec.get("music")
     if spec.get("music") and not os.path.isabs(spec["music"]) and not args.music:
         music = os.path.join(spec_dir, spec["music"])
-    if not args.no_music and os.path.exists(music):
+    if music and not args.no_music and os.path.exists(music):
         from add_music import add_music
         out_m = os.path.splitext(args.out)[0] + "-music.mp4"
         add_music(args.out, music, out_m, start=float(spec.get("music_start", 10)))

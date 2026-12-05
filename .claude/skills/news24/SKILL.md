@@ -72,11 +72,15 @@ for island nations). Then the full render (~6-8 min on 4 cores):
 ```bash
 python3 engine/render.py days/<date>/spec.json days/<date>/world-in-24h-<date>.mp4 --workers 4
 ```
-This writes two files: `world-in-24h-<date>.mp4` (voice only) and
-`world-in-24h-<date>-music.mp4` (same, with the music bed from `assets/music/default.mp3`).
-The user wants BOTH delivered every time. Extract 6-8 frames from the final MP4 and check
-them before delivering. If you re-compress the voice-only MP4 afterwards, regenerate the
-music one from it with `engine/add_music.py`.
+Deliver TWO voice-only videos every time (no music unless the user asks again):
+1. `world-in-24h-<date>.mp4`: the user's recording as is (outro "Follow…", FOLLOW button).
+2. `world-in-24h-<date>-subscribe.mp4`: splice the user's saved "subscribe" clip
+   (`assets/voice/subscribe.mp3`, a single word "SUBSCRIBE!") over the "Follow" outro with
+   `python3 engine/cta_swap.py days/<date>/voiceover.mp3 assets/voice/subscribe.mp3 days/<date>/voiceover-subscribe.mp3`,
+   then render with `--voiceover days/<date>/voiceover-subscribe.mp3 --cta SUBSCRIBE`.
+Only ONE script is given to the user (the "Follow" one). Extract 6-8 frames from each
+final MP4 and check them (and listen to the spliced outro) before delivering. Renders
+of ~3 min take ~20 min: run them in the background with a long timeout.
 
 ## 5b. When the user records the voiceover
 If the user says they'll narrate: after step 3, write `days/<date>/SCRIPT.md`
@@ -89,5 +93,5 @@ downloads the speech model (~500 MB, cached).
 
 ## 6. Deliver
 Commit `days/<date>/` (spec, sources.md, both mp4s) on the session's working branch and push.
-Send both MP4s (voice-only and -music) to the user with SendUserFile and list the stories with their sources.
+Send both MP4s (follow and subscribe) to the user with SendUserFile and list the stories with their sources.
 Remind them to check the facts before posting. Never post to social accounts unless asked.

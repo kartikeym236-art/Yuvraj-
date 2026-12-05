@@ -51,6 +51,8 @@ R["timemachine"]=("Time Machine Paradox",[
 ("Most people say yes.","A crowd of stick figures on a hillside all nodding and raising their hands confidently."),
 ("Physics says no,","A stick-figure physicist at a chalkboard on a hill shaking its head, simple equations scribbled on the board."),
 ("and the reason is kind of creepy.","A stick figure looking over its shoulder nervously at a long dark shadow stretching across the moonlit meadow."),
+("By the way, this page is all about science,","A stick figure stands on a grassy hill beside a small telescope and a chalkboard of simple equations, waving at the viewer."),
+("so if you're not into that, don't follow.","A stick figure holds up one hand in a gentle 'stop' gesture with a playful wink, a calm meadow and the brass time machine behind it."),
 ("If time travel is possible at all,","A swirling soft spiral portal floating above a calm ocean, a stick figure peering into it."),
 ("the best idea physicists have goes like this.","Two stick-figure physicists sitting under a tree on a hill, one explaining with hands while the other listens."),
 ("Think of the past as a book that's already been printed.","A giant old open book lying on a grassy hill, its pages filled with tiny drawn scenes, a stick figure standing on it."),
@@ -137,6 +139,7 @@ R["timemachine"]=("Time Machine Paradox",[
 ("Mine's the day I built the time machine.","A stick figure in goggles proudly standing next to the newly finished brass time machine in a barn."),
 ("I keep going back to stop myself.","Several copies of the same stick figure in the barn, one trying to grab the wrench from the other."),
 ("Well, you've seen how that goes.","The stick figure sitting on the time machine with a wry, tired smile, a pile of tools spilled around it."),
+("Follow for more reels on science.","A stick figure points at a big rounded Follow button floating beside it, the brass time machine on the grassy hill behind.","Follow"),
 ])
 import re
 disp=lambda s:re.sub(r"\{([^|}]*)\|[^}]*\}",r"\1",s)

@@ -1,0 +1,899 @@
+{
+  "date_label": "Saturday, 5 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "voiceover": "voiceover.mp3",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "stories": [
+    {
+      "kicker": "Middle East · Strait of Hormuz",
+      "title": "US fighter jet goes down",
+      "camera": {
+        "center": [
+          56.4,
+          25.6
+        ],
+        "span": 11
+      },
+      "location": [
+        56.3,
+        26.4
+      ],
+      "beats": [
+        {
+          "say": "A US F-16 fighter jet has gone down near the Strait of Hormuz.",
+          "sub": "US [F-16] down near Hormuz",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.12
+            },
+            {
+              "type": "highlight",
+              "country": "OMN"
+            },
+            {
+              "type": "label",
+              "text": "IRAN",
+              "at": [
+                57.6,
+                27.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "label",
+              "text": "OMAN",
+              "at": [
+                57.3,
+                23.4
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.3,
+                26.4
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "badge",
+              "text": "Strait of Hormuz",
+              "delay": 1.9,
+              "at": [
+                56.3,
+                26.4
+              ],
+              "dy": 90
+            }
+          ]
+        },
+        {
+          "say": "The pilot ejected near the coast of Oman, and was picked up by a drone boat.",
+          "sub": "Pilot rescued by a [drone boat]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/f16.jpg",
+              "archive": "Archive · US Air Force F-16s",
+              "title": "F-16 Fighting Falcon",
+              "place": "Down near the Strait of Hormuz",
+              "tag": "Pilot rescued"
+            }
+          ]
+        },
+        {
+          "say": "President Trump says the pilot is in great shape. The cause is under investigation.",
+          "sub": "Pilot in [great shape]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Cause under investigation",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Pakistan",
+      "title": "Militants storm giant gold mine",
+      "camera": {
+        "focus": [
+          "PAK"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        62.07,
+        29.03
+      ],
+      "beats": [
+        {
+          "say": "In Pakistan, separatist militants have attacked the giant Reko Diq copper and gold mine in Balochistan.",
+          "sub": "Attack on [Reko Diq] mine",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PAK"
+            },
+            {
+              "type": "label",
+              "text": "PAKISTAN",
+              "at": [
+                70.5,
+                30.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Reko Diq",
+              "sub": "copper-gold mine",
+              "at": [
+                62.07,
+                29.03
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "pin",
+              "name": "Islamabad",
+              "sub": "capital",
+              "at": [
+                73.05,
+                33.69
+              ],
+              "delay": 1.6
+            },
+            {
+              "type": "badge",
+              "text": "Balochistan",
+              "delay": 2.0,
+              "at": [
+                62.07,
+                29.03
+              ],
+              "dy": 90
+            }
+          ]
+        },
+        {
+          "say": "Five people were killed, and around two dozen are still being held hostage, including foreigners.",
+          "sub": "Foreigners among [hostages]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "5",
+              "from": 0,
+              "caption": "Killed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The mine is run by Canada's Barrick. The Balochistan Liberation Front says it carried out the attack.",
+          "sub": "Claimed by the [BLF]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/rekodiq.jpg",
+              "archive": "Archive · Reko Diq site",
+              "title": "Reko Diq mine",
+              "place": "Chagai, Balochistan",
+              "tag": "Hostage crisis"
+            }
+          ]
+        },
+        {
+          "say": "Officials say around nine hundred and fifty people have been rescued.",
+          "sub": "About [950] rescued",
+          "show": [
+            {
+              "type": "stat",
+              "value": "950",
+              "from": 0,
+              "caption": "People rescued",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Russia targets key Dnipro dam",
+      "camera": {
+        "focus": [
+          "UKR"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        31.47,
+        49.75
+      ],
+      "beats": [
+        {
+          "say": "Russian strikes have killed four people in Ukraine overnight.",
+          "sub": "[Four] killed in Russian strikes",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "label",
+              "text": "UKRAINE",
+              "at": [
+                33.5,
+                48.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "capital",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "ring",
+              "at": [
+                31.47,
+                49.75
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "Russia fired 25 cruise missiles and more than 120 drones, and most were shot down.",
+          "sub": "[25] missiles, [120+] drones",
+          "show": [
+            {
+              "type": "stat",
+              "value": "123",
+              "from": 0,
+              "caption": "Long-range drones",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "One target was the hydroelectric dam at Kaniv, on the Dnipro river. Ukraine says it has no military purpose.",
+          "sub": "[Kaniv] dam targeted",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Kaniv",
+              "sub": "hydroelectric dam",
+              "at": [
+                31.47,
+                49.75
+              ],
+              "delay": 0.3
+            },
+            {
+              "type": "photo",
+              "path": "img/kyiv.jpg",
+              "archive": "Today · Kyiv",
+              "title": "Missile damage in Kyiv",
+              "place": "Ukraine",
+              "tag": "Dam targeted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Tunnel truck fire kills 26",
+      "camera": {
+        "center": [
+          118.6,
+          26.4
+        ],
+        "span": 10
+      },
+      "location": [
+        119.53,
+        26.66
+      ],
+      "beats": [
+        {
+          "say": "In China, 26 people have died after a truck caught fire inside a highway tunnel in Fujian province.",
+          "sub": "[26] dead in tunnel fire",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "FUJIAN",
+              "at": [
+                117.9,
+                26.0
+              ],
+              "delay": 0.9,
+              "size": 24
+            },
+            {
+              "type": "pin",
+              "name": "Ningde",
+              "sub": "Jikeng tunnel",
+              "at": [
+                119.53,
+                26.66
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "badge",
+              "text": "Jikeng tunnel",
+              "delay": 1.8,
+              "at": [
+                119.53,
+                26.66
+              ],
+              "dy": -110
+            }
+          ]
+        },
+        {
+          "say": "The fire broke out late on Friday on the Shenyang to Haikou expressway, near the city of Ningde.",
+          "sub": "Late [Friday] night",
+          "show": [
+            {
+              "type": "stat",
+              "value": "26",
+              "from": 0,
+              "caption": "Killed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Police say the driver unhooked the burning trailer and drove away. He's now been detained.",
+          "sub": "Driver [detained]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/tunnel.jpg",
+              "archive": "Today · Jikeng tunnel",
+              "title": "Highway tunnel fire",
+              "place": "Ningde, Fujian",
+              "tag": "Driver detained"
+            }
+          ]
+        },
+        {
+          "say": "It's one of the world's deadliest road tunnel fires in years.",
+          "sub": "Deadliest in [years]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "One of the deadliest tunnel fires",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Yemen",
+      "title": "Houthis hit Saudi port",
+      "camera": {
+        "center": [
+          43.6,
+          16.2
+        ],
+        "span": 9
+      },
+      "location": [
+        41.85,
+        16.7
+      ],
+      "beats": [
+        {
+          "say": "Yemen's Houthis have fired a ballistic missile at a Saudi Red Sea port, on the Farasan Islands.",
+          "sub": "Missile hits [Farasan] port",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.1
+            },
+            {
+              "type": "label",
+              "text": "YEMEN",
+              "at": [
+                46.0,
+                15.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "label",
+              "text": "SAUDI ARABIA",
+              "at": [
+                44.6,
+                18.6
+              ],
+              "delay": 1.1,
+              "size": 22
+            },
+            {
+              "type": "pin",
+              "name": "Sanaa",
+              "sub": "Houthi-held capital",
+              "at": [
+                44.21,
+                15.35
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                44.21,
+                15.35
+              ],
+              "to": [
+                41.85,
+                16.7
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "The Saudi-led coalition says it caused limited damage and no casualties, as its jets bombed Sanaa.",
+          "sub": "[No casualties], coalition says",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Farasan Islands",
+              "sub": "floating pier hit",
+              "at": [
+                41.85,
+                16.7
+              ],
+              "delay": 0.3
+            },
+            {
+              "type": "badge",
+              "text": "Coalition strikes on Sanaa",
+              "delay": 1.0,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The Houthis have also been launching attacks on the Saudi capital, Riyadh.",
+          "sub": "Attacks on [Riyadh] too",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Riyadh targeted",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Maryland",
+      "title": "Bolton gets six months",
+      "camera": {
+        "center": [
+          -77.0,
+          39.0
+        ],
+        "span": 6
+      },
+      "location": [
+        -76.88,
+        38.99
+      ],
+      "beats": [
+        {
+          "say": "In the US, Trump's former national security adviser John Bolton has been sentenced to six months in prison.",
+          "sub": "[Six months] in prison",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "MARYLAND",
+              "at": [
+                -76.4,
+                39.6
+              ],
+              "delay": 0.8,
+              "size": 22
+            },
+            {
+              "type": "pin",
+              "name": "Greenbelt",
+              "sub": "federal court",
+              "at": [
+                -76.88,
+                38.99
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "badge",
+              "text": "Sentenced",
+              "delay": 1.7,
+              "at": [
+                -76.88,
+                38.99
+              ],
+              "dy": -110
+            }
+          ]
+        },
+        {
+          "say": "He pleaded guilty to mishandling classified information, and was also fined more than two million dollars.",
+          "sub": "Fined over [$2 million]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/bolton.jpg",
+              "archive": "This week · Maryland",
+              "title": "John Bolton",
+              "place": "Ex-national security adviser",
+              "tag": "6 months"
+            }
+          ]
+        },
+        {
+          "say": "Prosecutors had wanted five years.",
+          "sub": "Prosecutors wanted [5 years]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "6",
+              "from": 0,
+              "caption": "Months in prison",
+              "y": 0.76,
+              "delay": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Washington",
+      "title": "Waltz is new press secretary",
+      "camera": {
+        "center": [
+          -77.0,
+          38.9
+        ],
+        "span": 5
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "President Trump has named his UN ambassador, Mike Waltz, as the new White House press secretary.",
+          "sub": "New [press secretary]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "pin",
+              "name": "White House",
+              "sub": "Washington, DC",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/waltz.jpg",
+              "archive": "Official portrait",
+              "title": "Mike Waltz",
+              "place": "US ambassador to the UN",
+              "tag": "Press secretary"
+            }
+          ]
+        },
+        {
+          "say": "Waltz left his job as national security adviser last year, after adding a journalist to a Signal group chat.",
+          "sub": "The [Signal chat] row",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Signalgate",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "He has served as ambassador to the United Nations since September last year.",
+          "sub": "UN envoy since [2025]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Ambassador to the UN",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Texas",
+      "title": "Fort Hood gunman faces firing squad",
+      "camera": {
+        "center": [
+          -98.2,
+          31.2
+        ],
+        "span": 9
+      },
+      "location": [
+        -97.78,
+        31.13
+      ],
+      "beats": [
+        {
+          "say": "The Supreme Court has refused to stop the execution of Fort Hood shooter Nidal Hasan.",
+          "sub": "Supreme Court [won't intervene]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "TEXAS",
+              "at": [
+                -100.0,
+                31.8
+              ],
+              "delay": 0.8,
+              "size": 24
+            },
+            {
+              "type": "pin",
+              "name": "Fort Hood",
+              "sub": "army base",
+              "at": [
+                -97.78,
+                31.13
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "He killed 13 people at the Texas army base in 2009.",
+          "sub": "[13] killed in 2009",
+          "show": [
+            {
+              "type": "stat",
+              "value": "13",
+              "from": 0,
+              "caption": "People killed in 2009",
+              "y": 0.76,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "He's set to face a firing squad on Saturday, the US military's first since World War Two.",
+          "sub": "First since [World War Two]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Firing squad",
+              "delay": 0.5,
+              "at": [
+                -97.78,
+                31.13
+              ],
+              "dy": -110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Gambia",
+      "title": "Gambia votes with marbles",
+      "camera": {
+        "focus": [
+          "GMB"
+        ],
+        "zoom": 0.9
+      },
+      "location": [
+        -16.58,
+        13.45
+      ],
+      "beats": [
+        {
+          "say": "In Gambia, people are voting for a president by dropping marbles into drums.",
+          "sub": "Voting with [marbles]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GMB"
+            },
+            {
+              "type": "label",
+              "text": "GAMBIA",
+              "at": [
+                -15.4,
+                13.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Banjul",
+              "sub": "capital",
+              "at": [
+                -16.58,
+                13.45
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "President Adama Barrow is seeking a third term. One poll puts him ahead, on about 38 percent.",
+          "sub": "Barrow seeks a [third term]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/gambia.jpg",
+              "archive": "Today · Gambia",
+              "title": "Presidential election",
+              "place": "Banjul, Gambia",
+              "tag": "Third term?"
+            }
+          ]
+        },
+        {
+          "say": "His main rival is opposition veteran Ousainou Darboe.",
+          "sub": "Rival: [Ousainou Darboe]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "37.9%",
+                  "Barrow"
+                ],
+                [
+                  "24.2%",
+                  "Darboe"
+                ]
+              ],
+              "footer": "Pre-election poll",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Switzerland",
+      "title": "Lagarde to lead Davos forum",
+      "camera": {
+        "center": [
+          7.6,
+          48.3
+        ],
+        "span": 9
+      },
+      "location": [
+        6.18,
+        46.22
+      ],
+      "beats": [
+        {
+          "say": "And European Central Bank chief Christine Lagarde will become chair of the World Economic Forum, the group behind Davos.",
+          "sub": "Lagarde to chair the [WEF]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHE"
+            },
+            {
+              "type": "label",
+              "text": "SWITZERLAND",
+              "at": [
+                8.2,
+                46.6
+              ],
+              "delay": 0.9,
+              "size": 22
+            },
+            {
+              "type": "pin",
+              "name": "Frankfurt",
+              "sub": "ECB",
+              "at": [
+                8.68,
+                50.11
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                8.68,
+                50.11
+              ],
+              "to": [
+                6.18,
+                46.22
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "She has led the ECB since 2019. She leaves in February, and takes the new job at the end of March.",
+          "sub": "Starts in [late March]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/lagarde.jpg",
+              "archive": "Archive · European Parliament",
+              "title": "Christine Lagarde",
+              "place": "Next WEF chair",
+              "tag": "New job"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for your daily world briefing."
+  }
+}

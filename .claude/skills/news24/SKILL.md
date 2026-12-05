@@ -86,7 +86,11 @@ Deliver THREE voice-only videos every time (no music unless the user asks again)
    so subscribe if you want to stay updated." with `{"type": "subscribe"}` in its show list.
    Render: `python3 engine/render.py days/<date>/spec-long.json days/<date>/world-in-24h-<date>-long.mp4 --landscape --workers 4`
    (~1.5 h for 13 min: background, timeout 7200000). Preview with `--landscape --preview ...` too.
-Give the user TWO scripts before rendering: SCRIPT.md (Script A, ~480 words, the "Follow" one,
+Give the user the scripts READY TO PASTE INTO ELEVENLABS (plain text, no numbers or headings,
+one line per paragraph, blank line between lines; split the long one at story boundaries into
+parts under 4,800 characters): `elevenlabs-short.txt` and `elevenlabs-long-partN.txt`, pasted in
+the chat inside code blocks, plus the files. Multiple long parts are joined in order before rendering
+(`ffmpeg -f concat`). Also keep the reference scripts: SCRIPT.md (Script A, ~480 words, the "Follow" one,
 used for both shorts) and SCRIPT-long.md (Script B). `days/<date>/make_specs.py` shows how one
 story list builds both specs (beats marked `S=` also go in the short). Extract 6-8 frames from each
 final MP4 and check them (and listen to the spliced outro) before delivering. Renders

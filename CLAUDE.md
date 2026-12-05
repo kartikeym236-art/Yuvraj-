@@ -270,3 +270,9 @@ projects/shovels is the template. For every new things__explained reel:
 - Title: a curiosity title (e.g. HOW HE GOT RICH WITHOUT FINDING *GOLD*).
 - Music: pick the track that suits the topic from music/ (paris, can_you_hear, girlfriends, cornfield,
   me_and_the_devil, track_avoid, track_catholic, track_bulldozer) and copy it to projects/<name>/music.mp3.
+
+## Deliverables for every new script (user, Dec 5 2026)
+
+Whenever Claude writes image prompts for a script, also send the final voiceover script as a
+plain-text file (display form, CTA included) alongside the prompts. The user pastes it into
+ElevenLabs and sends back the voiceover; don't generate the voice unless asked.

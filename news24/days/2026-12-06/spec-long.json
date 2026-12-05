@@ -1,0 +1,2401 @@
+{
+  "date_label": "Sunday, 6 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Welcome to World in 24h. Here's what happened in the world in the last 24 hours, from a deadly siege in Pakistan to a new idea for ending the Iran war."
+  },
+  "voiceover": "voiceover-long.mp3",
+  "cta": "SUBSCRIBE",
+  "stories": [
+    {
+      "kicker": "Asia · Pakistan",
+      "title": "Gold mine siege ends in bloodshed",
+      "camera": {
+        "focus": [
+          "PAK"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        62.07,
+        29.03
+      ],
+      "beats": [
+        {
+          "say": "In Pakistan, the siege at the giant Reko Diq gold and copper mine is over, and it ended in bloodshed.",
+          "sub": "Reko Diq [siege] is over",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PAK"
+            },
+            {
+              "type": "label",
+              "text": "PAKISTAN",
+              "at": [
+                70.5,
+                30.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Reko Diq",
+              "sub": "copper-gold mine",
+              "at": [
+                62.07,
+                29.03
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "pin",
+              "name": "Islamabad",
+              "sub": "capital",
+              "at": [
+                73.05,
+                33.69
+              ],
+              "delay": 1.6
+            },
+            {
+              "type": "badge",
+              "text": "Balochistan",
+              "delay": 2.0,
+              "at": [
+                62.07,
+                29.03
+              ],
+              "dy": 90
+            }
+          ]
+        },
+        {
+          "say": "Eight hostages were killed: one Australian, two South Africans and five Pakistanis.",
+          "sub": "[8] hostages killed",
+          "show": [
+            {
+              "type": "stat",
+              "value": "8",
+              "from": 0,
+              "caption": "Hostages killed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "A soldier also died. Pakistan's army says all seven attackers were killed in the rescue operation.",
+          "sub": "All [7] attackers killed",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/rekodiq.jpg",
+              "archive": "Archive · Reko Diq site",
+              "title": "Reko Diq mine",
+              "place": "Chagai, Balochistan",
+              "tag": "Siege over"
+            }
+          ]
+        },
+        {
+          "say": "The militants stormed the site on Thursday, and took dozens of workers hostage. Around nine hundred and fifty people were rescued.",
+          "sub": "About [950] rescued",
+          "show": [
+            {
+              "type": "stat",
+              "value": "950",
+              "from": 0,
+              "caption": "People rescued",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Officials say the attackers used a vehicle packed with explosives to force their way in.",
+          "sub": "Explosives-laden [vehicle]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Car bomb",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The Balochistan Liberation Front said it carried out the attack. The mine is run by Canada's Barrick, and it is one of the biggest untapped copper and gold deposits in the world.",
+          "sub": "Run by Canada's [Barrick]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Claimed by the BLF",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Balochistan is Pakistan's largest and poorest province, and it is rich in gas, copper and gold. Separatists accuse the state and foreign companies of taking its wealth without helping local people.",
+          "sub": "Rich land, [poor province]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Separatist insurgency",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The United States also has big interests in the mine. The attack is a major blow to Pakistan's push to bring foreign money into its mining sector.",
+          "sub": "Blow to [investment]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Investors rattled",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Pakistan's prime minister sent condolences to Australia and South Africa.",
+          "sub": "Condolences to [Australia] and [South Africa]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "PM's condolences",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Pakistan also hinted at outside support for the attackers. India rejected that as baseless propaganda.",
+          "sub": "India: [baseless propaganda]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND",
+              "fill": 0.15
+            },
+            {
+              "type": "label",
+              "text": "INDIA",
+              "at": [
+                78.5,
+                23.0
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "pin",
+              "name": "New Delhi",
+              "sub": "rejects claim",
+              "at": [
+                77.21,
+                28.61
+              ],
+              "delay": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Doha Forum",
+      "title": "UN chief offers Iran war exit",
+      "camera": {
+        "center": [
+          53.0,
+          28.5
+        ],
+        "span": 18
+      },
+      "location": [
+        51.53,
+        25.29
+      ],
+      "beats": [
+        {
+          "say": "At the Doha Forum in Qatar, UN Secretary-General António Guterres has offered a way out of the war between Iran and the United States.",
+          "sub": "A way out of the [Iran war]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "QAT"
+            },
+            {
+              "type": "label",
+              "text": "IRAN",
+              "at": [
+                54.5,
+                32.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Doha",
+              "sub": "Doha Forum",
+              "at": [
+                51.53,
+                25.29
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.3,
+                26.4
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "His idea: Iran reopens the Strait of Hormuz, and in return, the US accepts Iran's right to enrich uranium for peaceful use, under the nuclear treaty.",
+          "sub": "Hormuz for [enrichment rights]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Strait of Hormuz",
+              "delay": 0.4,
+              "at": [
+                56.3,
+                26.4
+              ],
+              "dy": 90
+            },
+            {
+              "type": "photo",
+              "path": "img/guterres.jpg",
+              "archive": "Today · Doha Forum",
+              "title": "António Guterres",
+              "place": "UN Secretary-General",
+              "tag": "Peace offer"
+            }
+          ]
+        },
+        {
+          "say": "The US has been blockading Iran's oil exports, and the strait, a key route for the world's oil, is still shut.",
+          "sub": "Strait still [shut]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Oil route shut",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "He said any solution must respect international law and freedom of navigation.",
+          "sub": "[International law] first",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Freedom of navigation",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The war is now in its tenth month, and a ceasefire earlier this year collapsed. Qatar has been trying to mediate.",
+          "sub": "Tenth [month] of war",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Doha",
+              "sub": "mediator",
+              "at": [
+                51.53,
+                25.29
+              ],
+              "delay": 0.3
+            }
+          ]
+        },
+        {
+          "say": "Guterres, who received the Doha Forum award, also spoke about Sudan. He admitted the UN can do little to stop that war, and said ten countries are involved in it.",
+          "sub": "Sudan: [10 countries] involved",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SDN",
+              "fill": 0.2
+            },
+            {
+              "type": "stat",
+              "value": "10",
+              "from": 0,
+              "caption": "Countries in Sudan's war",
+              "y": 0.76,
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Iran's foreign minister Abbas Araghchi told the forum the war could spiral out of control at any moment.",
+          "sub": "Could [spiral] at any moment",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Tehran",
+              "sub": "Araghchi",
+              "at": [
+                51.39,
+                35.69
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Gulf leaders at the forum voiced frustration that there is still no clear exit plan.",
+          "sub": "No clear [exit plan]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Gulf frustration",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "UN officials at the forum also criticised Israel's actions in Gaza, pointing to the humanitarian crisis there.",
+          "sub": "Criticism over [Gaza]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.2
+            },
+            {
+              "type": "badge",
+              "text": "Gaza crisis",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Strait of Hormuz",
+      "title": "Downed F-16 pilot is safe",
+      "camera": {
+        "center": [
+          56.4,
+          25.6
+        ],
+        "span": 11
+      },
+      "location": [
+        56.3,
+        26.4
+      ],
+      "beats": [
+        {
+          "say": "There's an update on the US F-16 that went down near the Strait of Hormuz.",
+          "sub": "Update on the [F-16]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.12
+            },
+            {
+              "type": "highlight",
+              "country": "OMN"
+            },
+            {
+              "type": "label",
+              "text": "OMAN",
+              "at": [
+                57.3,
+                23.4
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.3,
+                26.4
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "The US military says the pilot is in good condition. He ejected near Oman and was picked up by a drone boat.",
+          "sub": "Pilot in [good condition]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/f16.jpg",
+              "archive": "Archive · US Air Force F-16s",
+              "title": "F-16 Fighting Falcon",
+              "place": "Down near Hormuz",
+              "tag": "Pilot safe"
+            }
+          ]
+        },
+        {
+          "say": "The cause of the crash is still under investigation.",
+          "sub": "Cause [under investigation]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Under investigation",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Saudi Arabia",
+      "title": "Houthis threaten Riyadh towers",
+      "camera": {
+        "center": [
+          45.5,
+          20.0
+        ],
+        "span": 16
+      },
+      "location": [
+        46.68,
+        24.71
+      ],
+      "beats": [
+        {
+          "say": "Yemen's Houthis have threatened to strike two landmarks in the Saudi capital: the Al Faisaliah Tower, and the headquarters of Aramco.",
+          "sub": "Targets in [Riyadh]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.1
+            },
+            {
+              "type": "label",
+              "text": "YEMEN",
+              "at": [
+                46.0,
+                15.4
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Riyadh",
+              "sub": "Saudi capital",
+              "at": [
+                46.68,
+                24.71
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Sanaa",
+              "sub": "Houthi-held",
+              "at": [
+                44.21,
+                15.35
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "arc",
+              "from": [
+                44.21,
+                15.35
+              ],
+              "to": [
+                46.68,
+                24.71
+              ],
+              "delay": 1.7
+            }
+          ]
+        },
+        {
+          "say": "They told workers to leave those buildings, and said Saudi airspace is no longer safe for airlines.",
+          "sub": "Airspace [not safe], Houthis say",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/riyadh.jpg",
+              "archive": "Archive · Riyadh",
+              "title": "Al Faisaliah Tower",
+              "place": "Riyadh, Saudi Arabia",
+              "tag": "Threatened"
+            }
+          ]
+        },
+        {
+          "say": "The threat follows Saudi-led strikes on Sanaa, after a truce between the two sides broke down.",
+          "sub": "After strikes on [Sanaa]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Truce broken",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "On Friday, the Houthis also fired a ballistic missile at a Saudi port on the Farasan Islands, in the Red Sea.",
+          "sub": "Missile at [Farasan] port",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Farasan Islands",
+              "sub": "port hit",
+              "at": [
+                41.85,
+                16.7
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "The Saudi-led coalition backs Yemen's government against the Houthis. Years of war have left Yemen in one of the world's worst humanitarian crises.",
+          "sub": "Yemen's [humanitarian crisis]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Humanitarian crisis",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Drones hit Christmas tree crowd",
+      "camera": {
+        "focus": [
+          "UKR"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        35.14,
+        47.84
+      ],
+      "beats": [
+        {
+          "say": "In Ukraine, Russian drones hit people who had gathered around a newly lit Christmas tree in the city of Zaporizhzhia.",
+          "sub": "Drones hit [Christmas tree] crowd",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "label",
+              "text": "UKRAINE",
+              "at": [
+                31.5,
+                49.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Zaporizhzhia",
+              "sub": "city centre",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "capital",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "Five people were wounded, including two small children.",
+          "sub": "[2] children among wounded",
+          "show": [
+            {
+              "type": "stat",
+              "value": "5",
+              "from": 0,
+              "caption": "Wounded",
+              "y": 0.76,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "President Zelensky called it a vile, brutal and completely cynical attack on civilians.",
+          "sub": "[Vile and cynical]: Zelensky",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/zap.jpg",
+              "archive": "Today · Zaporizhzhia",
+              "title": "Christmas tree strike",
+              "place": "Zaporizhzhia, Ukraine",
+              "tag": "5 wounded"
+            }
+          ]
+        },
+        {
+          "say": "Zaporizhzhia is close to the front line, and it is hit by Russian drones almost every day.",
+          "sub": "Near the [front line]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Front-line city",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Russian missiles and drones also kept hitting other cities across the country.",
+          "sub": "Strikes [across Ukraine]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Overnight strikes",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "On Friday, Russia fired 25 cruise missiles and more than 120 drones, and targeted the hydroelectric dam at Kaniv, on the Dnipro river.",
+          "sub": "[Kaniv] dam targeted",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Kaniv",
+              "sub": "hydroelectric dam",
+              "at": [
+                31.47,
+                49.75
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "photo",
+              "path": "img/kyiv.jpg",
+              "archive": "This week · Kyiv",
+              "title": "Missile damage",
+              "place": "Ukraine",
+              "tag": "Strikes go on"
+            }
+          ]
+        },
+        {
+          "say": "Meanwhile, Ukraine, European countries and NATO are discussing how to start peace talks with Russia.",
+          "sub": "Talk of [peace talks]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Peace talks?",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · United Kingdom",
+      "title": "MI6: 600,000 Russian troops dead",
+      "camera": {
+        "center": [
+          20.0,
+          52.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -0.13,
+        51.5
+      ],
+      "beats": [
+        {
+          "say": "Britain's spy chief says more than six hundred thousand Russian troops have been killed in Ukraine since the full-scale invasion.",
+          "sub": "[600,000+] Russian troops killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.15
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "MI6",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Moscow",
+              "sub": "Kremlin",
+              "at": [
+                37.62,
+                55.75
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "stat",
+              "value": "600,000",
+              "from": 0,
+              "caption": "Russian troops killed",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Speaking in Doha, MI6 chief Blaise Metreweli warned of Russian sabotage, assassinations and cyber attacks across Europe.",
+          "sub": "[Sabotage] across Europe",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/mi6.jpg",
+              "archive": "Today · Doha Forum",
+              "title": "Blaise Metreweli",
+              "place": "Chief of MI6",
+              "tag": "Warning"
+            }
+          ]
+        },
+        {
+          "say": "She said Britain does not seek Russia's strategic defeat, and that conflict with Moscow is not inevitable.",
+          "sub": "Conflict [not inevitable]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "No strategic defeat",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "She also urged the world to act now on the dangers of AI in war.",
+          "sub": "Act now on [AI] threat",
+          "show": [
+            {
+              "type": "badge",
+              "text": "AI warning",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "She described a world of unpeace, and predicted the world will be even more contested by 2027.",
+          "sub": "A world of [unpeace]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "World of unpeace",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "She also said diplomacy is essential, including with Iran.",
+          "sub": "Diplomacy [essential]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Diplomacy",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World · United Nations",
+      "title": "No one to replace Guterres",
+      "camera": {
+        "center": [
+          -73.97,
+          40.75
+        ],
+        "span": 4
+      },
+      "location": [
+        -73.97,
+        40.75
+      ],
+      "beats": [
+        {
+          "say": "Guterres also says the UN Security Council is too divided to choose his successor.",
+          "sub": "Council [too divided]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "pin",
+              "name": "UN headquarters",
+              "sub": "New York",
+              "at": [
+                -73.97,
+                40.75
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "His term ends on the thirty-first of December, and there is still no new Secretary-General.",
+          "sub": "Term ends [31 December]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/unsc.jpg",
+              "archive": "Archive · UN Security Council",
+              "title": "Security Council",
+              "place": "New York",
+              "tag": "Deadlocked"
+            }
+          ]
+        },
+        {
+          "say": "He blamed the split between the big powers, especially the US and Russia, and called for Security Council reform.",
+          "sub": "Call for [reform]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "US-Russia split",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "He also said the next Secretary-General must stay independent of powerful countries.",
+          "sub": "Next chief must be [independent]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Independence",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "And he said he regretted the lack of progress at the COP31 climate talks, and urged faster action to limit global warming.",
+          "sub": "COP31 [disappointment]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Climate warning",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World in 24h",
+      "title": "Stay updated every day",
+      "camera": {
+        "center": [
+          20.0,
+          20.0
+        ],
+        "R": 300
+      },
+      "location": [
+        20.0,
+        20.0
+      ],
+      "beats": [
+        {
+          "say": "On this channel, I upload the last 24 hours of world updates every day, so subscribe if you want to stay updated.",
+          "sub": "New briefing [every day]",
+          "show": [
+            {
+              "type": "subscribe",
+              "delay": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Lebanon",
+      "title": "Hezbollah vows more protests",
+      "camera": {
+        "focus": [
+          "LBN"
+        ],
+        "zoom": 0.8
+      },
+      "location": [
+        35.5,
+        33.89
+      ],
+      "beats": [
+        {
+          "say": "In Lebanon, Hezbollah leader Naim Qassem has vowed more protests against the government.",
+          "sub": "More [protests] vowed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "LBN"
+            },
+            {
+              "type": "label",
+              "text": "LEBANON",
+              "at": [
+                35.9,
+                34.1
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Beirut",
+              "sub": "capital",
+              "at": [
+                35.5,
+                33.89
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "It comes after the government sent a case about smuggled explosives linked to the group to the Judicial Council.",
+          "sub": "Explosives case [referred]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/qassem.jpg",
+              "archive": "Archive · Hezbollah",
+              "title": "Naim Qassem",
+              "place": "Hezbollah leader",
+              "tag": "Protests"
+            }
+          ]
+        },
+        {
+          "say": "Qassem accused the government of trying to criminalise Hezbollah, after it banned the group's military activity.",
+          "sub": "Military activity [banned]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Ban on armed activity",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Security forces clashed with protesters earlier this week, and several people were hurt.",
+          "sub": "Earlier [clashes]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Clashes",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "He said Hezbollah will use civil action, like demonstrations, while trying to protect national unity.",
+          "sub": "Civil action, [not arms]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Street protests",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Hezbollah has been under pressure to give up its weapons since its war with Israel, and tension with the government keeps rising.",
+          "sub": "Pressure to [disarm]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Disarmament pressure",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Tunisia",
+      "title": "23 migrants die off Tunisia",
+      "camera": {
+        "center": [
+          11.8,
+          35.0
+        ],
+        "span": 9
+      },
+      "location": [
+        10.76,
+        34.74
+      ],
+      "beats": [
+        {
+          "say": "At least 23 migrants, including four children, have died after their boat sank off Tunisia's eastern coast.",
+          "sub": "[23] dead, [4] children",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "TUN"
+            },
+            {
+              "type": "label",
+              "text": "TUNISIA",
+              "at": [
+                9.4,
+                33.8
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Sfax",
+              "sub": "eastern coast",
+              "at": [
+                10.76,
+                34.74
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Lampedusa",
+              "sub": "Italy",
+              "at": [
+                12.6,
+                35.5
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "arc",
+              "from": [
+                10.76,
+                34.74
+              ],
+              "to": [
+                12.6,
+                35.5
+              ],
+              "delay": 1.8
+            }
+          ]
+        },
+        {
+          "say": "Fifteen people were rescued. Most of those on board came from sub-Saharan Africa, trying to reach Europe.",
+          "sub": "[15] rescued",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/tunisia.jpg",
+              "archive": "Archive · Sfax",
+              "title": "Migrant boats",
+              "place": "Tunisia",
+              "tag": "23 dead"
+            },
+            {
+              "type": "stat",
+              "value": "15",
+              "from": 0,
+              "caption": "Rescued",
+              "y": 0.76,
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "The search for survivors went on into the night.",
+          "sub": "Search [continues]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Search continues",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Tunisia and Libya are the main departure points for migrants trying to reach Italy across the central Mediterranean, one of the deadliest migration routes in the world.",
+          "sub": "Deadliest [route]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Central Mediterranean",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Tunnel fire toll stays at 26",
+      "camera": {
+        "center": [
+          118.6,
+          26.4
+        ],
+        "span": 10
+      },
+      "location": [
+        119.53,
+        26.66
+      ],
+      "beats": [
+        {
+          "say": "In China, the death toll from Friday's highway tunnel fire in Fujian stands at 26, one of the deadliest tunnel fires in years.",
+          "sub": "[26] dead in tunnel fire",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "FUJIAN",
+              "at": [
+                117.9,
+                26.0
+              ],
+              "delay": 0.9,
+              "size": 24
+            },
+            {
+              "type": "pin",
+              "name": "Ningde",
+              "sub": "Jikeng tunnel",
+              "at": [
+                119.53,
+                26.66
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "stat",
+              "value": "26",
+              "from": 0,
+              "caption": "Killed",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "The fire broke out late on Friday night, on the Shenyang to Haikou expressway, near the city of Ningde.",
+          "sub": "Late [Friday] night",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Jikeng tunnel",
+              "delay": 0.4,
+              "at": [
+                119.53,
+                26.66
+              ],
+              "dy": -110
+            }
+          ]
+        },
+        {
+          "say": "Police say the truck driver unhooked his burning trailer and drove away. He has been detained.",
+          "sub": "Driver [detained]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/tunnel.jpg",
+              "archive": "Archive · Jikeng tunnel",
+              "title": "Highway tunnel fire",
+              "place": "Ningde, Fujian",
+              "tag": "Driver held"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Venezuela",
+      "title": "Stones hit Machado's convoy",
+      "camera": {
+        "focus": [
+          "VEN"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        -69.75,
+        9.04
+      ],
+      "beats": [
+        {
+          "say": "In Venezuela, opposition leader María Corina Machado's convoy was attacked with stones and bottles, during a trip in the west of the country.",
+          "sub": "Convoy hit with [stones]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "VEN"
+            },
+            {
+              "type": "label",
+              "text": "VENEZUELA",
+              "at": [
+                -64.5,
+                7.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Caracas",
+              "sub": "capital",
+              "at": [
+                -66.9,
+                10.5
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Portuguesa",
+              "sub": "convoy attacked",
+              "at": [
+                -69.75,
+                9.04
+              ],
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "No one was hurt, and the convoy carried on to its destination in Portuguesa state.",
+          "sub": "[No one] hurt",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/machado.jpg",
+              "archive": "Today · Venezuela",
+              "title": "María Corina Machado",
+              "place": "Opposition leader",
+              "tag": "Convoy attacked"
+            }
+          ]
+        },
+        {
+          "say": "It is the most serious threat to Machado since she returned to Venezuela in October. The government has not commented.",
+          "sub": "Back since [October]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "No government comment",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Violence against opposition supporters has grown since the disputed presidential election in 2024.",
+          "sub": "Since the [2024] vote",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Rising violence",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Cuba",
+      "title": "Leaflet plane angers Havana",
+      "camera": {
+        "center": [
+          -81.6,
+          23.8
+        ],
+        "span": 6
+      },
+      "location": [
+        -82.37,
+        23.13
+      ],
+      "beats": [
+        {
+          "say": "In Cuba, a small plane flown by a Canadian pilot dropped leaflets over Havana, calling for free elections and free speech.",
+          "sub": "Leaflets over [Havana]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CUB"
+            },
+            {
+              "type": "label",
+              "text": "CUBA",
+              "at": [
+                -79.0,
+                21.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Havana",
+              "sub": "capital",
+              "at": [
+                -82.37,
+                23.13
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Key West",
+              "sub": "Florida",
+              "at": [
+                -81.78,
+                24.56
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "arc",
+              "from": [
+                -81.78,
+                24.56
+              ],
+              "to": [
+                -82.37,
+                23.13
+              ],
+              "delay": 1.7
+            }
+          ]
+        },
+        {
+          "say": "The leaflets fell near the Capitolio building, in the heart of the capital.",
+          "sub": "Near the [Capitolio]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Central Havana",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "President Miguel Díaz-Canel called it a flagrant violation of Cuba's airspace. The US State Department says it was not involved.",
+          "sub": "[Flagrant violation]: Díaz-Canel",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/havana.jpg",
+              "archive": "Archive · Small plane",
+              "title": "Leaflet flight",
+              "place": "Havana, Cuba",
+              "tag": "Airspace row"
+            }
+          ]
+        },
+        {
+          "say": "Relations between Washington and Havana are already strained by a US fuel blockade.",
+          "sub": "US [fuel blockade]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Fuel blockade",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It brings back memories of 1996, when Cuba shot down two small planes from an exile group that had also dropped leaflets over Havana.",
+          "sub": "Echoes of [1996]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "1996 shootdown",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Gambia",
+      "title": "Gambia awaits election result",
+      "camera": {
+        "focus": [
+          "GMB"
+        ],
+        "zoom": 0.9
+      },
+      "location": [
+        -16.58,
+        13.45
+      ],
+      "beats": [
+        {
+          "say": "In The Gambia, polls have closed in the presidential election, and turnout appeared high.",
+          "sub": "Polls [closed]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GMB"
+            },
+            {
+              "type": "label",
+              "text": "GAMBIA",
+              "at": [
+                -15.4,
+                13.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Banjul",
+              "sub": "capital",
+              "at": [
+                -16.58,
+                13.45
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "More than one point one million people were registered to vote, by dropping marbles into drums.",
+          "sub": "[1.14 million] voters",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1.14M",
+              "from": 0,
+              "caption": "Registered voters",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Each voter drops a marble into a drum painted with a candidate's colours and photo, and a bell rings to show the vote has been cast.",
+          "sub": "One marble, [one vote]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Marble voting",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "President Adama Barrow is seeking a third term, against six challengers. His main rival is Ousainou Darboe.",
+          "sub": "Barrow vs [Darboe]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/gambia.jpg",
+              "archive": "This week · Gambia",
+              "title": "Presidential election",
+              "place": "Banjul, Gambia",
+              "tag": "Results soon"
+            }
+          ]
+        },
+        {
+          "say": "A poll last month had Barrow on about 38 percent, and Darboe on 24. Voters say jobs and the cost of living are the big issues.",
+          "sub": "Jobs and [prices]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "37.9%",
+                  "Barrow"
+                ],
+                [
+                  "24.2%",
+                  "Darboe"
+                ]
+              ],
+              "footer": "Pre-election poll",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Barrow first won in 2016, ending Yahya Jammeh's 22 years in power. He has promised to make The Gambia a middle-income country by 2031.",
+          "sub": "In power since [2016]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Middle-income by 2031",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Critics say reforms have stalled, and many young Gambians still risk dangerous journeys to Europe in search of work.",
+          "sub": "Youth [jobs] crisis",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Migration",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Results are expected within days.",
+          "sub": "Results [within days]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Results soon",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Texas",
+      "title": "Fort Hood gunman faces firing squad",
+      "camera": {
+        "center": [
+          -98.2,
+          31.2
+        ],
+        "span": 9
+      },
+      "location": [
+        -97.78,
+        31.13
+      ],
+      "beats": [
+        {
+          "say": "In the US, the Army was set to execute Fort Hood gunman Nidal Hasan by firing squad on Saturday.",
+          "sub": "Execution set for [Saturday]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "label",
+              "text": "TEXAS",
+              "at": [
+                -100.0,
+                31.8
+              ],
+              "delay": 0.8,
+              "size": 24
+            },
+            {
+              "type": "pin",
+              "name": "Fort Hood",
+              "sub": "army base",
+              "at": [
+                -97.78,
+                31.13
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "He killed 13 people and wounded more than 30 at the Texas base in 2009.",
+          "sub": "[13] killed in 2009",
+          "show": [
+            {
+              "type": "stat",
+              "value": "13",
+              "from": 0,
+              "caption": "People killed in 2009",
+              "y": 0.76,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "The Supreme Court refused a last-minute delay. It would be the US military's first execution in more than 60 years.",
+          "sub": "First in [60+ years]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Firing squad",
+              "delay": 0.5,
+              "at": [
+                -97.78,
+                31.13
+              ],
+              "dy": -110
+            }
+          ]
+        },
+        {
+          "say": "Hasan, a former Army psychiatrist, was sentenced to death in 2013. The execution was to be carried out at the site of the shooting.",
+          "sub": "Sentenced in [2013]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Death sentence 2013",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It would also be the first execution by a military firing squad since 1945.",
+          "sub": "First firing squad since [1945]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Since 1945",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Washington",
+      "title": "Waltz takes the podium",
+      "camera": {
+        "center": [
+          -77.0,
+          38.9
+        ],
+        "span": 5
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "President Trump's new press secretary is Mike Waltz, his ambassador to the United Nations.",
+          "sub": "New [press secretary]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "pin",
+              "name": "White House",
+              "sub": "Washington, DC",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/waltz.jpg",
+              "archive": "Official portrait",
+              "title": "Mike Waltz",
+              "place": "US ambassador to the UN",
+              "tag": "Press secretary"
+            }
+          ]
+        },
+        {
+          "say": "Waltz lost his job as national security adviser last year, after a journalist was added to a Signal chat about strikes on the Houthis.",
+          "sub": "The [Signal chat] row",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Signalgate",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Waltz is a former Green Beret and congressman from Florida. He takes over the White House briefing room.",
+          "sub": "Former [Green Beret]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Briefing room",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Visas",
+      "title": "US audits H-1B visas",
+      "camera": {
+        "center": [
+          -98.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the US, the Labor Department's watchdog has launched a nationwide audit of H-1B work visas and employment-based green cards.",
+          "sub": "Nationwide [H-1B] audit",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "Labor Department",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "H-1B and PERM",
+              "delay": 1.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It will check for fraud, and whether American workers get a fair chance at jobs that are offered to foreign workers.",
+          "sub": "Are Americans [sidelined]?",
+          "show": [
+            {
+              "type": "badge",
+              "text": "American workers first",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Inspector general Anthony D'Esposito called some visa filings, linked to a nearly empty office building in Texas, completely fraudulent.",
+          "sub": "[Completely fraudulent]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Irving",
+              "sub": "Texas",
+              "at": [
+                -96.95,
+                32.81
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Indian workers receive most H-1B visas, so the audit is being watched closely in India.",
+          "sub": "Watched closely in [India]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Most visas go to Indians",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Business · USA",
+      "title": "Nvidia shares tumble",
+      "camera": {
+        "center": [
+          -121.95,
+          37.37
+        ],
+        "span": 6
+      },
+      "location": [
+        -121.95,
+        37.37
+      ],
+      "beats": [
+        {
+          "say": "On Wall Street, Nvidia shares fell almost 8 percent on Friday, to close at 138 dollars and 81 cents.",
+          "sub": "Nvidia [down 7.8%]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.12
+            },
+            {
+              "type": "pin",
+              "name": "Santa Clara",
+              "sub": "Nvidia HQ",
+              "at": [
+                -121.95,
+                37.37
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "stat",
+              "value": "-7.8%",
+              "from": 0,
+              "caption": "Nvidia on Friday",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Investors were spooked by reports of a delay to a key company filing, and by a weak US jobs report.",
+          "sub": "Filing [delay] fears",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Filing delay",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Nvidia is one of the world's most valuable companies, so its fall dragged other big tech stocks down with it.",
+          "sub": "Tech stocks [slide]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tech sell-off",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It also emerged that in an interview with lawmakers, chief executive Jensen Huang said I do not recall 138 times.",
+          "sub": "'I do not recall' x [138]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "138",
+              "from": 0,
+              "caption": "Times: I do not recall",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Lawmakers are widening an inquiry into Nvidia's chip dealings, and the shares fell a further three and a half percent after hours.",
+          "sub": "Inquiry [widens]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "After-hours: -3.7%",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Uzbekistan",
+      "title": "World Bank seeks $100bn for poorest",
+      "camera": {
+        "center": [
+          69.24,
+          41.3
+        ],
+        "span": 30
+      },
+      "location": [
+        69.24,
+        41.3
+      ],
+      "beats": [
+        {
+          "say": "The World Bank says it wants to raise 100 billion dollars for the world's poorest countries, matching its record.",
+          "sub": "[$100bn] goal",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UZB"
+            },
+            {
+              "type": "pin",
+              "name": "Tashkent",
+              "sub": "donor talks",
+              "at": [
+                69.24,
+                41.3
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "stat",
+              "value": "$100bn",
+              "from": 0,
+              "caption": "Funding goal",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "The money funds IDA, which gives grants and cheap loans to 78 countries. Donors are meeting in Tashkent, but many face tight budgets.",
+          "sub": "[78] poorest countries",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Donors squeezed",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The next round, known as IDA twenty-two, would cover 2028 to 2031.",
+          "sub": "IDA22: [2028 to 2031]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "IDA22",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Switzerland",
+      "title": "Lagarde to lead Davos forum",
+      "camera": {
+        "center": [
+          7.6,
+          48.3
+        ],
+        "span": 9
+      },
+      "location": [
+        6.18,
+        46.22
+      ],
+      "beats": [
+        {
+          "say": "European Central Bank chief Christine Lagarde will become chair of the World Economic Forum, the group behind Davos.",
+          "sub": "Lagarde to chair the [WEF]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHE"
+            },
+            {
+              "type": "label",
+              "text": "SWITZERLAND",
+              "at": [
+                8.2,
+                46.6
+              ],
+              "delay": 0.9,
+              "size": 22
+            },
+            {
+              "type": "pin",
+              "name": "Frankfurt",
+              "sub": "ECB",
+              "at": [
+                8.68,
+                50.11
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                8.68,
+                50.11
+              ],
+              "to": [
+                6.18,
+                46.22
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "She leaves the ECB in February, and takes the new job at the end of March.",
+          "sub": "Starts in [late March]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/lagarde.jpg",
+              "archive": "Archive · European Parliament",
+              "title": "Christine Lagarde",
+              "place": "Next WEF chair",
+              "tag": "New job"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · French Guiana",
+      "title": "Human zoo victims come home",
+      "camera": {
+        "center": [
+          -53.0,
+          4.3
+        ],
+        "span": 6
+      },
+      "location": [
+        -52.33,
+        4.93
+      ],
+      "beats": [
+        {
+          "say": "In French Guiana, six Amerindians who died in a human zoo in Paris have been laid to rest, 134 years later.",
+          "sub": "Home after [134 years]",
+          "show": [
+            {
+              "type": "label",
+              "text": "FRENCH GUIANA",
+              "at": [
+                -53.2,
+                3.9
+              ],
+              "delay": 0.8,
+              "size": 22
+            },
+            {
+              "type": "pin",
+              "name": "Cayenne",
+              "sub": "ceremony",
+              "at": [
+                -52.33,
+                4.93
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "stat",
+              "value": "134",
+              "from": 0,
+              "caption": "Years later",
+              "y": 0.76,
+              "delay": 1.5
+            }
+          ]
+        },
+        {
+          "say": "Four men and two women were put on display in France in 1892. Shamans led a ceremony with music and traditional rituals.",
+          "sub": "Shamans lead [ceremony]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/guiana.jpg",
+              "archive": "This week · French Guiana",
+              "title": "Return of the remains",
+              "place": "Cayenne",
+              "tag": "Laid to rest"
+            }
+          ]
+        },
+        {
+          "say": "Indigenous leaders said the return was about respect, and about recognising past wrongs. Another ceremony is planned in two years.",
+          "sub": "Recognising [past wrongs]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Ceremony in 2 years",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · England",
+      "title": "United fans block team bus",
+      "camera": {
+        "center": [
+          -2.24,
+          53.48
+        ],
+        "span": 5
+      },
+      "location": [
+        -2.24,
+        53.48
+      ],
+      "beats": [
+        {
+          "say": "In football, more than 100 Manchester United fans blocked the team bus at the club's training ground, in a protest against the owners.",
+          "sub": "Fans [block the bus]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR",
+              "fill": 0.12
+            },
+            {
+              "type": "pin",
+              "name": "Manchester",
+              "sub": "Carrington",
+              "at": [
+                -2.24,
+                53.48
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/manutd.jpg",
+              "archive": "Today · Carrington",
+              "title": "Fans' protest",
+              "place": "Manchester",
+              "tag": "Bus blocked"
+            }
+          ]
+        },
+        {
+          "say": "They demanded accountability from the club's bosses, after a string of departures at the top.",
+          "sub": "Demanding [accountability]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Protest",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Manager Mauricio Pochettino went out to talk to them, and the match against Coventry kicked off late.",
+          "sub": "[Late] kick-off",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Kick-off delayed",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Fans are angry about the club's owners and plans to leave Old Trafford, with the team struggling near the relegation zone.",
+          "sub": "Near the [drop zone]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Relegation fight",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Abu Dhabi",
+      "title": "Hadjar takes first F1 pole",
+      "camera": {
+        "center": [
+          54.6,
+          24.47
+        ],
+        "span": 4
+      },
+      "location": [
+        54.6,
+        24.47
+      ],
+      "beats": [
+        {
+          "say": "And in Formula One, Isack Hadjar has taken his first ever pole position, at the Abu Dhabi Grand Prix.",
+          "sub": "First career [pole]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ARE"
+            },
+            {
+              "type": "pin",
+              "name": "Yas Marina",
+              "sub": "Abu Dhabi GP",
+              "at": [
+                54.6,
+                24.47
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/hadjar.jpg",
+              "archive": "Today · Yas Marina",
+              "title": "Isack Hadjar",
+              "place": "Red Bull",
+              "tag": "Pole position"
+            }
+          ]
+        },
+        {
+          "say": "The Red Bull driver beat Kimi Antonelli and George Russell. Max Verstappen is fourth on the grid.",
+          "sub": "Antonelli [2nd], Russell [3rd]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "P1",
+                  "Hadjar"
+                ],
+                [
+                  "P2",
+                  "Antonelli"
+                ],
+                [
+                  "P3",
+                  "Russell"
+                ]
+              ],
+              "footer": "Abu Dhabi qualifying",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "It caps his first season at Red Bull.",
+          "sub": "First season at [Red Bull]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Maiden pole",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "His lap time was one minute, 23.956 seconds. The McLarens of Oscar Piastri and Lando Norris start fifth and seventh.",
+          "sub": "[1:23.956]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "McLarens 5th and 7th",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The final race of the season starts on Sunday.",
+          "sub": "Race on [Sunday]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Race day Sunday",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "That's the world in the last 24 hours. Subscribe for your daily world briefing."
+  }
+}

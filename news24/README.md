@@ -9,10 +9,13 @@ the narration line by line → follow outro.
 python3 engine/render.py days/2026-11-30/spec.json out.mp4 --workers 4
 python3 engine/render.py days/2026-11-30/spec.json previews/ --preview 2,6.5,14   # PNG stills
 ```
-Each day is delivered as two voice-only videos (no music): `world-in-24h-<date>.mp4`
+Each day is delivered as THREE voice-only videos (no music): `world-in-24h-<date>.mp4`
 (ends "Follow…", FOLLOW button) and `world-in-24h-<date>-subscribe.mp4` (the user's
 "subscribe" recording spliced over the outro with `engine/cta_swap.py`, rendered with
-`--cta SUBSCRIBE`). A music bed is opt-in only: `--music file.mp3` or `"music"` in the spec
+`--cta SUBSCRIBE`), both 9:16 and 2:50–3:00, plus `world-in-24h-<date>-long.mp4`, a 12–15 minute
+16:9 YouTube video from `spec-long.json` and its own recording, rendered with `--landscape`
+(1280x720 layout, encoded at 1920x1080; a `{"type": "subscribe"}` item shows a mid-video
+subscribe card). A music bed is opt-in only: `--music file.mp3` or `"music"` in the spec
 (`engine/add_music.py` adds one to an existing video).
 
 Ask Claude to "make today's video" (or `/news24`) and it follows

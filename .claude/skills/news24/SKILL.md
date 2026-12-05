@@ -72,13 +72,23 @@ for island nations). Then the full render (~6-8 min on 4 cores):
 ```bash
 python3 engine/render.py days/<date>/spec.json days/<date>/world-in-24h-<date>.mp4 --workers 4
 ```
-Deliver TWO voice-only videos every time (no music unless the user asks again):
+Deliver THREE voice-only videos every time (no music unless the user asks again):
 1. `world-in-24h-<date>.mp4`: the user's recording as is (outro "Follow…", FOLLOW button).
 2. `world-in-24h-<date>-subscribe.mp4`: splice the user's saved "subscribe" clip
    (`assets/voice/subscribe.mp3`, a single word "SUBSCRIBE!") over the "Follow" outro with
    `python3 engine/cta_swap.py days/<date>/voiceover.mp3 assets/voice/subscribe.mp3 days/<date>/voiceover-subscribe.mp3`,
    then render with `--voiceover days/<date>/voiceover-subscribe.mp3 --cta SUBSCRIBE`.
-Only ONE script is given to the user (the "Follow" one). Extract 6-8 frames from each
+3. `world-in-24h-<date>-long.mp4`: the YouTube long video, 16:9, 12–15 min, from
+   `days/<date>/spec-long.json` (~2,000–2,300 words, ~20–25 stories, main ones in depth;
+   `"cta": "SUBSCRIBE"`, outro "…Subscribe for your daily world briefing.") and its own recording
+   `voiceover-long.<ext>`. Roughly halfway, a one-beat story titled "Stay updated every day"
+   reads the channel line "On this channel, I upload the last 24 hours of world updates every day,
+   so subscribe if you want to stay updated." with `{"type": "subscribe"}` in its show list.
+   Render: `python3 engine/render.py days/<date>/spec-long.json days/<date>/world-in-24h-<date>-long.mp4 --landscape --workers 4`
+   (~1.5 h for 13 min: background, timeout 7200000). Preview with `--landscape --preview ...` too.
+Give the user TWO scripts before rendering: SCRIPT.md (Script A, ~480 words, the "Follow" one,
+used for both shorts) and SCRIPT-long.md (Script B). `days/<date>/make_specs.py` shows how one
+story list builds both specs (beats marked `S=` also go in the short). Extract 6-8 frames from each
 final MP4 and check them (and listen to the spliced outro) before delivering. Renders
 of ~3 min take ~20 min: run them in the background with a long timeout.
 
@@ -92,6 +102,6 @@ path), then render normally. Check the printed alignment: any line flagged
 downloads the speech model (~500 MB, cached).
 
 ## 6. Deliver
-Commit `days/<date>/` (spec, sources.md, both mp4s) on the session's working branch and push.
-Send both MP4s (follow and subscribe) to the user with SendUserFile and list the stories with their sources.
+Commit `days/<date>/` (specs, scripts, sources.md, all three mp4s) on the session's working branch and push.
+Send all three MP4s (follow, subscribe, long) to the user with SendUserFile and list the stories with their sources.
 Remind them to check the facts before posting. Never post to social accounts unless asked.

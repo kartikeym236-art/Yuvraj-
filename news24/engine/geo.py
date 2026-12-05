@@ -12,7 +12,10 @@ import imagery
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "..", "assets")
-W, H = 720, 1280
+# 16:9 mode for the long YouTube video: NEWS24_ASPECT=16:9 (set by render.py --landscape
+# before this module is imported). Vertical 720x1280 otherwise.
+LANDSCAPE = os.environ.get("NEWS24_ASPECT") == "16:9"
+W, H = (1280, 720) if LANDSCAPE else (720, 1280)
 D2R = math.pi / 180
 
 
@@ -21,7 +24,7 @@ class Cam:
     lon: float
     lat: float
     R: float          # sphere radius in px
-    cy: float = H * 0.56  # screen y of the view centre
+    cy: float = H * (0.54 if LANDSCAPE else 0.56)  # screen y of the view centre
 
     def key(self):
         return (round(self.lon, 4), round(self.lat, 4), round(self.R, 1), round(self.cy, 1))
@@ -62,7 +65,7 @@ def background():
     global _BG
     if _BG is None:
         cy = H * 0.45
-        d = np.sqrt((_XX - W / 2) ** 2 + (_YY - cy) ** 2) / H
+        d = np.sqrt((_XX - W / 2) ** 2 + (_YY - cy) ** 2) / max(W, H)
         top = np.array([16, 22, 40], np.float32); edge = np.array([3, 5, 12], np.float32)
         t = np.clip(d / 0.75, 0, 1)[..., None]
         bg = top * (1 - t) + edge * t
@@ -200,7 +203,13 @@ def all_borders():
     return _border_cache
 
 
-def fit_cam(lon_min, lat_min, lon_max, lat_max, fill_w=0.80, fill_h=0.42, cy=H * 0.57):
+def fit_cam(lon_min, lat_min, lon_max, lat_max, fill_w=None, fill_h=None, cy=None):
+    if fill_w is None:
+        fill_w = 0.50 if LANDSCAPE else 0.80
+    if fill_h is None:
+        fill_h = 0.58 if LANDSCAPE else 0.42
+    if cy is None:
+        cy = H * (0.56 if LANDSCAPE else 0.57)
     lon = (lon_min + lon_max) / 2
     lat = (lat_min + lat_max) / 2
     wr = (lon_max - lon_min) * D2R * math.cos(lat * D2R)

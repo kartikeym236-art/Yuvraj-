@@ -5,6 +5,10 @@
 from __future__ import annotations
 
 import argparse
+import os as _os
+import sys as _sys
+if "--landscape" in _sys.argv:  # geo reads this at import
+    _os.environ["NEWS24_ASPECT"] = "16:9"
 import json
 import math
 import multiprocessing as mp
@@ -21,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import geo  # noqa: E402
 import tts  # noqa: E402
-from geo import Cam, H, W, D2R  # noqa: E402
+from geo import Cam, H, W, D2R, LANDSCAPE  # noqa: E402
 
 FPS = 30
 FONT_DIR = os.path.join(geo.ASSETS, "fonts")
@@ -29,7 +33,7 @@ YELLOW = (255, 197, 49)
 RED = (255, 59, 59)
 COLORS = {"red": (255, 59, 59), "blue": (95, 165, 255), "yellow": (255, 197, 49),
           "green": (70, 220, 140), "orange": (255, 140, 40), "white": (240, 240, 245)}
-MARGIN = 52
+MARGIN = 64 if LANDSCAPE else 52
 DEFAULT_FLAGS = ["in", "us", "gb", "jp", "fr", "de", "it", "es", "br", "ca", "au", "kr", "ae", "mx"]
 FLAG_DIR = os.path.join(ROOT_DIR, "assets", "flags")
 
@@ -153,7 +157,7 @@ def cached(key, fn):
 def gradients():
     def make():
         y = np.arange(H, dtype=np.float32)
-        top = np.clip(1 - y / 430, 0, 1) ** 1.6 * 0.92
+        top = np.clip(1 - y / (300 if LANDSCAPE else 430), 0, 1) ** 1.6 * 0.92
         bot = np.clip((y - H * 0.72) / (H * 0.28), 0, 1) ** 1.5 * 0.65
         a = np.maximum(top, bot)
         arr = np.zeros((H, W, 4), np.uint8)
@@ -292,7 +296,7 @@ def caption_band(yfrac):
         a = np.exp(-((y - c) / 170) ** 2) * 0.62
         arr = np.zeros((H, W, 4), np.uint8)
         arr[..., 0], arr[..., 1], arr[..., 2] = 4, 7, 16
-        xs = np.clip(1.25 - np.arange(W) / W, 0.35, 1.0)
+        xs = np.clip(1.25 - np.arange(W) / W, 0.35, 1.0) if not LANDSCAPE else np.clip(1.15 - np.arange(W) / (W * 0.8), 0.15, 1.0)
         arr[..., 3] = (a[:, None] * xs[None, :] * 255).astype(np.uint8)
         return Image.fromarray(arr, "RGBA")
     return cached(("band", yfrac), make)
@@ -360,7 +364,7 @@ def draw_flags(img, it, t):
     codes = it["codes"]
     n = len(codes)
     gap, d0 = 100, 78
-    y = it.get("y", 272)
+    y = it.get("y", 250 if LANDSCAPE else 272)
     out = clamp((t - (it["t1"] - 0.35)) / 0.35)
     if out >= 1:
         return
@@ -476,7 +480,7 @@ def fly(a: Cam, b: Cam, u):
     lr = la + (lb - la) * e
     span = ang * min(a.R, b.R) / W  # in screen widths
     dip = clamp(math.log(1 + span) * 0.9, 0, 2.6) * math.sin(math.pi * u)
-    lr = max(lr - dip, min(math.log(430), la, lb))
+    lr = max(lr - dip, min(math.log(290 if LANDSCAPE else 430), la, lb))
     return Cam(lon, lat, math.exp(lr), a.cy + (b.cy - a.cy) * e)
 
 
@@ -486,8 +490,8 @@ def story_cam(cfg, fallback=None):
     if "center" in cfg:
         lon, lat = cfg["center"]
         span = cfg.get("span", 12)
-        R = cfg.get("R") or W * 0.9 / (span * D2R * max(math.cos(lat * D2R), 0.3))
-        return Cam(lon, lat, R, cfg.get("cy", H * 0.57))
+        R = cfg.get("R") or (H * 0.9 if LANDSCAPE else W * 0.9) / (span * D2R * max(math.cos(lat * D2R), 0.3))
+        return Cam(lon, lat, R, cfg.get("cy", H * (0.56 if LANDSCAPE else 0.57)))
     if "focus" in cfg:
         bb = geo.country_bbox(cfg["focus"], mainland=cfg.get("mainland", True))
         cam = geo.fit_cam(*bb)
@@ -566,7 +570,8 @@ def build_timeline(spec, work):
     pins = intro.get("pins", story_locs)
     first_cam = story_cam(spec["stories"][0].get("camera") or {"focus": spec["stories"][0].get("focus", [])})
     lon_start = intro.get("start_lon", max(p[0] for p in pins) + 35)
-    g0 = Cam(lon_start, 18, 445, H * 0.60)
+    GR = 300 if LANDSCAPE else 445
+    g0 = Cam(lon_start, 18, GR, H * (0.70 if LANDSCAPE else 0.60))
     tl.cam_keys.append((0.0, g0, g0, 0.0))
     say = intro.get("say", DEFAULT_INTRO)
     d, words = voice.speak(say, t, words=intro.get("captions", True))
@@ -576,7 +581,7 @@ def build_timeline(spec, work):
     if voice.al:  # never let the intro run into the first story's line
         intro_end = min(intro_end, voice.start(0) - 0.05)
     # spin the globe across the pins while the intro line plays
-    g1 = Cam(first_cam.lon + 25, max(min(first_cam.lat, 35), -10), 470, H * 0.60)
+    g1 = Cam(first_cam.lon + 25, max(min(first_cam.lat, 35), -10), GR * 470 / 445, H * (0.70 if LANDSCAPE else 0.60))
     tl.cam_keys.append((0.0, g0, g1, intro_end))
     tl.headers.append((0, intro_end, "Global briefing", intro.get("title", "The last 24 hours")))
     tl.subs.append((0, intro_end, "[" + spec.get("date_label", "") + "]"))
@@ -890,6 +895,9 @@ def draw_frame(tl: Timeline, t: float) -> np.ndarray:
         draw_outro(img, tl, t - out_it["t0"])
 
     for it in items:
+        if it["type"] == "subscribe" and it["t0"] - 0.01 <= t <= it["t1"] + 0.5:
+            draw_sub_card(img, it, t)
+    for it in items:
         if it["type"] == "caption" and it["t0"] <= t < it["t1"]:
             p, pad = caption_patch(it["text"])
             paste(img, p, W / 2 - p.width / 2, H * it.get("y", 0.78) - p.height / 2)
@@ -924,11 +932,43 @@ def draw_header(img, tl, t, ga):
     img.alpha_composite(lay)
 
 
+def draw_sub_card(img, it, t):
+    """Mid-video lower-third: bell + red SUBSCRIBE pill + channel line, bottom right."""
+    a = life(t, it["t0"], it["t1"], 0.4, 0.35)
+    if a <= 0:
+        return
+    u = t - it["t0"]
+    s = ease_back(u / 0.5)
+    if s <= 0.02:
+        return
+    label = it.get("text", "SUBSCRIBE")
+    line = it.get("line", "New world briefing every day")
+    f = font(26, "Bold"); f2 = font(17, "Bold")
+    tw = text_w(label, f, 3)
+    bw, bh = int(tw + 70), 56
+    bell = bell_patch().resize((64, 64), Image.LANCZOS)
+    ang = 16 * math.sin(u * 8) * math.exp(-u * 1.2)
+    bell = bell.rotate(ang, resample=Image.BICUBIC, center=(32, 4))
+    cw = 64 + 14 + bw
+    lay = Image.new("RGBA", (cw + 40, 140), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((78, 20, 78 + bw, 20 + bh), radius=bh / 2, fill=(225, 30, 40), outline=(255, 255, 255), width=2)
+    draw_spaced(d, (78 + bw / 2 - tw / 2, 20 + bh / 2 - 18), label, f, (255, 255, 255), 3)
+    lay.alpha_composite(bell, (4, 16))
+    lw = f2.getlength(line)
+    d.text((78 + bw / 2 - lw / 2, 86), line, font=f2, fill=(235, 238, 245))
+    lay = shadowed(lay, 8, 160)[0]
+    ps = lay.resize((max(1, int(lay.width * s)), max(1, int(lay.height * s))), Image.BILINEAR)
+    x = W - MARGIN + 24 - lay.width / 2 - ps.width / 2
+    y = H * it.get("y", 0.80) - ps.height / 2
+    paste(img, ps, x, y, a)
+
+
 def draw_outro(img, tl, u):
     spec = tl.spec
     brand = spec.get("brand", "World in 24h")
     tag = spec.get("tagline", "DAILY WORLD BRIEFING")
-    cy = H * 0.44
+    cy = H * (0.40 if LANDSCAPE else 0.44)
     # bell drops in and swings
     a = ease_out(u / 0.4)
     if a <= 0:
@@ -1051,6 +1091,7 @@ def main():
     ap.add_argument("--no-music", action="store_true", help="ignore a music bed set in the spec")
     ap.add_argument("--cta", help="end-card button text (default FOLLOW, or the spec's \"cta\")")
     ap.add_argument("--voiceover", help="human narration recording; overrides the built-in voice")
+    ap.add_argument("--landscape", action="store_true", help="16:9 (1280x720, upscaled to 1920x1080) for the long YouTube video")
     ap.add_argument("--tts", action="store_true", help="ignore the spec's voiceover; use the built-in voice (guide/draft)")
     args = ap.parse_args()
     with open(args.spec) as f:
@@ -1084,6 +1125,7 @@ def main():
     nframes = int(tl.total * FPS)
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                             "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "22",
+                            *(["-vf", "scale=1920:1080:flags=lanczos"] if LANDSCAPE else []),
                             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
                             args.out], stdin=subprocess.PIPE)
     ctx = mp.get_context("fork")

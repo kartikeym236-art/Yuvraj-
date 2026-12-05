@@ -276,3 +276,11 @@ projects/shovels is the template. For every new things__explained reel:
 Whenever Claude writes image prompts for a script, also send the final voiceover script as a
 plain-text file (display form, CTA included) alongside the prompts. The user pastes it into
 ElevenLabs and sends back the voiceover; don't generate the voice unless asked.
+
+## Colour grade + reference caption look (user, Dec 5 2026)
+
+Every reel now gets the "fossil" colour grade by default: make_video.py applies
+pipeline/grade_fossil.npy (a polynomial colour map fitted to the user's graded Mars-fossil reel;
+grade_fossil.cube is the same as a 3D LUT) to the clean images. {"grade": null} turns it off.
+The reference caption look: {"captions": "yellow", "caption_case": "lower", "caption_scale": 0.78,
+"caption_stroke": 1.15, "title_highlight": "#FB6E06"} (lowercase yellow word, orange title word).

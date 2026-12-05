@@ -388,7 +388,7 @@ def build_ass(title, script, al, speed, dur, out, captions="classic", font=None,
         w = re.sub(r"[,.:;\"“”—–]+$|^[\"“]", "", disp) if re.search(r"\d|\w\.\w", disp) else clean(disp)
         ev.append(f"Dialogue: 1,{ass_time(s)},{ass_time(end)},Cap,,0,0,0,,"
                   + (f"{{\\pos({W//2},{IMG_Y + IMG + 75 if cap_pos == 'below' else IMG_Y + IMG//2})\\fscx85\\fscy85\\t(0,80,\\fscx100\\fscy100)}}{w.upper()}"
-                     if classic else f"{{\\pos({W//2},{IMG_Y + IMG//2})}}{w}" if yellow
+                     if classic else f"{{\\pos({W//2},{IMG_Y + IMG//2})}}{w.lower() if os.environ.get('CAP_LOWER') else w}" if yellow
                      else f"{{\\pos({W//2},{IMG_Y + IMG//2 if centre else CAP_Y})}}{w.lower()}"))
         srt.append(f"{len(srt)+1}\n{srt_time(s)} --> {srt_time(end)}\n{w.upper() if classic else w if yellow else w.lower()}\n")
     for f in ("title_probe.ass", "title_emoji.txt"):   # don't reuse an emoji from an earlier title
@@ -405,7 +405,7 @@ def build_ass(title, script, al, speed, dur, out, captions="classic", font=None,
             size = min(66, int(66 * 29 / max(longest, 1)))
         else:
             size = min(66, int(66 * 29 / max(plain, 1))) if not font else 146   # Hindi title ~70% of frame width (user)
-        t = re.sub(r"\*(.+?)\*", lambda m: f"{{\\c{YELLOW}}}{m.group(1)}{{\\c&H00FFFFFF}}", raw)
+        t = re.sub(r"\*(.+?)\*", lambda m: f"{{\\c{os.environ.get('TITLE_HL', YELLOW)}}}{m.group(1)}{{\\c&H00FFFFFF}}", raw)
         if EMOJI.search(t):   # libass can't draw colour emoji: keep the space, hide the glyph, overlay a PNG later
             probe = re.sub(r"\{\\c[^}]*\}", "", t)
             probe = "{\\alpha&HFF&}" + EMOJI.sub(lambda m: "{\\1a&H00&\\c&H00FF00&}" + m.group(0) + "{\\1a&HFF&}", probe)
@@ -566,6 +566,18 @@ def main():
         voice, al, cut = tighten(voice, al, out, max_gap)
         print(f"trimmed {cut:.1f}s of pauses (max gap {max_gap}s)")
     clean_dir, wm = clean_images(proj / "images", out, settings.get("watermark", True))
+    grade = settings.get("grade", "fossil" if not LONGFORM else None)   # colour grade matched to the user's graded fossil reel (Dec 5 2026)
+    if grade:
+        import numpy as np
+        from PIL import Image
+        Wg = np.load(HERE / f"grade_{grade}.npy")
+        for f in clean_dir.glob("*.jpg"):
+            x = np.asarray(Image.open(f).convert("RGB"), np.float32).reshape(-1, 3) / 255
+            r, g, b = x[:, 0], x[:, 1], x[:, 2]
+            F = np.stack([np.ones_like(r), r, g, b, r*r, g*g, b*b, r*g, g*b, r*b, r**3, g**3, b**3], 1)
+            y = np.clip(F @ Wg, 0, 1).reshape(np.asarray(Image.open(f)).shape[:2] + (3,))
+            Image.fromarray((y * 255 + 0.5).astype(np.uint8)).save(f, quality=95)
+        print(f"colour grade '{grade}' applied")
     print(f"watermark removed from {sum(wm.values())}/{len(wm)} images")
     scenes = json.loads((proj / "scenes.json").read_text())
     missing = [s["image"] for s in scenes if not (proj / "images" / s["image"]).exists()]
@@ -575,6 +587,11 @@ def main():
     dur = duration(voice) / speed
     rows = timeline(scenes, al, duration(voice), out)   # original-audio seconds; setpts speeds video
     os.environ["CAP_SCALE"] = str(settings.get("caption_scale", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.625))
+    hl = settings.get("title_highlight")   # e.g. "#FB6E06": colour of the *word* in the title (default yellow #FFC816)
+    if hl: os.environ["TITLE_HL"] = f"&H00{hl[5:7]}{hl[3:5]}{hl[1:3]}".upper()
+    else: os.environ.pop("TITLE_HL", None)
+    if settings.get("caption_case") == "lower": os.environ["CAP_LOWER"] = "1"   # yellow captions in lowercase (Dec 2026 reel look)
+    else: os.environ.pop("CAP_LOWER", None)
     os.environ["CAP_COLOR"] = "&H00FFFFFF" if settings.get("caption_color") == "white" else "&H001BE0FF"
     os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.55))  # outline width multiplier
     ass = build_ass(title, script, al, speed, dur, out, settings.get("captions", "classic"), settings.get("font"), settings.get("caption_position"))

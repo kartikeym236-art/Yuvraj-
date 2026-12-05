@@ -1,3 +1,5 @@
 assets/cache/
 __pycache__/
 *-raw.mp4
+# long 16:9 videos exceed GitHub's 100 MB file limit; delivered directly instead
+*-long.mp4

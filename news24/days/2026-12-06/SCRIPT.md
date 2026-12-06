@@ -8,62 +8,58 @@ Read it top to bottom in one take (target 2:50–2:55; it must stay under 3:00).
 1. Here's what happened in the world in the last 24 hours.
 
 **PAKISTAN**
-2. In Pakistan, the siege at the Reko Diq gold and copper mine is over.
+2. In Pakistan, the siege at the Reko Diq gold and copper mine has ended in bloodshed.
 3. Eight hostages were killed: one Australian, two South Africans and five Pakistanis.
-4. A soldier also died. Pakistan's army says all seven attackers were killed in the rescue operation.
-5. Earlier, around nine hundred and fifty workers had been rescued.
-6. Pakistan hinted at outside support, and India called that baseless propaganda.
+4. Officials say the attackers used a huge car bomb to force their way in. All seven were killed.
+5. Now Canada's Barrick has suspended work at the mine, a major blow to Pakistan's hopes for foreign investment.
+
+**GAZA**
+6. In Gaza, Israel says it has killed Nafez Sbeih, the head of Hamas's armed wing, in an overnight strike.
+7. Hamas has not confirmed it. More than seventeen hundred Palestinians have died in Israeli strikes since the October 2025 ceasefire.
 
 **DOHA FORUM**
-7. At the Doha Forum, UN chief António Guterres offered a way out of the Iran-US war.
-8. Iran reopens the Strait of Hormuz, and in return, the US accepts Iran's right to enrich uranium for peaceful use.
-9. Iran's foreign minister warned the war could spiral out of control at any moment.
+8. At the Doha Forum, UN chief António Guterres offered a way out of the Iran-US war.
+9. Iran reopens the Strait of Hormuz, and in return, the US accepts Iran's right to enrich uranium for peaceful use.
 
 **SAUDI ARABIA**
 10. Yemen's Houthis have threatened Riyadh's Al Faisaliah Tower and the headquarters of Aramco.
 11. They told workers to leave those buildings, and said Saudi airspace is no longer safe for airlines.
-12. The threat follows Saudi-led strikes on Sanaa, after a truce between the two sides broke down.
 
 **UKRAINE**
-13. In Ukraine, Russian drones hit people gathered around a new Christmas tree in Zaporizhzhia.
-14. Five people were wounded, including two small children. Zelensky called it vile and cynical.
-15. Russian missiles and drones also kept hitting other cities across the country.
+12. In Ukraine, Russian drones hit people gathered around a new Christmas tree in Zaporizhzhia.
+13. Five people were wounded, including two small children. Zelensky called it vile and cynical.
+14. And the CIA director says Russia is unlikely to end the war this winter.
 
 **UNITED KINGDOM**
-16. Britain's MI6 chief says more than six hundred thousand Russian troops have been killed in Ukraine.
-17. Blaise Metreweli also warned of Russian sabotage, assassinations and cyber attacks across Europe.
-
-**UNITED NATIONS**
-18. Guterres also says the UN Security Council is too divided to choose his successor.
-19. His term ends on the thirty-first of December, and there is still no new Secretary-General.
+15. Britain's MI6 chief says more than six hundred thousand Russian troops have been killed in Ukraine.
+16. Blaise Metreweli also warned of Russian sabotage, assassinations and cyber attacks across Europe.
 
 **LEBANON**
-20. In Lebanon, Hezbollah leader Naim Qassem has vowed more protests against the government.
-21. It comes after the government referred an explosives smuggling case linked to the group to the Judicial Council.
+17. In Lebanon, President Joseph Aoun has called for calm, after days of protests by Hezbollah supporters.
+18. At least 80 soldiers and security personnel have been hurt. The protests began after an explosives case linked to the group went to the Judicial Council.
 
-**TUNISIA**
-22. At least 23 migrants, including four children, have died after their boat sank off Tunisia's eastern coast.
-23. Fifteen people were rescued, and the search went on into the night.
+**INDIAN OCEAN**
+19. The search for Malaysia Airlines flight MH370 has resumed in the southern Indian Ocean, more than twelve years after it vanished, families say.
+20. The plane vanished with 239 people on board.
 
-**VENEZUELA**
-24. In Venezuela, opposition leader María Corina Machado's convoy was attacked with stones and bottles, during a trip in the west of the country.
-25. No one was hurt, and the convoy carried on to its destination in Portuguesa state.
+**AUSTRALIA**
+21. In Australia, Meta says it has removed more than one point five million teen accounts in the first year of the country's social media ban for under-16s.
+22. But many teenagers are still online, and other countries are watching closely.
 
 **GAMBIA**
-26. In The Gambia, polls have closed in the presidential election, and turnout appeared high.
-27. More than one point one million people were registered to vote, by dropping marbles into drums.
-28. President Adama Barrow is seeking a third term against six challengers. Results are expected soon.
+23. In The Gambia, President Adama Barrow has taken a big early lead, as he seeks a third term.
+24. With 21 of 53 constituencies declared, he has about one hundred and eleven thousand votes, to fifty six thousand for Ousainou Darboe.
 
-**VISAS**
-29. In the US, the Labor Department has launched a nationwide audit of H-1B work visas and job-based green cards.
-30. It will check for fraud, and whether American workers get a fair chance at jobs that are offered to foreign workers.
+**TEXAS**
+25. In the US, Fort Hood gunman Nidal Hasan has been executed by firing squad, at the Texas base where he killed 13 people in 2009.
+26. It is the US military's first execution in 65 years. Survivors and victims' families watched.
 
 **ABU DHABI**
-31. And in Formula One, Isack Hadjar has taken his first ever pole position, at the Abu Dhabi Grand Prix.
-32. Kimi Antonelli starts second, George Russell third, and Max Verstappen fourth.
+27. And in Formula One, Isack Hadjar starts from his first ever pole position, at the Abu Dhabi Grand Prix today.
+28. Kimi Antonelli starts second, George Russell third, and Max Verstappen fourth.
 
 **OUTRO**
-33. Follow for your daily world briefing.
+29. Follow for your daily world briefing.
 
 ---
 

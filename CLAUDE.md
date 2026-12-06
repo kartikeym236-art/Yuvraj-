@@ -295,3 +295,11 @@ solarbob, newtonyear, indiarich, quasimoon, planetages follow the "single" pipel
 Every script ends with "Follow our page for more reels on <topic>." (with a Follow-button scene).
 Only space-topic reels also get, somewhere in the middle where it fits: "By the way, this page is
 all about space, so if you're not into that, don't follow." (two scenes).
+
+## Metadata stripped before EVERY render (user, Dec 6 2026)
+
+make_video.py (both make_short.py and make_long.py) now runs strip_metadata() on projects/<name>/images
+before rendering: any image carrying EXIF/XMP/ICC, PNG text chunks or C2PA/JUMBF credentials is re-written
+as plain pixels (clean files are left untouched, so JPEGs aren't re-compressed). It prints
+"metadata: checked N images, stripped M". This applies to every image source (Gemini, internet, NASA),
+including projects with {"watermark": false} where remove_marks.py isn't run.

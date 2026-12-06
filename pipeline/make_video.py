@@ -290,6 +290,45 @@ def tighten(voice, al, out, max_gap):
 
 
 # 2. watermark removal --------------------------------------------------------
+BASIC_INFO = {"jfif", "jfif_version", "jfif_unit", "jfif_density", "dpi", "progressive", "progression",
+              "transparency", "gamma", "aspect", "adobe", "adobe_transform", "interlace"}
+
+
+def _raw_tagged(p):
+    """PNG: any chunk besides the pixel ones; JPEG/other: EXIF/XMP/C2PA bytes in the header."""
+    b = p.read_bytes()
+    if b[:8] == b"\x89PNG\r\n\x1a\n":
+        i, ch = 8, set()
+        while i + 8 <= len(b):
+            n = int.from_bytes(b[i:i + 4], "big"); ch.add(b[i + 4:i + 8]); i += 12 + n
+        return bool(ch - {b"IHDR", b"IDAT", b"IEND", b"PLTE", b"tRNS"})
+    return any(m in b[:262144] for m in (b"Exif\0", b"http://ns.adobe.com/xap", b"c2pa", b"jumb", b"ICC_PROFILE"))
+
+
+def strip_metadata(img_dir):
+    """Re-write every image as plain pixels (user, Dec 6 2026: strip ALL metadata before every render).
+    Drops EXIF/XMP/ICC, PNG text chunks and C2PA content credentials. Returns (stripped, total)."""
+    from PIL import Image
+    n = tot = 0
+    for p in sorted(Path(img_dir).iterdir()):
+        if p.suffix.lower() not in (".png", ".jpg", ".jpeg", ".webp"):
+            continue
+        tot += 1
+        with Image.open(p) as im:
+            had = bool(im.getexif()) or any(k not in BASIC_INFO for k in im.info) or _raw_tagged(p)
+            if not had:
+                continue
+            im.load()
+            clean = im.copy(); clean.info = {}
+        if clean.mode == "P":
+            clean = clean.convert("RGBA" if "transparency" in im.info else "RGB")
+        kw = {"quality": 95} if p.suffix.lower() in (".jpg", ".jpeg") else {}
+        if p.suffix.lower() in (".jpg", ".jpeg") and clean.mode != "RGB":
+            clean = clean.convert("RGB")
+        clean.save(p, **kw); n += had
+    return n, tot
+
+
 def clean_images(img_dir, out, enabled=True):
     """Invert the Gemini sparkle (white, ~35% opacity, centre 922,922 on 1024px) when present."""
     alpha = np.load(HERE / "wm_alpha.npy")
@@ -565,6 +604,8 @@ def main():
     if max_gap > 0:
         voice, al, cut = tighten(voice, al, out, max_gap)
         print(f"trimmed {cut:.1f}s of pauses (max gap {max_gap}s)")
+    ns, nt = strip_metadata(proj / "images")
+    print(f"metadata: checked {nt} images, stripped {ns}; all clean")
     clean_dir, wm = clean_images(proj / "images", out, settings.get("watermark", True))
     grade = settings.get("grade", "fossil" if not LONGFORM else None)   # colour grade matched to the user's graded fossil reel (Dec 5 2026)
     if grade:

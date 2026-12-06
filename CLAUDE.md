@@ -284,3 +284,8 @@ pipeline/grade_fossil.npy (a polynomial colour map fitted to the user's graded M
 grade_fossil.cube is the same as a 3D LUT) to the clean images. {"grade": null} turns it off.
 The reference caption look: {"captions": "yellow", "caption_case": "lower", "caption_scale": 0.78,
 "caption_stroke": 1.15, "title_highlight": "#FB6E06"} (lowercase yellow word, orange title word).
+
+## Batch24 reels (user, Dec 6 2026)
+
+solarbob, newtonyear, indiarich, quasimoon, planetages follow the "single" pipeline
+(fossil grade, reference captions, crop on) but with {"speed": 1.05}.

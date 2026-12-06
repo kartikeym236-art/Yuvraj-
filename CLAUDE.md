@@ -289,3 +289,9 @@ The reference caption look: {"captions": "yellow", "caption_case": "lower", "cap
 
 solarbob, newtonyear, indiarich, quasimoon, planetages follow the "single" pipeline
 (fossil grade, reference captions, crop on) but with {"speed": 1.05}.
+
+## Call to action, current form (user, Dec 6 2026; replaces the "Things Explained" ending)
+
+Every script ends with "Follow our page for more reels on <topic>." (with a Follow-button scene).
+Only space-topic reels also get, somewhere in the middle where it fits: "By the way, this page is
+all about space, so if you're not into that, don't follow." (two scenes).

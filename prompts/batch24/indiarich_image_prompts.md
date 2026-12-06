@@ -1,4 +1,4 @@
-# Why Isn't India Rich: Self-Contained Image Prompts, No Heading, Muted Creamy Theme (35 scenes)
+# Why Isn't India Rich: Self-Contained Image Prompts, No Heading, Muted Creamy Theme (36 scenes)
 
 Each prompt is complete on its own. Copy the whole prompt, nothing else needed.
 
@@ -212,4 +212,10 @@ Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, pl
 
 ```
 Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A sunrise over green fields and modern buildings, a stick figure smiling and looking toward the light. No text or letters anywhere in the image.
+```
+
+### 36. "Follow our page for more reels on geopolitics."
+
+```
+Square 1:1 hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A stick figure points at a big rounded Follow button floating beside it, a sunrise over green fields behind. The only text in the image is the small hand-lettered label "Follow", and no title or heading.
 ```

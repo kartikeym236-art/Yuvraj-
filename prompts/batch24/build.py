@@ -16,12 +16,15 @@ R["solarbob"]=("Our Solar System Is Moving",[
 ("is what saves us","A stick figure on Earth wiping its forehead in relief."),
 ("from falling into the black hole","A dark round hole with a faint swirling ring at the very center of the galaxy, pulling in tiny bits of dust."),
 ("at the center of the galaxy.","A bird's-eye view of the spiral galaxy with a small dark dot at its center and a tiny marker showing our solar system far out on one arm."),
+("By the way, this page is all about space,","A stick figure astronaut floats beside a ringed planet, waving at the viewer, a calm starry sky and a distant grassy hill."),
+("so if you're not into that, don't follow.","A stick figure astronaut holds up one hand in a gentle 'stop' gesture with a playful wink, planets in the soft sky behind it."),
 ("Surprisingly—","A stick figure on a hilltop with eyebrows raised and mouth open in surprise, stars above."),
 ("something you probably didn't know—","A stick figure whispering to another stick figure behind a hand, a small spiral galaxy drawn faintly above them."),
 ("as the entire solar system moves,","The tiny solar system moving forward through space with a faint trail behind it."),
 ("it bobs up and down across the Milky Way","A side view of the flat galaxy disk with the solar system's path drawn as a gentle wavy line rising above and dipping below it."),
 ("while maintaining a steady speed","The tiny solar system gliding smoothly along the wavy path, evenly spaced motion marks behind it."),
 ("as it goes around it.","A full view of the galaxy with a long gentle wavy dotted loop drawn all the way around it, a tiny stick figure riding on the solar system and waving."),
+("Follow our page for more reels on space.","A stick figure points at a big rounded Follow button floating beside it, a soft spiral galaxy in the sky behind.","Follow"),
 ])
 R["newtonyear"]=("Newton's Miracle Year",[
 ("In {1665|sixteen sixty five},","A quiet old English town with crooked houses on a hill under a gray sky, a hand-lettered year sign on a post.","1665"),
@@ -66,6 +69,7 @@ R["newtonyear"]=("Newton's Miracle Year",[
 ("but I can't help but wonder","A stick figure sitting under an apple tree with chin in hand, thinking."),
 ("if the apples are all still falling","Many red apples falling from a big tree with dotted lines, landing softly in the grass."),
 ("and we're just too distracted to notice.","A stick figure sitting under the apple tree staring at a phone, apples falling all around it unnoticed."),
+("Follow our page for more reels on science.","A stick figure points at a big rounded Follow button floating beside it, an apple tree on a grassy hill behind.","Follow"),
 ])
 R["indiarich"]=("Why Isn't India Rich",[
 ("India has everything,","A soft map-like landscape with tall snowy mountains, green fields and the ocean all around, a stick figure standing in the middle with arms spread."),
@@ -103,6 +107,7 @@ R["indiarich"]=("Why Isn't India Rich",[
 ("Comment \"world\"","A stick figure typing on a phone, a small speech bubble rising from it.","world"),
 ("if you want to know where I think the world is going","A stick figure standing on a big round globe pointing toward the horizon."),
 ("and why I think India will have a bright future.","A sunrise over green fields and modern buildings, a stick figure smiling and looking toward the light."),
+("Follow our page for more reels on geopolitics.","A stick figure points at a big rounded Follow button floating beside it, a sunrise over green fields behind.","Follow"),
 ])
 R["quasimoon"]=("China's Second Moon Sample",[
 ("China just took a piece of Earth's second moon—","A small spacecraft with solar panels hovering over a tiny gray rocky object in space, the Earth and Moon in the background."),
@@ -125,6 +130,8 @@ R["quasimoon"]=("China's Second Moon Sample",[
 ("and high-velocity gas to disturb the surface,","A puff of gas blowing pebbles and dust up from the rock's surface into a small container."),
 ("and then it just took off—","The spacecraft lifting off from the rock, a trail of dust behind."),
 ("and cameras on board confirmed it worked.","A small camera on the spacecraft pointing at a sample container filled with gray pebbles."),
+("By the way, this page is all about space,","A stick figure astronaut floats beside a ringed planet, waving at the viewer, a calm starry sky and a distant grassy hill."),
+("so if you're not into that, don't follow.","A stick figure astronaut holds up one hand in a gentle 'stop' gesture with a playful wink, planets in the soft sky behind it."),
 ("Now, Kamoʻoalewa technically isn't another moon.","A stick figure shaking a finger beside a diagram of the Earth and the tiny rock."),
 ("You see, it orbits the Sun, not Earth,","The tiny rock following a large dotted circle around a pale Sun, Earth on a similar circle nearby."),
 ("but it takes almost exactly one year to complete that orbit,","The rock and the Earth moving side by side around the Sun on their dotted rings, a calendar page beside them."),
@@ -141,6 +148,7 @@ R["quasimoon"]=("China's Second Moon Sample",[
 ("but China may now have the evidence that settles this","A sealed sample capsule glowing faintly inside the spacecraft."),
 ("aboard Tianwen-{2|two}.","The spacecraft flying through space carrying its small capsule."),
 ("And that should make it home in late {2027|twenty twenty seven}.","A small capsule with a parachute landing softly on a grassy plain, stick figures waiting to collect it.","2027"),
+("Follow our page for more reels on space.","A stick figure points at a big rounded Follow button floating beside it, the Earth and Moon in the sky behind.","Follow"),
 ])
 R["planetages"]=("How Old You'd Be on Each Planet",[
 ("How old would you be on each planet?","A stick figure standing on a hill with a birthday cake, planets of the solar system floating in a line across the sky."),
@@ -160,6 +168,8 @@ R["planetages"]=("How Old You'd Be on Each Planet",[
 ("on Venus you're {48|forty eight} Venus years.","A stick figure on Venus with a cake topped with a hand-lettered number.","48"),
 ("On Mars, you're about to hit your {16th|sixteenth} Mars birthday—","A stick figure on reddish Mars with a birthday cake and a hand-lettered topper.","16"),
 ("happy sweet {16|sixteen}!","Confetti and a party balloon on Mars, the stick figure cheering."),
+("By the way, this page is all about space,","A stick figure astronaut floats beside a ringed planet, waving at the viewer, a calm starry sky and a distant grassy hill."),
+("so if you're not into that, don't follow.","A stick figure astronaut holds up one hand in a gentle 'stop' gesture with a playful wink, planets in the soft sky behind it."),
 ("But Jupiter takes so long to orbit the Sun","Huge striped Jupiter moving slowly around the Sun on a very wide dotted ring."),
 ("that there, you're only two years old—","A toddler stick figure on Jupiter with a tiny cake with two candles.","2"),
 ("aw—","The toddler stick figure smiling shyly with a little heart above it."),
@@ -174,7 +184,7 @@ R["planetages"]=("How Old You'd Be on Each Planet",[
 ("we didn't see it complete its first lap around the Sun until {2011|twenty eleven}.","Neptune finishing a full dotted loop around the Sun with a small finish flag.","2011"),
 ("So really, you're always a baby somewhere.","A stick figure on Earth smiling, a faint baby version of itself floating on a distant planet."),
 ("But what if you dug a hole into Mercury?","A stick figure with a shovel digging into the gray rocky surface of Mercury."),
-("To see that, follow along.","A stick figure pointing at a big rounded Follow button floating beside it, planets in the sky behind.","Follow"),
+("To see that, follow our page for more reels on space.","A stick figure pointing at a big rounded Follow button floating beside it, planets in the sky behind.","Follow"),
 ])
 import re
 disp=lambda s:re.sub(r"\{([^|}]*)\|[^}]*\}",r"\1",s)

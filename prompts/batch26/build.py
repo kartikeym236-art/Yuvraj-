@@ -1,15 +1,17 @@
-"""Two reels -> 1:1 prompts, stick-figure parchment storybook style (user references, Dec 7), literal to each line. Usage: python build.py"""
+"""Two reels -> 1:1 prompts, 2D explainer-cartoon style of the user's reference reels (Dec 7), literal to each line. Usage: python build.py"""
 import re
-STYLE = ("Hand-drawn storybook ink illustration, square 1:1, full-bleed, on warm aged beige parchment paper with a subtle paper grain. "
-         "Characters are simple stick figures: a large perfectly round white head with a clean black outline, two small black oval eyes, "
-         "tiny expressive eyebrows, a small simple mouth, a few short hair strands on top, faint pink blush marks, and thin black stick "
-         "arms and legs; women have long brown hair. Clothing and props drawn simply with flat muted colours. Backgrounds are detailed and "
-         "hand-inked with fine linework and soft watercolour washes in a muted earthy palette (olive and sage greens, sandy tan, dusty blue "
-         "water and hills, soft grey), gentle cream sky with small puffy clouds. Calm, warm, slightly vintage mood; clean composition with "
-         "the action clearly readable at a glance. The image must show exactly what the narration line says. No title, heading or caption.")
+STYLE = ("Clean 2D digital cartoon illustration in an educational explainer-reel style, square 1:1, full-bleed. Bold uniform black "
+         "ink outlines, flat cel-shaded colours with one soft shadow tone, light hand-drawn hatching on rocks, fur, wood and grass tufts. "
+         "People are doodle/stick-figure hybrids: a smooth plain white round head, simple black dot eyes, expressive curved eyebrows, a "
+         "tiny nose nick, a simple curved line mouth, messy spiky brown hair, thin black limbs, simple flat-coloured clothes; big clear "
+         "emotions (worried sweat drops, question marks, motion lines) like a comic. Animals, objects and science subjects (cells, organs, "
+         "space) are drawn semi-realistically with clean outlines, like a friendly textbook illustration. Backgrounds are simplified but "
+         "detailed illustrated environments with warm, slightly vivid earthy colours (sandstone yellow, ochre, terracotta, olive green, "
+         "warm browns, soft sky blue) and a soft cream sky. Clear story-driven framing; the image must show exactly what the narration "
+         "line says, readable at a glance. No title, heading or caption.")
 NOTEXT = " No text or letters anywhere in the image."
 lab = lambda t: f' The only text in the image is the small hand-lettered label "{t}", and no title or heading.'
-C = {"G": "THE GUY: the main stick figure, a few messy hair strands on top, plain round white head."}
+C = {"G": "THE GUY: the main character, white round doodle head, messy spiky brown hair, plain black t-shirt."}
 R = {}
 R["miracle"] = ("Modern Life Is a Miracle", [
 ("Modern life", "THE GUY standing on a balcony at golden hour looking over a glowing modern city full of lights, planes and traffic, amazed.", "G"),

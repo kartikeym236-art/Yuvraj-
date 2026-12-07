@@ -1,0 +1,2379 @@
+{
+  "date_label": "Monday, 7 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Welcome to World in 24h. Here's what happened in the world in the last 24 hours, from a Houthi drone strike on Riyadh to a new government taking shape in Israel."
+  },
+  "voiceover": "voiceover-long.mp3",
+  "cta": "SUBSCRIBE",
+  "stories": [
+    {
+      "kicker": "Middle East · Saudi Arabia",
+      "title": "Houthi drone hits Riyadh tower",
+      "camera": {
+        "center": [
+          45.0,
+          21.5
+        ],
+        "span": 16
+      },
+      "location": [
+        46.68,
+        24.71
+      ],
+      "beats": [
+        {
+          "say": "In Saudi Arabia, a Houthi drone hit the Al Faisaliah Tower in the heart of Riyadh, with a loud blast, but no injuries.",
+          "sub": "Drone hits [Al Faisaliah Tower]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SAU"
+            },
+            {
+              "type": "highlight",
+              "country": "YEM",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "SAUDI ARABIA",
+              "at": [
+                45.0,
+                23.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Riyadh",
+              "sub": "Al Faisaliah Tower",
+              "at": [
+                46.68,
+                24.71
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "label",
+              "text": "YEMEN",
+              "at": [
+                47.5,
+                15.6
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "It's the second Houthi attack on Saudi Arabia in a matter of days. A power plant on Farasan Island in the Red Sea was also hit.",
+          "sub": "Power plant on [Farasan] hit",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Farasan Island",
+              "sub": "power plant hit",
+              "at": [
+                41.83,
+                16.7
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "arc",
+              "from": [
+                44.21,
+                15.35
+              ],
+              "to": [
+                41.83,
+                16.7
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The Houthis say it's revenge for Saudi air strikes on Sanaa, after the truce between them collapsed.",
+          "sub": "Revenge for strikes on [Sanaa]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Sanaa",
+              "sub": "Houthi-held capital",
+              "at": [
+                44.21,
+                15.35
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "photo",
+              "path": "img/riyadh.jpg",
+              "archive": "Archive · Riyadh skyline",
+              "title": "Al Faisaliah Tower",
+              "place": "Riyadh",
+              "tag": "Drone strike"
+            }
+          ]
+        },
+        {
+          "say": "Al Faisaliah is one of the most famous buildings on the Riyadh skyline, and the Houthis had already threatened the city's towers over the weekend.",
+          "sub": "Threats came [first]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Weekend threat carried out",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Nobody was hurt in either attack, but the strikes show the Houthis can still reach deep inside Saudi Arabia.",
+          "sub": "Reach deep into [Saudi Arabia]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "No injuries",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The Houthis control much of northern Yemen, including the capital, Sanaa. Saudi Arabia has fought them since two thousand fifteen, and a fragile truce had held for years before it broke down.",
+          "sub": "Truce has [collapsed]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Saudi-Houthi truce over",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Saudi Arabia has not yet said how it will respond.",
+          "sub": "Saudi [response]?",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Waiting for Riyadh",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gulf of Oman",
+      "title": "US disables blockade-running tanker",
+      "camera": {
+        "center": [
+          56.5,
+          25.5
+        ],
+        "span": 12
+      },
+      "location": [
+        58.6,
+        24.4
+      ],
+      "beats": [
+        {
+          "say": "In the Gulf of Oman, a US aircraft struck and disabled an oil tanker that was trying to break the American blockade of Iran.",
+          "sub": "Tanker [disabled]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "OMN"
+            },
+            {
+              "type": "label",
+              "text": "IRAN",
+              "at": [
+                55.5,
+                29.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "label",
+              "text": "OMAN",
+              "at": [
+                57.0,
+                21.5
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "ring",
+              "at": [
+                58.6,
+                24.4
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "pin",
+              "name": "Gulf of Oman",
+              "sub": "tanker struck",
+              "at": [
+                58.6,
+                24.4
+              ],
+              "delay": 1.5
+            }
+          ]
+        },
+        {
+          "say": "The Angola-flagged tanker, Fogas, ignored repeated warnings. No crew members were hurt.",
+          "sub": "[Fogas] ignored warnings",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/tanker.jpg",
+              "archive": "US military footage",
+              "title": "Tanker Fogas",
+              "place": "Gulf of Oman",
+              "tag": "Disabled"
+            }
+          ]
+        },
+        {
+          "say": "US Central Command says one hundred and sixty-six ships have been turned back since July, and seven have now been disabled.",
+          "sub": "[166] ships turned back",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "166",
+                  "Ships turned back"
+                ],
+                [
+                  "7",
+                  "Ships disabled"
+                ]
+              ],
+              "footer": "Since July",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "It says more than thirty-five billion dollars' worth of Iranian oil has been blocked.",
+          "sub": "[$35bn] of oil blocked",
+          "show": [
+            {
+              "type": "stat",
+              "value": "35",
+              "from": 0,
+              "caption": "Billion dollars of oil blocked",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The US blockade of Iranian oil began in July, as part of the war between Iran and the United States, and it has squeezed Iran's most important source of money.",
+          "sub": "Blockade since [July]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Iran's oil income squeezed",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Iran's Revolutionary Guards accused Washington of encouraging violations at sea. And a new US amphibious group, led by the USS Makin Island, has arrived in the region.",
+          "sub": "[USS Makin Island] arrives",
+          "show": [
+            {
+              "type": "badge",
+              "text": "New US warships",
+              "delay": 0.5,
+              "y": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Tehran",
+              "sub": "IRGC",
+              "at": [
+                51.39,
+                35.69
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Gulf mediators are struggling to restart talks. Iran says the US must meet its demands first, and foreign minister Abbas Araghchi hinted that Iran could change its nuclear doctrine.",
+          "sub": "Nuclear doctrine [could change]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Talks stalled",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Strait of Hormuz",
+      "title": "US F-16 downed by own side",
+      "camera": {
+        "center": [
+          56.6,
+          26.0
+        ],
+        "span": 6
+      },
+      "location": [
+        56.3,
+        26.4
+      ],
+      "beats": [
+        {
+          "say": "Near the Strait of Hormuz, a US F-16 fighter jet was shot down by another American aircraft.",
+          "sub": "F-16 downed by [US aircraft]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "OMN"
+            },
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "STRAIT OF HORMUZ",
+              "at": [
+                56.4,
+                27.0
+              ],
+              "delay": 0.8,
+              "size": 22
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.3,
+                26.4
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Off Oman",
+              "sub": "F-16 lost",
+              "at": [
+                56.6,
+                25.6
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "The Pentagon blamed incorrect targeting. The pilot ejected, and was rescued in good condition.",
+          "sub": "Pilot [rescued]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/f16.jpg",
+              "archive": "Archive · US Air Force F-16",
+              "title": "F-16 fighter",
+              "place": "Strait of Hormuz",
+              "tag": "Pilot safe"
+            }
+          ]
+        },
+        {
+          "say": "The Wall Street Journal reports the pilot was picked up by a drone boat.",
+          "sub": "Picked up by a [drone boat]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Drone boat rescue",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Pentagon spokesman Sean Parnell said the military will no longer use the term friendly fire. An investigation is under way.",
+          "sub": "No more ['friendly fire']",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Investigation under way",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It's a rare and embarrassing mistake, in one of the busiest and most tense stretches of sea in the world, where US, Iranian and Gulf forces all operate close together.",
+          "sub": "A [rare] mistake",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Crowded skies",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Israel",
+      "title": "Eisenkot set to replace Netanyahu",
+      "camera": {
+        "center": [
+          35.0,
+          31.6
+        ],
+        "span": 5
+      },
+      "location": [
+        35.21,
+        31.77
+      ],
+      "beats": [
+        {
+          "say": "In Israel, Gadi Eisenkot has told the president he can form a new government, which would end Benjamin Netanyahu's time in power.",
+          "sub": "Eisenkot [can form] a government",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ISR"
+            },
+            {
+              "type": "label",
+              "text": "ISRAEL",
+              "at": [
+                34.9,
+                30.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Jerusalem",
+              "sub": "Knesset",
+              "at": [
+                35.21,
+                31.77
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "photo",
+              "path": "img/eisenkot.jpg",
+              "archive": "Archive · Gadi Eisenkot",
+              "title": "Gadi Eisenkot",
+              "place": "Israel",
+              "tag": "Next PM?"
+            }
+          ]
+        },
+        {
+          "say": "The Knesset must vote within seven days, and the confidence vote is expected no earlier than Wednesday.",
+          "sub": "Vote [within 7 days]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Confidence vote",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Eisenkot was Israel's military chief from two thousand fifteen to two thousand nineteen. His son was killed fighting in Gaza in two thousand twenty-three.",
+          "sub": "Army chief [2015 to 2019]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Former chief of staff",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Eisenkot is a former army chief who leads the Yashar party. He may need support from Arab parties to win a majority.",
+          "sub": "Leads the [Yashar] party",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Former army chief",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "His party says he is open to another joint Israeli and American attack on Iran.",
+          "sub": "Open to striking [Iran]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.3
+            },
+            {
+              "type": "badge",
+              "text": "Iran policy",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "If the vote passes, it would be the end of an era. Netanyahu is Israel's longest-serving prime minister.",
+          "sub": "End of an [era]?",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Longest-serving PM",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gaza",
+      "title": "Rain floods Gaza tent camps",
+      "camera": {
+        "center": [
+          34.6,
+          31.4
+        ],
+        "span": 2.6
+      },
+      "location": [
+        34.3,
+        31.35
+      ],
+      "beats": [
+        {
+          "say": "In Gaza, heavy rain has flooded or damaged more than one hundred thousand tents.",
+          "sub": "[100,000+] tents flooded",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PSE"
+            },
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.15
+            },
+            {
+              "type": "label",
+              "text": "GAZA",
+              "at": [
+                34.25,
+                31.45
+              ],
+              "delay": 0.9,
+              "size": 24
+            },
+            {
+              "type": "pin",
+              "name": "Khan Younis",
+              "sub": "camps flooded",
+              "at": [
+                34.3,
+                31.35
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "stat",
+              "value": "100000",
+              "from": 0,
+              "caption": "Tents flooded or damaged",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "More than a thousand camps have been declared disaster areas, affecting over two hundred and twenty thousand people.",
+          "sub": "[1,000+] camps are disaster areas",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/gazaflood.jpg",
+              "archive": "Khan Younis",
+              "title": "Flooded tents",
+              "place": "Gaza Strip",
+              "tag": "Disaster areas"
+            }
+          ]
+        },
+        {
+          "say": "Aid groups warn of hypothermia, with more than two million people crammed into about a third of the territory.",
+          "sub": "Hypothermia [warning]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "2",
+              "from": 0,
+              "caption": "Million people in a third of Gaza",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Families have been living in tents and makeshift shelters for months, and many have no way to keep warm or dry.",
+          "sub": "No way to [keep warm]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Winter storms",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The United Nations says aid restrictions are making it harder to get tents, blankets and fuel into the territory.",
+          "sub": "Aid [restrictions]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tents, blankets, fuel",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "In past winters, babies in Gaza have died from the cold, and aid workers fear the same this year.",
+          "sub": "Fears for [children]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Cold kills",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · United Kingdom",
+      "title": "UK to send Ukraine cruise missiles",
+      "camera": {
+        "center": [
+          16.0,
+          52.0
+        ],
+        "span": 34
+      },
+      "location": [
+        -0.13,
+        51.5
+      ],
+      "beats": [
+        {
+          "say": "In London, Prime Minister Andy Burnham promised Ukraine a large package of long-range cruise missiles, starting next month.",
+          "sub": "Long-range [cruise missiles]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "label",
+              "text": "UK",
+              "at": [
+                -2.0,
+                53.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "label",
+              "text": "UKRAINE",
+              "at": [
+                31.5,
+                49.0
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Zelensky visit",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                -0.13,
+                51.5
+              ],
+              "to": [
+                30.52,
+                50.45
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "Long-range missiles let Ukraine hit targets far behind the front line, such as airfields, fuel depots and supply routes.",
+          "sub": "Far behind the [front line]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Deep strikes",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Britain is one of Ukraine's biggest military backers, and has already sent Storm Shadow cruise missiles.",
+          "sub": "Already sent [Storm Shadow]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Storm Shadow",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Volodymyr Zelensky warned that Russia sees Britain as a prime enemy, and is planning more hybrid attacks on London's financial system.",
+          "sub": "Russia sees UK as [prime enemy]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/zelensky.jpg",
+              "archive": "Archive · Downing Street",
+              "title": "Zelensky in London",
+              "place": "Downing Street",
+              "tag": "Missile deal"
+            }
+          ]
+        },
+        {
+          "say": "He also said a prisoner exchange of more than a thousand people may be coming soon.",
+          "sub": "Prisoner swap of [1,000+]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1000",
+              "from": 0,
+              "caption": "Prisoners in possible swap",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "And he warned Ukraine will strike Russian warships in international waters, if its own ships are attacked.",
+          "sub": "Warning to [Russian warships]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "badge",
+              "text": "Black Sea warning",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Pakistan",
+      "title": "Mine siege victims flown home",
+      "camera": {
+        "focus": [
+          "PAK"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        67.0,
+        24.86
+      ],
+      "beats": [
+        {
+          "say": "In Pakistan, the bodies of the Australian and two South Africans killed in the Reko Diq mine siege have been flown to Karachi.",
+          "sub": "Victims flown to [Karachi]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PAK"
+            },
+            {
+              "type": "label",
+              "text": "PAKISTAN",
+              "at": [
+                70.5,
+                30.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Karachi",
+              "sub": "bodies flown",
+              "at": [
+                67.0,
+                24.86
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Reko Diq",
+              "sub": "mine siege",
+              "at": [
+                62.07,
+                29.03
+              ],
+              "delay": 1.5
+            }
+          ]
+        },
+        {
+          "say": "Eight hostages died when the siege ended on Saturday: one Australian, two South Africans and five Pakistanis. All seven attackers were killed.",
+          "sub": "[8] hostages died",
+          "show": [
+            {
+              "type": "stat",
+              "value": "8",
+              "from": 0,
+              "caption": "Hostages killed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The Balochistan Liberation Front threatened more attacks on foreign investments.",
+          "sub": "Threat to [foreign investment]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/rekodiq.jpg",
+              "archive": "Archive · Reko Diq site",
+              "title": "Reko Diq mine",
+              "place": "Balochistan",
+              "tag": "New threats"
+            }
+          ]
+        },
+        {
+          "say": "Balochistan has a long-running separatist insurgency. Rebels accuse the government of taking the province's gas and minerals, while locals stay poor.",
+          "sub": "A long [insurgency]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Gas and minerals",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Candlelight vigils were held for the victims. South Africa called the attack a breach of human rights.",
+          "sub": "Vigils for the [victims]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ZAF",
+              "fill": 0.2
+            },
+            {
+              "type": "badge",
+              "text": "Candlelight vigils",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "And the mine's Canadian operator, Barrick, has halted work at the site.",
+          "sub": "[Barrick] halts work",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Operations halted",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Reko Diq is one of the biggest untapped copper and gold deposits in the world, and Pakistan hoped it would bring billions of dollars in foreign investment.",
+          "sub": "Billions in [investment] at risk",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Copper and gold",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Senegal",
+      "title": "Dakar marches for EU visas",
+      "camera": {
+        "center": [
+          -15.5,
+          16.5
+        ],
+        "span": 14
+      },
+      "location": [
+        -17.45,
+        14.69
+      ],
+      "beats": [
+        {
+          "say": "In Senegal, hundreds marched in Dakar, demanding easier visas for Europe.",
+          "sub": "March for [easier visas]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SEN"
+            },
+            {
+              "type": "highlight",
+              "country": "MRT",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "SENEGAL",
+              "at": [
+                -14.5,
+                14.4
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Dakar",
+              "sub": "visa march",
+              "at": [
+                -17.45,
+                14.69
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "photo",
+              "path": "img/dakar.jpg",
+              "archive": "Dakar",
+              "title": "Visa march",
+              "place": "Senegal",
+              "tag": "Easier visas"
+            }
+          ]
+        },
+        {
+          "say": "It follows a boat disaster off Mauritania, where two hundred and twenty-four people are believed to have died.",
+          "sub": "[224] feared dead",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Off Mauritania",
+              "sub": "boat sank",
+              "at": [
+                -17.03,
+                20.94
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "stat",
+              "value": "224",
+              "from": 0,
+              "caption": "Believed dead",
+              "y": 0.76,
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "About one hundred and seventy people were rescued. Protesters say strict visa refusals push young people onto deadly sea routes.",
+          "sub": "About [170] rescued",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Deadly sea routes",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "More than ten million Schengen visas were issued last year.",
+          "sub": "[10 million] Schengen visas",
+          "show": [
+            {
+              "type": "stat",
+              "value": "10",
+              "from": 0,
+              "caption": "Million Schengen visas last year",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Many Senegalese migrants take the dangerous Atlantic route to Spain's Canary Islands, in wooden fishing boats called pirogues.",
+          "sub": "The [Atlantic] route",
+          "show": [
+            {
+              "type": "badge",
+              "text": "To the Canary Islands",
+              "delay": 0.5,
+              "y": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Canary Islands",
+              "sub": "Spain",
+              "at": [
+                -15.5,
+                28.1
+              ],
+              "delay": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World in 24h",
+      "title": "Stay updated every day",
+      "camera": {
+        "center": [
+          20.0,
+          20.0
+        ],
+        "R": 300
+      },
+      "location": [
+        20.0,
+        20.0
+      ],
+      "beats": [
+        {
+          "say": "On this channel, I upload the last 24 hours of world updates every day, so subscribe if you want to stay updated.",
+          "sub": "New briefing [every day]",
+          "show": [
+            {
+              "type": "subscribe",
+              "delay": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World · Justice",
+      "title": "ICC states push back on US sanctions",
+      "camera": {
+        "center": [
+          4.3,
+          52.08
+        ],
+        "span": 8
+      },
+      "location": [
+        4.3,
+        52.08
+      ],
+      "beats": [
+        {
+          "say": "Member states of the International Criminal Court have adopted a resolution to soften the impact of US sanctions on the court.",
+          "sub": "Resolution against [sanctions]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "NLD"
+            },
+            {
+              "type": "pin",
+              "name": "The Hague",
+              "sub": "ICC",
+              "at": [
+                4.3,
+                52.08
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Washington has sanctioned the court's prosecutor and several judges, over cases involving Israel and the United States.",
+          "sub": "Judges [sanctioned]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.3
+            },
+            {
+              "type": "badge",
+              "text": "US sanctions",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Morocco",
+      "title": "Bus crash kills 10",
+      "camera": {
+        "focus": [
+          "MAR"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        -6.84,
+        34.02
+      ],
+      "beats": [
+        {
+          "say": "In Morocco, ten people were killed and forty-five injured when a bus overturned.",
+          "sub": "[10] killed, [45] injured",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "MAR"
+            },
+            {
+              "type": "label",
+              "text": "MOROCCO",
+              "at": [
+                -6.5,
+                31.8
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "10",
+                  "Killed"
+                ],
+                [
+                  "45",
+                  "Injured"
+                ]
+              ],
+              "footer": "Bus overturned",
+              "y": 0.78,
+              "delay": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · The Gambia",
+      "title": "Barrow wins third term",
+      "camera": {
+        "center": [
+          -15.6,
+          13.5
+        ],
+        "span": 5
+      },
+      "location": [
+        -16.58,
+        13.45
+      ],
+      "beats": [
+        {
+          "say": "In The Gambia, President Adama Barrow has won a third term, with about thirty-nine percent of the vote.",
+          "sub": "Barrow wins [third term]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GMB"
+            },
+            {
+              "type": "highlight",
+              "country": "SEN",
+              "fill": 0.15
+            },
+            {
+              "type": "label",
+              "text": "THE GAMBIA",
+              "at": [
+                -15.3,
+                13.2
+              ],
+              "delay": 0.9,
+              "size": 22
+            },
+            {
+              "type": "pin",
+              "name": "Banjul",
+              "sub": "capital",
+              "at": [
+                -16.58,
+                13.45
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Opposition leader Ousainou Darboe got about thirty-four percent, in a tight race.",
+          "sub": "Darboe [34%]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "39%",
+                  "Barrow"
+                ],
+                [
+                  "34%",
+                  "Darboe"
+                ]
+              ],
+              "footer": "Approximate vote share",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Barrow first came to power in two thousand sixteen, ending Yahya Jammeh's twenty-two years of rule.",
+          "sub": "In power since [2016]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Ended Jammeh era",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Critics say Barrow broke his earlier promises to limit his time in office.",
+          "sub": "[Broken] promises?",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/gambia.jpg",
+              "archive": "Archive · Banjul",
+              "title": "Election",
+              "place": "The Gambia",
+              "tag": "Third term"
+            }
+          ]
+        },
+        {
+          "say": "The Gambia is one of the smallest countries in Africa, and many young Gambians, like their neighbours in Senegal, risk the sea journey to Europe.",
+          "sub": "Youth [migration]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Small country, big exodus",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Zhuhai air show opens",
+      "camera": {
+        "center": [
+          113.6,
+          23.5
+        ],
+        "span": 14
+      },
+      "location": [
+        113.58,
+        22.27
+      ],
+      "beats": [
+        {
+          "say": "In China, the Zhuhai air show has opened, showing off J-20A stealth fighters, the GJ-12 drone, and robots.",
+          "sub": "[J-20A] stealth fighters",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN"
+            },
+            {
+              "type": "label",
+              "text": "CHINA",
+              "at": [
+                110.0,
+                27.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Zhuhai",
+              "sub": "Airshow China",
+              "at": [
+                113.58,
+                22.27
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "photo",
+              "path": "img/zhuhai.jpg",
+              "archive": "Archive · Zhuhai air show",
+              "title": "J-20 fighters",
+              "place": "Zhuhai",
+              "tag": "Air show"
+            }
+          ]
+        },
+        {
+          "say": "China's plane maker COMAC announced orders for more than two hundred C919 passenger jets.",
+          "sub": "[200+] C919 orders",
+          "show": [
+            {
+              "type": "stat",
+              "value": "200",
+              "from": 0,
+              "caption": "C919 jets ordered",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The C919 is China's homegrown passenger jet, built to compete with Boeing and Airbus.",
+          "sub": "Rival to [Boeing] and [Airbus]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Made in China",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "More than eleven hundred companies from about fifty countries are taking part, and US Air Force officials are attending. The show runs until the thirteenth of December.",
+          "sub": "[1,100+] companies",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Until 13 December",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The show is China's biggest stage for its military, and is closely watched by other countries for signs of new weapons.",
+          "sub": "Closely [watched]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Military showcase",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Caribbean",
+      "title": "US strike on drug boat kills 2",
+      "camera": {
+        "center": [
+          -72.0,
+          15.0
+        ],
+        "span": 24
+      },
+      "location": [
+        -72.0,
+        15.0
+      ],
+      "beats": [
+        {
+          "say": "In the Caribbean, a US military strike on a suspected drug boat killed two people.",
+          "sub": "[2] killed",
+          "show": [
+            {
+              "type": "ring",
+              "at": [
+                -72.0,
+                15.0
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "pin",
+              "name": "Caribbean Sea",
+              "sub": "boat strike",
+              "at": [
+                -72.0,
+                15.0
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "It's the latest in a long campaign of strikes on boats the US says are smuggling drugs. Critics question whether the strikes are legal.",
+          "sub": "Are the strikes [legal]?",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Long campaign",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Hawaii",
+      "title": "Pearl Harbor: 85 years",
+      "camera": {
+        "center": [
+          -157.95,
+          21.4
+        ],
+        "span": 2
+      },
+      "location": [
+        -157.95,
+        21.36
+      ],
+      "beats": [
+        {
+          "say": "The United States is marking eighty-five years since the Japanese attack on Pearl Harbor, which brought America into the Second World War.",
+          "sub": "[85] years since Pearl Harbor",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Pearl Harbor",
+              "sub": "Hawaii",
+              "at": [
+                -157.95,
+                21.36
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "stat",
+              "value": "85",
+              "from": 0,
+              "caption": "Years since the attack",
+              "y": 0.76,
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "More than two thousand four hundred Americans were killed in the attack, on the seventh of December, nineteen forty-one.",
+          "sub": "[2,400+] killed in 1941",
+          "show": [
+            {
+              "type": "stat",
+              "value": "2400",
+              "from": 0,
+              "caption": "Americans killed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · New York",
+      "title": "China demands justice for chef",
+      "camera": {
+        "center": [
+          -74.0,
+          40.7
+        ],
+        "span": 1.4
+      },
+      "location": [
+        -73.99,
+        40.71
+      ],
+      "beats": [
+        {
+          "say": "China has demanded that the US severely punish the children accused of beating Chinese chef Liang Jie Cai to death on a New York subway train.",
+          "sub": "China demands [punishment]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "New York",
+              "sub": "subway attack",
+              "at": [
+                -73.99,
+                40.71
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Liang Jie Cai died after being badly beaten on a subway train. Police say the suspects are children.",
+          "sub": "Suspects are [children]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Juvenile suspects",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Thousands marched across the Brooklyn Bridge, and a thirteen-year-old has been charged.",
+          "sub": "March across [Brooklyn Bridge]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/brooklyn.jpg",
+              "archive": "Brooklyn Bridge",
+              "title": "Justice march",
+              "place": "New York",
+              "tag": "13-year-old charged"
+            }
+          ]
+        },
+        {
+          "say": "Marchers called for justice and for safer subways, and Beijing says it is watching the case closely.",
+          "sub": "Calls for [justice]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Beijing watching",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Business · Markets",
+      "title": "Tesla tumbles as merger talks end",
+      "camera": {
+        "center": [
+          -98.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "On Wall Street, Tesla shares fell more than eleven percent, after Tesla and SpaceX called off their merger talks.",
+          "sub": "Tesla [-11.6%]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Austin",
+              "sub": "Tesla",
+              "at": [
+                -97.74,
+                30.27
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Hawthorne",
+              "sub": "SpaceX",
+              "at": [
+                -118.35,
+                33.92
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "stat",
+              "value": "11.6",
+              "from": 0,
+              "caption": "Tesla fall (%)",
+              "y": 0.76,
+              "delay": 1.5
+            }
+          ]
+        },
+        {
+          "say": "Nvidia dropped almost seven percent after it delayed its quarterly report, and the Nasdaq fell more than one percent.",
+          "sub": "Nvidia [-6.9%]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Santa Clara",
+              "sub": "Nvidia",
+              "at": [
+                -121.95,
+                37.37
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "badge",
+              "text": "Report delayed",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Some investors had hoped a merger would combine Tesla's cars and robots with SpaceX's rockets and satellites.",
+          "sub": "Merger hopes [gone]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Talks off",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Nvidia is the world's most valuable chipmaker, and its delayed report has worried investors across the artificial intelligence industry.",
+          "sub": "AI stocks [rattled]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "AI jitters",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Both Tesla and SpaceX are run by Elon Musk. Investors are now waiting for the Federal Reserve's interest rate decision on Wednesday.",
+          "sub": "Fed decision [Wednesday]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Fed on Wednesday",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Greece",
+      "title": "Greece and Bahrain launch sea group",
+      "camera": {
+        "center": [
+          38.0,
+          30.0
+        ],
+        "span": 30
+      },
+      "location": [
+        23.73,
+        37.98
+      ],
+      "beats": [
+        {
+          "say": "At the United Nations, Greece and Bahrain have launched a group to defend freedom of navigation at sea.",
+          "sub": "Freedom of [navigation]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GRC"
+            },
+            {
+              "type": "highlight",
+              "country": "BHR",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Athens",
+              "sub": "Greece",
+              "at": [
+                23.73,
+                37.98
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Manama",
+              "sub": "Bahrain",
+              "at": [
+                50.58,
+                26.23
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Shipping through the Red Sea and the Strait of Hormuz has been badly disrupted by attacks and the blockade.",
+          "sub": "Shipping [disrupted]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Red Sea and Hormuz",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · France",
+      "title": "Bolloré slapped at court",
+      "camera": {
+        "center": [
+          -2.0,
+          25.0
+        ],
+        "span": 40
+      },
+      "location": [
+        2.35,
+        48.86
+      ],
+      "beats": [
+        {
+          "say": "In Paris, French billionaire Vincent Bolloré was slapped by a bystander as he walked into court for his corruption trial.",
+          "sub": "Slapped at [court]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "FRA"
+            },
+            {
+              "type": "pin",
+              "name": "Paris",
+              "sub": "court",
+              "at": [
+                2.35,
+                48.86
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/bollore.jpg",
+              "archive": "Paris",
+              "title": "Vincent Bolloré",
+              "place": "Paris",
+              "tag": "Corruption trial"
+            }
+          ]
+        },
+        {
+          "say": "He is accused of using election campaign work in Togo and Guinea, between two thousand nine and two thousand eleven, to win contracts to run their ports.",
+          "sub": "Ports for [campaign help]?",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "TGO",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "GIN",
+              "fill": 0.4
+            },
+            {
+              "type": "pin",
+              "name": "Lomé",
+              "sub": "Togo",
+              "at": [
+                1.22,
+                6.13
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "pin",
+              "name": "Conakry",
+              "sub": "Guinea",
+              "at": [
+                -13.7,
+                9.64
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Bolloré controls a large media empire in France, including the TV channel CNews, and his group ran ports across Africa for decades.",
+          "sub": "Media and [ports] empire",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Media tycoon",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The trial runs until the seventeenth of December.",
+          "sub": "Until [17 December]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Trial to 17 Dec",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · United Kingdom",
+      "title": "Banksy honours Michael Caine",
+      "camera": {
+        "center": [
+          -0.13,
+          51.5
+        ],
+        "span": 1.2
+      },
+      "location": [
+        -0.13,
+        51.5
+      ],
+      "beats": [
+        {
+          "say": "In London, Banksy has paid tribute to actor Michael Caine, who died last week, aged ninety-three.",
+          "sub": "Tribute to [Michael Caine]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "Whitehall",
+              "sub": "London",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "The artist turned two CCTV cameras off Whitehall into Caine's famous glasses, with a spray-painted nose and smile.",
+          "sub": "CCTV cameras as [glasses]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/banksy.jpg",
+              "archive": "Whitehall, London",
+              "title": "New Banksy",
+              "place": "London",
+              "tag": "RIP Michael Caine"
+            }
+          ]
+        },
+        {
+          "say": "Caine starred in more than a hundred films, including The Italian Job and The Dark Knight, and won two Oscars.",
+          "sub": "[Two] Oscars",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Screen legend",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World · Climate",
+      "title": "El Niño could cost trillions",
+      "camera": {
+        "center": [
+          -140.0,
+          0.0
+        ],
+        "span": 90
+      },
+      "location": [
+        -140.0,
+        0.0
+      ],
+      "beats": [
+        {
+          "say": "A study from the Peterson Institute says the strongest El Niño on record could cost the world economy between one and seven trillion dollars over five years.",
+          "sub": "Up to [$7 trillion]",
+          "show": [
+            {
+              "type": "ring",
+              "at": [
+                -140.0,
+                0.0
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "stat",
+              "value": "7",
+              "from": 0,
+              "caption": "Trillion dollars, worst case",
+              "y": 0.76,
+              "delay": 1.0
+            }
+          ]
+        },
+        {
+          "say": "El Niño is a warming of the Pacific Ocean that changes weather around the world, bringing floods to some places and droughts to others.",
+          "sub": "Floods and [droughts]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Pacific warming",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The study says poorer countries in the tropics would be hit hardest, through damaged crops and lower growth.",
+          "sub": "Poorer countries [hit hardest]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Crops and growth",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World · Defence",
+      "title": "Arms makers hit record sales",
+      "camera": {
+        "center": [
+          18.07,
+          59.33
+        ],
+        "span": 30
+      },
+      "location": [
+        18.07,
+        59.33
+      ],
+      "beats": [
+        {
+          "say": "The Stockholm International Peace Research Institute says revenue at the world's biggest arms makers hit a record, up seven point seven percent.",
+          "sub": "Arms sales [+7.7%]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Stockholm",
+              "sub": "SIPRI",
+              "at": [
+                18.07,
+                59.33
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "7.7",
+              "from": 0,
+              "caption": "Revenue growth (%)",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Companies working on military artificial intelligence grew fastest.",
+          "sub": "Military [AI] grows fastest",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Military AI",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Wars in Ukraine and the Middle East, and rising military spending in Europe and Asia, have driven the boom.",
+          "sub": "Wars drive the [boom]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Record demand",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Japan",
+      "title": "Rain closes Japan ski resorts",
+      "camera": {
+        "focus": [
+          "JPN"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        138.2,
+        36.7
+      ],
+      "beats": [
+        {
+          "say": "Also in Japan, unusually warm rain has forced several ski resorts to close, just as the winter season was getting started.",
+          "sub": "Ski resorts [closed]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JPN"
+            },
+            {
+              "type": "pin",
+              "name": "Japanese Alps",
+              "sub": "resorts shut",
+              "at": [
+                138.2,
+                36.7
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "Warm rain",
+              "delay": 1.3,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Japan",
+      "title": "Japan, US to coordinate on yen",
+      "camera": {
+        "focus": [
+          "JPN"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        139.69,
+        35.69
+      ],
+      "beats": [
+        {
+          "say": "Japan's Prime Minister Sanae Takaichi said Japan and the US will coordinate on the yen, with the Bank of Japan expected to raise interest rates this month.",
+          "sub": "Yen [coordination]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JPN"
+            },
+            {
+              "type": "pin",
+              "name": "Tokyo",
+              "sub": "Bank of Japan",
+              "at": [
+                139.69,
+                35.69
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "Rate hike expected",
+              "delay": 1.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Modi plans four-nation tour",
+      "camera": {
+        "center": [
+          -30.0,
+          45.0
+        ],
+        "span": 120
+      },
+      "location": [
+        77.21,
+        28.61
+      ],
+      "beats": [
+        {
+          "say": "And Indian Prime Minister Narendra Modi will visit the Czech Republic, Canada, the United States and Belgium, from the tenth to the seventeenth of December.",
+          "sub": "[4] countries in [8] days",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "highlight",
+              "country": "CZE",
+              "fill": 0.4
+            },
+            {
+              "type": "highlight",
+              "country": "CAN",
+              "fill": 0.6
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.8
+            },
+            {
+              "type": "highlight",
+              "country": "BEL",
+              "fill": 1.0
+            },
+            {
+              "type": "arc",
+              "from": [
+                77.21,
+                28.61
+              ],
+              "to": [
+                14.42,
+                50.08
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "arc",
+              "from": [
+                14.42,
+                50.08
+              ],
+              "to": [
+                -75.7,
+                45.42
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "arc",
+              "from": [
+                -75.7,
+                45.42
+              ],
+              "to": [
+                -77.04,
+                38.9
+              ],
+              "delay": 1.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                -77.04,
+                38.9
+              ],
+              "to": [
+                4.35,
+                50.85
+              ],
+              "delay": 2.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Formula One",
+      "title": "Verstappen wins in Abu Dhabi",
+      "camera": {
+        "center": [
+          54.6,
+          24.4
+        ],
+        "span": 3
+      },
+      "location": [
+        54.6,
+        24.47
+      ],
+      "beats": [
+        {
+          "say": "In Formula One, Max Verstappen won the season-ending Abu Dhabi Grand Prix.",
+          "sub": "[Verstappen] wins",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ARE"
+            },
+            {
+              "type": "pin",
+              "name": "Yas Marina",
+              "sub": "Abu Dhabi GP",
+              "at": [
+                54.6,
+                24.47
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/verstappen.jpg",
+              "archive": "Yas Marina",
+              "title": "Max Verstappen",
+              "place": "Abu Dhabi",
+              "tag": "Race winner"
+            }
+          ]
+        },
+        {
+          "say": "Pole-sitter Isack Hadjar lost rear downforce and dropped back. And McLaren's one-stop strategy failed, with Lando Norris fading late on.",
+          "sub": "Hadjar's race [ruined]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "McLaren gamble fails",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Hadjar walked away frustrated, after starting from his first ever pole position.",
+          "sub": "First pole, [no win]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Frustrated",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Hadjar is Verstappen's team-mate at Red Bull, so it was a mixed night for the team.",
+          "sub": "A mixed night for [Red Bull]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Team-mates",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It was a strong end to the season for Verstappen, who has now won the final race of the year at Yas Marina several times.",
+          "sub": "A strong [finish]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Season finale",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "That's the world in the last 24 hours. Subscribe for your daily world briefing."
+  }
+}

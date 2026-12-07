@@ -1,14 +1,15 @@
-"""Two reels -> 1:1 prompts in the France/Zuckerberg flat orange-skin cartoon style. Usage: python build.py"""
+"""Two reels -> 1:1 prompts, semi-realistic cinematic painting style (less cartoonish), literal to each line. Usage: python build.py"""
 import re
-STYLE = ("Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Clean bold black "
-         "outlines, flat colours with soft simple shading. Characters have big round heads, warm orange-tan skin, small black dot "
-         "eyes, simple curved eyebrows, rosy pink cheeks, tiny mouths. Detailed but clean illustrated backgrounds in soft muted "
-         "colours (light greys, slate blue, sage, warm beige), calm natural lighting. NO text, letters, numbers or logos anywhere.")
-C = {"G": "THE GUY: young man with big curly black hair, teal-grey button-up shirt with rolled sleeves, black jeans."}
+STYLE = ("Original fictional characters only, not real people. Semi-realistic cinematic digital painting, square 1:1, full-bleed, "
+         "like a high-quality film still or editorial illustration. Realistic human proportions and natural faces, real materials and "
+         "textures, accurate real-world objects, soft painterly brushwork, natural lighting with gentle depth of field, slightly muted "
+         "warm colour grade. NOT cartoonish: no thick outlines, no big heads, no dot eyes, no chibi or anime look. "
+         "The scene must show exactly what the narration line says, clearly readable at a glance. NO text, letters, numbers or logos anywhere.")
+C = {"G": "THE GUY: realistic young man in his late twenties with curly black hair, teal-grey button-up shirt with rolled sleeves, black jeans."}
 R = {}
 R["miracle"] = ("Modern Life Is a Miracle", [
 ("Modern life", "THE GUY standing on a balcony at golden hour looking over a glowing modern city full of lights, planes and traffic, amazed.", "G"),
-("is an actual miracle.", "A soft golden glow and sparkles around an ordinary apartment kitchen, as if it were magical.", ""),
+("is an actual miracle.", "An ordinary modern American home at dusk, warm lights on, a smartphone, a running tap and a full fridge, lit with a soft golden glow as if it were a miracle.", ""),
 ("Clean water", "Close-up of a shiny kitchen tap with a stream of crystal-clear water pouring out, sunlight sparkling in it.", ""),
 ("literally comes out", "THE GUY filling a glass at the kitchen tap, staring at it in wonder.", "G"),
 ("of your wall.", "Cutaway view of an apartment wall showing hidden pipes carrying clean blue water to the tap.", ""),
@@ -17,10 +18,10 @@ R["miracle"] = ("Modern Life Is a Miracle", [
 ("Satellites", "A satellite floating above Earth in space, solar panels glinting.", ""),
 ("tell you where to drive.", "THE GUY driving a car at dusk, a phone on the dashboard showing a glowing map route line.", "G"),
 ("You can learn almost anything", "THE GUY at a laptop in a bedroom, floating icons around him: a guitar, a brain, a paintbrush, a globe, a rocket.", "G"),
-("for free.", "An open laptop glowing with light like a treasure chest, books flying out of the screen.", ""),
+("for free.", "THE GUY watching a free online video lesson on his laptop, his wallet lying closed and untouched beside it.", "G"),
 ("You can start a company", "THE GUY packing boxes in a small bedroom turned into a tiny office, a laptop and shipping boxes everywhere.", "G"),
 ("from your bedroom.", "A cozy messy bedroom at night with a desk, laptop glow and a small plant, a dream office.", ""),
-("You can reach a million people", "A huge crowd of tiny people stretching to the horizon, all looking at their glowing phones.", ""),
+("You can reach a million people", "A huge stadium-sized crowd of people stretching to the horizon, every person looking at the same video on their phone.", ""),
 ("with one video.", "THE GUY holding up a phone recording himself with a small ring light, smiling.", "G"),
 ("You can cross the planet", "A passenger jet flying high above the curve of the Earth at sunrise.", ""),
 ("in a day.", "THE GUY stepping out of an airport into a sunny tropical city with palm trees, rolling suitcase behind him.", "G"),
@@ -49,7 +50,7 @@ R["secrets"] = ("There Are Secrets in the Universe", [
 ("and this is the trunk of a tree.", "A cut tree trunk showing swirling growth rings that look like a fingerprint.", ""),
 ("This is lightning,", "A bright branching lightning bolt splitting a dark stormy sky over hills.", ""),
 ("and these are neurons.", "Glowing branching neurons firing with light, shaped just like lightning.", ""),
-("We have faith", "A calm man with his hand on his chest, eyes closed, peaceful.", "G"),
+("We have faith", "THE GUY with his hand on his chest, eyes closed, peaceful.", "G"),
 ("that the food on the shelves", "Bright grocery store aisle with neatly stacked shelves of food.", ""),
 ("in a grocery store isn't poisonous.", "THE GUY happily dropping a box of cereal into his shopping cart without a second look.", "G"),
 ("We have faith that the brakes", "Close-up of a foot pressing a car brake pedal.", ""),
@@ -59,11 +60,11 @@ R["secrets"] = ("There Are Secrets in the Universe", [
 ("But we don't have faith", "THE GUY looking up at the night sky, arms crossed, skeptical frown.", "G"),
 ("in this?", "A breathtaking view of the Milky Way over mountains, perfect and vast.", ""),
 ("Thank you for making me", "THE GUY kneeling on a hilltop at sunrise, hands together, looking up gratefully.", "G"),
-("so wonderfully complex.", "A beautiful glowing human figure filled with tiny stars, cells and branching patterns.", ""),
+("so wonderfully complex.", "A detailed anatomical view of a human body showing the intricate network of veins, nerves, muscles and organs, softly glowing.", ""),
 ("Your workmanship is marvelous,", "Golden light breaking through clouds over a vast landscape of mountains, rivers and forest.", ""),
 ("how well I know it.", "THE GUY standing in a sunlit field with eyes closed and a peaceful smile, hand on his heart.", "G"),
-("It takes more faith", "A tiny person standing at the edge of a huge cosmic scene of galaxies and stars, looking up.", ""),
-("not to believe in God.", "Rays of warm light streaming down from the sky onto a quiet earth, sunrise over hills.", ""),
+("It takes more faith", "THE GUY, small in the frame, standing at the edge of a huge cosmic scene of galaxies and stars, looking up.", "G"),
+("not to believe in God.", "THE GUY standing alone on a hilltop at sunrise, looking up at golden rays of light breaking through the clouds, humbled.", "G"),
 ])
 disp = lambda s: re.sub(r"\{([^|}]*)\|[^}]*\}", r"\1", s)
 for k, (title, sc) in R.items():

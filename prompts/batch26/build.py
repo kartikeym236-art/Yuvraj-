@@ -71,3 +71,20 @@ for k,(title,sc) in R.items():
     open(f"{k}_script_aligned.txt","w").write(" ".join(s[0] for s in sc)+"\n")
     open(f"{k}_script.txt","w").write(" ".join(disp(s[0]) for s in sc)+"\n")
     print(k,len(sc),len(" ".join(disp(s[0]) for s in sc).split()))
+
+# 2x2 grid version: one prompt makes 4 panels (split afterwards into 4 square images)
+G = ("A 2x2 grid of FOUR separate square panels in one square 1:1 image, each panel exactly one quarter of the image, divided by a thin "
+     "straight plain white gutter line (no borders, frames or numbers). All four panels share the exact same art style and the same characters. ")
+for k, (title, sc) in R.items():
+    out = [f"# {title}: 2x2 grid prompts ({len(sc)} scenes in {(len(sc)+3)//4} prompts)\n",
+           "Each prompt makes one image with 4 panels (top-left, top-right, bottom-left, bottom-right). Upload the grids as they are; I split them.\n", "---\n"]
+    pos = ["TOP-LEFT", "TOP-RIGHT", "BOTTOM-LEFT", "BOTTOM-RIGHT"]
+    for g in range(0, len(sc), 4):
+        ch = sc[g:g+4]
+        head = " / ".join(f'{g+i+1}. "{disp(s[0])}"' for i, s in enumerate(ch))
+        body = G + STYLE + " Panels: " + " ".join(
+            f"{pos[i]} panel: {s[1]}{(' Its only text is the small hand-lettered label ' + chr(34) + s[2] + chr(34) + '.') if len(s) > 2 else ''}" for i, s in enumerate(ch))
+        if len(ch) < 4: body += " " + " ".join(f"{pos[i]} panel: a calm empty lakeside landscape with hills." for i in range(len(ch), 4))
+        body += " No other text or letters anywhere in the image."
+        out.append(f"### Grid {g//4+1}: {head}\n\n```\n{body}\n```\n")
+    open(f"{k}_grid_prompts.md", "w").write("\n".join(out))

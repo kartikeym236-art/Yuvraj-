@@ -36,7 +36,7 @@ Read it top to bottom at your normal pace (target 12–15 minutes). You can reco
 21. In Israel, Gadi Eisenkot has told the president he can form a new government, which would end Benjamin Netanyahu's time in power.
 22. The Knesset must vote within seven days, and the confidence vote is expected no earlier than Wednesday.
 23. Eisenkot was Israel's military chief from two thousand fifteen to two thousand nineteen. His son was killed fighting in Gaza in two thousand twenty-three.
-24. Eisenkot is a former army chief who leads the Yashar party. He may need support from Arab parties to win a majority.
+24. He now leads the Yashar party, and he may need support from Arab parties to win a majority.
 25. His party says he is open to another joint Israeli and American attack on Iran.
 26. If the vote passes, it would be the end of an era. Netanyahu is Israel's longest-serving prime minister.
 
@@ -106,7 +106,7 @@ Read it top to bottom at your normal pace (target 12–15 minutes). You can reco
 
 **NEW YORK**
 69. China has demanded that the US severely punish the children accused of beating Chinese chef Liang Jie Cai to death on a New York subway train.
-70. Liang Jie Cai died after being badly beaten on a subway train. Police say the suspects are children.
+70. Police say the suspects are children, and the case has caused anger in China and among Chinese communities in America.
 71. Thousands marched across the Brooklyn Bridge, and a thirteen-year-old has been charged.
 72. Marchers called for justice and for safer subways, and Beijing says it is watching the case closely.
 
@@ -143,10 +143,10 @@ Read it top to bottom at your normal pace (target 12–15 minutes). You can reco
 92. Wars in Ukraine and the Middle East, and rising military spending in Europe and Asia, have driven the boom.
 
 **JAPAN**
-93. Also in Japan, unusually warm rain has forced several ski resorts to close, just as the winter season was getting started.
+93. In Japan, unusually warm rain has forced several ski resorts to close, just as the winter season was getting started.
 
 **JAPAN**
-94. Japan's Prime Minister Sanae Takaichi said Japan and the US will coordinate on the yen, with the Bank of Japan expected to raise interest rates this month.
+94. Also in Japan, Prime Minister Sanae Takaichi said Japan and the US will coordinate on the yen, with the Bank of Japan expected to raise interest rates this month.
 
 **INDIA**
 95. And Indian Prime Minister Narendra Modi will visit the Czech Republic, Canada, the United States and Belgium, from the tenth to the seventeenth of December.

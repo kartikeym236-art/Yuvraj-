@@ -519,7 +519,7 @@
           ]
         },
         {
-          "say": "Eisenkot is a former army chief who leads the Yashar party. He may need support from Arab parties to win a majority.",
+          "say": "He now leads the Yashar party, and he may need support from Arab parties to win a majority.",
           "sub": "Leads the [Yashar] party",
           "show": [
             {
@@ -1588,7 +1588,7 @@
           ]
         },
         {
-          "say": "Liang Jie Cai died after being badly beaten on a subway train. Police say the suspects are children.",
+          "say": "Police say the suspects are children, and the case has caused anger in China and among Chinese communities in America.",
           "sub": "Suspects are [children]",
           "show": [
             {
@@ -2115,7 +2115,7 @@
       ],
       "beats": [
         {
-          "say": "Also in Japan, unusually warm rain has forced several ski resorts to close, just as the winter season was getting started.",
+          "say": "In Japan, unusually warm rain has forced several ski resorts to close, just as the winter season was getting started.",
           "sub": "Ski resorts [closed]",
           "show": [
             {
@@ -2157,7 +2157,7 @@
       ],
       "beats": [
         {
-          "say": "Japan's Prime Minister Sanae Takaichi said Japan and the US will coordinate on the yen, with the Bank of Japan expected to raise interest rates this month.",
+          "say": "Also in Japan, Prime Minister Sanae Takaichi said Japan and the US will coordinate on the yen, with the Bank of Japan expected to raise interest rates this month.",
           "sub": "Yen [coordination]",
           "show": [
             {

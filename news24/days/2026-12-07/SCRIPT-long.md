@@ -105,7 +105,7 @@ Read it top to bottom at your normal pace (target 12–15 minutes). You can reco
 68. More than two thousand four hundred Americans were killed in the attack, on the seventh of December, nineteen forty-one.
 
 **NEW YORK**
-69. China has demanded that the US severely punish the children accused of beating Chinese chef Liang Jie Cai to death on a New York subway train.
+69. China has demanded that the US severely punish the children accused of beating a Chinese chef to death on a New York subway train.
 70. Police say the suspects are children, and the case has caused anger in China and among Chinese communities in America.
 71. Thousands marched across the Brooklyn Bridge, and a thirteen-year-old has been charged.
 72. Marchers called for justice and for safer subways, and Beijing says it is watching the case closely.

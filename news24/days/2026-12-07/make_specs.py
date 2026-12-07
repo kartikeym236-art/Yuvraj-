@@ -176,7 +176,7 @@ stories = [
        "[1,100+] companies", badge("Until 13 December", 0.5)),
  ),
  story("USA · New York", "China demands justice for chef", {"center": [-74.0, 40.7], "span": 1.4}, NYC,
-  beat("China has demanded that the US severely punish the children accused of beating Chinese chef Liang Jie Cai to death on a New York subway train.",
+  beat("China has demanded that the US severely punish the children accused of beating a Chinese chef to death on a New York subway train.",
        "China demands [punishment]",
        hl("USA"), pin("New York", "subway attack", NYC, 0.9), S=True),
   beat("Thousands marched across the Brooklyn Bridge, and a thirteen-year-old has been charged.",

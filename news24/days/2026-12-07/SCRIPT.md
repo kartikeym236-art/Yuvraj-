@@ -53,7 +53,7 @@ Read it top to bottom in one take (target 2:50–2:55; it must stay under 3:00).
 26. China's plane maker COMAC announced orders for more than two hundred C919 passenger jets.
 
 **NEW YORK**
-27. China has demanded that the US severely punish the children accused of beating Chinese chef Liang Jie Cai to death on a New York subway train.
+27. China has demanded that the US severely punish the children accused of beating a Chinese chef to death on a New York subway train.
 28. Thousands marched across the Brooklyn Bridge, and a thirteen-year-old has been charged.
 
 **MARKETS**

@@ -1,11 +1,15 @@
-"""Two reels -> 1:1 prompts, semi-realistic cinematic painting style (less cartoonish), literal to each line. Usage: python build.py"""
+"""Two reels -> 1:1 prompts, stick-figure parchment storybook style (user references, Dec 7), literal to each line. Usage: python build.py"""
 import re
-STYLE = ("Original fictional characters only, not real people. Semi-realistic cinematic digital painting, square 1:1, full-bleed, "
-         "like a high-quality film still or editorial illustration. Realistic human proportions and natural faces, real materials and "
-         "textures, accurate real-world objects, soft painterly brushwork, natural lighting with gentle depth of field, slightly muted "
-         "warm colour grade. NOT cartoonish: no thick outlines, no big heads, no dot eyes, no chibi or anime look. "
-         "The scene must show exactly what the narration line says, clearly readable at a glance. NO text, letters, numbers or logos anywhere.")
-C = {"G": "THE GUY: realistic young man in his late twenties with curly black hair, teal-grey button-up shirt with rolled sleeves, black jeans."}
+STYLE = ("Hand-drawn storybook ink illustration, square 1:1, full-bleed, on warm aged beige parchment paper with a subtle paper grain. "
+         "Characters are simple stick figures: a large perfectly round white head with a clean black outline, two small black oval eyes, "
+         "tiny expressive eyebrows, a small simple mouth, a few short hair strands on top, faint pink blush marks, and thin black stick "
+         "arms and legs; women have long brown hair. Clothing and props drawn simply with flat muted colours. Backgrounds are detailed and "
+         "hand-inked with fine linework and soft watercolour washes in a muted earthy palette (olive and sage greens, sandy tan, dusty blue "
+         "water and hills, soft grey), gentle cream sky with small puffy clouds. Calm, warm, slightly vintage mood; clean composition with "
+         "the action clearly readable at a glance. The image must show exactly what the narration line says. No title, heading or caption.")
+NOTEXT = " No text or letters anywhere in the image."
+lab = lambda t: f' The only text in the image is the small hand-lettered label "{t}", and no title or heading.'
+C = {"G": "THE GUY: the main stick figure, a few messy hair strands on top, plain round white head."}
 R = {}
 R["miracle"] = ("Modern Life Is a Miracle", [
 ("Modern life", "THE GUY standing on a balcony at golden hour looking over a glowing modern city full of lights, planes and traffic, amazed.", "G"),
@@ -32,7 +36,7 @@ R["miracle"] = ("Modern Life Is a Miracle", [
 ("We are living inside the fantasy", "A medieval king in a castle staring in awe at a floating vision of a modern city with cars and planes.", ""),
 ("of every generation before us.", "A line of people from different eras (caveman, ancient Roman, medieval peasant, 1800s farmer) looking forward in wonder at a bright modern skyline.", ""),
 ("Do something with it.", "THE GUY rolling up his sleeves on a hilltop at sunrise, determined, looking out at the open world.", "G"),
-("Follow our page for more reels on life.", "THE GUY pointing at a big rounded blue Follow button floating beside him, a bright city skyline behind. The only text in the image is the word \"Follow\" on the button.", "G"),
+("Follow our page for more reels on life.", "THE GUY pointing at a big rounded blue Follow button floating beside him, a bright city skyline behind.", "G", "Follow"),
 ])
 R["secrets"] = ("There Are Secrets in the Universe", [
 ("This is the death of a star,", "A giant star exploding in deep space, glowing rings of gas and light spreading outward.", ""),
@@ -69,8 +73,9 @@ R["secrets"] = ("There Are Secrets in the Universe", [
 disp = lambda s: re.sub(r"\{([^|}]*)\|[^}]*\}", r"\1", s)
 for k, (title, sc) in R.items():
     out = [f"# {title}: image prompts ({len(sc)})", "", "Generate each as a square (1:1) image. Save as `001.png`, `002.png`, ... in order.", ""]
-    for i, (l, d, c) in enumerate(sc, 1):
-        p = STYLE + ("" if c else " NO people unless described.") + "\n\nScene: " + d + ("\n" + " ".join(C[x] for x in c) if c else "")
+    for i, t in enumerate(sc, 1):
+        l, d, c = t[:3]
+        p = STYLE + " Scene: " + d + (" " + " ".join(C[x] for x in c) if c else "") + (lab(t[3]) if len(t) > 3 else NOTEXT)
         out += [f'## {i:03d}  ·  "{disp(l)}"', "", "```", p, "```", ""]
     open(f"{k}_image_prompts.md", "w").write("\n".join(out))
     open(f"{k}_script.txt", "w").write(" ".join(disp(s[0]) for s in sc) + "\n")

@@ -70,6 +70,6 @@ Read it top to bottom in one take (target 2:50–2:55; it must stay under 3:00).
 
 ---
 
-Pronunciation: Houthis = "HOO-theez" · Al Faisaliah = "al fai-sa-LEE-ah" · Farasan = "fa-ra-SAN" · Sanaa = "sa-NAH" · Fogas = "FOH-gas" · Gadi Eisenkot = "GAH-dee AY-zen-kot" · Knesset = "K'NESS-et" · Andy Burnham = "BUR-num" · Reko Diq = "RAY-ko DEEK" · Dakar = "da-KAR" · Adama Barrow = "a-DAH-ma BAR-oh" · Zhuhai = "joo-HY" · COMAC = "KOH-mak" · C919 = "C nine one nine" · Liang Jie Cai = "lee-ANG jyeh TSAI" · Isack Hadjar = "EE-sak ad-JAR"
+Pronunciation: Houthis = "HOO-theez" · Al Faisaliah = "al fai-sa-LEE-ah" · Farasan = "fa-ra-SAN" · Sanaa = "sa-NAH" · Fogas = "FOH-gas" · Gadi Eisenkot = "GAH-dee AY-zen-kot" · Knesset = "K'NESS-et" · Andy Burnham = "BUR-num" · Reko Diq = "RAY-ko DEEK" · Dakar = "da-KAR" · Adama Barrow = "a-DAH-ma BAR-oh" · Zhuhai = "joo-HY" · COMAC = "KOH-mak" · C919 = "C nine one nine" · Isack Hadjar = "EE-sak ad-JAR"
 
 Recording: any format (m4a, mp3, wav). Quiet room, phone close to your mouth, no music behind it.

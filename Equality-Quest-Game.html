@@ -1,0 +1,247 @@
+<title>Equality Quest</title>
+<meta name="claude:search" content="A study game for the Equality unit of political theory. You run laps on a race track by answering quick questions on Sen, Rawls, Dworkin, Tawney, Bernard Williams, luck egalitarianism, opportunity versus outcome and India's equality articles. Each round opens with a short revision card, every answer explains the fact, and the finish shows what to revise. Like a quiz race or flashcard sprint.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Equality Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · The basics",learn:`<ul>
+<li>Equality is <b>not identical treatment</b>. It means equal moral worth, and no one held back by <b>arbitrary factors</b>: caste, gender, race, birth.</li>
+<li><b>Amartya Sen</b> (<i>Equality of What?</i>, 1979) → the real question is equality <i>of what</i>: opportunity, outcome, resources, welfare or capabilities?</li>
+<li><b>Types:</b> natural · social · economic · <b>legal</b> (equality before law + equal protection of laws) · <b>political</b> (one person, one vote).</li>
+<li><b>Features:</b> no special privileges · equal opportunity · no arbitrary discrimination · proportionality · substantive fairness.</li></ul>`},
+ {n:"Lap 2 · Opportunity or outcome?",learn:`<div class="tbl"><table><tr><th></th><th>Opportunity</th><th>Outcome</th></tr>
+<tr><td>Image</td><td>A fair race, same starting line</td><td>Everyone reaches the finish together</td></tr>
+<tr><td>Who</td><td>Liberals: Locke, Hayek, Nozick; Rawls' "fair equality"</td><td>Socialists, Marxists, Tawney, Babeuf</td></tr>
+<tr><td>Plus</td><td>Rewards merit, effort, freedom</td><td>Tackles deep inherited inequality</td></tr>
+<tr><td>Minus</td><td>Ignores background: poverty, caste, schooling</td><td>Kills incentive; needs heavy state (Hayek, <i>Road to Serfdom</i>)</td></tr></table></div>
+<ul><li><b>Formal</b> opportunity = no legal barrier (anyone may sit UPSC). <b>Substantive / fair</b> (Rawls) = similar talent + effort → similar chances whatever your class; needs education, health, support.</li></ul>`},
+ {n:"Lap 3 · The critics",learn:`<ul>
+<li><b>Bernard Williams</b> (<i>The Idea of Equality</i>, 1962) → warrior caste opens its posts to all, but only the well-fed rich pass the strength test: equal only on paper.</li>
+<li><b>R.H. Tawney</b> (<i>Equality</i>, 1931) → "<b>tadpole philosophy</b>": millions of tadpoles are told they can become frogs; very few ever do.</li>
+<li><b>Michael Young</b> (<i>The Rise of the Meritocracy</i>, 1958) and <b>Michael Sandel</b> (<i>The Tyranny of Merit</i>, 2020) → "merit" itself reflects inherited advantage.</li>
+<li><b>Egalitarianism</b> → treat people as equals; undeserved inequality is unjust.</li></ul>`},
+ {n:"Lap 4 · Luck, resources, capabilities",learn:`<ul>
+<li><b>Background inequalities</b> (caste, class, gender, race, disability, region) are <b>morally arbitrary</b>: not chosen, not deserved (<b>Rawls</b>).</li>
+<li><b>Luck egalitarianism</b> (Dworkin, G.A. Cohen, Arneson) → compensate <b>brute luck</b> (circumstances), not <b>option luck</b> (your own choices).</li>
+<li><b>Dworkin</b>, equality of resources → imaginary auction with <b>equal clamshells</b> + insurance against handicaps; <b>endowment-insensitive, ambition-sensitive</b>.</li>
+<li><b>Sen</b>, capability approach → equalise what people can actually <i>do and be</i>; a disabled person needs more resources for the same capability.</li>
+<li><b>Elizabeth Anderson</b> (<i>What is the Point of Equality?</i>, 1999) → relational / democratic equality.</li></ul>`},
+ {n:"Lap 5 · Different to be equal",learn:`<ul>
+<li><b>Differentiated treatment</b> = treating people differently <i>to</i> treat them as equals: ramps, maternity leave, progressive tax, reservation, tribal schemes.</li>
+<li><b>Aristotle</b> → treat equals equally, unequals in proportion to relevant difference. <b>Rawls</b>' difference principle → inequality allowed only if it benefits the least advantaged.</li>
+<li><b>Constitution:</b> Art 14 equality before law + equal protection · 15(1) no discrimination, but 15(3) women & children, 15(4)/(5) SC/ST/OBC · 16(4) job reservation · 17 abolishes untouchability · 46 (DPSP) weaker sections.</li>
+<li><b>State of Kerala v. N.M. Thomas</b> (1976) → reservation is not an exception to equality but a facet of it.</li></ul>`}
+];
+const OP=["Opportunity","Outcome"],BL=["Brute luck","Option luck"];
+const Q=[
+ [0,"In political theory, equality means…",["Equal moral worth, with no one held back by arbitrary factors","Identical treatment for everyone","Equal income for every citizen","Abolishing all differences"],0,"Equality ≠ sameness. It is equal moral worth and no disadvantage from caste, gender, race or birth."],
+ [0,"Who asked \"Equality of What?\", and when?",["Amartya Sen, 1979","John Rawls, 1971","Ronald Dworkin, 1981","R.H. Tawney, 1931"],0,"Amartya Sen (Equality of What?, 1979): opportunity, outcome, resources, welfare or capabilities?"],
+ [0,"\"One person, one vote\" is which type of equality?",["Political","Legal","Economic","Natural"],0,"Political equality: equal vote and equal right to take part."],
+ [0,"Equality before law + equal protection of laws together make…",["Legal equality","Social equality","Equality of outcome","Natural equality"],0,"Legal equality, which India writes into Art 14."],
+ [0,"Which is NOT a feature of equality?",["Special privileges for a hereditary class","Prohibition of arbitrary discrimination","Proportionality","Substantive fairness"],0,"The first feature is the absence of special privileges."],
+ [1,"\"A fair race where everyone starts at the same line\"",OP,0,"The race image belongs to equality of opportunity."],
+ [1,"\"Everyone reaches the finishing line together\"",OP,1,"Outcome equality evens out the end results."],
+ [1,"Liberals: Locke, Hayek, Nozick",OP,0,"Liberals defend opportunity: positions open to talent."],
+ [1,"Socialists, Marxists, Tawney, Babeuf",OP,1,"They push for equal results in income, wealth and status."],
+ [1,"Criticism: \"ignores background like poverty, caste, schooling\"",OP,0,"Formal opportunity looks fair but ignores where people start."],
+ [1,"Criticism: \"kills incentive and needs heavy state control\"",OP,1,"The charge against outcome equality, made by Hayek."],
+ [1,"Hayek warned that forcing equal outcomes leads down…",["The Road to Serfdom","The Tyranny of Merit","The Veil of Ignorance","The Tadpole Path"],0,"Hayek, The Road to Serfdom: equalising outcomes needs a controlling state."],
+ [1,"\"Anyone may sit the UPSC exam\" is…",["Formal equality of opportunity","Substantive equality of opportunity","Equality of outcome","Equality of welfare"],0,"Formal: no legal barrier. It says nothing about who can afford coaching or schooling."],
+ [1,"Rawls' \"fair equality of opportunity\" means…",["Similar talent and effort get similar chances, whatever one's class","Everyone gets the same income","Jobs are open by law, nothing more","Merit decides everything"],0,"Substantive opportunity: needs education, health care and support."],
+ [2,"The warrior example, where only the well-fed rich pass the strength test, is from…",["Bernard Williams","R.H. Tawney","Michael Sandel","John Locke"],0,"Bernard Williams (The Idea of Equality, 1962): opportunity equal only on paper."],
+ [2,"Bernard Williams' essay is…",["The Idea of Equality, 1962","Equality, 1931","Equality of What?, 1979","The Rise of the Meritocracy, 1958"],0,"The Idea of Equality, 1962."],
+ [2,"\"Tadpole philosophy\" was Tawney's mockery of…",["Opportunity-only equality: many are told they can rise, very few do","Equality of outcome","Communism","Reservation"],0,"R.H. Tawney (Equality, 1931): millions of tadpoles, very few frogs."],
+ [2,"Tawney's book Equality came out in…",["1931","1962","1958","1999"],0,"1931."],
+ [2,"Who wrote The Rise of the Meritocracy (1958)?",["Michael Young","Michael Sandel","Bernard Williams","Richard Arneson"],0,"Michael Young coined \"meritocracy\" as a warning, not a goal."],
+ [2,"The Tyranny of Merit (2020) is by…",["Michael Sandel","Michael Young","G.A. Cohen","Elizabeth Anderson"],0,"Michael Sandel: \"merit\" mirrors inherited advantage."],
+ [2,"The core claim of egalitarianism is…",["Treat people as equals; undeserved inequality is unjust","Everyone must earn the same","The state must own property","Merit alone should decide rewards"],0,"Egalitarianism: equal regard, and no inequality people did not deserve."],
+ [3,"Born into a poor family",BL,0,"Circumstance you didn't choose: brute luck, so compensate."],
+ [3,"Lost savings in a risky bet you chose to make",BL,1,"Your own choice: option luck, so no compensation."],
+ [3,"Disability from birth",BL,0,"Brute luck. Dworkin's insurance idea covers handicaps."],
+ [3,"Chose leisure over paid work",BL,1,"Option luck: ambition-sensitive outcomes are fair."],
+ [3,"The caste you were born into",BL,0,"Brute luck: a morally arbitrary background inequality."],
+ [3,"Rawls calls background inequalities morally arbitrary because…",["Nobody chose or deserved them","They are illegal","They are rare","They come from bad choices"],0,"Caste, class, gender, region: unchosen and undeserved."],
+ [3,"Which of these is NOT a luck egalitarian?",["Michael Young","Ronald Dworkin","G.A. Cohen","Richard Arneson"],0,"Dworkin, Cohen and Arneson are luck egalitarians. Young wrote on meritocracy."],
+ [3,"In Dworkin's auction, everyone starts with equal…",["Clamshells","Votes","Land","Wages"],0,"Equal clamshells to bid with, plus an insurance market against handicaps."],
+ [3,"Dworkin wants distribution to be…",["Endowment-insensitive, ambition-sensitive","Ambition-insensitive, endowment-sensitive","Equal in outcome","Based on welfare"],0,"Don't reward what you were born with; do reflect what you chose."],
+ [3,"Sen's capability approach equalises…",["What people can actually do and be","Money only","Happiness","Legal rights only"],0,"Capabilities: being healthy, educated, mobile. A disabled person needs more resources for the same capability."],
+ [3,"What is the Point of Equality? (1999), arguing for relational equality, is by…",["Elizabeth Anderson","Amartya Sen","Ronald Dworkin","G.A. Cohen"],0,"Elizabeth Anderson: relational / democratic equality."],
+ [4,"Ramps for wheelchair users are an example of…",["Differentiated treatment","Formal equality","Equality of outcome","Option luck"],0,"Treating people differently in order to treat them as equals."],
+ [4,"\"Treat equals equally and unequals in proportion to their relevant difference\"",["Aristotle","Locke","Hayek","Sandel"],0,"Aristotle: proportional equality."],
+ [4,"Rawls' difference principle allows inequality only if…",["It benefits the least advantaged","Everyone agrees to it","It rewards merit","The market produces it"],0,"Inequalities must work to the advantage of the worst-off."],
+ [4,"Equality before law and equal protection of laws is Article…",["14","17","16(4)","46"],0,"Art 14."],
+ [4,"Abolition of untouchability is Article…",["17","15(3)","14","16(4)"],0,"Art 17."],
+ [4,"Special provisions for women and children are Article…",["15(3)","15(4)","16(4)","46"],0,"Art 15(3). 15(4)/(5) are for SC/ST/OBC."],
+ [4,"Reservation in public jobs is Article…",["16(4)","15(1)","17","14"],0,"Art 16(4)."],
+ [4,"Promoting the weaker sections (a Directive Principle) is Article…",["46","17","15(1)","16(4)"],0,"Art 46, DPSP."],
+ [4,"State of Kerala v. N.M. Thomas (1976) held that reservation is…",["A facet of equality, not an exception to it","An exception to Art 14","Unconstitutional","Temporary charity"],0,"Reservation is part of equality itself."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("eqq",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("eqq")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>

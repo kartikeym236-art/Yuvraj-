@@ -1,0 +1,73 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,48,&H001BE0FF,&H001BE0FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,4.49,2,5,0,0,0,1
+Style: Title,Inter Display Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,-1,0,1,0,4,2,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.06,0:00:00.20,Cap,,0,0,0,,{\pos(540,960)}there
+Dialogue: 1,0:00:00.20,0:00:00.33,Cap,,0,0,0,,{\pos(540,960)}was
+Dialogue: 1,0:00:00.33,0:00:00.37,Cap,,0,0,0,,{\pos(540,960)}a
+Dialogue: 1,0:00:00.37,0:00:00.72,Cap,,0,0,0,,{\pos(540,960)}prison
+Dialogue: 1,0:00:00.72,0:00:00.84,Cap,,0,0,0,,{\pos(540,960)}where
+Dialogue: 1,0:00:00.84,0:00:00.93,Cap,,0,0,0,,{\pos(540,960)}you
+Dialogue: 1,0:00:00.93,0:00:01.06,Cap,,0,0,0,,{\pos(540,960)}could
+Dialogue: 1,0:00:01.06,0:00:01.37,Cap,,0,0,0,,{\pos(540,960)}walk
+Dialogue: 1,0:00:01.37,0:00:01.60,Cap,,0,0,0,,{\pos(540,960)}out
+Dialogue: 1,0:00:01.60,0:00:02.05,Cap,,0,0,0,,{\pos(540,960)}anytime
+Dialogue: 1,0:00:02.05,0:00:02.17,Cap,,0,0,0,,{\pos(540,960)}you
+Dialogue: 1,0:00:02.17,0:00:02.70,Cap,,0,0,0,,{\pos(540,960)}wanted
+Dialogue: 1,0:00:02.70,0:00:02.90,Cap,,0,0,0,,{\pos(540,960)}no
+Dialogue: 1,0:00:02.90,0:00:03.38,Cap,,0,0,0,,{\pos(540,960)}walls
+Dialogue: 1,0:00:03.38,0:00:03.53,Cap,,0,0,0,,{\pos(540,960)}no
+Dialogue: 1,0:00:03.53,0:00:04.10,Cap,,0,0,0,,{\pos(540,960)}locks
+Dialogue: 1,0:00:04.10,0:00:04.21,Cap,,0,0,0,,{\pos(540,960)}and
+Dialogue: 1,0:00:04.21,0:00:04.30,Cap,,0,0,0,,{\pos(540,960)}in
+Dialogue: 1,0:00:04.30,0:00:04.34,Cap,,0,0,0,,{\pos(540,960)}a
+Dialogue: 1,0:00:04.34,0:00:04.72,Cap,,0,0,0,,{\pos(540,960)}hundred
+Dialogue: 1,0:00:04.72,0:00:05.10,Cap,,0,0,0,,{\pos(540,960)}years
+Dialogue: 1,0:00:05.10,0:00:05.29,Cap,,0,0,0,,{\pos(540,960)}not
+Dialogue: 1,0:00:05.29,0:00:05.67,Cap,,0,0,0,,{\pos(540,960)}one
+Dialogue: 1,0:00:05.67,0:00:06.10,Cap,,0,0,0,,{\pos(540,960)}prisoner
+Dialogue: 1,0:00:06.10,0:00:06.41,Cap,,0,0,0,,{\pos(540,960)}ever
+Dialogue: 1,0:00:06.41,0:00:07.01,Cap,,0,0,0,,{\pos(540,960)}escaped
+Dialogue: 1,0:00:07.01,0:00:07.18,Cap,,0,0,0,,{\pos(540,960)}want
+Dialogue: 1,0:00:07.18,0:00:07.24,Cap,,0,0,0,,{\pos(540,960)}to
+Dialogue: 1,0:00:07.24,0:00:07.38,Cap,,0,0,0,,{\pos(540,960)}know
+Dialogue: 1,0:00:07.38,0:00:07.86,Cap,,0,0,0,,{\pos(540,960)}why?
+Dialogue: 1,0:00:07.86,0:00:08.11,Cap,,0,0,0,,{\pos(540,960)}ask
+Dialogue: 1,0:00:08.11,0:00:08.66,Cap,,0,0,0,,{\pos(540,960)}yourself
+Dialogue: 1,0:00:08.66,0:00:08.86,Cap,,0,0,0,,{\pos(540,960)}that
+Dialogue: 1,0:00:08.86,0:00:09.17,Cap,,0,0,0,,{\pos(540,960)}prison
+Dialogue: 1,0:00:09.17,0:00:09.29,Cap,,0,0,0,,{\pos(540,960)}is
+Dialogue: 1,0:00:09.29,0:00:09.39,Cap,,0,0,0,,{\pos(540,960)}your
+Dialogue: 1,0:00:09.39,0:00:09.79,Cap,,0,0,0,,{\pos(540,960)}comfort
+Dialogue: 1,0:00:09.79,0:00:10.24,Cap,,0,0,0,,{\pos(540,960)}zone
+Dialogue: 1,0:00:10.24,0:00:10.42,Cap,,0,0,0,,{\pos(540,960)}and
+Dialogue: 1,0:00:10.42,0:00:10.80,Cap,,0,0,0,,{\pos(540,960)}you
+Dialogue: 1,0:00:10.80,0:00:10.90,Cap,,0,0,0,,{\pos(540,960)}are
+Dialogue: 1,0:00:10.90,0:00:11.00,Cap,,0,0,0,,{\pos(540,960)}the
+Dialogue: 1,0:00:11.00,0:00:11.61,Cap,,0,0,0,,{\pos(540,960)}prisoner
+Dialogue: 1,0:00:11.61,0:00:12.06,Cap,,0,0,0,,{\pos(540,960)}so
+Dialogue: 1,0:00:12.06,0:00:12.20,Cap,,0,0,0,,{\pos(540,960)}when
+Dialogue: 1,0:00:12.20,0:00:12.23,Cap,,0,0,0,,{\pos(540,960)}are
+Dialogue: 1,0:00:12.23,0:00:12.37,Cap,,0,0,0,,{\pos(540,960)}you
+Dialogue: 1,0:00:12.37,0:00:12.57,Cap,,0,0,0,,{\pos(540,960)}going
+Dialogue: 1,0:00:12.57,0:00:12.69,Cap,,0,0,0,,{\pos(540,960)}to
+Dialogue: 1,0:00:12.69,0:00:13.24,Cap,,0,0,0,,{\pos(540,960)}escape?
+Dialogue: 1,0:00:13.24,0:00:13.57,Cap,,0,0,0,,{\pos(540,960)}follow
+Dialogue: 1,0:00:13.57,0:00:13.70,Cap,,0,0,0,,{\pos(540,960)}our
+Dialogue: 1,0:00:13.70,0:00:14.02,Cap,,0,0,0,,{\pos(540,960)}page
+Dialogue: 1,0:00:14.02,0:00:14.13,Cap,,0,0,0,,{\pos(540,960)}for
+Dialogue: 1,0:00:14.13,0:00:14.38,Cap,,0,0,0,,{\pos(540,960)}more
+Dialogue: 1,0:00:14.38,0:00:14.71,Cap,,0,0,0,,{\pos(540,960)}reels
+Dialogue: 1,0:00:14.71,0:00:14.84,Cap,,0,0,0,,{\pos(540,960)}on
+Dialogue: 1,0:00:14.84,0:00:15.09,Cap,,0,0,0,,{\pos(540,960)}self
+Dialogue: 1,0:00:15.09,0:00:15.75,Cap,,0,0,0,,{\pos(540,960)}improvement
+Dialogue: 0,0:00:00.00,0:00:16.75,Title,,0,0,0,,{\pos(540,392)\fs66}THE PRISON YOU CAN {\c&H00066EFB}ESCAPE{\c&H00FFFFFF}

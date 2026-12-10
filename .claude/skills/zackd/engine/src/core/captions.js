@@ -17,7 +17,7 @@ export function buildCards() {
       if (j < 0) j = Math.min(k, ws.length - 1);
       const nWords = c.split(/\s+/).length;
       cards.push({ text: c, line: i, s: ws[j]?.s ?? TL.lines[i].start, lastWord: Math.min(ws.length - 1, j + nWords - 1) });
-      k = j + 1;
+      k = Math.min(ws.length - 1, j + nWords);   // search the next card after this card's own words (a repeated word like "room" must not match early)
     }
   });
   cards.forEach((c, n) => {

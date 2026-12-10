@@ -1,0 +1,69 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "girlfriends",
+ "cover": 1.0,
+ "title": "The Grandfather Paradox",
+ "sources": [],
+ "lines": [
+  {
+   "text": "Imagine you build a time machine and travel back to before your grandparents met.",
+   "caps": "Imagine you build a time machine | and travel back | to before your grandparents met."
+  },
+  {
+   "text": "And you stop them from ever meeting.",
+   "caps": "And you stop them | from ever meeting."
+  },
+  {
+   "text": "Now your parent is never born.",
+   "caps": "Now your parent | is never born."
+  },
+  {
+   "text": "Which means you are never born.",
+   "caps": "Which means | you are never born."
+  },
+  {
+   "text": "But if you were never born, who travelled back in time to stop them?",
+   "caps": "But if you were never born, | who travelled back in time | to stop them?"
+  },
+  {
+   "text": "And if nobody stopped them, they meet, your parent is born, you are born,",
+   "caps": "And if nobody stopped them, | they meet, | your parent is born, | you are born,"
+  },
+  {
+   "text": "and you travel back again.",
+   "caps": "and you travel back again."
+  },
+  {
+   "text": "The loop never ends.",
+   "caps": "The loop never ends."
+  },
+  {
+   "text": "Physicists have a few escape routes.",
+   "caps": "Physicists have a few escape routes."
+  },
+  {
+   "text": "Maybe the universe simply won't let it happen.",
+   "caps": "Maybe the universe | simply won't let it happen."
+  },
+  {
+   "text": "You slip, you miss the train, something always stops you.",
+   "caps": "You slip, you miss the train, | something always stops you."
+  },
+  {
+   "text": "Or maybe, the moment you change the past, you split off into a new timeline.",
+   "caps": "Or maybe, | the moment you change the past, you split off | into a new timeline."
+  },
+  {
+   "text": "Either way, you might visit the past, but you can never erase yourself from it.",
+   "caps": "Either way, | you might visit the past, | but you can never erase yourself from it."
+  },
+  {
+   "text": "If you want more paradoxes to blow your mind, then make sure to follow our page Things Explained.",
+   "caps": "If you want more paradoxes to blow your mind, | then make sure to follow our page | Things Explained."
+  }
+ ]
+}

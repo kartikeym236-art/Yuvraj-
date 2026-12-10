@@ -1,0 +1,69 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "girlfriends",
+ "cover": 1.0,
+ "title": "Hilbert's Infinite Hotel",
+ "sources": [],
+ "lines": [
+  {
+   "text": "Imagine a hotel with infinite rooms, and every single room is full.",
+   "caps": "Imagine a hotel | with infinite rooms, | and every single room | is full."
+  },
+  {
+   "text": "A new guest arrives.",
+   "caps": "A new guest arrives."
+  },
+  {
+   "text": "The manager says, no problem.",
+   "caps": "The manager says, | no problem."
+  },
+  {
+   "text": "He asks every guest to move one room up.",
+   "caps": "He asks every guest | to move one room up."
+  },
+  {
+   "text": "Room one goes to room two, room two to room three, forever.",
+   "caps": "Room one goes to room two, | room two to room three, | forever."
+  },
+  {
+   "text": "Now room one is empty, and the new guest walks in.",
+   "caps": "Now room one is empty, | and the new guest walks in."
+  },
+  {
+   "text": "Then, a bus arrives with infinitely many new guests.",
+   "caps": "Then, | a bus arrives | with infinitely many new guests."
+  },
+  {
+   "text": "Still no problem.",
+   "caps": "Still no problem."
+  },
+  {
+   "text": "Everyone moves to double their room number.",
+   "caps": "Everyone moves | to double their room number."
+  },
+  {
+   "text": "One goes to two, two goes to four, three goes to six.",
+   "caps": "One goes to two, | two goes to four, | three goes to six."
+  },
+  {
+   "text": "Now every odd room is empty, and there are infinitely many of them.",
+   "caps": "Now every odd room is empty, | and there are infinitely many of them."
+  },
+  {
+   "text": "The hotel is always full, and it always has room.",
+   "caps": "The hotel is always full, | and it always has room."
+  },
+  {
+   "text": "Because infinity plus one is still infinity.",
+   "caps": "Because infinity plus one | is still infinity."
+  },
+  {
+   "text": "If you want more paradoxes to blow your mind, then make sure to follow our page Things Explained.",
+   "caps": "If you want more paradoxes to blow your mind, | then make sure to follow our page | Things Explained."
+  }
+ ]
+}

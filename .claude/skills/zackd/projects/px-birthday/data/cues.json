@@ -1,0 +1,80 @@
+{
+ "duration": 45.68,
+ "cues": [
+  {
+   "t": 3.22,
+   "type": "boing",
+   "gain": 0.25
+  },
+  {
+   "t": 4.24,
+   "type": "slam",
+   "gain": 0.3
+  },
+  {
+   "t": 7.66,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 11.18,
+   "type": "slam",
+   "gain": 0.35
+  },
+  {
+   "t": 15.14,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 16.68,
+   "type": "sparkle",
+   "gain": 0.3
+  },
+  {
+   "t": 17.9,
+   "type": "pop",
+   "gain": 0.3
+  },
+  {
+   "t": 21.36,
+   "type": "zip",
+   "gain": 0.22
+  },
+  {
+   "t": 26.88,
+   "type": "slam",
+   "gain": 0.3
+  },
+  {
+   "t": 32.11,
+   "type": "sparkle",
+   "gain": 0.35
+  },
+  {
+   "t": 34.86,
+   "type": "zip",
+   "gain": 0.25
+  },
+  {
+   "t": 37.62,
+   "type": "pop",
+   "gain": 0.28
+  },
+  {
+   "t": 37.92,
+   "type": "pop",
+   "gain": 0.28
+  },
+  {
+   "t": 39.78,
+   "type": "slam",
+   "gain": 0.3
+  },
+  {
+   "t": 44.35,
+   "type": "slam",
+   "gain": 0.3
+  }
+ ]
+}

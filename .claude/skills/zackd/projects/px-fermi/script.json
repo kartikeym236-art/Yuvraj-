@@ -1,0 +1,69 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "girlfriends",
+ "cover": 1.0,
+ "title": "The Fermi Paradox",
+ "sources": [],
+ "lines": [
+  {
+   "text": "Our galaxy has hundreds of billions of stars.",
+   "caps": "Our galaxy has | hundreds of billions of stars."
+  },
+  {
+   "text": "Most of them have planets, and billions could be a lot like Earth.",
+   "caps": "Most of them have planets, | and billions could be | a lot like Earth."
+  },
+  {
+   "text": "Many of those stars are billions of years older than our Sun.",
+   "caps": "Many of those stars | are billions of years older | than our Sun."
+  },
+  {
+   "text": "Even a slow civilization could have spread across the whole galaxy by now.",
+   "caps": "Even a slow civilization | could have spread | across the whole galaxy | by now."
+  },
+  {
+   "text": "So, where is everybody?",
+   "caps": "So, | where is everybody?"
+  },
+  {
+   "text": "This is the Fermi Paradox.",
+   "caps": "This is the Fermi Paradox."
+  },
+  {
+   "text": "The universe should be full of life, but we've heard nothing.",
+   "caps": "The universe | should be full of life, | but we've heard nothing."
+  },
+  {
+   "text": "Not a signal. Not a visitor.",
+   "caps": "Not a signal. | Not a visitor."
+  },
+  {
+   "text": "Maybe life is incredibly rare.",
+   "caps": "Maybe life | is incredibly rare."
+  },
+  {
+   "text": "Maybe civilizations destroy themselves before they reach the stars.",
+   "caps": "Maybe civilizations | destroy themselves | before they reach the stars."
+  },
+  {
+   "text": "Maybe they're out there, staying silent on purpose.",
+   "caps": "Maybe they're out there, | staying silent | on purpose."
+  },
+  {
+   "text": "Or maybe, we're the first.",
+   "caps": "Or maybe, | we're the first."
+  },
+  {
+   "text": "And that might be the scariest answer of all.",
+   "caps": "And that might be | the scariest answer of all."
+  },
+  {
+   "text": "If you want more paradoxes to blow your mind, then make sure to follow our page Things Explained.",
+   "caps": "If you want more paradoxes to blow your mind, | then make sure to follow our page | Things Explained."
+  }
+ ]
+}

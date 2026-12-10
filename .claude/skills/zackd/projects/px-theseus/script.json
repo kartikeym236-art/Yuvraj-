@@ -1,0 +1,69 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "girlfriends",
+ "cover": 1.0,
+ "title": "The Ship of Theseus",
+ "sources": [],
+ "lines": [
+  {
+   "text": "Imagine a wooden ship that sails for a hundred years.",
+   "caps": "Imagine a wooden ship | that sails for a hundred years."
+  },
+  {
+   "text": "Every time a plank rots, it's replaced with a brand new one.",
+   "caps": "Every time a plank rots, | it's replaced | with a brand new one."
+  },
+  {
+   "text": "Until one day, not a single original piece is left.",
+   "caps": "Until one day, | not a single original piece | is left."
+  },
+  {
+   "text": "So, is it still the same ship?",
+   "caps": "So, | is it still the same ship?"
+  },
+  {
+   "text": "Now here's the twist.",
+   "caps": "Now here's the twist."
+  },
+  {
+   "text": "Someone collected every old plank and rebuilt the original ship, piece by piece.",
+   "caps": "Someone collected | every old plank | and rebuilt the original ship, | piece by piece."
+  },
+  {
+   "text": "Now there are two ships.",
+   "caps": "Now there are two ships."
+  },
+  {
+   "text": "Which one is the real one?",
+   "caps": "Which one is the real one?"
+  },
+  {
+   "text": "The one with the history, or the one with the original wood?",
+   "caps": "The one with the history, | or the one | with the original wood?"
+  },
+  {
+   "text": "And this isn't just about boats.",
+   "caps": "And this isn't just about boats."
+  },
+  {
+   "text": "Many of the cells in your body are replaced over the years.",
+   "caps": "Many of the cells in your body | are replaced | over the years."
+  },
+  {
+   "text": "So, are you still the same person you were ten years ago?",
+   "caps": "So, | are you still the same person you were | ten years ago?"
+  },
+  {
+   "text": "Or are you just a ship that kept the same name?",
+   "caps": "Or are you just a ship | that kept the same name?"
+  },
+  {
+   "text": "If you want more paradoxes to blow your mind, then make sure to follow our page Things Explained.",
+   "caps": "If you want more paradoxes to blow your mind, | then make sure to follow our page | Things Explained."
+  }
+ ]
+}

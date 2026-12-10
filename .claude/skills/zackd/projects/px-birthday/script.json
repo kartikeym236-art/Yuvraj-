@@ -1,0 +1,61 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.26,
+ "music": "girlfriends",
+ "cover": 1.0,
+ "title": "The Birthday Paradox",
+ "sources": [],
+ "lines": [
+  {
+   "text": "How many people do you need in a room for two of them to share a birthday?",
+   "caps": "How many people | do you need in a room | for two of them | to share a birthday?"
+  },
+  {
+   "text": "There are three hundred and sixty five days in a year, so most people guess around one hundred and eighty.",
+   "caps": "There are three hundred and sixty five days in a year, | so most people guess | around one hundred and eighty."
+  },
+  {
+   "text": "The real answer is just twenty three.",
+   "caps": "The real answer | is just twenty three."
+  },
+  {
+   "text": "With twenty three people, the chance is already over fifty percent.",
+   "caps": "With twenty three people, | the chance is already | over fifty percent."
+  },
+  {
+   "text": "With seventy people, it's ninety nine point nine percent.",
+   "caps": "With seventy people, | it's ninety nine point nine percent."
+  },
+  {
+   "text": "The trick is, you're not comparing yourself to everyone.",
+   "caps": "The trick is, | you're not comparing yourself | to everyone."
+  },
+  {
+   "text": "You're comparing everyone to everyone.",
+   "caps": "You're comparing | everyone to everyone."
+  },
+  {
+   "text": "Twenty three people make two hundred and fifty three different pairs.",
+   "caps": "Twenty three people | make two hundred and fifty three | different pairs."
+  },
+  {
+   "text": "And every single pair is another chance for a match.",
+   "caps": "And every single pair | is another chance | for a match."
+  },
+  {
+   "text": "Our brains think in straight lines, but pairs grow much faster than people.",
+   "caps": "Our brains think in straight lines, | but pairs grow much faster | than people."
+  },
+  {
+   "text": "So, that crazy coincidence? It's often just math.",
+   "caps": "So, that crazy coincidence? | It's often just math."
+  },
+  {
+   "text": "If you want more paradoxes to blow your mind, then make sure to follow our page Things Explained.",
+   "caps": "If you want more paradoxes to blow your mind, | then make sure to follow our page | Things Explained."
+  }
+ ]
+}

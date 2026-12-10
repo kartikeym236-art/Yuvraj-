@@ -1,0 +1,259 @@
+<title>Justice Quest</title>
+<meta name="claude:search" content="A study game for the Justice unit of political theory. You run laps on a race track by answering quick questions on procedural and substantive justice, Rawls' original position, veil of ignorance and two principles, and his critics Nozick, Sandel, Walzer, Okin and Sen. Each round opens with a short revision card, every answer explains the fact, and the finish shows what to revise. Like a quiz race or flashcard sprint.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Justice Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · The basics",learn:`<ul>
+<li>Core idea: justice means <b>giving each person their due</b>. <b>Rawls</b>: "the first virtue of social institutions, as truth is of systems of thought".</li>
+<li>The big question: is justice about <b>fair rules</b> (procedure) or <b>fair results</b> (substance)?</li>
+<li><b>Plato</b> (<i>Republic</i>) → justice = each class doing its own function; harmony of the soul.</li>
+<li><b>Aristotle</b> → (1) <b>distributive</b> justice: according to merit, in proportion; (2) <b>corrective</b> justice: correcting wrongs, repairing the harm.</li>
+<li><b>Utilitarians</b> (Bentham, Mill) → greatest happiness of the greatest number.</li>
+<li><b>Features:</b> fairness and impartiality (giving each their due) · proportionality · rule of law · balance of rights and duties · social harmony and protection of the vulnerable · dynamic.</li></ul>`},
+ {n:"Lap 2 · Procedural or substantive?",learn:`<div class="tbl"><table><tr><th></th><th>Procedural</th><th>Substantive (distributive / social)</th></tr>
+<tr><td>Focus</td><td>Fairness of rules and process</td><td>Fairness of outcomes and distribution</td></tr>
+<tr><td>Test</td><td>Were the rules fair and applied impartially?</td><td>Is the final pattern of goods fair (need, desert, equality)?</td></tr>
+<tr><td>Thinkers</td><td>Hayek (market outcomes aren't "unjust": "mirage of social justice"), Nozick</td><td>Rawls (partly), Marx ("from each according to his ability, to each according to his needs"), Sen</td></tr>
+<tr><td>State</td><td>Minimal; rule of law</td><td>Welfare state; redistribution</td></tr>
+<tr><td>Weakness</td><td>Fair rules can still produce huge inequality</td><td>Can restrict liberty and property</td></tr></table></div>
+<ul><li><b>Rawls' three types:</b> <b>perfect</b> (independent standard + a procedure that guarantees it: cake-cutting, the cutter takes the last piece) · <b>imperfect</b> (standard, but no guaranteed procedure: a criminal trial may err) · <b>pure</b> (no independent standard; a fair procedure makes any result fair: gambling / lottery). Rawls wants the basic structure to work like pure procedural justice once the principles are fair.</li>
+<li><b>Nozick</b> → <b>historical</b> principles (how did you get it?) vs <b>end-state / patterned</b> principles (what is the final pattern?). "Liberty upsets patterns": <b>Wilt Chamberlain</b>, fans freely pay to watch him, so any pattern is upset.</li></ul>`},
+ {n:"Lap 3 · Rawls' method",learn:`<ul>
+<li><b>Rawls</b>: <i>A Theory of Justice</i> (1971) → <b>justice as fairness</b>; then <i>Political Liberalism</i> (1993) and <i>The Law of Peoples</i> (1999). His theory is a reply to <b>utilitarianism</b>.</li>
+<li><b>Social contract</b> tradition (Locke, Rousseau, Kant).</li>
+<li><b>Original position</b> → a hypothetical meeting where people choose principles of justice.</li>
+<li><b>Veil of ignorance</b> → they don't know their class, race, gender, talents, religion or idea of the good life, so they can't favour themselves: the choice is impartial.</li>
+<li>They know general facts (economics, psychology) and want <b>primary goods</b>: rights, liberties, opportunities, income, wealth and the bases of self-respect.</li>
+<li><b>Maximin rule</b> → maximise the minimum: make the worst possible position as good as possible.</li></ul>`},
+ {n:"Lap 4 · The two principles",learn:`<ul>
+<li><b>(a) Equal liberty principle</b> → each person has an equal right to the most extensive scheme of basic liberties compatible with the same for all (speech, conscience, vote, person, property).</li>
+<li><b>(b)(i) Fair equality of opportunity</b> → offices and positions open to all under fair conditions.</li>
+<li><b>(b)(ii) Difference principle</b> → social and economic inequalities are allowed only if they are to the greatest benefit of the <b>least advantaged</b>.</li>
+<li><b>Lexical (priority) order</b> → (a) &gt; (b)(i) &gt; (b)(ii). Liberty can't be traded for economic gain.</li></ul>`},
+ {n:"Lap 5 · Rawls' critics",learn:`<div class="tbl"><table><tr><th>Critic</th><th>Main objection</th></tr>
+<tr><td><b>Nozick</b>, libertarian (<i>Anarchy, State and Utopia</i>, 1974)</td><td>Entitlement theory: holdings are just if (1) justly acquired, (2) justly transferred, (3) past injustice rectified. Redistribution violates self-ownership: "taxation of earnings is on a par with forced labour". Only a minimal "night-watchman" state. Rawls treats talent as "common assets", ignoring the separateness of persons.</td></tr>
+<tr><td><b>Communitarians</b>: Sandel (<i>Liberalism and the Limits of Justice</i>, 1982), MacIntyre (<i>After Virtue</i>, 1981), Walzer (<i>Spheres of Justice</i>, 1983)</td><td>Rawls assumes an "unencumbered self" detached from community, but we are embedded, situated selves. Justice can't be neutral about the good. Goods (health, money, office) have different spheres with their own principle: <b>complex equality</b> (Walzer).</td></tr>
+<tr><td><b>Feminists</b>: Susan Moller Okin (<i>Justice, Gender and the Family</i>, 1989), Carole Pateman</td><td>Rawls ignores the family and unpaid domestic work; "heads of households" in the original position hide gender injustice. "The personal is political".</td></tr>
+<tr><td><b>Marxists</b></td><td>Rawls accepts capitalism and class; the difference principle only manages inequality. Justice talk masks exploitation.</td></tr>
+<tr><td><b>Amartya Sen</b> (<i>The Idea of Justice</i>, 2009)</td><td>Rawls is "transcendental institutionalism", searching for a perfect ideal. Sen prefers a comparative, realisation-focused approach (<b>nyaya vs niti</b>) that removes manifest injustices. Primary goods should be replaced by <b>capabilities</b>.</td></tr>
+<tr><td><b>Cosmopolitans</b> (Pogge, Beitz)</td><td>Rawls limits the difference principle to one nation; it should apply globally.</td></tr>
+<tr><td><b>Utilitarians</b> (Harsanyi)</td><td>Maximin is too risk-averse; people might gamble.</td></tr></table></div>`}
+];
+const PS=["Procedural","Substantive"],PT=["Perfect","Imperfect","Pure"];
+const Q=[
+ [0,"Justice's core idea is…",["Giving each person their due","Treating everyone identically","Obeying the ruler","Maximising wealth"],0,"Core idea: giving each person their due."],
+ [0,"\"The first virtue of social institutions, as truth is of systems of thought\"",["John Rawls","Plato","Robert Nozick","Amartya Sen"],0,"Rawls, opening A Theory of Justice."],
+ [0,"Justice as each class doing its own function, harmony of the soul, is from…",["Plato, Republic","Aristotle","Bentham","Rawls"],0,"Plato's Republic."],
+ [0,"Aristotle's justice that distributes according to merit, in proportion, is…",["Distributive justice","Corrective justice","Procedural justice","Pure justice"],0,"Distributive justice: according to merit, in proportion."],
+ [0,"Aristotle's justice that corrects wrongs and repairs harm is…",["Corrective justice","Distributive justice","Social justice","Patterned justice"],0,"Corrective justice."],
+ [0,"\"Greatest happiness of the greatest number\"",["Utilitarians: Bentham, Mill","Plato","Nozick","Marx"],0,"The utilitarian answer, which Rawls replies to."],
+ [0,"Which is NOT a feature of justice?",["Partiality to the powerful","Fairness and impartiality","Rule of law","Protection of the vulnerable"],0,"Features: fairness and impartiality, proportionality, rule of law, rights and duties, social harmony, dynamic."],
+ [1,"Focus on fairness of rules and process",PS,0,"Procedural justice."],
+ [1,"Is the final pattern of goods fair (need, desert, equality)?",PS,1,"Substantive (distributive / social) justice."],
+ [1,"Hayek: \"the mirage of social justice\"",PS,0,"Hayek: market outcomes aren't 'unjust'. Procedural side, with Nozick."],
+ [1,"Marx: \"from each according to his ability, to each according to his needs\"",PS,1,"Substantive side, with Rawls (partly) and Sen."],
+ [1,"Weakness: fair rules can still produce huge inequality",PS,0,"Procedural justice's weakness."],
+ [1,"Welfare state and redistribution",PS,1,"Substantive justice; procedural wants a minimal state."],
+ [1,"Cake-cutting: the cutter takes the last piece",PT,0,"Perfect procedural justice: independent standard + a procedure that guarantees it."],
+ [1,"Criminal trial: aims to convict only the guilty but may err",PT,1,"Imperfect procedural justice."],
+ [1,"Gambling or a lottery",PT,2,"Pure procedural justice: no independent standard; a fair procedure makes any result fair."],
+ [1,"Nozick's Wilt Chamberlain example shows that…",["Liberty upsets patterns","Taxes are fair","Markets fail","The veil is needed"],0,"Fans freely pay to watch him, so any pattern is upset."],
+ [1,"\"How did you get it?\" is Nozick's test for…",["Historical principles","End-state principles","Patterned principles","Maximin"],0,"Historical vs end-state / patterned (what is the final pattern?)."],
+ [2,"A Theory of Justice was published in…",["1971","1993","1974","1999"],0,"1971: justice as fairness."],
+ [2,"Rawls calls his theory…",["Justice as fairness","Justice as entitlement","Complex equality","Nyaya"],0,"Justice as fairness."],
+ [2,"Political Liberalism came out in…",["1993","1971","1999","1982"],0,"1993. The Law of Peoples followed in 1999."],
+ [2,"Rawls' theory is mainly a reply to…",["Utilitarianism","Marxism","Feminism","Communitarianism"],0,"He rejects sacrificing some for the greatest happiness."],
+ [2,"The hypothetical meeting where people choose principles of justice is the…",["Original position","State of nature","General will","Night-watchman state"],0,"The original position, in the social contract tradition (Locke, Rousseau, Kant)."],
+ [2,"Behind the veil of ignorance, people do NOT know their…",["Class, race, gender, talents, religion","General facts of economics","Need for primary goods","Language"],0,"So they can't favour themselves: the choice is impartial."],
+ [2,"Which is NOT a primary good?",["Happiness","Rights and liberties","Income and wealth","Bases of self-respect"],0,"Primary goods: rights, liberties, opportunities, income, wealth, bases of self-respect."],
+ [2,"The maximin rule means…",["Make the worst possible position as good as possible","Maximise total happiness","Maximise the top position","Minimise the state"],0,"Maximise the minimum."],
+ [3,"Equal right to the most extensive basic liberties compatible with the same for all",["Equal liberty principle","Difference principle","Fair equality of opportunity","Maximin"],0,"Principle (a): speech, conscience, vote, person, property."],
+ [3,"Offices and positions open to all under fair conditions",["Fair equality of opportunity","Difference principle","Equal liberty","Entitlement"],0,"Principle (b)(i)."],
+ [3,"Inequalities allowed only if they most benefit the least advantaged",["Difference principle","Equal liberty principle","Harm principle","Entitlement theory"],0,"Principle (b)(ii)."],
+ [3,"Rawls' lexical (priority) order is…",["Liberty > fair opportunity > difference","Difference > liberty > opportunity","Opportunity > liberty > difference","All equal"],0,"(a) > (b)(i) > (b)(ii)."],
+ [3,"Lexical order means liberty…",["Can't be traded for economic gain","Can be sold","Comes last","Is optional"],0,"Liberty first."],
+ [4,"Anarchy, State and Utopia (1974) is by…",["Robert Nozick","Michael Sandel","Michael Walzer","Amartya Sen"],0,"Nozick, the libertarian critic."],
+ [4,"Nozick: holdings are just if…",["Justly acquired, justly transferred, past injustice rectified","Equally shared","Earned by merit","Approved by the state"],0,"Entitlement theory."],
+ [4,"\"Taxation of earnings is on a par with forced labour\"",["Nozick","Rawls","Marx","Okin"],0,"Redistribution violates self-ownership. Only a night-watchman state."],
+ [4,"Nozick: Rawls treats talents as common assets, ignoring…",["The separateness of persons","The family","Global poverty","Community"],0,"Nozick's charge."],
+ [4,"The \"unencumbered self\" critique is from…",["Michael Sandel, 1982","Susan Okin, 1989","Harsanyi","Pogge"],0,"Sandel, Liberalism and the Limits of Justice (1982): we are embedded, situated selves."],
+ [4,"Spheres of Justice (1983), complex equality, is by…",["Michael Walzer","Alasdair MacIntyre","Robert Nozick","Charles Beitz"],0,"Walzer: health, money, office each have their own principle."],
+ [4,"After Virtue (1981) is by…",["Alasdair MacIntyre","Michael Sandel","Amartya Sen","Carole Pateman"],0,"MacIntyre, a communitarian critic."],
+ [4,"Justice, Gender and the Family (1989) is by…",["Susan Moller Okin","Carole Pateman","Simone de Beauvoir","Michael Walzer"],0,"Okin: Rawls ignores the family and unpaid domestic work."],
+ [4,"\"The personal is political\" is the slogan of Rawls'…",["Feminist critics","Marxist critics","Cosmopolitan critics","Utilitarian critics"],0,"Okin, Pateman: 'heads of households' hide gender injustice."],
+ [4,"Marxists say the difference principle…",["Only manages inequality; justice talk masks exploitation","Goes too far","Ignores the family","Is too risk-averse"],0,"Rawls accepts capitalism and class."],
+ [4,"Sen calls Rawls' approach…",["Transcendental institutionalism","Complex equality","Entitlement theory","Patterned justice"],0,"Sen, The Idea of Justice (2009): searching for a perfect ideal."],
+ [4,"Sen prefers a comparative, realisation-focused approach, based on…",["Nyaya vs niti","The veil of ignorance","Spheres of justice","Self-ownership"],0,"Remove manifest injustices; replace primary goods with capabilities."],
+ [4,"Pogge and Beitz say the difference principle should apply…",["Globally","Only in one nation","Only to families","Never"],0,"The cosmopolitan critique."],
+ [4,"\"Maximin is too risk-averse; people might gamble\"",["Harsanyi","Sandel","Okin","Walzer"],0,"The utilitarian critique."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("jqq",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("jqq")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>

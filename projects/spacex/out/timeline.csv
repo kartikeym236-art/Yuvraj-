@@ -1,35 +1,35 @@
 scene,start,end,duration,line,image
-1,0.0,4.04,4.04,SpaceX wants to put up to one million AI data centers in space.,001.png
-2,4.04,5.19,1.15,"And if it goes ahead,",002.png
-3,5.19,7.86,2.67,your night sky could look like this by {2040.|twenty forty},003.png
-4,7.86,9.48,1.62,This is one of the data centers.,004.png
-5,9.48,11.46,1.98,"It's about {250|two hundred fifty} feet across,",005.png
-6,11.46,13.36,1.9,"nearly the length of a jumbo jet,",006.png
-7,13.36,14.89,1.53,and most of it is solar panels,007.png
-8,14.89,16.85,1.96,to power the AI computers on board.,008.png
-9,16.85,19.6,2.75,"Right in the middle, the AI chips run hot.",009.png
-10,19.6,20.54,0.94,"But out in space,",010.png
-11,20.54,22.62,2.08,there's no air to carry that heat away.,011.png
-12,22.62,24.54,1.92,"So coolant pumps it out to radiators,",012.png
-13,24.54,26.9,2.36,which let the heat escape as infrared light.,013.png
-14,26.9,29.07,2.17,The first ones could launch within a few years.,014.png
-15,29.07,31.71,2.64,"By {2035,|twenty thirty five} the plan is a hundred thousand.",015.png
-16,31.71,33.7,1.99,"By {2038,|twenty thirty eight} half a million.",016.png
-17,33.7,36.01,2.31,"And by {2040,|twenty forty} all one million.",017.png
-18,36.01,36.95,0.94,"Now keep in mind,",018.png
-19,36.95,38.91,1.96,"in the entire history of spaceflight,",019.png
-20,38.91,42.55,3.64,we've launched only a few tens of thousands of objects into space.,020.png
-21,42.55,44.21,1.66,"To keep a million of them up there,",021.png
-22,44.21,45.21,1.0,one would have to come down,022.png
-23,45.21,46.67,1.46,burning up in the atmosphere,023.png
-24,46.67,47.69,1.02,"every few minutes,",024.png
-25,47.69,49.61,1.92,while replacements launch around the clock.,025.png
-26,49.61,51.52,1.91,Scientists warn that all that burning metal,026.png
-27,51.52,53.38,1.86,could eat away at the ozone layer.,027.png
-28,53.38,55.24,1.86,Astronomers are already losing images,028.png
-29,55.24,56.45,1.21,to satellite streaks.,029.png
-30,56.45,57.69,1.24,And simulations suggest,030.png
-31,57.69,59.37,1.68,"that with a million of these in orbit,",031.png
-32,59.37,61.64,2.27,"whenever you go outside at night to stargaze,",032.png
-33,61.64,64.35,2.71,you'd see more satellites in your sky than stars.,033.png
-34,64.35,67.14,2.79,Follow our page for more reels on space and tech.,034.png
+1,0.0,4.02,4.02,SpaceX wants to put up to one million AI data centers in space.,001.png
+2,4.02,5.15,1.13,"And if it goes ahead,",002.png
+3,5.15,7.8,2.65,your night sky could look like this by {2040.|twenty forty},003.png
+4,7.8,9.4,1.6,This is one of the data centers.,004.png
+5,9.4,11.36,1.96,"It's about {250|two hundred fifty} feet across,",005.png
+6,11.36,13.24,1.88,"nearly the length of a jumbo jet,",006.png
+7,13.24,14.77,1.53,and most of it is solar panels,007.png
+8,14.77,16.71,1.94,to power the AI computers on board.,008.png
+9,16.71,19.42,2.71,"Right in the middle, the AI chips run hot.",009.png
+10,19.42,20.36,0.94,"But out in space,",010.png
+11,20.36,22.42,2.06,there's no air to carry that heat away.,011.png
+12,22.42,24.34,1.92,"So coolant pumps it out to radiators,",012.png
+13,24.34,26.68,2.34,which let the heat escape as infrared light.,013.png
+14,26.68,28.83,2.15,The first ones could launch within a few years.,014.png
+15,28.83,31.45,2.62,"By {2035,|twenty thirty five} the plan is a hundred thousand.",015.png
+16,31.45,33.42,1.97,"By {2038,|twenty thirty eight} half a million.",016.png
+17,33.42,35.69,2.27,"And by {2040,|twenty forty} all one million.",017.png
+18,35.69,36.61,0.92,"Now keep in mind,",018.png
+19,36.61,38.55,1.94,"in the entire history of spaceflight,",019.png
+20,38.55,42.17,3.62,we've launched only a few tens of thousands of objects into space.,020.png
+21,42.17,43.81,1.64,"To keep a million of them up there,",021.png
+22,43.81,44.81,1.0,one would have to come down,022.png
+23,44.81,46.25,1.44,burning up in the atmosphere,023.png
+24,46.25,47.25,1.0,"every few minutes,",024.png
+25,47.25,49.15,1.9,while replacements launch around the clock.,025.png
+26,49.15,51.06,1.91,Scientists warn that all that burning metal,026.png
+27,51.06,52.89,1.83,could eat away at the ozone layer.,027.png
+28,52.89,54.75,1.86,Astronomers are already losing images,028.png
+29,54.75,55.94,1.19,to satellite streaks.,029.png
+30,55.94,57.18,1.24,And simulations suggest,030.png
+31,57.18,58.84,1.66,"that with a million of these in orbit,",031.png
+32,58.84,61.09,2.25,"whenever you go outside at night to stargaze,",032.png
+33,61.09,63.78,2.69,you'd see more satellites in your sky than stars.,033.png
+34,63.78,66.55,2.77,Follow our page for more reels on space and tech.,034.png

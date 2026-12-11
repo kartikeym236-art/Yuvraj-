@@ -303,3 +303,9 @@ before rendering: any image carrying EXIF/XMP/ICC, PNG text chunks or C2PA/JUMBF
 as plain pixels (clean files are left untouched, so JPEGs aren't re-compressed). It prints
 "metadata: checked N images, stripped M". This applies to every image source (Gemini, internet, NASA),
 including projects with {"watermark": false} where remove_marks.py isn't run.
+
+## Reel pacing (user, Dec 11 2026; replaces the 1.15x / 0.13 s defaults)
+
+Every reel: speed 1.08x and pauses between words/sentences capped at 0.11 s (the user's range is
+0.10-0.12). These are now the make_video.py reel defaults; don't put "speed" or "max_gap" in a new
+reel's settings.json unless the user asks for a different value.

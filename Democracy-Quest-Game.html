@@ -1,0 +1,285 @@
+<title>Democracy Quest</title>
+<meta name="claude:search" content="A study game for the Democracy unit of political theory. You run laps on a race track by answering quick questions on democratic principles, David Held's models, democracy in India, liberal democracy and its critics, multiculturalism and toleration. Each round opens with a short revision card, every answer explains the fact, and the finish shows what to revise. Like a quiz race or flashcard sprint.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Democracy Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · The idea",learn:`<ul>
+<li>Core idea: democracy = <b>rule by the people</b> (Greek <i>demos</i> = people, <i>kratos</i> = rule).</li>
+<li>"Government of the people, by the people, for the people" → <b>Abraham Lincoln</b>, Gettysburg, 1863.</li>
+<li>Core values: <b>popular sovereignty, political equality, accountability</b>. Features: sovereignty, free, fair and regular elections, universal adult franchise, rule of law, constitution, independent judiciary, separation of powers.</li>
+<li><b>Principles:</b> (a) political sovereignty: final authority lies with the people · (b) political equality: <b>one person, one vote, one value</b> (UAF, Art 326) · (c) liberty: speech, association, opposition · (d) rule of law and accountability: decisions through public reasoning.</li>
+<li><b>Habermas</b> → legitimacy comes from free, rational public discussion. <b>Sen</b> → democracy is "government by discussion".</li></ul>`},
+ {n:"Lap 2 · Models (David Held)",learn:`<ul>
+<li><b>Classic / direct</b> → <b>Pericles</b> (Athens, 5th c. BCE): citizens make laws directly in the assembly · <b>Rousseau</b> (<i>The Social Contract</i>, 1762): the general will.</li>
+<li><b>Protective</b> → Locke, Bentham, James Mill: democracy protects citizens from rulers and protects their interests.</li>
+<li><b>Developmental</b> → <b>J.S. Mill</b> (<i>Considerations on Representative Government</i>, 1861): participation develops citizens' moral and intellectual capacities.</li>
+<li><b>Elitist / competitive</b> → <b>Schumpeter</b> (<i>Capitalism, Socialism and Democracy</i>, 1942): democracy is only a method; elites compete for votes · <b>Weber</b>: plebiscitary leader democracy · <b>Michels</b>: "iron law of oligarchy".</li>
+<li><b>Pluralist</b> → <b>Robert Dahl</b> (<i>Polyarchy</i>, 1971): power is spread among many competing groups; real democracies are "polyarchies".</li>
+<li><b>Participatory</b> → <b>Carole Pateman</b> (<i>Participation and Democratic Theory</i>, 1970): workplace and local bodies · <b>C.B. Macpherson</b>: beyond the market · <b>Benjamin Barber</b> (<i>Strong Democracy</i>, 1984).</li>
+<li><b>Deliberative</b> → legitimacy comes from free and reasoned public debate (<b>Joshua Cohen, Amy Gutmann</b>).</li></ul>`},
+ {n:"Lap 3 · Democracy in India",learn:`<ul>
+<li><b>Achievements:</b> regular elections · peaceful transfer of power · an independent Election Commission · <b>Panchayati Raj</b> (73rd/74th Amendments, 1992).</li>
+<li><b>Problems:</b> money and muscle power · criminalisation of politics · caste and communal mobilisation · executive dominance · low representation of women.</li>
+<li><b>Women's Reservation Act</b> (106th Amendment, 2023) → 33% of Lok Sabha and state assembly seats for women.</li>
+<li><b>Ambedkar</b> (Constituent Assembly, 25 Nov 1949) → "Political democracy cannot last unless there lies at the base of it social democracy", which recognises liberty, equality and fraternity as principles of life.</li></ul>`},
+ {n:"Lap 4 · Liberal democracy and critics",learn:`<ul>
+<li>Liberal democracy = <b>democracy</b> (majority rule, elections) + <b>liberalism</b> (individual rights, limited government, rule of law, constitutionalism, separation of powers, free market).</li>
+<li>Features: free and fair multi-party elections · constitution and independent judiciary · civil liberties · free press, market economy, private property · civil society.</li>
+<li><b>Fukuyama</b> (<i>The End of History</i>) → the final form of government.</li>
+<li><b>Marx</b> (<i>Communist Manifesto</i>, 1848) → bourgeois democracy: formal political equality hides economic inequality. "The executive of the modern state is but a committee for managing the common affairs of the whole bourgeoisie".</li>
+<li><b>Lenin</b> (<i>The State and Revolution</i>, 1917) → citizens only decide once every few years which member of the ruling class will misrepresent them in parliament.</li>
+<li><b>Ralph Miliband</b> (<i>The State in Capitalist Society</i>, 1969) → state elite and business share background and interests · <b>C. Wright Mills</b> (<i>The Power Elite</i>, 1956) → business, military and political leaders run America.</li>
+<li><b>C.B. Macpherson</b> (<i>The Political Theory of Possessive Individualism</i>, 1962) → liberal democracy rests on "possessive individualism": individuals as owners of themselves, as consumers.</li>
+<li><b>Communitarians</b> (Sandel, Charles Taylor) → too much individualism; weak civic virtue and community.</li>
+<li><b>Carole Pateman</b> (<i>The Sexual Contract</i>, 1988) → the public/private divide hides patriarchy; women are under-represented.</li>
+<li><b>Populist and post-colonial</b> critics → rule by distant elites and technocrats; a Western model imposed on others.</li></ul>`},
+ {n:"Lap 5 · Multiculturalism",learn:`<ul>
+<li>Multiculturalism = <b>recognising and accommodating cultural diversity</b> (religion, language, ethnicity) in public life, not just tolerating it privately.</li>
+<li><b>Charles Taylor</b> (<i>The Politics of Recognition</i>, 1992) → identity is shaped by recognition; misrecognition is a real harm.</li>
+<li><b>Will Kymlicka</b> (<i>Multicultural Citizenship</i>, 1995) → liberal multiculturalism with <b>group-differentiated rights</b>: <b>self-government</b> rights (national minorities: Quebec, indigenous peoples) · <b>polyethnic</b> rights (immigrant groups: Sikh turban exemption from helmet laws) · <b>special representation</b> rights (guaranteed seats). Allows <b>external protections</b>, not <b>internal restrictions</b>.</li>
+<li><b>Bhikhu Parekh</b> (<i>Rethinking Multiculturalism</i>, 2000) → cultures should engage in intercultural dialogue; no culture is perfect.</li>
+<li><b>Iris Marion Young</b> (<i>Justice and the Politics of Difference</i>, 1990) → "differentiated citizenship" for oppressed groups.</li>
+<li><b>Critics:</b> <b>Brian Barry</b> (<i>Culture and Equality</i>, 2001): group rights undermine equal citizenship and liberal neutrality · <b>Susan Moller Okin</b> (<i>Is Multiculturalism Bad for Women?</i>, 1999): group rights can entrench patriarchy · <b>Amartya Sen</b> (<i>Identity and Violence</i>, 2006): warns against "plural monoculturalism", reducing people to one identity · <b>Conservatives</b>: fear social fragmentation and loss of national unity.</li></ul>`},
+ {n:"Lap 6 · Toleration",learn:`<ul>
+<li>Toleration = allowing beliefs or practices you disapprove of, though you have the power to stop them.</li>
+<li><b>John Locke</b> (<i>A Letter Concerning Toleration</i>, 1689) → the state can't force true belief; religion is a private matter (but he still excluded atheists and Catholics).</li>
+<li><b>J.S. Mill</b> (<i>On Liberty</i>, 1859) → tolerate individuality and diversity of opinion.</li>
+<li><b>Toleration vs recognition</b> → liberal toleration means putting up with difference; multicultural recognition goes further and gives positive respect and support.</li>
+<li><b>Indian tradition:</b> <b>Ashoka</b> (rock edicts, 3rd c. BCE): respect for all sects · <b>Akbar</b>: <i>sulh-i-kul</i> (peace with all) and <i>Din-i-Ilahi</i> · <b>Gandhi</b>: <i>sarva dharma sambhava</i> (equal respect for all religions).</li>
+<li><b>Constitution:</b> Art 25–28 religious freedom · Art 29–30 cultural and educational rights of minorities · personal laws · linguistic states · 6th Schedule (tribal areas).</li>
+<li><b>Rajeev Bhargava</b> (<i>Secularism and its Critics</i>, 1998) → Indian secularism is "<b>principled distance</b>": the state can both intervene in and support religions, unlike strict Western separation.</li>
+<li><b>S.R. Bommai v. Union of India</b> (1994) → secularism is part of the Constitution's basic structure.</li></ul>`}
+];
+const IE=["Achievement","Problem"],KR=["Self-government","Polyethnic","Special representation"];
+const Q=[
+ [0,"\"Demos\" and \"kratos\" mean…",["People and rule","Law and order","State and power","Vote and voice"],0,"Democracy = rule by the people."],
+ [0,"\"Government of the people, by the people, for the people\"",["Abraham Lincoln, Gettysburg, 1863","Pericles, Athens","Rousseau, 1762","Ambedkar, 1949"],0,"Lincoln's Gettysburg Address, 1863."],
+ [0,"Democracy's three core values are…",["Popular sovereignty, political equality, accountability","Order, obedience, unity","Market, property, profit","Faith, family, nation"],0,"Popular sovereignty, political equality and accountability."],
+ [0,"\"One person, one vote, one value\" is the principle of…",["Political equality","Political sovereignty","Liberty","Rule of law"],0,"Universal adult franchise, Art 326 in India."],
+ [0,"Universal adult franchise is in Article…",["326","14","17","46"],0,"Art 326."],
+ [0,"Final authority lies with the people is…",["Political sovereignty","Political equality","Accountability","Liberty"],0,"Principle (a)."],
+ [0,"Legitimacy comes from free, rational public discussion",["Jürgen Habermas","Joseph Schumpeter","Robert Michels","Karl Marx"],0,"Habermas."],
+ [0,"Democracy is \"government by discussion\"",["Amartya Sen","Max Weber","Robert Dahl","Lenin"],0,"Sen."],
+ [1,"The models of democracy framework is by…",["David Held","Robert Dahl","Carole Pateman","Joshua Cohen"],0,"David Held, Models of Democracy."],
+ [1,"Citizens make laws directly in the assembly (Athens, 5th c. BCE)",["Pericles: classic / direct","Schumpeter: elitist","Dahl: pluralist","Mill: developmental"],0,"Classic / direct democracy."],
+ [1,"Rousseau's The Social Contract (1762) gave us…",["The general will","Polyarchy","The iron law of oligarchy","Strong democracy"],0,"Classic / direct model."],
+ [1,"Locke, Bentham, James Mill: democracy protects citizens from rulers",["Protective","Developmental","Participatory","Deliberative"],0,"Protective model."],
+ [1,"Participation develops citizens' moral and intellectual capacities",["J.S. Mill, developmental","Schumpeter, elitist","Weber, plebiscitary","Dahl, pluralist"],0,"Considerations on Representative Government, 1861."],
+ [1,"\"Democracy is only a method; elites compete for votes\"",["Joseph Schumpeter, 1942","Robert Dahl, 1971","Carole Pateman, 1970","Benjamin Barber, 1984"],0,"Capitalism, Socialism and Democracy (1942): elitist / competitive."],
+ [1,"The \"iron law of oligarchy\" is from…",["Robert Michels","Max Weber","Robert Dahl","C.B. Macpherson"],0,"Michels, elitist model."],
+ [1,"Plebiscitary leader democracy",["Max Weber","Robert Michels","Joshua Cohen","Rousseau"],0,"Weber, elitist model."],
+ [1,"Polyarchy (1971): power spread among many competing groups",["Robert Dahl, pluralist","C. Wright Mills, elitist","Pateman, participatory","Amy Gutmann, deliberative"],0,"Dahl: real democracies are polyarchies."],
+ [1,"Participation and Democratic Theory (1970): workplace and local bodies",["Carole Pateman","Benjamin Barber","Joshua Cohen","Max Weber"],0,"Participatory model."],
+ [1,"Strong Democracy (1984) is by…",["Benjamin Barber","C.B. Macpherson","Robert Dahl","David Held"],0,"Participatory model."],
+ [1,"Legitimacy from free and reasoned public debate (Joshua Cohen, Amy Gutmann)",["Deliberative","Protective","Elitist","Pluralist"],0,"Deliberative model."],
+ [2,"Regular elections and peaceful transfer of power",IE,0,"Achievements of Indian democracy."],
+ [2,"Money and muscle power",IE,1,"A problem."],
+ [2,"An independent Election Commission",IE,0,"An achievement."],
+ [2,"Criminalisation of politics",IE,1,"A problem."],
+ [2,"Caste and communal mobilisation",IE,1,"A problem, with executive dominance and low women's representation."],
+ [2,"Panchayati Raj came with the…",["73rd/74th Amendments, 1992","106th Amendment, 2023","42nd Amendment, 1976","1st Amendment, 1951"],0,"73rd and 74th Amendments, 1992."],
+ [2,"The Women's Reservation Act is the…",["106th Amendment, 2023 (33% seats)","73rd Amendment, 1992","Art 326","104th Amendment"],0,"33% of Lok Sabha and state assembly seats."],
+ [2,"\"Political democracy cannot last unless there lies at the base of it social democracy\"",["Ambedkar, 25 Nov 1949","Nehru, 1947","Gandhi, 1909","Lincoln, 1863"],0,"Ambedkar, Constituent Assembly."],
+ [3,"Liberal democracy combines democracy with…",["Liberalism: rights, limited government, constitutionalism","Socialism","Monarchy","Theocracy"],0,"Majority rule + individual rights."],
+ [3,"Called liberal democracy the final form of government",["Fukuyama, The End of History","Marx","Lenin","Miliband"],0,"Francis Fukuyama."],
+ [3,"\"The executive of the modern state is but a committee for managing the common affairs of the whole bourgeoisie\"",["Marx, Communist Manifesto, 1848","Lenin, 1917","Miliband, 1969","Mills, 1956"],0,"Bourgeois democracy: formal equality hides economic inequality."],
+ [3,"Citizens decide every few years which member of the ruling class will misrepresent them",["Lenin, The State and Revolution, 1917","Marx, 1848","Schumpeter, 1942","Michels"],0,"Lenin."],
+ [3,"The State in Capitalist Society (1969): state elite and business share background",["Ralph Miliband","C. Wright Mills","C.B. Macpherson","Robert Dahl"],0,"Miliband, Marxist."],
+ [3,"The Power Elite (1956): business, military and political leaders run America",["C. Wright Mills","Ralph Miliband","Max Weber","Robert Michels"],0,"C. Wright Mills."],
+ [3,"\"Possessive individualism\" (1962)",["C.B. Macpherson","Michael Sandel","Charles Taylor","Lenin"],0,"Individuals as owners of themselves, as consumers."],
+ [3,"Sandel and Taylor criticise liberal democracy for…",["Too much individualism, weak civic virtue","Too much equality","Too little market","Too many elections"],0,"The communitarian critique."],
+ [3,"The Sexual Contract (1988): the public/private divide hides patriarchy",["Carole Pateman","Susan Okin","Iris Young","Amy Gutmann"],0,"Pateman, feminist critique."],
+ [3,"Rule by distant elites and technocrats; a Western model imposed",["Populist and post-colonial critics","Pluralists","Liberals","Deliberative democrats"],0,"Populist and post-colonial critique."],
+ [4,"Multiculturalism means…",["Recognising and accommodating diversity in public life","Tolerating it only privately","Assimilating minorities","One national culture"],0,"Recognition, not just private toleration."],
+ [4,"The Politics of Recognition (1992): misrecognition is a real harm",["Charles Taylor","Will Kymlicka","Bhikhu Parekh","Brian Barry"],0,"Identity is shaped by recognition."],
+ [4,"Multicultural Citizenship (1995), group-differentiated rights",["Will Kymlicka","Charles Taylor","Iris Young","Amartya Sen"],0,"Kymlicka's liberal multiculturalism."],
+ [4,"Quebec, indigenous peoples",KR,0,"Self-government rights for national minorities."],
+ [4,"Sikh turban exemption from helmet laws",KR,1,"Polyethnic rights for immigrant groups."],
+ [4,"Guaranteed seats for minorities",KR,2,"Special representation rights."],
+ [4,"Kymlicka allows…",["External protections, not internal restrictions","Internal restrictions only","No group rights","Secession"],0,"Protect the group from outside; don't let it limit its own members' freedom."],
+ [4,"Rethinking Multiculturalism (2000): intercultural dialogue, no culture is perfect",["Bhikhu Parekh","Brian Barry","Charles Taylor","Will Kymlicka"],0,"Parekh."],
+ [4,"\"Differentiated citizenship\" for oppressed groups (1990)",["Iris Marion Young","Susan Okin","Carole Pateman","Amy Gutmann"],0,"Justice and the Politics of Difference."],
+ [4,"Culture and Equality (2001): group rights undermine equal citizenship",["Brian Barry","Bhikhu Parekh","Kymlicka","Taylor"],0,"Barry, liberal critic."],
+ [4,"\"Is Multiculturalism Bad for Women?\" (1999)",["Susan Moller Okin","Carole Pateman","Iris Young","Simone de Beauvoir"],0,"Group rights can entrench patriarchy."],
+ [4,"Identity and Violence (2006) warns against \"plural monoculturalism\"",["Amartya Sen","Bhikhu Parekh","Charles Taylor","Brian Barry"],0,"Reducing people to one identity."],
+ [5,"Toleration means…",["Allowing what you disapprove of, though you could stop it","Agreeing with everyone","Ignoring the law","Celebrating every culture"],0,"Putting up with difference."],
+ [5,"A Letter Concerning Toleration (1689)",["John Locke","J.S. Mill","Rousseau","Hobbes"],0,"The state can't force true belief; he still excluded atheists and Catholics."],
+ [5,"Toleration vs recognition: recognition adds…",["Positive respect and support","Only putting up with difference","State religion","Assimilation"],0,"Multicultural recognition goes further than liberal toleration."],
+ [5,"Sulh-i-kul (peace with all) and Din-i-Ilahi",["Akbar","Ashoka","Gandhi","Nehru"],0,"Emperor Akbar."],
+ [5,"Rock edicts (3rd c. BCE): respect for all sects",["Ashoka","Akbar","Kabir","Gandhi"],0,"Emperor Ashoka."],
+ [5,"Sarva dharma sambhava (equal respect for all religions)",["Gandhi","Akbar","Ambedkar","Tilak"],0,"Gandhi."],
+ [5,"Religious freedom is Articles…",["25–28","29–30","14–18","326"],0,"29–30 are cultural and educational rights of minorities."],
+ [5,"Tribal areas are governed under the…",["6th Schedule","7th Schedule","10th Schedule","Art 46"],0,"6th Schedule."],
+ [5,"Rajeev Bhargava calls Indian secularism…",["Principled distance","Strict separation","State religion","Sarva dharma sambhava"],0,"The state can both intervene in and support religions."],
+ [5,"Secularism is part of the basic structure, held in…",["S.R. Bommai v. Union of India, 1994","Kesavananda Bharati, 1973","N.M. Thomas, 1976","Minerva Mills, 1980"],0,"S.R. Bommai, 1994."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("dqq",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("dqq")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>

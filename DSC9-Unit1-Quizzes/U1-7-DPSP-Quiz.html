@@ -1,0 +1,223 @@
+<title>Directive Principles Quest</title>
+<meta name="claude:search" content="A DSC-9 Unit I study game on the nature of Directive Principles, their socialist, Gandhian and liberal-intellectual classification, laws that realised them, and the FR versus DPSP conflict from Champakam to Minerva Mills and 2024. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Directive Principles Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Nature",learn:`<ul>
+<li>Part IV, <b>Art 36–51</b>; borrowed from <b>Ireland (1937)</b>, which took them from Spain.</li>
+<li><b>Art 37</b>: "<b>not enforceable by any court</b>" but "<b>fundamental in the governance</b>"; a duty of the state in law-making.</li>
+<li><b>Ambedkar</b> → "<b>instrument of instructions</b>" (like 1935 Act instructions to governors); aim: <b>economic democracy</b>, welfare state.</li>
+<li><b>Austin</b> → FRs + DPSPs = "<b>conscience of the Constitution</b>".</li>
+<li>Critics: <b>K.T. Shah</b> → "a <b>cheque on a bank</b>, payable when resources permit" · <b>T.T. Krishnamachari</b> → "a veritable <b>dustbin of sentiments</b>" · <b>Nasiruddin Ahmad</b> → "<b>New Year's resolutions</b>".</li></ul>`},
+ {n:"Lap 2 · Classification",learn:`<ul>
+<li><b>Socialist:</b> 38 welfare state, reduce income inequality · <b>39</b> livelihood, 39(b) resources for <b>common good</b>, 39(c) no concentration of wealth, 39(d) equal pay · <b>39A</b> free legal aid · 41 work, education, assistance · 42 maternity relief · 43 living wage · 43A workers in management.</li>
+<li><b>Gandhian:</b> <b>40 village panchayats</b> · 43 cottage industries · 43B co-operatives (97th) · 46 SC/ST and weaker sections · <b>47 prohibition</b>, nutrition, health · 48 cow slaughter ban.</li>
+<li><b>Liberal-intellectual:</b> <b>44 Uniform Civil Code</b> · 45 early childhood care (under 6) · <b>48A environment</b> · 49 monuments · <b>50 separate judiciary from executive</b> · 51 international peace.</li>
+<li>Added by 42nd Amd: <b>39A, 43A, 48A</b> (and 39(f)).</li>
+<li>Realised: land reforms · Panchayati Raj · <b>MGNREGA 2005</b> (Art 41) · Legal Services Authorities Act 1987 (39A) · Wildlife Act 1972 (48A) · CrPC 1973 (Art 50) · RTE 2009 · <b>Uttarakhand UCC 2024</b>.</li></ul>`},
+ {n:"Lap 3 · FR vs DPSP",learn:`<ul>
+<li><b><i>Champakam Dorairajan</i> (1951)</b>: FRs prevail; DPSPs "subsidiary" → <b>1st Amendment</b> (Art 15(4)).</li>
+<li><b><i>Re Kerala Education Bill</i> (1958)</b>: <b>harmonious construction</b>.</li>
+<li><b>25th Amd (1971)</b>: <b>Art 31C</b> — laws for 39(b), (c) immune from Art 14, 19.</li>
+<li><b><i>Kesavananda</i> (1973)</b>: upheld first part of 31C; struck down the clause excluding judicial review.</li>
+<li><b>42nd Amd (1976)</b>: extended 31C to <b>all</b> DPSPs.</li>
+<li><b><i>Minerva Mills</i> (1980)</b>: struck that down — Constitution founded on the "<b>balance</b>" between Parts III and IV.</li>
+<li><b><i>Property Owners Assn.</i> (2024, 9 judges)</b>: not every private resource is a "material resource of the community"; rejected Krishna Iyer's broad view (<i>Ranganatha Reddy</i>, 1977).</li>
+<li>Today DPSPs help <b>interpret</b> FRs: Art 21 read with 39A, 47, 48A.</li></ul>`}
+];
+const Q=[
+ [0,"DPSPs are in Part and Articles",["Part IV, Art 36–51","Part III, Art 12–35","Part IVA, Art 51A","Part II, Art 5–11"],0,"Part IV."],
+ [0,"DPSPs were borrowed from",["Ireland","USSR","USA","Japan"],0,"Irish Constitution 1937 (via Spain)."],
+ [0,"Art 37 says DPSPs are…",["Not enforceable by courts but fundamental in governance","Enforceable like FRs","Optional suggestions","Only for states"],0,"Duty of the state."],
+ [0,"\"Instrument of instructions\"",["Ambedkar","K.T. Shah","Austin","Nehru"],0,"Like 1935 Act instructions to governors."],
+ [0,"FRs + DPSPs = \"conscience of the Constitution\"",["Granville Austin","Ambedkar","K.C. Wheare","Ivor Jennings"],0,"Austin, 1966."],
+ [0,"\"A cheque on a bank, payable when resources permit\"",["K.T. Shah","T.T. Krishnamachari","Nasiruddin Ahmad","H.V. Kamath"],0,"Criticism in the Assembly."],
+ [0,"\"A veritable dustbin of sentiments\"",["T.T. Krishnamachari","K.T. Shah","Nasiruddin Ahmad","Ivor Jennings"],0,"Criticism in the Assembly."],
+ [0,"\"No better than New Year's resolutions\"",["Nasiruddin Ahmad","K.T. Shah","T.T. Krishnamachari","B.N. Rau"],0,"Criticism in the Assembly."],
+ [1,"Organise village panchayats",["Art 40 (Gandhian)","Art 44 (Liberal)","Art 39 (Socialist)","Art 50 (Liberal)"],0,"Realised by the 73rd Amendment."],
+ [1,"Uniform Civil Code",["Art 44","Art 47","Art 48A","Art 39A"],0,"Uttarakhand enacted one in 2024."],
+ [1,"Prohibition of intoxicants",["Art 47 (Gandhian)","Art 44","Art 43A","Art 51"],0,"Also nutrition and public health."],
+ [1,"Free legal aid",["Art 39A","Art 41","Art 45","Art 50"],0,"Added by 42nd Amd; Legal Services Authorities Act 1987."],
+ [1,"Protect environment, forests, wildlife",["Art 48A","Art 48","Art 49","Art 51"],0,"Added by 42nd Amendment."],
+ [1,"Separate judiciary from executive",["Art 50","Art 44","Art 40","Art 38"],0,"Realised by CrPC 1973."],
+ [1,"Resources for the common good; no concentration of wealth",["Art 39(b) and (c)","Art 41 and 42","Art 46 and 47","Art 49 and 50"],0,"Socialist principles."],
+ [1,"MGNREGA 2005 realises which DPSP?",["Art 41, right to work","Art 44","Art 50","Art 51"],0,"Socialist."],
+ [1,"Which is a Gandhian DPSP?",["Art 43 cottage industries","Art 44 UCC","Art 50 judiciary","Art 51 world peace"],0,"Also 40, 46, 47, 48."],
+ [2,"Held FRs prevail over DPSPs (1951)",["Champakam Dorairajan","Minerva Mills","Kesavananda","Property Owners Assn."],0,"Led to the 1st Amendment (Art 15(4))."],
+ [2,"Harmonious construction of FRs and DPSPs (1958)",["Re Kerala Education Bill","Golaknath","Berubari","Gopalan"],0,"Give effect to both."],
+ [2,"Art 31C was inserted by the",["25th Amendment, 1971","42nd Amendment, 1976","44th Amendment, 1978","1st Amendment, 1951"],0,"Laws for 39(b), (c) immune from Art 14, 19."],
+ [2,"Extended Art 31C to all DPSPs",["42nd Amendment, 1976","24th Amendment, 1971","44th Amendment, 1978","86th Amendment, 2002"],0,"Struck down in Minerva Mills."],
+ [2,"\"Bedrock of the balance between Parts III and IV\"",["Minerva Mills, 1980","Champakam, 1951","Waman Rao, 1981","I.R. Coelho, 2007"],0,"Harmony is basic structure."],
+ [2,"2024 nine-judge ruling on Art 39(b)",["Not every private resource is a material resource of the community","All private property can be taken","DPSPs are now enforceable","Art 31C repealed"],0,"Property Owners Assn. v. State of Maharashtra."],
+ [2,"How courts use DPSPs today",["To interpret FRs, e.g. Art 21 with 39A, 47, 48A","To strike down FRs","Never","Only in emergencies"],0,"Harmonious reading."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("u1q7",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("u1q7")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>

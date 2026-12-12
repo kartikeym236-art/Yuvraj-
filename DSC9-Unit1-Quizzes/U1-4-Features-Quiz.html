@@ -1,0 +1,224 @@
+<title>Constitution Features Quest</title>
+<meta name="claude:search" content="A DSC-9 Unit I study game on the salient features of the Indian Constitution, its sources of borrowed features, the three methods of amendment, and the basic structure. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Constitution Features Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Length and features",learn:`<ul>
+<li><b>Lengthiest written constitution</b>: began 395 Articles / 22 Parts / 8 Schedules → now ~<b>470 / 25 / 12</b>, <b>106 amendments</b> (to 2023).</li>
+<li>Why long: size and diversity, state constitutions included, centre–state detail, <b>1935 Act</b>, special provisions.</li>
+<li><b>Federal with a unitary bias</b> ("Union of States", Art 1) · <b>parliamentary government</b> (collective responsibility, Art 75(3)).</li>
+<li>Synthesis of <b>parliamentary sovereignty and judicial supremacy</b> · <b>integrated, independent judiciary</b>.</li>
+<li>FRs, DPSPs, FDs · <b>secular</b> state · <b>universal adult franchise</b> (Art 326; age 21 → <b>18</b> by <b>61st Amd, 1988</b>) · <b>single citizenship</b>.</li>
+<li>Independent bodies: <b>EC (Art 324), CAG (148), UPSC (315), Finance Commission (280)</b> · emergency provisions · three-tier government (73rd/74th) · co-operatives (<b>97th Amd, 2011</b>).</li></ul>`},
+ {n:"Lap 2 · Borrowed sources",learn:`<ul>
+<li><b>1935 Act</b>: federal scheme, Governor, PSCs, emergency, ~250 provisions.</li>
+<li><b>Britain</b>: parliamentary govt, rule of law, single citizenship, cabinet, writs, bicameralism.</li>
+<li><b>USA</b>: FRs, judicial review, impeachment, removal of judges, Vice-President.</li>
+<li><b>Ireland</b>: <b>DPSPs</b>, Rajya Sabha nominations, method of electing the President.</li>
+<li><b>Canada</b>: federation with a <b>strong Centre</b>, residuary powers, Governors appointed by Centre, SC advisory jurisdiction.</li>
+<li><b>Australia</b>: <b>Concurrent List</b>, trade and commerce, joint sitting · <b>Weimar Germany</b>: suspension of FRs in emergency.</li>
+<li><b>USSR</b>: <b>Fundamental Duties</b>, social-economic-political justice · <b>France</b>: republic; liberty, equality, fraternity.</li>
+<li><b>South Africa</b>: amendment procedure, Rajya Sabha election · <b>Japan</b>: "<b>procedure established by law</b>".</li></ul>`},
+ {n:"Lap 3 · Amendment and basic structure",learn:`<ul>
+<li><b>Art 368</b>: blend of rigidity and flexibility. Three methods:</li>
+<li>(a) <b>Simple majority</b>, outside Art 368 (e.g. new states, Art 2–4).</li>
+<li>(b) <b>Special majority</b>: majority of total membership + <b>2/3 present and voting</b>.</li>
+<li>(c) Special majority + <b>ratification by half the states</b>: federal provisions (e.g. <b>GST, 101st Amd</b>).</li>
+<li><b>Basic structure</b> (<i>Kesavananda</i>, 1973): supremacy of Constitution, republican and democratic form, secularism, federalism, separation of powers, judicial review, rule of law, free and fair elections, FR–DPSP harmony, welfare state.</li></ul>`}
+];
+const Q=[
+ [0,"The Constitution now has about…",["470 Articles, 25 Parts, 12 Schedules","395 Articles, 22 Parts, 8 Schedules","500 Articles, 30 Parts, 15 Schedules","300 Articles, 18 Parts, 10 Schedules"],0,"With inserted Articles like 21A, 279A."],
+ [0,"Which is NOT a reason the Constitution is long?",["It copied the whole US Constitution","Size and diversity","Detailed centre–state relations","Influence of the 1935 Act"],0,"US Constitution is very short."],
+ [0,"Art 1 describes India as a…",["Union of States","Federation of States","Confederation","Unitary State"],0,"Federal with a unitary bias."],
+ [0,"Collective responsibility of ministers to the Lok Sabha",["Art 75(3)","Art 74","Art 32","Art 368"],0,"Parliamentary (Westminster) system."],
+ [0,"Voting age reduced from 21 to 18 by",["61st Amendment, 1988","42nd Amendment, 1976","44th Amendment, 1978","73rd Amendment, 1992"],0,"Universal adult franchise, Art 326."],
+ [0,"Election Commission is under Article…",["324","148","315","280"],0,"148 CAG, 315 UPSC, 280 Finance Commission."],
+ [0,"Co-operative societies (Part IXB) added by the",["97th Amendment, 2011","86th Amendment, 2002","101st Amendment, 2016","74th Amendment, 1992"],0,"Also Art 43B (DPSP)."],
+ [0,"India balances parliamentary sovereignty with…",["Judicial supremacy (review)","Royal prerogative","Military rule","Direct democracy"],0,"Parliament amends; courts review."],
+ [1,"Directive Principles were borrowed from",["Ireland","USA","USSR","Canada"],0,"Irish Constitution, 1937."],
+ [1,"Fundamental Duties were borrowed from",["USSR","Japan","France","Britain"],0,"Added 1976."],
+ [1,"Fundamental Rights and judicial review came from",["USA","Britain","Ireland","Australia"],0,"US Bill of Rights."],
+ [1,"Concurrent List came from",["Australia","Canada","USA","Germany"],0,"Also joint sitting."],
+ [1,"Federation with a strong Centre and residuary powers with Centre",["Canada","Australia","USA","Switzerland"],0,"Also Governors appointed by Centre."],
+ [1,"Suspension of FRs during emergency",["Weimar Germany","USSR","Japan","France"],0,"Weimar Constitution, Art 48."],
+ [1,"\"Procedure established by law\" (Art 21)",["Japan","USA","Britain","Ireland"],0,"Not US \"due process\"."],
+ [1,"Amendment procedure was borrowed from",["South Africa","Canada","USA","France"],0,"Also election of Rajya Sabha members."],
+ [1,"Parliamentary govt, rule of law, single citizenship",["Britain","USA","Canada","Australia"],0,"Westminster model."],
+ [1,"Federal scheme, Governor's office, emergency provisions (~250 provisions)",["Government of India Act 1935","Indian Independence Act 1947","Regulating Act 1773","Cripps proposals"],0,"The largest single source."],
+ [2,"Special majority means…",["Majority of total membership + 2/3 present and voting","Half of members present","3/4 of states","Unanimous vote"],0,"Art 368(2)."],
+ [2,"Which amendments also need ratification by half the states?",["Those affecting federal provisions, e.g. GST","All amendments","Only the Preamble","None"],0,"101st Amendment, 2016."],
+ [2,"Creating new states (Art 2–4) needs…",["Simple majority, outside Art 368","Special majority + states","Referendum","3/4 of states"],0,"Not counted as an Art 368 amendment."],
+ [2,"Basic structure doctrine came from",["Kesavananda Bharati, 1973","Golaknath, 1967","Minerva Mills, 1980","Berubari, 1960"],0,"Judge-made limit on amendment."],
+ [2,"Which is NOT part of the basic structure?",["Right to property","Secularism","Judicial review","Free and fair elections"],0,"Property became a legal right (Art 300A)."],
+ [2,"FR–DPSP harmony is basic structure, per…",["Minerva Mills, 1980","Champakam, 1951","Gopalan, 1950","Berubari, 1960"],0,"Balance between Parts III and IV."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("u1q4",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("u1q4")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>

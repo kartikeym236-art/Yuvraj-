@@ -6,7 +6,7 @@ const path = require('path'), fs = require('fs');
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
-  await p.goto('file://' + path.join(__dirname, 'index.html'));
+  await p.goto('file://' + path.join(__dirname, process.env.PAGE || 'index.html'));
   await p.evaluate(() => window.ready);
   const grab = async t => Buffer.from((await p.evaluate(t => { drawFrame(t); return document.getElementById('c').toDataURL('image/jpeg', 0.93); }, t)).split(',')[1], 'base64');
   if (process.argv[2] === '--stills') {

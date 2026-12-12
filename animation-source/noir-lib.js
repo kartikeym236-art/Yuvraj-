@@ -348,6 +348,37 @@ function captionB(t) {
   ctx.restore();
 }
 
+
+// ---------- v2 helpers: smooth camera paths, speech bubbles, pictogram icons ----------
+// camera keys: [[t, cx, cy, zoom], ...] eased between consecutive keys, held otherwise
+function camPath(t, keys) {
+  let k = keys[0]; let cx = k[1], cy = k[2], z = k[3];
+  for (let i = 1; i < keys.length; i++) { const a = keys[i - 1], b = keys[i]; if (t >= b[0]) { cx = b[1]; cy = b[2]; z = b[3]; continue; } const d = b[4] ?? .9; const p = eio(clamp((t - (b[0] - d)) / d)); if (t > b[0] - d) { cx = lerp(a[1], b[1], p); cy = lerp(a[2], b[2], p); z = lerp(a[3], b[3], p); } break; }
+  ctx.translate(540, 1300); ctx.scale(z, z); ctx.translate(-cx, -cy);
+}
+function bubble(x, y, w, h, tx, ty, a, draw) {
+  if (a <= 0) return; const pop = .7 + .3 * eio(clamp(a * 1.6)) + .04 * Math.sin(clamp(a) * Math.PI);
+  ctx.save(); ctx.globalAlpha *= clamp(a * 2); ctx.translate(x, y); ctx.scale(pop, pop);
+  ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 36); ctx.moveTo(tx - x - 22, h / 2 - 2); ctx.lineTo(tx - x, ty - y); ctx.lineTo(tx - x + 22, h / 2 - 2);
+  ctx.fillStyle = '#e6e2d8'; ctx.fill(); stroke('#e6e2d8', 3); ctx.stroke();
+  ctx.fillStyle = '#e6e2d8'; ctx.fillRect(tx - x - 20, h / 2 - 8, 40, 10);
+  if (draw) draw(); ctx.restore();
+}
+function iconTank(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const c = '#3d4535';
+  rr(-70, -10, 140, 40, 18); fillOut(c, 3, '#222'); rr(-45, -42, 80, 34, 8); fillOut(c, 3, '#222'); rr(30, -34, 70, 12, 4); fillOut(c, 3, '#222');
+  for (let i = -3; i <= 3; i++) { circle(i * 19, 12, 7); fillOut('#222', 2, '#222'); } ctx.restore(); }
+function iconCoins(x, y, n, s = 1) { for (let i = 0; i < n; i++) { ctx.save(); ctx.translate(x, y - i * 14 * s); ctx.scale(s, s); ctx.beginPath(); ctx.ellipse(0, 0, 26, 9, 0, 0, 7); fillOut('#c9a24a', 2.5, '#6a5420'); ctx.restore(); } }
+function iconArrow(x1, y1, x2, y2, col = '#2a2a2e', w = 7) { stroke(col, w); line(x1, y1, x2, y2); const an = Math.atan2(y2 - y1, x2 - x1); line(x2, y2, x2 - Math.cos(an - .55) * 22, y2 - Math.sin(an - .55) * 22); line(x2, y2, x2 - Math.cos(an + .55) * 22, y2 - Math.sin(an + .55) * 22); }
+function iconHouse(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-40, -40, 80, 60, 4); fillOut('#8a7a5a', 3, '#222'); ctx.beginPath(); ctx.moveTo(-52, -38); ctx.lineTo(0, -82); ctx.lineTo(52, -38); ctx.closePath(); fillOut('#7a2e30', 3, '#222'); rr(-12, -10, 24, 30, 3); fillOut('#3a2a20', 2, '#222'); ctx.restore(); }
+function iconShield(x, y, s = 1, crack = 0) { // crack 0..1 splits the shield and drops the halves
+  for (const side of [-1, 1]) { ctx.save(); ctx.translate(x + side * crack * 40, y + crack * crack * 120); ctx.rotate(side * crack * .5); ctx.scale(s, s); ctx.globalAlpha *= 1 - clamp((crack - .6) * 2.5);
+    ctx.beginPath(); ctx.moveTo(0, -70); ctx.lineTo(side * 58, -52); ctx.lineTo(side * 52, 10); ctx.quadraticCurveTo(side * 30, 52, 0, 72); ctx.lineTo(side * 8 * crack, 20); ctx.lineTo(-side * 6 * crack, -20); ctx.closePath(); fillOut('#5a6a80', 3, '#222'); ctx.restore(); } }
+function iconX(x, y, r, a = 1, col = '#c0504a') { if (a <= 0) return; ctx.save(); ctx.globalAlpha *= a; stroke(col, 14); const k = eio(clamp(a * 1.5)); line(x - r, y - r, x - r + 2 * r * k, y - r + 2 * r * k); if (a > .4) { const k2 = eio(clamp((a - .4) * 2.5)); line(x + r, y - r, x + r - 2 * r * k2, y - r + 2 * r * k2); } ctx.restore(); }
+function iconCheck(x, y, r, a = 1) { if (a <= 0) return; ctx.save(); ctx.globalAlpha *= a; stroke('#6a9a5a', 14); ctx.beginPath(); ctx.moveTo(x - r, y); ctx.lineTo(x - r * .3, y + r * .7); ctx.lineTo(x + r, y - r * .7); ctx.stroke(); ctx.restore(); }
+function iconDots(x, y, t, col = '#2a2a2e') { for (let i = 0; i < 3; i++) { ctx.fillStyle = col; circle(x + (i - 1) * 40, y - Math.max(0, Math.sin(t * 6 - i * .8)) * 12, 12); ctx.fill(); } }
+function cape(x, y, s, rot, col, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(-40, -300); ctx.lineTo(40, -300); ctx.lineTo(56, -140); ctx.lineTo(-56, -140); ctx.closePath(); fillOut(col); ctx.restore(); }
+const breathe = (t, k = 0) => Math.sin(t * 1.6 + k) * .04;
+
 // ---------- compose (no time warp: audio is already tightened) ----------
 function drawFrame(t) {
   T = t; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.clearRect(0, 0, W, H);

@@ -1,5 +1,5 @@
 <title>Fundamental Rights Quest</title>
-<meta name="claude:search" content="A DSC-9 Unit I study game on the six categories of Fundamental Rights, writs, the expansion of Article 21 from Gopalan to Puttaswamy, landmark rights cases and the amendability debate from Golaknath to Kesavananda. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:search" content="A DSC-9 Unit I study game on the six categories of Fundamental Rights, writs, the expansion of Article 21 from Gopalan to Puttaswamy, landmark rights cases and the amendability debate from Golaknath to Kesavananda. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,6 +63,15 @@ th{font-weight:600}
 .hint{font-size:14px;color:var(--mute);margin-top:12px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
 @media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
 </style>
 
 <div class="wrap">
@@ -217,4 +226,23 @@ function start(d){
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"US Bill of Rights": "The first 10 amendments to the US Constitution, listing basic rights. Model for India's FRs.", "Magna Carta": "England's 1215 charter limiting the king. FRs are called India's Magna Carta.", "justiciable": "Can be enforced in court. If violated, you can go to court.", "Art 32": "Your right to go directly to the Supreme Court if your FRs are violated.", "226": "Art 226: High Courts can issue writs for FRs and other legal rights.", "not absolute": "Rights have limits; the state can put reasonable restrictions on them.", "Art 12": "Defines \"State\": the bodies (government, Parliament, public bodies) that must respect FRs.", "Art 13": "Any law that violates FRs is void. This is the basis of judicial review.", "15, 16, 19, 29, 30": "Rights only for Indian citizens, not foreigners.", "44th Amd (1978)": "The post-Emergency amendment that, among other things, removed property from the FRs.", "Art 300A": "Property is now only a legal right: it can be taken only by law.", "6 categories": "The six groups of FRs left after property was removed.", "Equality 14–18": "Rights to equal treatment: no discrimination, equal opportunity, no untouchability, no titles.", "EWS 10%": "10% reservation for Economically Weaker Sections among groups not otherwise reserved (2019).", "Freedom 19–22": "Freedoms of speech, movement and so on, protection in criminal cases, life and liberty, education, and arrest safeguards.", "21": "Art 21: no one can be deprived of life or personal liberty except by procedure established by law.", "21A": "Free and compulsory education for children aged 6–14.", "Exploitation 23–24": "Bans human trafficking, forced labour, and child labour in dangerous work.", "Religion 25–28": "Freedom to follow, practise and spread religion, and to manage religious affairs.", "Cultural & Educational 29–30": "Protects minorities' culture and language and their right to run schools.", "Remedies 32": "The right to go to court to enforce your FRs.", "heart and soul": "Ambedkar's description of Art 32: without remedies, rights are meaningless.", "Writs:": "Court orders the SC or HCs issue to enforce rights.", "except 20 and 21": "Even in a national emergency, protection in criminal cases (20) and life and liberty (21) cannot be suspended.", "A.K. Gopalan (1950)": "Early case reading Art 21 narrowly: any procedure set by law was enough.", "Maneka Gandhi (1978)": "Landmark case: the procedure must also be fair, just and reasonable.", "just, fair and reasonable": "A law taking away liberty must itself be fair, not just exist on paper.", "golden triangle": "Art 14 (equality), Art 19 (freedoms) and Art 21 (life) read together.", "privacy": "Right to be left alone and control your personal information (Puttaswamy, 2017).", "ADM Jabalpur (1976)": "Emergency-era case that said people couldn't go to court against illegal detention. Now seen as a dark judgment.", "H.R. Khanna": "The only judge who dissented in ADM Jabalpur, defending liberty.", "50% ceiling": "Total reservation should normally not exceed half of seats or jobs (Indra Sawhney).", "Amendability:": "Whether, and how far, Parliament can change FRs through amendments.", "Golaknath 1967": "The SC said Parliament cannot amend FRs.", "24th Amd 1971": "Parliament's reply to Golaknath, restoring its power to amend FRs.", "Kesavananda 1973": "The SC said Parliament can amend anything except the basic structure.", "7:6": "The very narrow majority (7 judges vs 6) in Kesavananda.", "basic structure": "Core features of the Constitution that cannot be destroyed by amendment.", "Minerva Mills 1980": "Held that limited amending power and the FR–DPSP balance are part of the basic structure."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
 </script>

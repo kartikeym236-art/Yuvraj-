@@ -1,5 +1,5 @@
 <title>Preamble Quest</title>
-<meta name="claude:search" content="A DSC-9 Unit I study game on the text and keywords of the Preamble, the 42nd Amendment additions, its status in Berubari, Kesavananda and Balram Singh, and famous descriptions of it. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:search" content="A DSC-9 Unit I study game on the text and keywords of the Preamble, the 42nd Amendment additions, its status in Berubari, Kesavananda and Balram Singh, and famous descriptions of it. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,6 +63,15 @@ th{font-weight:600}
 .hint{font-size:14px;color:var(--mute);margin-top:12px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
 @media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
 </style>
 
 <div class="wrap">
@@ -217,4 +226,23 @@ function start(d){
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"We, the People of India": "The opening words, showing the Constitution is made by the people themselves.", "source": "Where power comes from. Here, the people.", "US Constitution": "The American Constitution, which also begins \"We the People\".", "Sovereign · Socialist · Secular · Democratic · Republic": "The five words describing what kind of state India is.", "Socialist": "Aiming to reduce inequality and ensure welfare, through a mixed economy rather than full state ownership.", "Secular": "The state has no official religion and treats all religions with equal respect.", "Integrity": "Wholeness of the nation: India must not break apart.", "42nd Amendment (1976)": "A major change made during the Emergency that added \"socialist\", \"secular\" and \"integrity\" to the Preamble.", "democratic socialism": "Socialism achieved through elections and law, with private and public sectors together.", "principled distance": "The state can support or regulate religions when values like equality need it, without favouring any.", "elected": "Chosen by voting, not born into the post. India's President is elected.", "Justice": "Fairness in social, economic and political life.", "Russian Revolution": "The 1917 revolution whose idea of social and economic justice inspired the Preamble.", "Liberty, Equality, Fraternity": "Freedom, equal status, and brotherhood among citizens.", "French Revolution": "The 1789 revolution that made liberty, equality and fraternity famous.", "dignity of the individual": "Every person deserves respect and a decent life.", "unity and integrity": "The nation stays together and undivided.", "26 Nov 1949": "The date written in the Preamble: when the Constitution was adopted.", "Berubari Union (1960)": "A case about giving land to Pakistan. The SC said the Preamble is not part of the Constitution.", "not part": "Not legally a section of the Constitution, only an introduction.", "Kesavananda Bharati (1973)": "Landmark case that said the Preamble is part of the Constitution and created the basic structure idea.", "is part": "Legally a section of the Constitution.", "basic structure": "Core features of the Constitution that Parliament cannot destroy, even by amendment.", "LIC v. Consumer Education & Research Centre (1995)": "A case confirming the Preamble is an integral part of the Constitution.", "can be amended": "Parliament can change it, as it did in 1976, but cannot touch its core features.", "Non-justiciable": "Cannot be enforced in court. You can't sue directly on the basis of the Preamble.", "Balram Singh v. Union of India (Nov 2024)": "A 2024 case where the SC upheld the words \"socialist\" and \"secular\" in the Preamble.", "K.M. Munshi": "Assembly member and lawyer on the Drafting Committee.", "political horoscope": "Munshi's phrase: the Preamble shows India's political future and destiny.", "Thakurdas Bhargava": "Assembly member who called the Preamble the soul of the Constitution.", "soul": "The innermost spirit or essence.", "N.A. Palkhivala": "Famous Indian jurist and lawyer in the Kesavananda case.", "identity card": "Palkhivala's phrase: the Preamble tells you what the Constitution is, like an ID card.", "Ernest Barker": "British political thinker who admired the Preamble and printed it in his book.", "key-note": "The main theme that sets the tone, like the key note in music.", "Justice Hidayatullah": "Former Chief Justice of India.", "US Declaration of Independence": "The 1776 American statement of freedom from Britain."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
 </script>

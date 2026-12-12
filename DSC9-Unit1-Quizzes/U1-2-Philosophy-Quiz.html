@@ -1,5 +1,5 @@
 <title>Constitution Philosophy Quest</title>
-<meta name="claude:search" content="A DSC-9 Unit I study game on the Objectives Resolution, scholars' readings of the Constitution's philosophy (Bhargava, Austin, Khosla, Mehta, Baxi), constitutional morality and core values. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:search" content="A DSC-9 Unit I study game on the Objectives Resolution, scholars' readings of the Constitution's philosophy (Bhargava, Austin, Khosla, Mehta, Baxi), constitutional morality and core values. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,6 +63,15 @@ th{font-weight:600}
 .hint{font-size:14px;color:var(--mute);margin-top:12px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
 @media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
 </style>
 
 <div class="wrap">
@@ -213,4 +222,23 @@ function start(d){
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Nehru, 13 Dec 1946": "Nehru moved the Objectives Resolution in the Assembly on this date.", "22 Jan 1947": "The day the Assembly adopted the Objectives Resolution.", "Preamble": "The opening introduction of the Constitution, which states its goals and values.", "independent sovereign republic": "A country free of outside control, ruling itself, with an elected (not hereditary) head.", "union": "India as one united whole made of many territories, not a loose alliance.", "derived from the people": "The government's power comes from the people, not from a king or foreign ruler.", "Justice": "Fairness in society, the economy and politics.", "equality": "Everyone has the same status and the same chances.", "freedoms": "Liberties like speech, belief, worship and association.", "Adequate safeguards": "Special protections for groups that could be left behind, such as minorities, tribes and Dalits.", "Integrity of territory": "Keeping India's land whole and undivided.", "world peace": "India's aim to support peace and cooperation among nations.", "Rajeev Bhargava": "Indian political theorist who explains the Constitution's values and Indian secularism.", "moral core": "The central set of values the Constitution stands for: freedom, equality, dignity, justice.", "principled distance": "Bhargava's idea of Indian secularism: the state keeps a distance from religion but can step in when values like equality demand it.", "Constituent Assembly Debates": "The written record of everything said in the Assembly, used to understand the framers' intentions.", "Granville Austin": "American historian, author of the classic books on the Indian Constitution.", "social revolution": "Deep change in society, such as removing caste discrimination and poverty.", "democratic": "Achieved through elections, discussion and law, not violence.", "unity": "Keeping the diverse nation together.", "Madhav Khosla": "Indian scholar who wrote India's Founding Moment (2020) about how the founders built democracy.", "Uday Singh Mehta": "Political theorist who wrote on the Constitution's founding ideas.", "democracy before development": "Giving everyone the vote from day one even though India was poor and largely illiterate.", "codification, centralisation, representative government": "Writing clear laws, a strong central state, and elected bodies: Khosla's three tools for building democracy.", "Upendra Baxi": "Leading Indian legal scholar who reads the Constitution from the side of the poor and oppressed.", "transformative": "Meant to change society, not just record how things already are.", "subaltern": "People at the bottom of society: the poor, Dalits, tribals, the powerless.", "rightless": "People who, in practice, cannot use the rights the law gives them.", "Ambedkar": "B.R. Ambedkar, chief architect of the Constitution.", "George Grote": "British historian of ancient Greece whose idea of constitutional morality Ambedkar quoted.", "cultivated": "Grown slowly through practice and habit, like a plant. Respect for the Constitution doesn't come naturally.", "social democracy": "Liberty, equality and fraternity as a real way of life, which political democracy needs underneath it.", "Core values:": "The key ideals of the Constitution. List several in any \"philosophy\" answer."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
 </script>

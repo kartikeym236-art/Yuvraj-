@@ -1,5 +1,5 @@
 <title>Constitution Features Quest</title>
-<meta name="claude:search" content="A DSC-9 Unit I study game on the salient features of the Indian Constitution, its sources of borrowed features, the three methods of amendment, and the basic structure. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:search" content="A DSC-9 Unit I study game on the salient features of the Indian Constitution, its sources of borrowed features, the three methods of amendment, and the basic structure. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,6 +63,15 @@ th{font-weight:600}
 .hint{font-size:14px;color:var(--mute);margin-top:12px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
 @media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
 </style>
 
 <div class="wrap">
@@ -221,4 +230,23 @@ function start(d){
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Lengthiest written constitution": "No other country's written constitution is as long as India's.", "470 / 25 / 12": "Today's size: about 470 Articles, 25 Parts, 12 Schedules.", "106 amendments": "The number of times the Constitution had been formally changed by 2023.", "1935 Act": "Government of India Act 1935, a British law that gave much of the structure of India's Constitution.", "Federal with a unitary bias": "Power is shared between Centre and states, but the Centre is stronger.", "parliamentary government": "The government comes from Parliament and must keep its support (the British model).", "parliamentary sovereignty and judicial supremacy": "Parliament makes and amends laws, but courts can strike them down. India mixes both.", "integrated, independent judiciary": "One single court system for the whole country, free from government control.", "secular": "The state has no official religion.", "universal adult franchise": "Every adult citizen can vote, regardless of caste, sex, religion, wealth or education.", "18": "The minimum voting age today.", "61st Amd, 1988": "The amendment that lowered the voting age from 21 to 18.", "single citizenship": "Indians are citizens of India only, not of separate states (unlike the USA).", "EC (Art 324), CAG (148), UPSC (315), Finance Commission (280)": "Independent bodies: Election Commission (elections), CAG (audits government spending), UPSC (recruits civil servants), Finance Commission (shares taxes).", "97th Amd, 2011": "The amendment that gave constitutional status to co-operative societies.", "Britain": "Source of parliamentary government, rule of law and the cabinet system.", "USA": "Source of Fundamental Rights and judicial review.", "Ireland": "Source of the Directive Principles.", "DPSPs": "Directive Principles of State Policy: goals the government should follow, though courts can't enforce them.", "Canada": "Source of a federation with a strong Centre.", "strong Centre": "The central government has more power than the states.", "Australia": "Source of the Concurrent List and joint sittings.", "Concurrent List": "Subjects on which both Centre and states can make laws, e.g. education and forests.", "Weimar Germany": "Germany's 1919 constitution, source of suspending rights during an emergency.", "USSR": "The former Soviet Union, source of Fundamental Duties.", "Fundamental Duties": "Moral duties of citizens, like respecting the Flag.", "France": "Source of the republic and of liberty, equality and fraternity.", "South Africa": "Source of the amendment procedure.", "Japan": "Source of the phrase \"procedure established by law\".", "procedure established by law": "Rights can be taken away only by a procedure set by law (from Japan; Art 21).", "Art 368": "The Article that gives Parliament the power and method to amend the Constitution.", "Simple majority": "More than half of members present and voting.", "Special majority": "A tougher vote: more than half of total members plus 2/3 of those present and voting.", "2/3 present and voting": "Two-thirds of the members actually present who vote.", "ratification by half the states": "At least half of the state legislatures must also approve.", "GST, 101st Amd": "The 2016 amendment that created the Goods and Services Tax. It needed state approval.", "Basic structure": "Core features Parliament cannot destroy (Kesavananda, 1973)."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
 </script>

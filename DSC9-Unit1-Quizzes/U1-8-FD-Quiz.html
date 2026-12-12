@@ -1,5 +1,5 @@
 <title>Fundamental Duties Quest</title>
-<meta name="claude:search" content="A DSC-9 Unit I study game on the origin and nature of Fundamental Duties under Article 51A, the Swaran Singh Committee, the 11 duties, enforcement, and the debate around them. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:search" content="A DSC-9 Unit I study game on the origin and nature of Fundamental Duties under Article 51A, the Swaran Singh Committee, the 11 duties, enforcement, and the debate around them. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,6 +63,15 @@ th{font-weight:600}
 .hint{font-size:14px;color:var(--mute);margin-top:12px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
 @media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
 </style>
 
 <div class="wrap">
@@ -221,4 +230,23 @@ function start(d){
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Part IVA, Art 51A": "The chapter and Article containing Fundamental Duties.", "42nd Amendment (1976)": "The Emergency-era amendment that added Fundamental Duties.", "Swaran Singh Committee": "The committee in 1976 that recommended adding duties to the Constitution.", "USSR Constitution": "The Soviet constitution, which listed citizens' duties. India borrowed the idea.", "10": "The original number of Fundamental Duties.", "11th": "The last duty, added later: parents must educate their children.", "86th Amendment (2002)": "Added the 11th duty, along with Art 21A (right to education).", "citizens only": "Duties apply to Indian citizens, not foreigners.", "non-justiciable": "Courts can't directly punish you for not following a duty.", "Prevention of Insults to National Honour Act 1971": "A law punishing insults to the National Flag, Anthem and Constitution.", "AIIMS Students' Union, 2001": "A case where the SC used duties to interpret laws.", "Justice Verma Committee (1999)": "A committee that listed existing laws which already enforce the duties.", "Flag and Anthem": "National symbols every citizen must respect.", "freedom struggle": "India's fight for independence from British rule.", "sovereignty, unity, integrity": "India's independence, togetherness and wholeness.", "harmony": "Peaceful living together across religions, languages and regions.", "derogatory to women's dignity": "Practices that insult or demean women.", "composite culture": "India's mixed heritage, shaped by many religions and communities.", "environment": "Nature: forests, lakes, rivers, wildlife.", "scientific temper": "Thinking rationally, asking questions, relying on evidence over superstition.", "public property": "Things owned by the public, like trains, buses and buildings.", "excellence": "Doing your best in every field.", "education to children 6–14": "Parents or guardians must give children aged 6 to 14 a chance to study.", "Critics:": "People who point out the weaknesses of Fundamental Duties.", "Emergency": "1975–77, when rights were suspended and Indira Gandhi ruled with special powers.", "obedience": "Following orders. Critics feared duties were meant to make citizens obey the government.", "Supporters:": "People who see value in Fundamental Duties.", "rights carry duties": "Having rights also means having responsibilities.", "Gandhi": "Mahatma Gandhi, who believed duties come before rights.", "duty": "A moral responsibility you owe to others and society."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
 </script>

@@ -1,5 +1,5 @@
 <title>Citizenship Quest</title>
-<meta name="claude:search" content="A DSC-9 Unit I study game on citizenship under Articles 5 to 11, the Citizenship Act 1955 (acquisition and loss), OCI, the CAA 2019, the Assam NRC and Section 6A, and Jayal and T.H. Marshall. You run laps on a race track by answering quick questions; each lap opens with a short revision card, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:search" content="A DSC-9 Unit I study game on citizenship under Articles 5 to 11, the Citizenship Act 1955 (acquisition and loss), OCI, the CAA 2019, the Assam NRC and Section 6A, and Jayal and T.H. Marshall. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,6 +63,15 @@ th{font-weight:600}
 .hint{font-size:14px;color:var(--mute);margin-top:12px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
 @media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
 </style>
 
 <div class="wrap">
@@ -215,4 +224,23 @@ function start(d){
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Part II, Art 5–11": "The chapter of the Constitution on citizenship.", "Art 5": "Who became an Indian citizen when the Constitution began, based on living in India and birth or residence.", "Art 6": "Citizenship for people who migrated from Pakistan to India.", "19 July 1948": "The cut-off date: migrants from Pakistan who came before this date got citizenship more easily.", "Art 7": "Rules for people who went to Pakistan and then came back to India.", "Art 8": "Citizenship for people of Indian origin living abroad.", "Art 9": "If you voluntarily become a citizen of another country, you stop being Indian. No dual citizenship.", "Art 10": "Once a citizen, you stay a citizen unless the law says otherwise.", "Art 11": "Parliament can make laws on gaining and losing citizenship.", "Parliament": "India's national law-making body: Lok Sabha, Rajya Sabha and the President.", "Single citizenship": "Indians are citizens of India only, not of separate states.", "Britain": "The UK also has a single citizenship. India borrowed the idea from there.", "Five ways to acquire:": "The five ways to become a citizen under the Citizenship Act 1955.", "By birth:": "Citizenship because you were born in India, under conditions that have tightened over time.", "1 July 1987": "Anyone born in India before this date is a citizen, whoever their parents were.", "3 Dec 2004": "For anyone born after this date, both parents must be citizens, or one a citizen and the other not an illegal migrant.", "not an illegal migrant": "Not someone who entered or stayed in India without valid papers.", "Naturalisation:": "A foreigner becoming a citizen after living in India for a long time.", "11 years": "How long a foreigner normally has to live in India before applying for citizenship.", "Three ways to lose:": "The three ways Indian citizenship can end.", "renunciation": "You voluntarily give up Indian citizenship.", "termination": "It ends automatically when you voluntarily take another country's citizenship.", "deprivation": "The government takes it away, e.g. for fraud or disloyalty.", "OCI (2005)": "Overseas Citizen of India: a lifelong visa for people of Indian origin abroad. It is not full citizenship.", "no vote": "OCI holders cannot vote in Indian elections.", "CAA 2019": "Citizenship Amendment Act: faster citizenship for six non-Muslim religious groups from three neighbouring countries.", "Hindus, Sikhs, Buddhists, Jains, Parsis, Christians": "The six religious groups covered by the CAA.", "Afghanistan, Bangladesh, Pakistan": "The three Muslim-majority neighbours covered by the CAA.", "31 Dec 2014": "The CAA covers only those who entered India by this date.", "5 years": "The reduced residence time for CAA groups, cut from 11 years.", "Rules: March 2024": "The government issued the detailed rules to implement the CAA in March 2024.", "excludes Muslims": "The CAA leaves out Muslims, which critics call religious discrimination.", "Art 14": "Equality before law. Critics say the CAA's religious classification breaks it.", "secularism": "The state not favouring any religion. Critics say the CAA goes against it.", "Assam NRC": "National Register of Citizens in Assam: a list to identify genuine citizens and illegal migrants.", "19 lakh": "About 1.9 million people left out of Assam's final NRC list.", "Assam Accord 1985": "An agreement ending the Assam agitation against illegal migration. It set a cut-off date.", "24 March 1971": "The Assam Accord cut-off: those who entered after this date are treated as illegal migrants.", "Section 6A": "The part of the Citizenship Act that gives effect to the Assam Accord.", "Oct 2024": "When the SC upheld Section 6A by 4:1.", "Niraja Gopal Jayal": "Indian political scientist who wrote on the history of Indian citizenship.", "jus soli": "Latin for \"right of soil\": citizenship by place of birth.", "jus sanguinis": "Latin for \"right of blood\": citizenship by parents, descent or identity.", "T.H. Marshall": "British sociologist who explained how citizenship rights grew in stages.", "civil → political → social": "First legal freedoms, then the vote, then welfare rights like education and health."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
 </script>

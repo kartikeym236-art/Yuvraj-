@@ -25,7 +25,9 @@ function stroke(col = OUT, w = LW) { ctx.strokeStyle = col; ctx.lineWidth = w; c
 function fillOut(fill, w = LW, col = OUT) { ctx.fillStyle = fill; ctx.fill(); stroke(col, w); ctx.stroke(); }
 function circle(x, y, r) { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); }
 function rr(x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+const SCENE_TEXT = false; // only the captions carry text
 function label(s, x, y, size = 30, col = 'rgba(230,226,216,.75)', a = 1, spacing = 6, weight = 700) {
+  if (!SCENE_TEXT) return;
   if (a <= 0) return;
   ctx.save(); ctx.globalAlpha *= a; ctx.font = `${weight} ${size}px ${FONT}`; ctx.letterSpacing = spacing + 'px';
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = col; ctx.fillText(s, x, y); ctx.restore();

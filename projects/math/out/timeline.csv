@@ -1,0 +1,32 @@
+scene,start,end,duration,line,image
+1,0.0,0.93,0.93,What if I told you,001.png
+2,0.93,3.78,2.85,you can turn a {99%|ninety nine percent} chance of failure,002.png
+3,3.78,6.29,2.51,into a {99%|ninety nine percent} chance of success,003.png
+4,6.29,8.64,2.35,by following a simple mathematical rule?,004.png
+5,8.64,10.21,1.57,"It's called the complement rule,",005.png
+6,10.21,11.97,1.76,"and it says that if you keep trying,",006.png
+7,11.97,14.6,2.63,it becomes almost impossible for you to fail.,007.png
+8,14.6,16.38,1.78,It's mathematically provable.,008.png
+9,16.38,17.94,1.56,The equation looks like this.,009.png
+10,17.94,19.48,1.54,You take the odds of failing.,010.png
+11,19.48,20.88,1.4,Multiply them by themselves,011.png
+12,20.88,22.13,1.25,once for every try,012.png
+13,22.13,23.54,1.41,and subtract that from one.,013.png
+14,23.54,24.36,0.82,Say you have a dream,014.png
+15,24.36,26.42,2.06,that has a {1%|one percent} chance of working.,015.png
+16,26.42,27.32,0.9,"If you try once,",016.png
+17,27.32,29.46,2.14,there's a {99%|ninety nine percent} chance you'll fail.,017.png
+18,29.46,31.34,1.88,"But if you try a hundred times,",018.png
+19,31.34,34.27,2.93,the chances that you fail drop to {37%|thirty seven percent}.,019.png
+20,34.27,36.81,2.54,Which means that there's a {63%|sixty three percent} chance,020.png
+21,36.81,38.48,1.67,that it worked at least once.,021.png
+22,38.48,39.63,1.15,"At {230|two hundred thirty} tries,",022.png
+23,39.63,41.83,2.2,"there's a {90%|ninety percent} chance you succeed,",023.png
+24,41.83,42.97,1.14,"and at {459,|four hundred fifty nine}",024.png
+25,42.97,44.77,1.8,"it goes up to {99%,|ninety nine percent}",025.png
+26,44.77,46.56,1.79,which is basically a guarantee.,026.png
+27,46.56,48.11,1.55,"So, according to the math,",027.png
+28,48.11,50.13,2.02,"success isn't the opposite of failure,",028.png
+29,50.13,51.19,1.06,but what's left over,029.png
+30,51.19,52.07,0.88,after enough of it.,030.png
+31,52.07,54.53,2.46,Follow our page for more reels on life lessons.,031.png

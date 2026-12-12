@@ -72,6 +72,11 @@ th{font-weight:600}
 #tip p{margin:0;font-size:16px;line-height:1.45}
 #tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
 @media (prefers-reduced-motion:reduce){#tip{transition:none}}
+.ctl{display:flex;justify-content:flex-end;gap:8px;padding-top:8px;flex-wrap:wrap}
+.ctlb{min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 15px/1 Barlow,sans-serif;cursor:pointer}
+.ctlb:hover{border-color:var(--track)}
+.ctlb.arm{background:var(--track);border-color:var(--track);color:#fff}
+.ctlb[hidden]{display:none}
 </style>
 
 <div class="wrap">
@@ -84,7 +89,7 @@ th{font-weight:600}
     </div>
   </div>
   <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
-  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div><div class="ctl"><button class="ctlb" id="rl" type="button">↺ Restart lap</button><button class="ctlb" id="ro" type="button">⟲ Start over</button></div>
 </header>
 <main><div class="card" id="card"></div></main>
 </div>
@@ -178,7 +183,7 @@ function drawTrack(){
 }
 const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
 
-function stats(){$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+function stats(){disarm();$("#rl").hidden=S.phase==="end";$("#sc").textContent=S.score;$("#st").textContent=S.streak;
  const q=S.phase==="end"?null:cur();
  $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
  $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
@@ -189,7 +194,7 @@ function render(){
  const q=cur();
  if(S.phase==="learn"){
   c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
-  $("#go").onclick=()=>{S.phase="q";S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+  $("#go").onclick=()=>{S.phase="q";S.lapScore=S.score;S.lapBest=S.best;S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
  const two=q.o.length===2;
  if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
  const ans=S.picked!==null;
@@ -215,12 +220,24 @@ function end(c){
  <p>${S.score} points · best streak ${S.best}</p>
  ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
  ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
- if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best};save();render()};
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best,lapScore:S.score,lapBest:S.best};save();render()};
  $("#rs").onclick=()=>{S=fresh();save();render()};
 }
 document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
  if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
 
+const CTL={rl:"↺ Restart lap",ro:"⟲ Start over"};let armT=null;
+function disarm(){clearTimeout(armT);for(const k in CTL){const b=$("#"+k);b.classList.remove("arm");b.textContent=CTL[k]}}
+function arm(id,msg,fn){const b=$("#"+id);if(b.classList.contains("arm")){disarm();fn();return}
+ disarm();b.classList.add("arm");b.textContent=msg;armT=setTimeout(disarm,3500)}
+function restartLap(){S.picked=null;S.order=null;S.streak=0;
+ if(S.lapScore!=null)S.score=S.lapScore;if(S.lapBest!=null)S.best=S.lapBest;
+ if(S.retry){S.wrong=S.wrong.filter(id=>!S.queue.includes(id));S.pos=0;S.phase="q"}
+ else{const r=cur().r,ids=Q.filter(q=>q.r===r).map(q=>q.id);S.wrong=S.wrong.filter(id=>!ids.includes(id));S.pos=S.queue.findIndex(id=>Q[id].r===r);S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function startOver(){S=fresh();save();render();window.scrollTo({top:0,behavior:"smooth"})}
+$("#rl").onclick=()=>arm("rl","Tap again to restart this lap",restartLap);
+$("#ro").onclick=()=>arm("ro","Tap again to wipe all progress",startOver);
 function start(d){
  let st=d&&d.queue?d:null;
  if(!st){try{const v=JSON.parse(localStorage.getItem("u1q7")||"null");if(v&&v.queue)st=v}catch(e){}}

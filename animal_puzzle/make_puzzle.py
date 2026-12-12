@@ -18,6 +18,7 @@ It writes two images:
 Usage:
   python make_puzzle.py dog.png                     # random total 12-20
   python make_puzzle.py animals/ --out puzzles/      # every PNG in a folder
+  python make_puzzle.py animals/ --count 50 --out batch/   # 50 puzzles, answers 12-20
   python make_puzzle.py dog.png --hidden 6 --bg "#FDDFB0" --seed 7
   python make_puzzle.py photo.jpg --remove-white      # for white-background images
 
@@ -176,13 +177,13 @@ def draw_answer(puzzle, answers, total):
 
 # -------------------------------------------------------------------- cli ---
 
-def make_one(path, out_dir, hidden, a):
+def make_one(path, out_dir, hidden, a, seed=None, twins=None, name=None):
     animal = load_animal(path, remove_white=a.remove_white)
-    puzzle, answers, total = build(animal, size=a.size, hidden=hidden, bg=a.bg,
-                                   seed=a.seed, twin_ratio=a.twins)
+    puzzle, answers, total = build(animal, size=a.size, hidden=hidden, bg=a.bg, seed=seed,
+                                   twin_ratio=a.twins if twins is None else twins)
     answer = draw_answer(puzzle, answers, total)
     os.makedirs(out_dir, exist_ok=True)
-    base = os.path.splitext(os.path.basename(path))[0]
+    base = name or os.path.splitext(os.path.basename(path))[0]
     pz = os.path.join(out_dir, f"{base}_puzzle.png")
     an = os.path.join(out_dir, f"{base}_answer.png")
     puzzle.save(pz)
@@ -207,6 +208,8 @@ def main():
     p.add_argument("--seed", type=int, default=None, help="random seed for a repeatable layout")
     p.add_argument("--remove-white", action="store_true", help="make a white background transparent")
     p.add_argument("--out", default=None, help="output folder (default: next to each input image)")
+    p.add_argument("--count", type=int, default=None,
+                   help="make this many puzzles, cycling through the animals; answers spread evenly over the range")
     a = p.parse_args()
 
     paths = []
@@ -218,12 +221,41 @@ def main():
 
     rng = random.Random(a.seed)
     fixed_bg = a.bg
-    for path in paths:
-        hidden = a.hidden if a.hidden is not None else rng.randint(a.min_total, a.max_total) - 9
-        a.bg = fixed_bg or rng.choice(BG_COLORS)
-        out_dir = a.out or os.path.dirname(os.path.abspath(path))
-        make_one(path, out_dir, hidden, a)
 
+    if not a.count:
+        for path in paths:
+            hidden = a.hidden if a.hidden is not None else rng.randint(a.min_total, a.max_total) - 9
+            a.bg = fixed_bg or rng.choice(BG_COLORS)
+            out_dir = a.out or os.path.dirname(os.path.abspath(path))
+            make_one(path, out_dir, hidden, a, seed=rng.randrange(1 << 30))
+        return
+
+    # batch: N puzzles, every animal used in turn, every total used about equally,
+    # and a fresh layout / mix / background for each one
+    totals = []
+    while len(totals) < a.count:
+        block = list(range(a.min_total, a.max_total + 1))
+        rng.shuffle(block)
+        totals += block
+    order = []
+    while len(order) < a.count:
+        block = paths[:]
+        rng.shuffle(block)
+        order += block
+    out_dir = a.out or "puzzles"
+    key = []
+    for i in range(a.count):
+        path = order[i]
+        hidden = a.hidden if a.hidden is not None else totals[i] - 9
+        a.bg = fixed_bg or rng.choice(BG_COLORS)
+        animal = os.path.splitext(os.path.basename(path))[0]
+        name = f"{i + 1:02d}_{animal}"
+        total = make_one(path, out_dir, hidden, a, seed=rng.randrange(1 << 30),
+                         twins=rng.uniform(0.3, 0.7), name=name)
+        key.append(f"{name}: {total}")
+    with open(os.path.join(out_dir, "answers.txt"), "w") as f:
+        f.write("\n".join(key) + "\n")
+    print(f"\nAnswer key: {os.path.join(out_dir, 'answers.txt')}")
 
 if __name__ == "__main__":
     main()

@@ -56,6 +56,13 @@ ANIMALS = {
     "toucan": "Ramphastos toco", "alpaca": "Vicugna pacos", "capybara": "Hydrochoerus hydrochaeris",
     "sloth": "Bradypus variegatus", "chameleon": "Chamaeleo calyptratus", "polar_bear": "Ursus maritimus",
     "cheetah": "Acinonyx jubatus", "peacock": "Pavo cristatus", "camel": "Camelus dromedarius",
+    "donkey": "Equus asinus", "leopard": "Panthera pardus", "hippo": "Hippopotamus amphibius",
+    "rhino": "Ceratotherium simum", "gorilla": "Gorilla gorilla", "chimpanzee": "Pan troglodytes",
+    "swan": "Cygnus olor", "goose": "Anser anser", "turkey": "Meleagris gallopavo", "pigeon": "Columba livia",
+    "crocodile": "Crocodylus niloticus", "iguana": "Iguana iguana", "lemur": "Lemur catta",
+    "beaver": "Castor canadensis", "moose": "Alces alces", "bison": "Bison bison", "llama": "Lama glama",
+    "ostrich": "Struthio camelus", "eagle": "Haliaeetus leucocephalus", "chipmunk": "Tamias striatus",
+    "guinea_pig": "Cavia porcellus", "seal": "Phoca vitulina", "badger": "Meles meles", "lynx": "Lynx lynx",
 }
 LICENSES = "cc0,cc-by,cc-by-sa"
 
@@ -223,6 +230,7 @@ def main():
     ap.add_argument("animals", nargs="*", help=f"animal names, e.g. lion owl. Known: {', '.join(ANIMALS)}")
     ap.add_argument("--random", type=int, default=0, help="pick N random animals from the built-in list")
     ap.add_argument("--out", default=os.path.join(HERE, "animals"))
+    ap.add_argument("--tries", type=int, default=10, help="photos to try per animal (more = better odds, slower)")
     a = ap.parse_args()
 
     names = a.animals or (random.sample(list(ANIMALS), min(a.random, len(ANIMALS))) if a.random
@@ -230,7 +238,7 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     credits, got = [], []
     for n in names:
-        p = fetch(n, a.out, credits)
+        p = fetch(n, a.out, credits, tries=a.tries)
         if p:
             got.append(p)
         time.sleep(1)  # be polite to iNaturalist

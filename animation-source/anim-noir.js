@@ -3,7 +3,8 @@
 // spotlights, crowds, one accent colour (copper), one-word captions.
 const W = 1080, H = 1920;
 const cv = document.getElementById('c');
-const ctx = cv.getContext('2d');
+let ctx = cv.getContext('2d');
+const OFF = document.createElement('canvas'); OFF.width = W; OFF.height = H;
 const FONT = 'Inter, sans-serif';
 const OUT = '#e6e2d8';          // outline
 const LW = 3.2;                 // outline width
@@ -210,8 +211,9 @@ function mini(x, y, s, body, head = SKIN, armsUp = 0) {
 
 // ---------- captions: one word at a time ----------
 function caption(t) {
-  let i = -1; for (let k = 0; k < WORDS.length; k++) { if (WORDS[k][0] <= t) i = k; else break; }
-  if (i < 0) return; const [t0, w] = WORDS[i]; const nxt = i + 1 < WORDS.length ? WORDS[i + 1][0] : t0 + 1;
+  const WL = typeof WORDS_NEW !== 'undefined' ? WORDS_NEW : WORDS;
+  let i = -1; for (let k = 0; k < WL.length; k++) { if (WL[k][0] <= t) i = k; else break; }
+  if (i < 0) return; const [t0, w] = WL[i]; const nxt = i + 1 < WL.length ? WL[i + 1][0] : t0 + 1;
   if (t - t0 > Math.max(.45, Math.min(1.1, nxt - t0))) return;
   ctx.save(); ctx.font = `700 52px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.shadowColor = 'rgba(0,0,0,.6)'; ctx.shadowBlur = 12; ctx.fillStyle = '#ffffff'; ctx.fillText(w, W / 2, 880); ctx.restore();
@@ -491,15 +493,37 @@ S(69.3, 80, t => {
 });
 
 // ---------- compose ----------
+// original-clock time -> output time (inverse of WARP); identity without WARP
+function toOut(old) {
+  if (typeof WARP === 'undefined') return old;
+  let lo = 0, hi = WARP.length - 1; if (old >= WARP[hi]) return hi / 30;
+  while (hi - lo > 1) { const m = (lo + hi) >> 1; if (WARP[m] < old) lo = m; else hi = m; }
+  return (lo + (old - WARP[lo]) / Math.max(1e-6, WARP[hi] - WARP[lo])) / 30;
+}
 function drawFrame(t) {
+  const tn = t; // output time; animation runs on the original voiceover clock via WARP when present
+  if (typeof WARP !== 'undefined') { const k = t * 30, i = Math.min(Math.floor(k), WARP.length - 1), j = Math.min(i + 1, WARP.length - 1), fr = k - Math.floor(k); t = WARP[i] * (1 - fr) + WARP[j] * fr; }
   T = t; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.clearRect(0, 0, W, H);
   const i = Math.max(0, SCENES.findIndex(s => t >= s.a && t < s.b)); const sc = SCENES[i];
-  ctx.save(); sc.fn(t); ctx.restore();
-  // short fade-in from black at each cut
-  const into = t - sc.a; if (i > 0 && into < .18) { ctx.fillStyle = `rgba(8,8,10,${1 - into / .18})`; ctx.fillRect(0, 0, W, H); }
+  // calm cross-dissolve centred on each scene boundary; both scenes keep moving during it
+  // timed in output seconds (tn), so every dissolve lasts the same even where pauses were cut
+  const D = 0.8, A = toOut(sc.a), B = toOut(sc.b);
+  let from = null, to = sc, p = 1;
+  if (i > 0 && tn - A < D / 2) { from = SCENES[i - 1]; p = (tn - A + D / 2) / D; }
+  else if (i + 1 < SCENES.length && B - tn < D / 2) { from = sc; to = SCENES[i + 1]; p = (tn - B + D / 2) / D; }
+  if (!from) { ctx.save(); sc.fn(t); ctx.restore(); }
+  else {
+    p = eio(clamp(p));
+    const main = ctx;
+    ctx = OFF.getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.clearRect(0, 0, W, H);
+    ctx.save(); cam(540, 960, 1 + .03 * p); from.fn(t); ctx.restore();
+    ctx = main;
+    ctx.save(); cam(540, 960, 1.03 - .03 * p); to.fn(t); ctx.restore();
+    ctx.globalAlpha = 1 - p; ctx.drawImage(OFF, 0, 0); ctx.globalAlpha = 1;
+  }
   // grain + vignette
   const g = ctx.createRadialGradient(W / 2, H / 2, H * .3, W / 2, H / 2, H * .75); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.45)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-  caption(t);
+  caption(tn);
 }
 window.drawFrame = drawFrame;
 window.ready = document.fonts.load(`700 40px Inter`).then(() => true);

@@ -1,116 +1,150 @@
-// Reel 6 — Appeal to Authority
-const WHITE = '#d8d4ca', TOP = '#2a2a30';
-function labCoat(x, y, s = 1, a = 1) {
-  ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.scale(s, s);
-  stroke(OUT, LW / s); ctx.beginPath(); ctx.moveTo(-70, -150); ctx.lineTo(0, -185); ctx.lineTo(70, -150); ctx.stroke(); line(0, -185, 0, -205); ctx.beginPath(); ctx.arc(8, -210, 9, Math.PI, Math.PI * 2.3); ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(-40, -160); ctx.lineTo(40, -160); ctx.lineTo(95, -110); ctx.lineTo(80, 60); ctx.lineTo(55, 60); ctx.lineTo(60, -60); ctx.lineTo(52, 150); ctx.lineTo(-52, 150); ctx.lineTo(-60, -60); ctx.lineTo(-55, 60); ctx.lineTo(-80, 60); ctx.lineTo(-95, -110); ctx.closePath(); fillOut(WHITE, LW / s);
-  stroke('rgba(40,40,45,.5)', 2 / s); line(0, -160, 0, 150); line(-20, -160, 0, -100); line(20, -160, 0, -100);
-  ctx.restore();
-}
-function vBadge(x, y, r = 60, a = 1) {
-  ctx.save(); ctx.globalAlpha *= a; ctx.beginPath();
-  for (let i = 0; i < 24; i++) { const ang = i * Math.PI / 12, rr2 = i % 2 ? r * .86 : r; ctx.lineTo(x + Math.cos(ang) * rr2, y + Math.sin(ang) * rr2); }
-  ctx.closePath(); fillOut('#3a5a8a'); stroke(OUT, 7); ctx.beginPath(); ctx.moveTo(x - r * .4, y); ctx.lineTo(x - r * .1, y + r * .3); ctx.lineTo(x + r * .45, y - r * .3); ctx.stroke(); ctx.restore();
-}
-function plaque(x, y, txt, a = 1) { ctx.save(); ctx.globalAlpha *= a; rr(x - 110, y - 50, 220, 100, 8); fillOut('#6a5a3a'); ctx.restore(); label(txt, x, y, 46, 'rgba(240,230,200,.95)', a, 4, 800); }
-function starFace(x, y, a = 1) {
-  ctx.save(); ctx.globalAlpha *= a; cone(x, y - 260, 30, 260, 330, .18);
-  circle(x, y, 52); fillOut(SKIN); ctx.beginPath(); for (let i = 0; i < 10; i++) { const ang = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 14 : 34; ctx.lineTo(x + 70 + Math.cos(ang) * r, y - 60 + Math.sin(ang) * r); } ctx.closePath(); fillOut('#c9a24a', 2.5); ctx.restore();
-}
-function chart(x, y, a = 1) { ctx.save(); ctx.globalAlpha *= a; rr(x - 80, y - 110, 160, 130, 6); fillOut('#d8d4ca'); ctx.fillStyle = '#3a3d45'; [40, 70, 55, 95].forEach((h, i) => ctx.fillRect(x - 60 + i * 32, y + 5 - h, 20, h)); ctx.restore(); }
-const doc = (x, y, o = {}) => person(x, y, Object.assign({ coat: WHITE, long: true }, o));
+// Reel 6 — Appeal to Authority (v2: literal per-line visuals)
+const FL = 1600, YOU = '#4a5240', WHITE = '#d8d4ca', EXEC = '#26262b';
+const CROWD = ['#3a3c42', '#5a4a5a', '#3e4a58', '#4a3e36'];
+let A;
+function anchors() { if (A) return; A = {
+  millions: at('millions'), saw: at('saw'), ad: at('ad'), more: at('More'), smoke: at('smoke'), cigarette: at('cigarette'),
+  doctors2: at('Doctors', 2), trust: at('trust'), lives: at('lives'), so1: at('So', 1), smoked: at('smoked'), how: at('how', 1), bad: at('bad'),
+  very: at('Very'), turned: at('turned'), cigs: at('Cigarettes'), killing: at('killing'), tobacco: at('tobacco'), knew: at('knew'), sell: at('sell'), anyway: at('anyway'),
+  borrow: at('Borrow'), authority1: at('authority', 1), this2: at('This', 2), believing: at('believing'), important: at('important'), said: at('said'),
+  white: at('white'), title: at('title'), verified: at('verified'), famous: at('famous'), but: at('But'), wrong: at('wrong'), paid: at('paid'), they3: at('They', 3), outside: at('outside'), know: at('know'),
+  real: at('real'), evidence1: at('evidence', 1), weak: at('weak'), badge2: at('badge', 2), so2: at('So', 2), experts2: at('experts', 2), agree: at('agree'), ask: at('ask'), two: at('two'),
+  which: at('Which'), whats: at("what's"), evidence2: at('evidence', 2), because: at('Because', 2), lab: at('lab'), proof: at('proof') }; }
+
+function steth(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); stroke('#555', 5); ctx.beginPath(); ctx.moveTo(-18, 0); ctx.quadraticCurveTo(-20, 60, 0, 70); ctx.quadraticCurveTo(20, 60, 18, 0); ctx.stroke(); circle(0, 78, 9); fillOut('#888', 2); ctx.restore(); }
+function doctor(x, y, o = {}) { person(x, y, { coat: WHITE, long: true, ...o }); if (!o.a || o.a > .5) { const s = o.s || 1; steth(x + (o.flip ? -1 : 1) * 0, y - 300 * s, s); } }
+function badgeIcon(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8, r = i % 2 ? 40 : 48; ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); } ctx.closePath(); fillOut('#3a7ac0', 3, INK); stroke('#fff', 8); ctx.beginPath(); ctx.moveTo(-18, 0); ctx.lineTo(-5, 14); ctx.lineTo(20, -12); ctx.stroke(); ctx.restore(); }
+function diploma(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-60, -30, 120, 60, 8); fillOut('#f2eee4', 3, INK); stroke('#8a8a8a', 4); line(-40, -10, 40, -10); line(-40, 6, 20, 6); circle(36, 14, 12); fillOut('#c0504a', 2, INK); ctx.restore(); }
+function star(x, y, r, col = '#e0b050') { ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr2 = i % 2 ? r * .45 : r; ctx.lineTo(x + Math.cos(a) * rr2, y + Math.sin(a) * rr2); } ctx.closePath(); fillOut(col, 3, INK); }
+function adPoster(t, n) { poster(540, 1000, 560, 420, () => { ctx.fillStyle = '#c9b48a'; ctx.fillRect(-280, -210, 560, 420); for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * 120, sc = n > 1 ? .55 : .8; person(x, 200, { s: sc, coat: WHITE, long: true, ra: [1.9, 2.5], itemR: () => cigarette(0, 0, 40, -.3, t, .8) }); } }); }
+function lightRays(x, y, a) { if (a <= 0) return; ctx.save(); ctx.globalAlpha = a; for (let i = 0; i < 12; i++) { const an = i * Math.PI / 6 + T * .2; stroke('rgba(240,220,170,.5)', 6); line(x + Math.cos(an) * 80, y + Math.sin(an) * 80, x + Math.cos(an) * 120, y + Math.sin(an) * 120); } ctx.restore(); }
 
 SEQ([
+  // 1940s: millions of Americans saw this ad — "more doctors smoke [this brand] than any other cigarette"
   [0, t => {
-    night(); cam(540, 1250, 1 + t * .015); stars(50, .6);
-    label('1940s', 540, 560, 30, 'rgba(230,180,140,.95)', prog(t, .3, .6), 10, 800);
-    ctx.save(); cone(540, 760, 60, 640, 860, .13); ctx.restore();
-    poster(540, 1260, 540, 640, () => {
-      label('MORE DOCTORS', 0, -250, 44, 'rgba(240,230,200,.95)', 1, 3, 800);
-      label('SMOKE CAMELS', 0, -195, 44, 'rgba(230,180,140,.95)', 1, 3, 800);
-      label('THAN ANY OTHER CIGARETTE', 0, -145, 18, 'rgba(240,230,200,.7)', 1, 3, 600);
-      doc(0, 330, { s: .78, ra: [.9, 2.6], itemR: () => cigarette(0, 0, 55, -.5, t) });
-    });
-    const cr = prog(t, at('millions'), .8);
-    for (let i = 0; i < 18; i++) { const x = 40 + i * 58 + (i % 2) * 14, y = 1760 + (i % 3) * 40; ctx.save(); ctx.globalAlpha = clamp(cr * 2 - i / 18); mini(x, y, 1.6, ['#3a3d45', '#4a4036', '#3d4a40'][i % 3]); ctx.restore(); }
+    anchors();
+    camPath(t, [[0, 540, 1350, .8], [A.ad, 540, 1160, 1.05, 1.0], [A.more + 1.2, 540, 1080, 1.2, 1.4]]);
+    night(); stars(40, .5); buildings(1500, 3); ground(FL);
+    const n = t < A.more ? 1 : 1 + Math.min(4, Math.floor((t - A.more) / .35));
+    ctx.save(); ctx.globalAlpha = prog(t, A.saw - .3, .5); adPoster(t, n); rr(530, 1210, 20, 400, 3); fillOut('#3b302a'); ctx.restore();
+    for (let i = 0; i < 9; i++) { const x = -60 + i * 150, w = eio(prog(t, A.millions - .3 + i * .08, 1.0)); person(x + (1 - w) * (i < 4 ? -300 : 300), FL + (i % 2) * 30, { s: .8, coat: CROWD[i % 4], walk: w < 1 ? t * 6 + i : null, la: w >= 1 ? [-1.0, -1.6] : undefined }); }
   }],
-  [at('doctors', 2), t => {
-    const t0 = at('doctors', 2);
-    night(); cam(540, 1300, 1.05 + (t - t0) * .02);
-    cone(540, 500, 40, 520, 1200, .18); ground(1700);
-    doc(540, 1700, { s: 1.25, ra: [.9, 2.6], itemR: () => cigarette(0, 0, 60, -.5, t, prog(t, at('smoked'), .5)) });
-    label('THE PEOPLE WE TRUST', 540, 560, 30, undefined, prog(t, at('trust'), .5) * (1 - prog(t, at('So'), .3)));
-    quote('If doctors smoke them, how bad could they be?', 540, 580, prog(t, at('So'), .4), 32);
+  // doctors — the people we trust with our lives
+  [at('Doctors', 2), t => {
+    anchors();
+    camPath(t, [[A.doctors2, 480, 1300, 1.15], [A.lives, 540, 1320, 1.0, .8]]);
+    room(FL, '#141518', '#1b1c20');
+    bed(640, FL, 1.1, true);
+    doctor(360, FL, { ra: [1.2, 1.4] });
+    bubble(640, 1100, 180, 150, 640, 1190, prog(t, A.trust - .2, .3), () => iconHeart(0, 0, .8));
   }],
+  // so if doctors smoked them, how bad could they be?
+  [at('So', 1), t => {
+    anchors();
+    camPath(t, [[A.so1, 540, 1300, 1.0], [A.how, 600, 1320, 1.15, .7]]);
+    room(FL, '#141518', '#1b1c20');
+    ctx.save(); ctx.translate(-100, 0); adPoster(t, 1); ctx.restore();
+    person(700, FL, { coat: YOU, flip: true, ra: [lerp(.12, 1.8, prog(t, A.how, .4)), 2.2], itemR: () => cigarette(0, 0, 44, -.4, t, prog(t, A.how, .5)) });
+    bubble(720, 1110, 220, 160, 720, 1200, prog(t, A.smoked - .2, .3), () => { iconPerson(-55, 0, .9, WHITE); iconArrow(-15, 0, 25, 0, '#2a2a2e', 5); ctx.save(); ctx.globalAlpha = prog(t, A.bad, .3); iconCheck(70, 0, 26, 1); ctx.restore(); });
+  }],
+  // very bad, it turned out. cigarettes were killing people, and the tobacco companies knew — and sold them anyway
   [at('Very'), t => {
-    const t0 = at('Very');
-    room(1500, '#141518', '#1b1c20'); cam(540, 1250, 1 + (t - t0) * .015);
-    bed(330, 1500, 1.3);
-    for (let i = 0; i < 5; i++) { ctx.save(); stroke(`rgba(200,200,205,${.18})`, 6); ctx.beginPath(); for (let k = 0; k < 20; k++) ctx.lineTo(150 + i * 90 + Math.sin(t * 1.5 + k * .6 + i) * 30, 1380 - k * 30); ctx.stroke(); ctx.restore(); }
-    label('VERY BAD.', 540, 560, 36, 'rgba(200,120,110,.95)', prog(t, at('Very'), .4), 8, 800);
-    const k = prog(t, at('tobacco'), .5);
-    ctx.save(); ctx.globalAlpha = k; person(820, 1500, { s: 1, coat: TOP, hat: 'top', long: true, la: [-.6, -2.4], ra: [.6, 2.4] }); ctx.restore();
-    const nc = Math.floor(clamp((t - at('tobacco')) * 6, 0, 10)); for (let i = 0; i < nc; i++) coin(820, 1450 - i * 14, 26);
-    label('THEY KNEW', 820, 1060, 28, undefined, prog(t, at('knew'), .4), 6);
+    anchors();
+    camPath(t, [[A.very, 400, 1300, 1.05], [A.tobacco, 680, 1300, 1.05, .8]]);
+    night(); stars(30, .4); ground(FL);
+    // smoke turns into a skull
+    const sk = prog(t, A.very, .8);
+    person(300, FL, { coat: YOU, lean: lerp(0, .35, eio(prog(t, A.killing, .6))), a: 1 - .6 * prog(t, A.killing + .4, .5) });
+    cigarette(380, FL - 330, 44, -.3, t, 1);
+    ctx.save(); ctx.globalAlpha = sk; iconSkull(420, 1130 - sk * 40, 1.1); ctx.restore();
+    // the company man with the report
+    const e = eio(prog(t, A.tobacco - .3, .6));
+    ctx.save(); ctx.globalAlpha = e; person(820, FL, { coat: EXEC, hat: 'top', long: true, flip: true, la: [-1.5, -2.0], itemL: () => iconDoc(0, -10, .55) });
+    bubble(820, 1080, 200, 160, 820, 1180, prog(t, A.knew - .2, .3), () => { iconDoc(-40, 0, .75); iconSkull(40, 0, .7); });
+    for (let i = 0; i < 6; i++) { const k = prog(t, A.sell + i * .15, .5); if (k > 0) coin(lerp(380, 780, eio(k)), FL - 200 - Math.sin(k * Math.PI) * 140, 18, k < 1 ? 1 : .8); }
+    ctx.restore();
   }],
+  // borrow someone's authority
   [at('Borrow'), t => {
-    const t0 = at('Borrow');
-    night(); cam(540, 1300, 1.08 + (t - t0) * .03); cone(540, 600, 40, 520, 1100, .15); ground(1700);
-    const w = eio(prog(t, t0 + .2, 1));
-    person(540, 1700, { s: 1.25, coat: TOP, hat: 'top', long: true, a: 1 - w });
-    person(540, 1700, { s: 1.25, coat: WHITE, hat: 'top', long: true, a: w });
-    label('BORROWED AUTHORITY', 540, 560, 32, 'rgba(230,180,140,.95)', prog(t, at('authority'), .5), 8, 800);
+    anchors();
+    camPath(t, [[A.borrow, 540, 1300, 1.05]]);
+    room(FL, '#141518', '#1b1c20');
+    const g = eio(prog(t, A.borrow, 1.2));
+    doctor(300, FL, {});
+    lightRays(lerp(300, 780, g), lerp(1160, 1200, g), 1);
+    ctx.save(); ctx.translate(lerp(300, 780, g), lerp(1160, 1200, g)); iconHalo(0, 0, .9); ctx.restore();
+    person(780, FL, { coat: EXEC, hat: 'top', long: true, flip: true, ra: [1.3, 1.6], itemR: () => cigarette(0, 0, 44, -.3, t, .6) });
   }],
-  [at('This', 1, 18), t => {
-    const t0 = at('This', 1, 18);
-    night(); cam(540, 1350, 1 + (t - t0) * .015); ground(1700);
-    nameCard('APPEAL TO AUTHORITY', t, at('appeal'));
-    cone(540, 900, 40, 340, 800, .2);
-    doc(540, 1700, { s: 1.1, la: [-.4, -2.2] });
-    const nod = prog(t, at('believing'), .5);
-    for (let i = 0; i < 8; i++) { const x = 80 + i * 130 + (i > 3 ? 120 : 0); if (x > 960) continue; ctx.save(); ctx.globalAlpha = nod; ctx.translate(x, 1820); ctx.rotate(Math.sin(t * 5 + i) * .06 * nod); mini(0, 0, 1.8, '#3a3d45'); ctx.restore(); }
-    label('“IMPORTANT-SOUNDING”', 540, 1050, 26, undefined, prog(t, at('important'), .4), 4);
+  // the appeal to authority fallacy: believing something is true just because an important-sounding person said it
+  [at('This', 2), t => {
+    anchors();
+    camPath(t, [[A.this2, 540, 1300, 1.0], [A.important, 380, 1250, 1.1, .8], [A.said, 540, 1300, 1.0, .6]]);
+    room(FL, '#141518', '#1b1c20');
+    podium(300, FL, 1); person(300, FL - 40, { coat: EXEC, s: .9, ra: [1.4, 2.4] }); lightRays(300, 1190, prog(t, A.important - .2, .4));
+    bubble(380, 1010, 200, 150, 330, 1110, prog(t, A.this2 + .3, .3), () => { iconDots(0, 0, t); });
+    for (let i = 0; i < 3; i++) { const x = 640 + i * 150; person(x, FL, { s: .85, coat: CROWD[i], flip: true, lean: Math.sin(t * 5 + i) * .05 * prog(t, A.believing, .4) });
+      bubble(x, 1150, 100, 90, x, 1220, prog(t, A.said - .2 + i * .1, .3), () => iconCheck(0, 0, 22, 1)); }
   }],
-  [at('A', 1, 24), t => {
-    const t0 = at('A', 1, 24);
-    room(1700, '#131417', '#1a1b1f'); cam(540, 1250, 1 + (t - t0) * .015);
-    labCoat(300, 1200, .9, prog(t, at('coat'), .35));
-    plaque(780, 1150, 'DR.', prog(t, at('title'), .35));
-    vBadge(300, 1530, 70, prog(t, at('badge'), .35));
-    starFace(780, 1560, prog(t, at('face'), .35));
-    label('LOOKS LIKE TRUTH', 540, 560, 30, undefined, prog(t, at('famous') + .3, .5));
+  // a white coat. a title. a verified badge. a famous face.
+  [at('white'), t => {
+    anchors();
+    camPath(t, [[A.white - .3, 540, 1300, 1.1]]);
+    room(FL, '#141518', '#1b1c20');
+    const st = A.title, sv = A.verified, sf = A.famous;
+    const coat = t < st ? WHITE : t < sv ? '#3e4a58' : t < sf ? '#4a3e36' : '#6a3a5a';
+    person(540, FL, { coat, long: t < st, ra: [.3, .5], lean: breathe(t) });
+    if (t < st) steth(540, FL - 300, 1);
+    const pop = (tt) => prog(t, tt - .15, .3) * (1 - prog(t, tt + 1.0, .3) * .6);
+    bubble(300, 1100, 180, 140, 440, 1220, pop(A.white), () => { person(0, 50, { s: .3, coat: WHITE, long: true }); });
+    bubble(780, 1100, 200, 140, 640, 1220, pop(st), () => diploma(0, 0, 1));
+    bubble(300, 900, 160, 140, 440, 1000, pop(sv), () => badgeIcon(0, 0, 1));
+    bubble(780, 900, 160, 140, 640, 1000, pop(sf), () => star(0, 0, 44));
+    if (t > sf) lightRays(540, 1250, prog(t, sf, .4) * .7);
   }],
-  [at('But', 1), t => {
-    const t0 = at('But', 1);
-    night(); cam(540, 1300, 1.02 + (t - t0) * .015); ground(1700);
-    ctx.save(); ctx.setLineDash([14, 12]); stroke('rgba(230,226,216,.4)', 3); ctx.beginPath(); ctx.ellipse(330, 1700, 230, 50, 0, 0, 7); ctx.stroke(); ctx.restore();
-    label('THEIR FIELD', 330, 1790, 22, undefined, prog(t, at('outside') - .5, .4), 4);
-    const out = eio(prog(t, at('outside'), 1));
-    doc(lerp(330, 790, out), 1700, { s: 1.1, walk: out > 0 && out < 1 ? t * 6 : null, la: [-.5, -2.3] });
-    label('CAN BE WRONG', 540, 1020, 30, 'rgba(200,120,110,.95)', prog(t, at('wrong'), .4), 6);
-    label('CAN BE PAID', 540, 1110, 30, 'rgba(230,180,140,.95)', prog(t, at('paid'), .4), 6);
-    label('CAN TALK OUTSIDE WHAT THEY KNOW', 540, 1200, 26, undefined, prog(t, at('outside'), .4), 4);
-    const p = prog(t, at('paid'), 1.2); for (let i = 0; i < 7; i++) { const k = clamp(p * 1.8 - i * .12); if (k > 0) coin(150 + (i % 2) * 8, lerp(1250, 1680 - i * 12, k), 22); }
+  // but experts can be wrong. they can be paid. they can talk far outside what they actually know.
+  [at('But'), t => {
+    anchors();
+    camPath(t, [[A.but, 540, 1300, 1.05], [A.they3, 540, 1250, .9, .6]]);
+    room(FL, '#141518', '#1b1c20');
+    doctor(540, FL, { ra: [lerp(.12, 1.5, prog(t, A.paid - .2, .3)), 1.9] });
+    bubble(540, 1090, 180, 140, 540, 1180, prog(t, A.wrong - .3, .3) * (1 - prog(t, A.paid - .2, .3)), () => { iconDoc(0, 0, .75); iconX(0, 0, 30, prog(t, A.wrong, .3)); });
+    for (let i = 0; i < 5; i++) { const k = prog(t, A.paid - .2 + i * .1, .4); if (k > 0) coin(lerp(1100, 640, eio(k)), FL - 260 - Math.sin(k * Math.PI) * 120, 18); }
+    // his field (a circle) and a bubble drifting far outside it
+    const o = prog(t, A.they3, .4);
+    if (o > 0) { ctx.save(); ctx.globalAlpha = o; ctx.setLineDash([16, 12]); stroke('rgba(230,226,216,.5)', 4); circle(540, 1380, 300); ctx.stroke(); ctx.setLineDash([]); ctx.restore();
+      const d = eio(prog(t, A.outside - .3, 1.2)); bubble(lerp(540, 900, d), lerp(1090, 860, d), 180, 140, 560, 1180, o, () => { jet(0, 10, .17, 0); }); }
   }],
-  [at('real') - .3, t => {
-    const t0 = at('real') - .3;
-    room(1700, '#131417', '#1a1b1f'); cam(540, 1300, 1 + (t - t0) * .015);
-    doc(290, 1700, { s: 1.05, ra: [2.2, 2.4] }); chart(440, 1240, prog(t, at('evidence'), .4));
-    label('EVIDENCE', 290, 1020, 30, 'rgba(160,200,160,.95)', prog(t, at('evidence'), .4), 6);
-    const w = prog(t, at('weak'), .4);
-    ctx.save(); ctx.globalAlpha = w; person(790, 1700, { s: 1.05, coat: TOP, hat: 'top', long: true, la: [-2.2, -2.4] }); ctx.restore();
-    vBadge(650, 1250, 46, w);
-    label('JUST A BADGE', 790, 1020, 30, 'rgba(200,120,110,.95)', prog(t, at('badge', 2), .4), 6);
+  // a real expert shows you evidence. a weak argument just shows you the badge.
+  [at('A', 1, 33.8), t => {
+    anchors();
+    camPath(t, [[A.real - .2, 300, 1300, 1.1], [A.weak, 780, 1300, 1.1, .8]]);
+    room(FL, '#141518', '#1b1c20');
+    doctor(300, FL, { ra: [2.0, 2.4] });
+    bubble(300, 1080, 220, 170, 300, 1180, prog(t, A.evidence1 - .3, .3), () => { iconDoc(-40, 0, .8); stroke('#6a9a5a', 6); ctx.beginPath(); ctx.moveTo(20, 30); ctx.lineTo(45, 5); ctx.lineTo(65, 15); ctx.lineTo(90, -30); ctx.stroke(); });
+    person(780, FL, { coat: EXEC, hat: 'top', long: true, flip: true, ra: [2.2, 2.6] });
+    bubble(780, 1080, 180, 150, 780, 1180, prog(t, A.badge2 - .4, .3), () => badgeIcon(0, 0, 1.1));
   }],
+  // so when someone says "experts agree", ask two questions: which experts? and what's the evidence?
   [at('So', 2), t => {
-    const t0 = at('So', 2), q = at('Which'), e = at("what's"), f = at('Because', 2);
-    night(); cam(540, 1300, 1 + (t - t0) * .015); stars(40, .5);
-    quote('Experts agree.', 540, 580, prog(t, at('experts', 2), .3) * (1 - prog(t, at('ask'), .3)), 40);
-    label('ASK TWO QUESTIONS', 540, 660, 32, 'rgba(230,180,140,.95)', prog(t, at('ask'), .3) * (1 - prog(t, f, .3)), 8, 800);
-    label('1. WHICH EXPERTS?', 540, 1080, 34, 'rgba(240,236,228,.95)', prog(t, q, .3) * (1 - prog(t, f, .3)), 4, 800);
-    label("2. WHAT'S THE EVIDENCE?", 540, 1180, 34, 'rgba(240,236,228,.95)', prog(t, e, .3) * (1 - prog(t, f, .3)), 4, 800);
-    const c = prog(t, f, .5);
-    labCoat(540, 1450, 1.1, c);
-    label('A LAB COAT IS NOT A PROOF', 540, 1720, 30, 'rgba(230,180,140,.95)', prog(t, at('proof') - .2, .4), 6, 800);
+    anchors();
+    camPath(t, [[A.so2, 540, 1300, 1.0], [A.which, 540, 1250, 1.05, .6]]);
+    room(FL, '#141518', '#1b1c20');
+    person(300, FL, { coat: EXEC, ra: [1.5, 2.2] });
+    const lit = prog(t, A.experts2 - .2, .3);
+    bubble(300, 1080, 260, 150, 300, 1180, lit, () => { for (let i = 0; i < 4; i++) iconPerson(-75 + i * 50, 0, .7, WHITE); iconCheck(0, 0, 30, prog(t, A.agree, .3)); });
+    person(780, FL, { coat: YOU, flip: true, ra: [lerp(.12, 1.8, prog(t, A.ask, .4)), 2.2] });
+    for (let q = 0; q < 2; q++) { const a = prog(t, A.two + q * .2, .3); bubble(700 + q * 170, 1050, 130, 120, 760, 1180, a, () => { if (q === 0 && t > A.which - .2) { iconMagnifier(0, 0, .55, -.5); } else if (q === 1 && t > A.whats - .2) { iconDoc(0, 0, .7); } else iconQuestion(0, 0, .8); }); }
+    const m = prog(t, A.which, .4); if (m > 0) { ctx.save(); ctx.globalAlpha = m * (1 - prog(t, A.whats, .3)); iconMagnifier(lerp(260, 380, (t - A.which) / 1.2), 1080, .9, -.5); ctx.restore(); }
+  }],
+  // because a lab coat is not a proof
+  [at('Because', 2), t => {
+    anchors();
+    camPath(t, [[A.because, 540, 1250, 1.0], [A.proof, 540, 1250, 1.1, 1.0]]);
+    room(FL, '#141518', '#1b1c20');
+    // coat on a hanger
+    stroke('#8a8a8a', 6); line(300, 900, 300, 940); ctx.beginPath(); ctx.moveTo(220, 990); ctx.lineTo(300, 940); ctx.lineTo(380, 990); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(220, 990); ctx.lineTo(380, 990); ctx.lineTo(400, 1300); ctx.lineTo(200, 1300); ctx.closePath(); fillOut(WHITE); stroke('#9a968c', 4); line(300, 990, 300, 1300); steth(300, 1000, 1);
+    ctx.save(); ctx.globalAlpha = prog(t, A.proof - .5, .3); stroke('#e6e2d8', 10); line(500, 1100, 580, 1100); line(500, 1140, 580, 1140); stroke('#c0504a', 10); line(560, 1070, 520, 1170); ctx.restore();
+    ctx.save(); ctx.globalAlpha = prog(t, A.proof - .3, .3); iconDoc(780, 1120, 1.6); iconCheck(780, 1120, 40, 1); ctx.restore();
   }],
 ]);

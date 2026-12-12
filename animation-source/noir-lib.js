@@ -41,11 +41,11 @@ function limb(pts, w, col) {
 }
 
 // ---------- environment ----------
-function night(c1 = BG1, c2 = BG2) { const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, c1); g.addColorStop(1, c2); ctx.fillStyle = g; ctx.fillRect(-400, -400, W + 800, H + 800); }
+function night(c1 = BG1, c2 = BG2) { const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, c1); g.addColorStop(1, c2); ctx.fillStyle = g; ctx.fillRect(-2000, -1000, W + 4000, H + 2000); }
 function stars(n = 70, a = 1, maxY = 1200) { ctx.save(); for (let i = 0; i < n; i++) { const tw = .4 + .6 * Math.abs(Math.sin(T * (0.5 + rnd(i + 2)) + i)); ctx.globalAlpha = a * tw * .7; ctx.fillStyle = '#cfd3dc'; circle(rnd(i) * W, rnd(i + 40) * maxY, 1.2 + rnd(i + 9) * 2.2); ctx.fill(); } ctx.restore(); }
 function moon(x, y, r = 46, a = 1) { ctx.save(); ctx.globalAlpha = a; const g = ctx.createRadialGradient(x, y, r, x, y, r * 3); g.addColorStop(0, 'rgba(255,255,255,.08)'); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; circle(x, y, r * 3); ctx.fill(); ctx.fillStyle = '#a9a9a6'; circle(x, y, r); ctx.fill(); ctx.restore(); }
 function snow(n = 60, a = .8, speed = 60) { ctx.save(); ctx.fillStyle = '#e8e8ea'; for (let i = 0; i < n; i++) { const x = (rnd(i) * W + Math.sin(T * .7 + i) * 30 + T * 12) % W; const y = (rnd(i + 77) * H + T * speed * (0.5 + rnd(i + 5))) % H; ctx.globalAlpha = a * (0.3 + rnd(i + 3) * 0.7); circle(x, y, 1.5 + rnd(i + 8) * 2.5); ctx.fill(); } ctx.restore(); }
-function ground(y, col = '#25272d', edge = '#3a3d45') { ctx.fillStyle = col; ctx.fillRect(-400, y, W + 800, H); stroke(edge, 3); line(-400, y, W + 400, y); }
+function ground(y, col = '#25272d', edge = '#3a3d45') { ctx.fillStyle = col; ctx.fillRect(-2000, y, W + 4000, H + 1000); stroke(edge, 3); line(-2000, y, W + 2000, y); }
 function cone(x, y, topW, botW, len, a = .16, col = '200,215,235') {
   ctx.save(); const g = ctx.createLinearGradient(0, y, 0, y + len); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},${a * .35})`);
   ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x - topW / 2, y); ctx.lineTo(x + topW / 2, y); ctx.lineTo(x + botW / 2, y + len); ctx.lineTo(x - botW / 2, y + len); ctx.closePath(); ctx.fill();
@@ -241,7 +241,7 @@ function at(w, n = 1, after = -1) {
 function SEQ(list) { list.forEach(([a, fn], i) => S(i === 0 ? 0 : a, i + 1 < list.length ? list[i + 1][0] : END(), fn)); }
 // fallacy name card: small spaced caps, fades in
 function nameCard(s, t, t0, y = 640) { label(s, 540, y, 34, 'rgba(230,180,140,.95)', prog(t, t0, .6), 10, 800); }
-function room(floorY = 1420, wall = '#1a1b1f', floor = '#202126') { ctx.fillStyle = wall; ctx.fillRect(-400, -400, W + 800, floorY + 400); ctx.fillStyle = floor; ctx.fillRect(-400, floorY, W + 800, H); stroke('#3a3d45', 3); line(-400, floorY, W + 400, floorY); }
+function room(floorY = 1420, wall = '#1a1b1f', floor = '#202126') { ctx.fillStyle = wall; ctx.fillRect(-2000, -1000, W + 4000, floorY + 1000); ctx.fillStyle = floor; ctx.fillRect(-2000, floorY, W + 4000, H + 1000); stroke('#3a3d45', 3); line(-2000, floorY, W + 2000, floorY); }
 function quote(s, x, y, a, size = 34) { label('“' + s + '”', x, y, size, 'rgba(240,236,228,.92)', a, 1, 600); }
 
 // ---------- extra props ----------
@@ -378,6 +378,44 @@ function iconCheck(x, y, r, a = 1) { if (a <= 0) return; ctx.save(); ctx.globalA
 function iconDots(x, y, t, col = '#2a2a2e') { for (let i = 0; i < 3; i++) { ctx.fillStyle = col; circle(x + (i - 1) * 40, y - Math.max(0, Math.sin(t * 6 - i * .8)) * 12, 12); ctx.fill(); } }
 function cape(x, y, s, rot, col, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(-40, -300); ctx.lineTo(40, -300); ctx.lineTo(56, -140); ctx.lineTo(-56, -140); ctx.closePath(); fillOut(col); ctx.restore(); }
 const breathe = (t, k = 0) => Math.sin(t * 1.6 + k) * .04;
+
+
+// ---------- more pictograms (drawn inside bubbles or in the world; dark ink on light bubbles) ----------
+const INK = '#2a2a2e';
+function iconDrop(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(0, -30); ctx.quadraticCurveTo(24, 0, 20, 12); ctx.arc(0, 12, 20, 0, Math.PI); ctx.quadraticCurveTo(-24, 0, 0, -30); fillOut('#7aa0c8', 3, INK); ctx.restore(); }
+function iconHands(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); for (const k of [-1, 1]) { ctx.save(); ctx.scale(k, 1); ctx.rotate(.35); rr(4, -34, 34, 60, 16); fillOut(SKIN, 3, INK); ctx.restore(); } ctx.restore(); }
+function iconBulb(x, y, s = 1, glow = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  if (glow > 0) { const g = ctx.createRadialGradient(0, -10, 10, 0, -10, 90); g.addColorStop(0, `rgba(240,200,90,${.55 * glow})`); g.addColorStop(1, 'rgba(240,200,90,0)'); ctx.fillStyle = g; circle(0, -10, 90); ctx.fill(); }
+  circle(0, -14, 34); fillOut('#f0d070', 3, INK); rr(-16, 18, 32, 22, 4); fillOut('#8a8a8a', 3, INK); stroke(INK, 3); line(-8, -6, 0, 6); line(8, -6, 0, 6); ctx.restore(); }
+function iconMagnifier(x, y, s = 1, rot = -.6) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); stroke('#3b302a', 16); line(0, 50, 0, 120); circle(0, 0, 50); ctx.fillStyle = 'rgba(200,220,240,.25)'; ctx.fill(); stroke('#c9c5bb', 9); ctx.stroke(); ctx.restore(); }
+function iconQuestion(x, y, s = 1, col = INK) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); stroke(col, 12); ctx.beginPath(); ctx.arc(0, -22, 24, Math.PI * 1.05, Math.PI * .45); ctx.lineTo(0, 16); ctx.stroke(); ctx.fillStyle = col; circle(0, 38, 7); ctx.fill(); ctx.restore(); }
+function iconDoc(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-40, -52, 80, 104, 6); fillOut('#f2eee4', 3, INK); stroke('#8a8a8a', 4); for (let i = 0; i < 5; i++) line(-26, -32 + i * 16, i === 4 ? 6 : 26, -32 + i * 16); ctx.restore(); }
+function iconCrown(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(-46, 24); ctx.lineTo(-50, -26); ctx.lineTo(-22, 0); ctx.lineTo(0, -34); ctx.lineTo(22, 0); ctx.lineTo(50, -26); ctx.lineTo(46, 24); ctx.closePath(); fillOut('#c9a24a', 3, INK); ctx.restore(); }
+function iconFlag(x, y, s = 1, cols = ['#2f5a3a', '#d8d4ca', '#7a2e30']) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); stroke(INK, 5); line(-44, -46, -44, 50); cols.forEach((c, i) => { ctx.fillStyle = c; ctx.fillRect(-40, -46 + i * 22, 84, 22); }); stroke(INK, 3); ctx.strokeRect(-40, -46, 84, 66); ctx.restore(); }
+function iconSpiral(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(t * 3); ctx.scale(s, s); stroke('#7a2e30', 6); ctx.beginPath(); for (let a = 0; a < 18; a += .2) ctx.lineTo(Math.cos(a) * a * 2.6, Math.sin(a) * a * 2.6); ctx.stroke(); ctx.restore(); }
+function iconHalo(x, y, s = 1, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.scale(s, s); ctx.shadowColor = 'rgba(255,230,150,.9)'; ctx.shadowBlur = 20; stroke('#f0d070', 6); ctx.beginPath(); ctx.ellipse(0, 0, 34, 10, 0, 0, 7); ctx.stroke(); ctx.restore(); }
+function iconHorns(x, y, s = 1, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.scale(s, s); for (const k of [-1, 1]) { ctx.beginPath(); ctx.moveTo(k * 12, 0); ctx.quadraticCurveTo(k * 30, -10, k * 30, -36); ctx.quadraticCurveTo(k * 20, -14, k * 4, -4); ctx.closePath(); fillOut('#7a2e30', 2.5); } ctx.restore(); }
+function iconHeart(x, y, s = 1, col = '#b0444a') { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(0, 30); ctx.bezierCurveTo(-60, -10, -30, -55, 0, -25); ctx.bezierCurveTo(30, -55, 60, -10, 0, 30); fillOut(col, 3, INK); ctx.restore(); }
+function iconPerson(x, y, s = 1, col = '#4a5240') { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-20, -10, 40, 50, 14); fillOut(col, 3, INK); circle(0, -30, 17); fillOut(SKIN, 3, INK); ctx.restore(); }
+function iconClock(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); circle(0, 0, 40); fillOut('#f2eee4', 3, INK); stroke(INK, 5); line(0, 0, Math.sin(t * 6) * 28, -Math.cos(t * 6) * 28); line(0, 0, Math.sin(t * .5) * 18, -Math.cos(t * .5) * 18); ctx.restore(); }
+function iconCart(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); stroke(INK, 6); ctx.beginPath(); ctx.moveTo(-56, -36); ctx.lineTo(-40, -36); ctx.lineTo(-26, 16); ctx.lineTo(40, 16); ctx.lineTo(50, -22); ctx.lineTo(-34, -22); ctx.stroke(); ctx.fillStyle = INK; circle(-20, 32, 8); ctx.fill(); circle(34, 32, 8); ctx.fill(); ctx.restore(); }
+function iconBook(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-50, -36, 50, 72, 4); fillOut('#5a6a80', 3, INK); rr(0, -36, 50, 72, 4); fillOut('#5a6a80', 3, INK); stroke('#d8d4ca', 3); for (let i = 0; i < 4; i++) { line(-42, -22 + i * 14, -8, -22 + i * 14); line(8, -22 + i * 14, 42, -22 + i * 14); } ctx.restore(); }
+function iconGrade(x, y, s = 1, bad = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-38, -48, 76, 96, 6); fillOut('#f2eee4', 3, INK); if (bad) { iconX(0, 0, 24, 1); } else { iconCheck(0, 0, 24, 1); } ctx.restore(); }
+function iconSchool(x, y, s = 1, crumble = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const parts = [[-70, -60, 140, 70, '#8a7a5a'], [-80, -64, 160, 10, '#6a5a3a']];
+  ctx.save(); ctx.rotate(crumble * .2); rr(-70, -60, 140, 70, 3); fillOut('#8a7a5a', 3, INK); for (let i = -2; i <= 2; i++) { rr(i * 26 - 6, -50, 12, 54, 2); fillOut('#d8d4ca', 2, INK); } ctx.restore();
+  ctx.save(); ctx.translate(crumble * 30, crumble * crumble * 50); ctx.rotate(-crumble * .5); ctx.beginPath(); ctx.moveTo(-84, -60); ctx.lineTo(0, -104); ctx.lineTo(84, -60); ctx.closePath(); fillOut('#7a2e30', 3, INK); ctx.restore(); ctx.restore(); }
+function iconSkull(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); circle(0, -8, 34); fillOut('#d8d4ca', 3, INK); rr(-18, 16, 36, 22, 6); fillOut('#d8d4ca', 3, INK); ctx.fillStyle = INK; circle(-12, -8, 9); ctx.fill(); circle(12, -8, 9); ctx.fill(); ctx.restore(); }
+function iconCigarette(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-60, -9, 120, 18, 4); fillOut('#f2eee4', 3, INK); rr(-60, -9, 34, 18, 4); fillOut('#c4733a', 3, INK); ctx.fillStyle = '#e0603a'; ctx.fillRect(56, -7, 6, 14); stroke('rgba(120,120,130,.7)', 4); ctx.beginPath(); for (let i = 0; i < 8; i++) ctx.lineTo(64 + Math.sin(t * 3 + i) * 8, -10 - i * 9); ctx.stroke(); ctx.restore(); }
+function iconSun(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(t * .5); ctx.scale(s, s); stroke('#d98e55', 6); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; line(Math.cos(a) * 40, Math.sin(a) * 40, Math.cos(a) * 56, Math.sin(a) * 56); } circle(0, 0, 30); fillOut('#e0a050', 3, INK); ctx.restore(); }
+function iconCloud(x, y, s = 1, rain = 0, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.arc(-26, 4, 24, Math.PI * .5, Math.PI * 1.5); ctx.arc(0, -16, 30, Math.PI, 0); ctx.arc(28, 2, 22, Math.PI * 1.5, Math.PI * .5); ctx.closePath(); fillOut('#8a8f9a', 3, INK); if (rain) { stroke('#5a7aa0', 4); for (let i = 0; i < 4; i++) { const yy = 30 + ((t * 80 + i * 13) % 30); line(-30 + i * 20, yy, -34 + i * 20, yy + 12); } } ctx.restore(); }
+function iconDice(x, y, s = 1, n = 5) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-34, -34, 68, 68, 12); fillOut('#f2eee4', 3, INK); ctx.fillStyle = INK; const P = { 1: [[0, 0]], 2: [[-16, -16], [16, 16]], 3: [[-16, -16], [0, 0], [16, 16]], 4: [[-16, -16], [16, -16], [-16, 16], [16, 16]], 5: [[-16, -16], [16, -16], [0, 0], [-16, 16], [16, 16]], 6: [[-16, -18], [16, -18], [-16, 0], [16, 0], [-16, 18], [16, 18]] }[n] || [[0, 0]]; for (const [a, b] of P) { circle(a, b, 6); ctx.fill(); } ctx.restore(); }
+function iconLock(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); stroke(INK, 7); ctx.beginPath(); ctx.arc(0, -14, 20, Math.PI, 0); ctx.stroke(); rr(-30, -14, 60, 48, 6); fillOut('#c9a24a', 3, INK); ctx.restore(); }
+function iconFish(x, y, s = 1) { fish(x, y, s * .5, 0); }
+function iconMic(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(-14, -40, 28, 50, 14); fillOut('#555', 3, INK); stroke(INK, 5); ctx.beginPath(); ctx.arc(0, 0, 24, 0, Math.PI); ctx.stroke(); line(0, 24, 0, 44); ctx.restore(); }
+function iconMoneyBag(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(-14, -36); ctx.lineTo(14, -36); ctx.lineTo(8, -24); ctx.quadraticCurveTo(48, -4, 38, 30); ctx.quadraticCurveTo(0, 46, -38, 30); ctx.quadraticCurveTo(-48, -4, -8, -24); ctx.closePath(); fillOut('#a08040', 3, INK); ctx.fillStyle = INK; ctx.font = `800 30px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('$', 0, 8); ctx.restore(); }
+function iconDomino(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); rr(-16, -60, 32, 60, 5); fillOut('#f2eee4', 3, INK); ctx.fillStyle = INK; circle(0, -44, 5); ctx.fill(); circle(0, -16, 5); ctx.fill(); ctx.restore(); }
+function shakeCam(t, t0, d = .4, amp = 10) { const k = (t - t0) / d; if (k < 0 || k > 1) return; const a = amp * (1 - k); ctx.translate(Math.sin(t * 70) * a, Math.cos(t * 55) * a); }
 
 // ---------- compose (no time warp: audio is already tightened) ----------
 function drawFrame(t) {

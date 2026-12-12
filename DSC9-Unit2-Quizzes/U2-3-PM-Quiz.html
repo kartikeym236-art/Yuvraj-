@@ -1,0 +1,271 @@
+<title>Prime Minister Quest</title>
+<meta name="claude:search" content="A DSC-9 Unit II study game on constitutional provisions on the Prime Minister and Council of Ministers, the PM's powers and classic descriptions (Morley, Jennings, Laski), and the changing role of the PM from Nehru through Indira Gandhi and the coalition era to 2014 and 2024. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+.ctl{display:flex;justify-content:flex-end;gap:8px;padding-top:8px;flex-wrap:wrap}
+.ctlb{min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 15px/1 Barlow,sans-serif;cursor:pointer}
+.ctlb:hover{border-color:var(--track)}
+.ctlb.arm{background:var(--track);border-color:var(--track);color:#fff}
+.ctlb[hidden]{display:none}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Prime Minister Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div><div class="ctl"><button class="ctlb" id="rl" type="button">↺ Restart lap</button><button class="ctlb" id="ro" type="button">⟲ Start over</button></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Provisions",learn:`<ul>
+<li><b>Art 74</b>: Council of Ministers headed by the PM. <b>Art 75(1)</b>: President appoints the PM; other ministers on the <b>PM's advice</b>.</li>
+<li><b>Art 75(1A)</b>: ministry capped at <b>15%</b> of Lok Sabha strength (<b>91st Amd, 2003</b>).</li>
+<li><b>Art 75(2)</b>: ministers serve during the President's <b>pleasure</b> (in practice, the Lok Sabha's confidence).</li>
+<li><b>Art 75(3)</b>: <b>collective responsibility</b> — ministers "<b>swim and sink together</b>".</li>
+<li><b>Art 75(5)</b>: a non-member can be a minister for <b>6 months</b>.</li>
+<li><b>Art 78</b>: PM must <b>communicate</b> Cabinet decisions to the President.</li>
+<li>Three tiers: <b>Cabinet ministers</b>, <b>Ministers of State</b>, <b>Deputy Ministers</b>. "Cabinet" appears only in <b>Art 352</b>.</li></ul>`},
+ {n:"Lap 2 · Powers and descriptions",learn:`<ul>
+<li><b>Head of government</b>; forms the ministry, <b>allocates and reshuffles portfolios</b>, can force resignations.</li>
+<li>Chairs the <b>Cabinet</b> and its committees (e.g. Cabinet Committee on Security).</li>
+<li><b>Link</b> between President and Cabinet; advises <b>dissolution</b>; chief spokesperson in Parliament.</li>
+<li>Chairs <b>NITI Aayog</b>, the Inter-State Council and National Integration Council; leads <b>foreign policy</b>.</li>
+<li><b>Lord Morley</b> → "<b>primus inter pares</b>" (first among equals); "<b>keystone of the cabinet arch</b>".</li>
+<li><b>Ivor Jennings</b> → "a <b>sun</b> around which planets revolve".</li>
+<li><b>Harold Laski</b> → "<b>central to its formation, life and death</b>".</li></ul>`},
+ {n:"Lap 3 · Changing role",learn:`<ul>
+<li><b>Nehru</b>: dominant but <b>collegial</b>; the "<b>Congress system</b>" (<b>Rajni Kothari</b>, 1964).</li>
+<li><b>Shastri</b>: created the PM's Secretariat.</li>
+<li><b>Indira Gandhi</b>: <b>centralisation</b>; the <b>PMO</b> as a power centre (<b>P.N. Haksar</b>); "<b>committed bureaucracy</b>"; judges superseded <b>1973</b>; "<b>Garibi Hatao</b>" (1971); Emergency. <b>Barooah</b>: "India is Indira".</li>
+<li><b>Rajiv Gandhi</b>: <b>414 seats</b>; anti-defection law; Bofors.</li>
+<li><b>Coalition era (1989–2014)</b>: "<b>coalition dharma</b>"; <b>Common Minimum Programme</b>; Vajpayee led 24 parties; Manmohan Singh + Sonia Gandhi's <b>NAC</b> = "<b>dual power centre</b>".</li>
+<li><b>Modi</b>: <b>282</b> (2014), <b>303</b> (2019); strong PMO; "<b>presidentialisation</b>"; <b>240</b> in 2024 → depends on allies (TDP, JD(U)).</li>
+<li><b>James Manor</b> (<i>Nehru to the Nineties</i>, 1994) → power depends on <b>personality, party strength and context</b>.</li></ul>`}
+];
+const Q=[
+ [0,"Council of Ministers headed by the PM",["Art 74","Art 75","Art 78","Art 53"],0,"Aid and advise the President."],
+ [0,"Other ministers are appointed by the President on…",["The PM's advice","The Speaker's advice","Their own choice","The CJI's advice"],0,"Art 75(1)."],
+ [0,"Size of the ministry is capped at…",["15% of Lok Sabha strength","10%","20%","1/3"],0,"91st Amendment, 2003."],
+ [0,"91st Amendment (2003) also…",["Capped ministry size at 15%","Created NITI Aayog","Abolished Zero Hour","Made the PM directly elected"],0,"And removed the anti-defection split provision."],
+ [0,"Ministers \"swim and sink together\" refers to…",["Collective responsibility, Art 75(3)","Individual responsibility","Pleasure doctrine","Art 78"],0,"Responsible to the Lok Sabha."],
+ [0,"A non-member can remain a minister for…",["6 months","1 year","3 months","Full term"],0,"Must then win a seat."],
+ [0,"PM must communicate Cabinet decisions to the President",["Art 78","Art 74","Art 75(5)","Art 123"],0,"Link between President and Cabinet."],
+ [0,"The word \"Cabinet\" appears in the Constitution only in…",["Art 352","Art 74","Art 75","Art 356"],0,"Added by the 44th Amendment."],
+ [1,"Who allocates and reshuffles portfolios?",["The PM","The President alone","The Speaker","The Cabinet Secretary"],0,"PM forms the ministry."],
+ [1,"The PM chairs…",["NITI Aayog","The Election Commission","The Finance Commission","The UPSC"],0,"Also Inter-State Council."],
+ [1,"\"Primus inter pares\" and \"keystone of the cabinet arch\"",["Lord Morley","Ivor Jennings","Harold Laski","Walter Bagehot"],0,"First among equals."],
+ [1,"\"A sun around which planets revolve\"",["Ivor Jennings","Lord Morley","Harold Laski","James Manor"],0,"The PM's centrality."],
+ [1,"\"Central to its formation, central to its life, central to its death\"",["Harold Laski","Ivor Jennings","Lord Morley","Rajni Kothari"],0,"The PM and the cabinet."],
+ [1,"Who advises dissolution of the Lok Sabha?",["The PM","The Speaker","The CJI","The Rajya Sabha"],0,"President acts on it."],
+ [2,"\"The Congress System in India\" (1964)",["Rajni Kothari","James Manor","Morris-Jones","Jaffrelot"],0,"Nehru-era one-party dominance with internal competition."],
+ [2,"Created the PM's Secretariat",["Lal Bahadur Shastri","Nehru","Indira Gandhi","Morarji Desai"],0,"Indira later made it a power centre."],
+ [2,"Made the PMO a parallel power centre (with P.N. Haksar)",["Indira Gandhi","Rajiv Gandhi","Nehru","Vajpayee"],0,"Centralisation."],
+ [2,"\"India is Indira, Indira is India\"",["D.K. Barooah","Sanjay Gandhi","P.N. Haksar","V.V. Giri"],0,"Congress president during the Emergency."],
+ [2,"\"Garibi Hatao\" was the slogan of…",["Indira Gandhi, 1971","Nehru, 1952","Rajiv Gandhi, 1984","Modi, 2014"],0,"Plebiscitary politics."],
+ [2,"Won 414 seats in 1984",["Rajiv Gandhi","Indira Gandhi","Nehru","Vajpayee"],0,"Then passed the anti-defection law."],
+ [2,"\"Coalition dharma\" and the Common Minimum Programme belong to…",["The coalition era, 1989–2014","The Nehru era","The Emergency","Post-2014 majority rule"],0,"PM as first among equals."],
+ [2,"National Advisory Council seen as a \"dual power centre\"",["UPA under Manmohan Singh and Sonia Gandhi","NDA under Vajpayee","Janata under Desai","Modi's first term"],0,"Sonia Gandhi chaired the NAC."],
+ [2,"BJP seats in 2024",["240","303","282","272"],0,"Depends on NDA allies TDP and JD(U)."],
+ [2,"PM's power depends on personality, party strength and context",["James Manor, 1994","Harold Laski","Lord Morley","Ivor Jennings"],0,"Nehru to the Nineties."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("u2q3",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){disarm();$("#rl").hidden=S.phase==="end";$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lapScore=S.score;S.lapBest=S.best;S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best,lapScore:S.score,lapBest:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+const CTL={rl:"↺ Restart lap",ro:"⟲ Start over"};let armT=null;
+function disarm(){clearTimeout(armT);for(const k in CTL){const b=$("#"+k);b.classList.remove("arm");b.textContent=CTL[k]}}
+function arm(id,msg,fn){const b=$("#"+id);if(b.classList.contains("arm")){disarm();fn();return}
+ disarm();b.classList.add("arm");b.textContent=msg;armT=setTimeout(disarm,3500)}
+function restartLap(){S.picked=null;S.order=null;S.streak=0;
+ if(S.lapScore!=null)S.score=S.lapScore;if(S.lapBest!=null)S.best=S.lapBest;
+ if(S.retry){S.wrong=S.wrong.filter(id=>!S.queue.includes(id));S.pos=0;S.phase="q"}
+ else{const r=cur().r,ids=Q.filter(q=>q.r===r).map(q=>q.id);S.wrong=S.wrong.filter(id=>!ids.includes(id));S.pos=S.queue.findIndex(id=>Q[id].r===r);S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function startOver(){S=fresh();save();render();window.scrollTo({top:0,behavior:"smooth"})}
+$("#rl").onclick=()=>arm("rl","Tap again to restart this lap",restartLap);
+$("#ro").onclick=()=>arm("ro","Tap again to wipe all progress",startOver);
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("u2q3")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Art 74": "Says there will be a Council of Ministers with the PM at its head.", "Art 75(1)": "The President appoints the PM, and other ministers on the PM's advice.", "PM's advice": "The PM chooses ministers; the President formally appoints them.", "Art 75(1A)": "Limits how big the Council of Ministers can be.", "15%": "The ministry can't be larger than 15% of the Lok Sabha's total members.", "91st Amd, 2003": "The amendment that capped ministry size (and tightened the anti-defection law).", "Art 75(2)": "Ministers hold office as long as the President pleases.", "pleasure": "Formally the President's wish; really, ministers stay while the Lok Sabha supports them.", "Art 75(3)": "Makes the whole Council of Ministers answerable to the Lok Sabha.", "collective responsibility": "All ministers share responsibility for decisions and resign together if defeated.", "swim and sink together": "The ministry survives or falls as one team.", "Art 75(5)": "Someone who isn't an MP can be a minister for a short time.", "6 months": "The time limit for a non-MP minister to get elected to Parliament.", "Art 78": "Sets out the PM's duty to keep the President informed.", "communicate": "Inform the President of Cabinet decisions and proposed laws.", "Cabinet ministers": "The senior-most ministers, who form the Cabinet.", "Ministers of State": "Middle-level ministers, sometimes in independent charge of a ministry.", "Deputy Ministers": "Junior ministers who assist senior ones.", "Art 352": "The emergency Article, the only place the word \"Cabinet\" appears.", "Head of government": "The person who actually runs the government (unlike the President, the head of state).", "allocates and reshuffles portfolios": "Decides which minister handles which department, and changes them.", "Cabinet": "The small inner group of senior ministers who take key decisions.", "Link": "The PM carries information between the President and the Cabinet.", "dissolution": "Ending the Lok Sabha early to call fresh elections.", "NITI Aayog": "The government's policy think tank, which replaced the Planning Commission in 2015.", "foreign policy": "India's relations with other countries.", "Lord Morley": "British statesman and writer on cabinet government.", "primus inter pares": "Latin for \"first among equals\".", "keystone of the cabinet arch": "The central stone that holds an arch together: remove the PM and the cabinet collapses.", "Ivor Jennings": "British constitutional scholar.", "sun": "Everything in government revolves around the PM.", "Harold Laski": "British political scientist.", "central to its formation, life and death": "The PM creates the cabinet, guides it, and its fall ends the cabinet.", "Nehru": "Jawaharlal Nehru, first PM (1947–64).", "collegial": "Working with colleagues and respecting their views.", "Congress system": "Kothari's term for Congress dominance with lots of internal debate and factions.", "Rajni Kothari": "Leading Indian political scientist.", "Shastri": "Lal Bahadur Shastri, PM 1964–66.", "Indira Gandhi": "PM 1966–77 and 1980–84.", "centralisation": "Gathering power in the hands of the PM.", "PMO": "Prime Minister's Office: the PM's own staff and advisers.", "P.N. Haksar": "Indira Gandhi's powerful principal secretary.", "committed bureaucracy": "Civil servants expected to be loyal to the ruling party's policies, not neutral.", "1973": "When three senior judges were passed over for Chief Justice.", "Garibi Hatao": "\"Remove poverty\", Indira Gandhi's 1971 election slogan.", "Barooah": "D.K. Barooah, Congress president during the Emergency.", "Rajiv Gandhi": "PM 1984–89.", "414 seats": "Congress's record Lok Sabha win in 1984.", "Coalition era (1989–2014)": "The period when no single party won a majority and governments needed allies.", "coalition dharma": "The duty to respect coalition partners and keep the alliance together.", "Common Minimum Programme": "An agreed list of policies all coalition partners accept.", "NAC": "National Advisory Council, chaired by Sonia Gandhi under the UPA.", "dual power centre": "Two centres of power: the PM and the party leader.", "Modi": "Narendra Modi, PM since 2014.", "282": "BJP's seats in 2014: a single-party majority.", "303": "BJP's seats in 2019.", "presidentialisation": "Politics centred on one leader's personality, like a presidential system.", "240": "BJP's seats in 2024, short of a majority.", "James Manor": "British scholar of Indian politics.", "personality, party strength and context": "What actually decides how powerful a PM is."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
+</script>

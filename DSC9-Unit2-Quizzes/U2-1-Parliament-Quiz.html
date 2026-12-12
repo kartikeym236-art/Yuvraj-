@@ -1,0 +1,293 @@
+<title>Parliament Quest</title>
+<meta name="claude:search" content="A DSC-9 Unit II study game on Parliament's composition, its legislative, financial and accountability functions, the decline-of-Parliament debate, and debates on representation (Pitkin, Burke, Phillips, FPTP vs PR, Jaffrelot, reserved seats, women's reservation). You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+.ctl{display:flex;justify-content:flex-end;gap:8px;padding-top:8px;flex-wrap:wrap}
+.ctlb{min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 15px/1 Barlow,sans-serif;cursor:pointer}
+.ctlb:hover{border-color:var(--track)}
+.ctlb.arm{background:var(--track);border-color:var(--track);color:#fff}
+.ctlb[hidden]{display:none}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Parliament Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div><div class="ctl"><button class="ctlb" id="rl" type="button">↺ Restart lap</button><button class="ctlb" id="ro" type="button">⟲ Start over</button></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Composition",learn:`<ul>
+<li><b>Art 79</b>: Parliament = <b>President + Rajya Sabha + Lok Sabha</b>.</li>
+<li><b>Lok Sabha</b>: max <b>550</b>, now <b>543</b> elected; direct, <b>FPTP</b>; <b>5 years</b>; min age <b>25</b>; presided by the <b>Speaker</b>. Anglo-Indian seats ended by the <b>104th Amd (2019)</b>.</li>
+<li><b>Rajya Sabha</b>: max <b>250</b> (238 elected + <b>12 nominated</b>); elected by MLAs via <b>single transferable vote</b>; <b>permanent</b>, <b>1/3 retire every 2 years</b>, 6-year term; min age <b>30</b>; chaired by the <b>Vice-President</b>.</li>
+<li>Reserved seats: <b>SC 84, ST 47</b> (Art 330).</li>
+<li>Seats frozen on the <b>1971 census</b> (42nd Amd; extended past <b>2026</b> by the 84th Amd) → the <b>delimitation debate</b>.</li>
+<li><b>Quorum</b> 1/10 (Art 100) · max <b>6 months</b> between sessions (Art 85).</li></ul>`},
+ {n:"Lap 2 · Functions",learn:`<ul>
+<li><b>Legislative:</b> deadlock → <b>joint sitting</b> (Art 108, chaired by the Speaker); held only <b>3 times</b>: Dowry 1961, Banking 1978, <b>POTA 2002</b>.</li>
+<li><b>Money bill (Art 110)</b>: Lok Sabha only; <b>Speaker's certificate final</b>; Rajya Sabha can only recommend within <b>14 days</b>.</li>
+<li>Re-promulgating ordinances = "<b>fraud on the Constitution</b>" (<i>D.C. Wadhwa</i> 1986, <i>Krishna Kumar Singh</i> 2017).</li>
+<li><b>Financial:</b> <b>Budget (Art 112)</b>, demands for grants (Lok Sabha only), <b>cut motions</b>; <b>PAC</b> examines <b>CAG</b> reports, chaired by the <b>opposition</b> since 1967.</li>
+<li><b>Accountability:</b> <b>collective responsibility</b> (Art 75(3)) · <b>Question Hour</b> · <b>Zero Hour</b> (Indian innovation, ~1962) · <b>no-confidence motion</b> (needs <b>50</b> members; first vs Nehru 1963; Vajpayee lost by one vote in 1999) · <b>DRSCs</b> (24, from 1993).</li>
+<li>Also: constituent (Art 368), electoral, <b>impeachment</b> (Art 61) and removal of judges.</li>
+<li>Rajya Sabha special powers: <b>Art 249</b> (State List by 2/3 vote) · <b>Art 312</b> (new All-India Services).</li></ul>`},
+ {n:"Lap 3 · Has Parliament declined?",learn:`<ul>
+<li><b>Fewer sittings:</b> ~120–135 days a year (1950s) → ~<b>55–70</b> now (PRS).</li>
+<li><b>Committee scrutiny</b> of bills: ~<b>71%</b> (15th LS) → ~25% (16th) → ~<b>16%</b> (17th).</li>
+<li>Bills passed amid <b>disruptions</b> (farm laws 2020); <b>146 MPs</b> suspended in 2023.</li>
+<li><b>Money-bill route</b>: <b>Aadhaar Act 2016</b> (Chandrachud dissent, 2018).</li>
+<li><b>Anti-defection law</b> (<b>10th Schedule</b>, 1985; <i>Kihoto Hollohan</i> 1992) → MPs follow the <b>whip</b>.</li>
+<li><b>Executive dominance</b>; last private member's bill passed <b>1970</b>. ADR 2024: <b>46%</b> MPs face criminal cases.</li>
+<li><b>Counter-view:</b> RTI, MGNREGA, GST, Women's Reservation passed; coalitions and the <b>2024</b> opposition revive debate.</li>
+<li><b>Morris-Jones</b> (<i>Parliament in India</i>, 1957) → three <b>idioms</b>: modern, traditional, saintly.</li></ul>`},
+ {n:"Lap 4 · Representation debates",learn:`<ul>
+<li><b>Hanna Pitkin</b> (<i>The Concept of Representation</i>, 1967) → <b>formal, descriptive, symbolic, substantive</b> ("acting for").</li>
+<li><b>Edmund Burke</b> (1774) → MP as <b>trustee</b>, not <b>delegate</b>.</li>
+<li><b>Anne Phillips</b> (<i>The Politics of Presence</i>, 1995) → <b>presence</b> of women and minorities matters, not just ideas.</li>
+<li><b>FPTP</b> distorts: BJP <b>303 seats with 37.4%</b> (2019); Congress <b>414</b> (1984). <b>PR</b> fairer but feared fragmentation. Law Commission <b>170th Report (1999)</b>: partial list-PR.</li>
+<li><b>Jaffrelot</b> (<i>India's Silent Revolution</i>, 2003) → rise of <b>OBCs</b>. <b>Yogendra Yadav</b> → "<b>second democratic upsurge</b>" (1990s).</li>
+<li>SC/ST seats via <b>Poona Pact (1932)</b>: joint electorates; critics (Kanshi Ram) say "<b>safe</b>" candidates.</li>
+<li>Women MPs ~<b>14%</b>; <b>106th Amd 2023</b>: <b>one-third</b> seats, <b>15 years</b>, after census + delimitation; no OBC sub-quota.</li>
+<li><i>Kuldip Nayar</i> (2006): Rajya Sabha <b>domicile</b> removed, open ballot upheld. <i>Lily Thomas</i> (2013): convicted MPs disqualified · <b>NOTA</b> (<i>PUCL</i> 2013).</li></ul>`}
+];
+const Q=[
+ [0,"Art 79: Parliament consists of…",["President + Rajya Sabha + Lok Sabha","Lok Sabha + Rajya Sabha only","PM + Cabinet + Lok Sabha","Lok Sabha + state assemblies"],0,"The President is part of Parliament: no bill becomes law without assent."],
+ [0,"Present elected strength of the Lok Sabha",["543","550","545","552"],0,"Max 550."],
+ [0,"Ended the two nominated Anglo-Indian seats",["104th Amendment, 2019","106th Amendment, 2023","84th Amendment, 2001","91st Amendment, 2003"],0,"It also extended SC/ST reservation to 2030."],
+ [0,"Rajya Sabha members are elected by…",["Elected MLAs, by single transferable vote","The people directly","The Lok Sabha","The President"],0,"Indirect, proportional representation."],
+ [0,"Rajya Sabha: nominated members",["12","2","20","25"],0,"For art, literature, science, social service."],
+ [0,"Rajya Sabha is permanent; how often do members retire?",["1/3 every 2 years","All every 5 years","1/2 every 3 years","Never"],0,"Member's term is 6 years."],
+ [0,"Minimum age: Lok Sabha / Rajya Sabha",["25 / 30","21 / 25","30 / 35","18 / 25"],0,"President: 35."],
+ [0,"Who chairs the Rajya Sabha?",["Vice-President (ex officio)","Speaker","President","PM"],0,"Lok Sabha: Speaker."],
+ [0,"Lok Sabha seat allocation is frozen on which census?",["1971","2011","2001","1951"],0,"Extended past 2026 by the 84th Amendment: the delimitation debate."],
+ [1,"Who presides over a joint sitting (Art 108)?",["Speaker","Vice-President","President","CJI"],0,"Held only 3 times."],
+ [1,"Which bill was passed at a joint sitting in 2002?",["POTA (Prevention of Terrorism)","GST","RTI","Aadhaar"],0,"Others: Dowry 1961, Banking 1978."],
+ [1,"Money bill (Art 110): whose certificate is final?",["Speaker's","President's","Rajya Sabha Chairman's","Finance Minister's"],0,"Introduced only in the Lok Sabha."],
+ [1,"Rajya Sabha's power over a money bill",["Recommend changes within 14 days","Reject it","Amend it freely","Hold a joint sitting"],0,"Lok Sabha may ignore the recommendations."],
+ [1,"Re-promulgating ordinances is a \"fraud on the Constitution\"",["D.C. Wadhwa (1986), Krishna Kumar Singh (2017)","Kesavananda (1973)","Minerva Mills (1980)","Kihoto Hollohan (1992)"],0,"Ordinances lapse 6 weeks after Parliament reassembles."],
+ [1,"Public Accounts Committee examines reports of the…",["CAG","Election Commission","UPSC","Finance Commission"],0,"Chaired by an opposition member since 1967."],
+ [1,"Zero Hour is…",["An Indian innovation (~1962)","Borrowed from Britain","In the Constitution","From the USA"],0,"Informal device of accountability."],
+ [1,"Support needed to admit a no-confidence motion",["50 members","100 members","1/10 of members","2/3 of members"],0,"Lok Sabha only."],
+ [1,"Lost a confidence vote by one vote (1999)",["Vajpayee","V.P. Singh","Deve Gowda","Chandra Shekhar"],0,"V.P. Singh lost in 1990, Deve Gowda in 1997."],
+ [1,"Lets Parliament legislate on a State List subject by a Rajya Sabha 2/3 resolution",["Art 249","Art 312","Art 356","Art 110"],0,"Art 312: new All-India Services."],
+ [2,"Sitting days per year in recent Lok Sabhas",["About 55–70","About 120–135","About 200","About 30"],0,"1950s: about 120–135 (PRS)."],
+ [2,"Bills referred to committees in the 17th Lok Sabha",["About 16%","About 71%","About 50%","About 90%"],0,"15th LS: about 71%."],
+ [2,"MPs suspended in one session in 2023",["146","14","46","300"],0,"Seen as a sign of decline."],
+ [2,"Passed as a money bill, bypassing the Rajya Sabha (2016)",["Aadhaar Act","GST Act","RTI Act","Farm laws"],0,"Justice Chandrachud dissented in 2018."],
+ [2,"Anti-defection law is the…",["10th Schedule (1985)","9th Schedule (1951)","7th Schedule","6th Schedule"],0,"Upheld in Kihoto Hollohan (1992)."],
+ [2,"Last private member's bill passed in…",["1970","2014","1999","1952"],0,"Executive dominates the agenda."],
+ [2,"ADR 2024: share of winning MPs facing criminal cases",["About 46%","About 10%","About 80%","About 25%"],0,"251 of 543."],
+ [2,"Parliament in India (1957): three idioms — modern, traditional, saintly",["W.H. Morris-Jones","Rajni Kothari","Granville Austin","Ivor Jennings"],0,"Parliament socialised elites into the modern idiom."],
+ [3,"Four views of representation: formal, descriptive, symbolic, substantive",["Hanna Pitkin, 1967","Anne Phillips, 1995","Edmund Burke, 1774","J.S. Mill, 1861"],0,"The Concept of Representation."],
+ [3,"MP as trustee, not delegate",["Edmund Burke, 1774","Hanna Pitkin","Anne Phillips","Christophe Jaffrelot"],0,"Speech to the Electors of Bristol."],
+ [3,"The Politics of Presence (1995)",["Anne Phillips","Hanna Pitkin","Iris Young","Yogendra Yadav"],0,"Presence of women and minorities matters."],
+ [3,"2019: BJP won 303 seats with about…",["37.4% of votes","50% of votes","25% of votes","60% of votes"],0,"FPTP distorts results."],
+ [3,"India's Silent Revolution (2003): rise of the OBCs",["Christophe Jaffrelot","Yogendra Yadav","Rajni Kothari","Paul Brass"],0,"Mandal politics."],
+ [3,"\"Second democratic upsurge\" of the 1990s",["Yogendra Yadav","Jaffrelot","Morris-Jones","Kanshi Ram"],0,"Lower castes, rural voters, women."],
+ [3,"Joint electorates with reserved SC seats came from the…",["Poona Pact, 1932","Lucknow Pact, 1916","Cabinet Mission, 1946","Government of India Act 1919"],0,"Ambedkar dropped separate electorates."],
+ [3,"106th Amendment (2023) reserves for women…",["One-third of Lok Sabha and assembly seats, for 15 years","Half of Rajya Sabha seats","10% of all seats","One-third of ministries"],0,"After census and delimitation; no OBC sub-quota."],
+ [3,"Upheld removal of Rajya Sabha domicile rule and open ballot",["Kuldip Nayar (2006)","Lily Thomas (2013)","PUCL (2013)","ADR (2002)"],0,"Critics: a backdoor for party leaders."],
+ [3,"NOTA was introduced by…",["PUCL (2013)","Lily Thomas (2013)","ADR (2002)","Kuldip Nayar (2006)"],0,"Lily Thomas: convicted legislators disqualified immediately."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("u2q1",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){disarm();$("#rl").hidden=S.phase==="end";$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lapScore=S.score;S.lapBest=S.best;S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best,lapScore:S.score,lapBest:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+const CTL={rl:"↺ Restart lap",ro:"⟲ Start over"};let armT=null;
+function disarm(){clearTimeout(armT);for(const k in CTL){const b=$("#"+k);b.classList.remove("arm");b.textContent=CTL[k]}}
+function arm(id,msg,fn){const b=$("#"+id);if(b.classList.contains("arm")){disarm();fn();return}
+ disarm();b.classList.add("arm");b.textContent=msg;armT=setTimeout(disarm,3500)}
+function restartLap(){S.picked=null;S.order=null;S.streak=0;
+ if(S.lapScore!=null)S.score=S.lapScore;if(S.lapBest!=null)S.best=S.lapBest;
+ if(S.retry){S.wrong=S.wrong.filter(id=>!S.queue.includes(id));S.pos=0;S.phase="q"}
+ else{const r=cur().r,ids=Q.filter(q=>q.r===r).map(q=>q.id);S.wrong=S.wrong.filter(id=>!ids.includes(id));S.pos=S.queue.findIndex(id=>Q[id].r===r);S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function startOver(){S=fresh();save();render();window.scrollTo({top:0,behavior:"smooth"})}
+$("#rl").onclick=()=>arm("rl","Tap again to restart this lap",restartLap);
+$("#ro").onclick=()=>arm("ro","Tap again to wipe all progress",startOver);
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("u2q1")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Art 79": "The Article that says what Parliament is made of.", "President + Rajya Sabha + Lok Sabha": "Parliament's three parts. The President counts because no bill becomes law without the President's signature.", "Lok Sabha": "The lower, directly elected House of the People.", "550": "The maximum number of members the Lok Sabha can have.", "543": "The number of Lok Sabha seats filled by election today.", "FPTP": "First-past-the-post: most votes wins the seat.", "5 years": "The normal life of a Lok Sabha before fresh elections.", "25": "Minimum age to become a Lok Sabha member.", "Speaker": "The elected chairperson of the Lok Sabha, who runs its proceedings.", "104th Amd (2019)": "Ended the two seats the President could fill with Anglo-Indian members, and extended SC/ST reservation to 2030.", "Rajya Sabha": "The upper House, the Council of States, representing the states.", "250": "The maximum size of the Rajya Sabha.", "12 nominated": "Members the President picks for their expertise in art, literature, science or social service.", "single transferable vote": "A voting method where voters rank candidates, so seats are shared fairly in proportion.", "permanent": "The Rajya Sabha is never dissolved as a whole.", "1/3 retire every 2 years": "Every two years, a third of members finish their 6-year terms, so the House is always partly renewed.", "30": "Minimum age to become a Rajya Sabha member.", "Vice-President": "Chairs the Rajya Sabha automatically because of the office held.", "SC 84, ST 47": "Lok Sabha seats reserved for Scheduled Castes and Scheduled Tribes.", "1971 census": "Seat numbers per state are still based on 1971 population figures.", "2026": "The freeze on redistributing seats lasts until the first census after 2026.", "delimitation debate": "The argument over redrawing seats by new population figures. Southern states, which controlled population growth, fear losing seats.", "Quorum": "The minimum number of members (1/10) who must be present for a sitting to go ahead.", "6 months": "The longest gap allowed between two sessions of Parliament.", "Legislative:": "Parliament's law-making role.", "joint sitting": "Both Houses meet together to resolve a deadlock over an ordinary bill.", "3 times": "Joint sittings are rare: only three have ever been held.", "POTA 2002": "Prevention of Terrorism Act, passed at a joint sitting in 2002.", "Money bill (Art 110)": "A bill only about taxes, borrowing or spending. The Lok Sabha controls it.", "Speaker's certificate final": "If the Speaker says a bill is a money bill, no one else can overrule that (in Parliament).", "14 days": "The time the Rajya Sabha has to return a money bill with suggestions.", "fraud on the Constitution": "Abusing a power to get around the Constitution, e.g. reissuing ordinances again and again without Parliament's approval.", "Financial:": "Parliament's control over government money.", "Budget (Art 112)": "The yearly statement of the government's expected income and spending.", "cut motions": "Motions to reduce a spending demand, used to criticise a policy.", "PAC": "Public Accounts Committee: checks whether money was spent as Parliament approved.", "CAG": "Comptroller and Auditor General: the national auditor of government accounts.", "opposition": "Parties not in government. By convention an opposition MP heads the PAC.", "Accountability:": "How Parliament makes the government answer for its actions.", "collective responsibility": "All ministers stand or fall together before the Lok Sabha.", "Question Hour": "The first hour of a sitting, when MPs ask ministers questions.", "Zero Hour": "The time after Question Hour when MPs raise urgent issues without notice. An Indian practice.", "no-confidence motion": "A Lok Sabha vote that can remove the government if passed.", "50": "The number of MPs who must support a no-confidence motion for it to be taken up.", "DRSCs": "Departmentally Related Standing Committees: groups of MPs who examine ministries and bills in detail.", "impeachment": "The process for removing the President for violating the Constitution.", "Art 249": "Lets the Rajya Sabha (by a 2/3 vote) allow Parliament to make a law on a state subject.", "Art 312": "Lets the Rajya Sabha (by a 2/3 vote) create a new All-India Service.", "Fewer sittings:": "Parliament now meets for far fewer days a year than in the 1950s.", "55–70": "Approximate sitting days per year in recent Lok Sabhas.", "Committee scrutiny": "Detailed examination of bills by small groups of MPs before voting.", "71%": "The share of bills sent to committees in the 15th Lok Sabha (2009–14).", "16%": "The share of bills sent to committees in the 17th Lok Sabha (2019–24).", "disruptions": "Noisy protests that stop the House from working.", "146 MPs": "The number of opposition MPs suspended in one 2023 session.", "Money-bill route": "Calling a bill a money bill so the Rajya Sabha can't block it.", "Aadhaar Act 2016": "The law on the biometric ID number, passed as a money bill.", "Anti-defection law": "Punishes MPs who switch parties or vote against the party's instructions.", "10th Schedule": "The part of the Constitution containing the anti-defection law.", "whip": "A party's order to its MPs on how to vote.", "Executive dominance": "The government, not Parliament, controls what gets debated and passed.", "1970": "The last time a private member's bill (one moved by a non-minister) became law.", "46%": "The share of 2024 winning MPs who declared criminal cases against them.", "Counter-view:": "Arguments that Parliament still works well.", "2024": "The 2024 election gave a stronger opposition and a coalition government.", "Morris-Jones": "W.H. Morris-Jones, British scholar of Indian politics and Parliament.", "idioms": "Styles or \"languages\" of politics: modern (law, debate), traditional (caste, community), saintly (Gandhian).", "Hanna Pitkin": "American political theorist who wrote the classic book on what representation means.", "formal, descriptive, symbolic, substantive": "Four kinds of representation: by legal authority, by resemblance, as a symbol, or by acting in people's interests.", "Edmund Burke": "18th-century British MP and thinker.", "trustee": "A representative who uses their own judgement for voters' good.", "delegate": "A representative who simply follows voters' instructions.", "Anne Phillips": "British feminist political theorist.", "presence": "Physically having members of a group (women, minorities) in Parliament.", "303 seats with 37.4%": "The BJP won a big seat majority with well under half the votes (2019).", "414": "Seats the Congress won in 1984, with about 49% of the vote.", "PR": "Proportional representation: seats match vote share.", "170th Report (1999)": "A Law Commission report that suggested adding some list-PR seats.", "Jaffrelot": "Christophe Jaffrelot, French political scientist who studies caste and Indian politics.", "OBCs": "Other Backward Classes: socially and educationally backward castes.", "Yogendra Yadav": "Indian political scientist and psephologist (election analyst).", "second democratic upsurge": "The 1990s surge in voting and political power of lower castes, rural people and women.", "Poona Pact (1932)": "A Gandhi–Ambedkar agreement: instead of separate Dalit electorates, seats reserved within joint electorates.", "safe": "Critics' term for reserved-seat MPs chosen because they won't strongly push Dalit demands.", "14%": "Roughly the share of women in the Lok Sabha.", "106th Amd 2023": "Women's Reservation Act (Nari Shakti Vandan).", "one-third": "The share of seats reserved for women in the Lok Sabha and assemblies.", "15 years": "How long the women's reservation will last unless extended.", "domicile": "The requirement that a Rajya Sabha member live in the state electing them. Removed in 2003.", "NOTA": "\"None of the above\": a voting option to reject all candidates."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
+</script>

@@ -1,0 +1,291 @@
+<title>Judiciary Quest</title>
+<meta name="claude:search" content="A DSC-9 Unit II study game on the structure and independence of the judiciary, appointment of Supreme Court and High Court judges through the four judges cases and NJAC, removal of judges, Supreme Court and High Court jurisdiction, and PIL and judicial activism (Baxi vs Pratap Bhanu Mehta). You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+.ctl{display:flex;justify-content:flex-end;gap:8px;padding-top:8px;flex-wrap:wrap}
+.ctlb{min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 15px/1 Barlow,sans-serif;cursor:pointer}
+.ctlb:hover{border-color:var(--track)}
+.ctlb.arm{background:var(--track);border-color:var(--track);color:#fff}
+.ctlb[hidden]{display:none}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Judiciary Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div><div class="ctl"><button class="ctlb" id="rl" type="button">↺ Restart lap</button><button class="ctlb" id="ro" type="button">⟲ Start over</button></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Structure and independence",learn:`<ul>
+<li><b>Integrated</b> judiciary: <b>Supreme Court</b> (Art 124–147) → <b>25 High Courts</b> (Art 214–231) → subordinate courts.</li>
+<li>SC strength: <b>8</b> originally → <b>34</b> (2019).</li>
+<li>Independence: retire at <b>65</b> (SC) / <b>62</b> (HC); removal only by Parliament; salaries on the <b>Consolidated Fund</b>; no discussion of conduct (Art 121); <b>contempt</b> power; no practice after retirement; <b>Art 50</b> separation.</li>
+<li><b>Art 124(2)</b>: President appoints SC judges after "<b>consultation</b>" with the CJI. <b>Art 217</b>: HC judges after consulting CJI, Governor, HC Chief Justice.</li>
+<li>SC qualification: <b>5 years</b> HC judge / <b>10 years</b> HC advocate / <b>distinguished jurist</b>.</li></ul>`},
+ {n:"Lap 2 · Judges cases and NJAC",learn:`<ul>
+<li><b>Supersession</b>: <b>A.N. Ray</b> made CJI (1973) over 3 seniors; <b>M.H. Beg</b> over <b>H.R. Khanna</b> (1977).</li>
+<li><b>First (<i>S.P. Gupta</i>, 1981)</b>: consultation ≠ concurrence → <b>executive primacy</b>.</li>
+<li><b>Second (1993)</b>: <b>CJI primacy</b>; created the <b>collegium</b>.</li>
+<li><b>Third (1998)</b>: collegium = <b>CJI + 4</b> (SC), <b>CJI + 2</b> (HC).</li>
+<li><b>NJAC</b> (<b>99th Amd, 2014</b>): CJI, 2 judges, <b>Law Minister</b>, 2 <b>eminent persons</b>.</li>
+<li><b>Fourth (2015)</b>: NJAC <b>struck down 4:1</b> (<b>Chelameswar</b> dissenting) — violates <b>judicial independence</b>.</li>
+<li>Collegium criticised: <b>opacity</b>, "<b>uncle judges</b>", few women (<b>Fathima Beevi</b>, 1989 first), delays.</li>
+<li><b>Removal (Art 124(4))</b>: "<b>proved misbehaviour or incapacity</b>", special majority. <b>V. Ramaswami</b> (1993) failed; <b>Soumitra Sen</b> (2011) resigned. None removed.</li></ul>`},
+ {n:"Lap 3 · Powers of SC and HCs",learn:`<ul>
+<li><b>Original (Art 131)</b>: Centre–state disputes. <b>Writ (Art 32)</b>: FRs only.</li>
+<li><b>Appellate (Art 132–134)</b> · <b>Special Leave (Art 136)</b>: appeal from any court or tribunal (not military).</li>
+<li><b>Advisory (Art 143)</b>: not binding; declined <b>Ayodhya</b> (1993).</li>
+<li><b>Court of record (Art 129)</b>: punishes <b>contempt</b>. <b>Art 141</b>: SC law binds all courts.</li>
+<li><b>Complete justice (Art 142)</b>: Bhopal 1989, Ayodhya 2019 — critics see <b>overreach</b>.</li>
+<li><b>Curative petition</b> (<i>Rupa Ashok Hurra</i>, 2002) · <b>judicial review</b> (NJAC, s.66A, electoral bonds).</li>
+<li><b>HCs: Art 226</b> writs — <b>wider</b> than Art 32 ("<b>any other purpose</b>") · <b>Art 227</b> superintendence · <b>Art 215</b> court of record.</li>
+<li><b><i>L. Chandra Kumar</i> (1997)</b>: HC powers under 226/227 are <b>basic structure</b>.</li></ul>`},
+ {n:"Lap 4 · PIL and activism",learn:`<ul>
+<li><b>PIL</b>: pioneered by <b>P.N. Bhagwati</b> and <b>V.R. Krishna Iyer</b> (late 1970s); relaxed <b>locus standi</b>; letters as petitions (<b>epistolary jurisdiction</b>).</li>
+<li>Cases: <i>Hussainara Khatoon</i> (undertrials) · <i>Bandhua Mukti Morcha</i> (bonded labour) · <i>M.C. Mehta</i> (environment) · <i>PUCL</i> 2001 (<b>right to food</b>).</li>
+<li><b>Upendra Baxi</b> (1985) → "<b>social action litigation</b>"; a "<b>Supreme Court for Indians</b>".</li>
+<li><b>Pratap Bhanu Mehta</b> ("The Rise of Judicial Sovereignty", 2007) → SC as <b>policy-maker</b>; unpredictable; displaces democratic politics.</li>
+<li><b>Overreach</b>: liquor ban near highways, anthem in cinemas (2016), BCCI.</li>
+<li>"<b>Master of the roster</b>"; <b>January 2018</b> press conference by four judges.</li>
+<li><b>Pendency</b>: over <b>5 crore</b> cases. Conclusion: "<b>guardian of the Constitution</b>" needing transparency and restraint.</li></ul>`}
+];
+const Q=[
+ [0,"Supreme Court Articles",["124–147","214–231","233–237","52–78"],0,"HCs: 214–231."],
+ [0,"Current sanctioned strength of the SC",["34 (CJI + 33)","31","8","25"],0,"Raised in 2019; originally 8."],
+ [0,"Retirement age: SC / HC judges",["65 / 62","62 / 60","70 / 65","60 / 58"],0,"Security of tenure."],
+ [0,"Judges' salaries are charged on the…",["Consolidated Fund","Contingency Fund","Public Account","PM's discretion"],0,"Not voted on by Parliament."],
+ [0,"Separation of judiciary from executive is a DPSP under",["Art 50","Art 44","Art 121","Art 129"],0,"Liberal-intellectual DPSP."],
+ [0,"Art 124(2): SC judges are appointed after…",["Consultation with the CJI","Concurrence of Parliament","Election","Approval by the PM alone"],0,"Consulting the CJI is mandatory for other judges."],
+ [0,"Art 217: HC judges are appointed after consulting…",["CJI, Governor and the HC Chief Justice","Only the Chief Minister","The Lok Sabha","The Law Commission"],0,"Art 217."],
+ [0,"Which is NOT a qualification for SC judge?",["15 years as a district judge","5 years as an HC judge","10 years as an HC advocate","Distinguished jurist"],0,"Art 124(3)."],
+ [1,"Made CJI in 1973, superseding three senior judges",["A.N. Ray","M.H. Beg","Y.V. Chandrachud","P.N. Bhagwati"],0,"After Kesavananda."],
+ [1,"Superseded in 1977 after his ADM Jabalpur dissent",["H.R. Khanna","J.M. Shelat","A.N. Grover","K.S. Hegde"],0,"M.H. Beg was made CJI."],
+ [1,"First Judges Case (S.P. Gupta, 1981) held…",["Executive primacy; consultation ≠ concurrence","CJI primacy","NJAC valid","Collegium of CJI + 4"],0,"Overruled in 1993."],
+ [1,"Created the collegium",["Second Judges Case, 1993","First Judges Case, 1981","Third Judges Case, 1998","NJAC case, 2015"],0,"Primacy of the CJI."],
+ [1,"Third Judges Case (1998): SC collegium is…",["CJI + 4 senior-most judges","CJI + 2","CJI alone","CJI + Law Minister"],0,"HCs: CJI + 2."],
+ [1,"NJAC included…",["CJI, 2 judges, Law Minister, 2 eminent persons","Only judges","PM and President","Parliament's committee"],0,"99th Amendment, 2014."],
+ [1,"NJAC was struck down in 2015 by…",["4:1, Chelameswar dissenting","5:0","3:2","7:6"],0,"Violates judicial independence."],
+ [1,"First woman SC judge (1989)",["Fathima Beevi","Leila Seth","Ruma Pal","Sujata Manohar"],0,"Diversity is a collegium criticism."],
+ [1,"Removal ground for judges (Art 124(4))",["Proved misbehaviour or incapacity","Violation of the Constitution","Loss of confidence","Any complaint"],0,"Special majority in both Houses."],
+ [1,"Judge whose removal motion failed in the Lok Sabha (1993)",["V. Ramaswami","Soumitra Sen","A.N. Ray","M.H. Beg"],0,"Soumitra Sen resigned in 2011. None removed."],
+ [2,"Centre–state disputes go to the SC under…",["Art 131 (original)","Art 32","Art 136","Art 143"],0,"E.g. West Bengal v. Union (2024) on CBI."],
+ [2,"Special leave to appeal from any court or tribunal",["Art 136","Art 132","Art 141","Art 129"],0,"Except military tribunals."],
+ [2,"Advisory jurisdiction (not binding)",["Art 143","Art 131","Art 142","Art 226"],0,"SC declined the Ayodhya reference."],
+ [2,"Law declared by the SC binds all courts",["Art 141","Art 142","Art 137","Art 129"],0,"Art 144: all authorities must aid it."],
+ [2,"\"Complete justice\" power",["Art 142","Art 141","Art 32","Art 227"],0,"Used in Bhopal 1989 and Ayodhya 2019."],
+ [2,"Curative petition came from…",["Rupa Ashok Hurra, 2002","L. Chandra Kumar, 1997","S.P. Gupta, 1981","Kehar Singh, 1989"],0,"After review (Art 137) fails."],
+ [2,"Why is Art 226 wider than Art 32?",["It covers FRs and \"any other purpose\"","It applies to the whole country","It has no limits","It covers only FRs"],0,"HCs can enforce legal rights too."],
+ [2,"HC superintendence over subordinate courts",["Art 227","Art 226","Art 215","Art 228"],0,"Art 215: court of record."],
+ [2,"HC powers under 226/227 are basic structure",["L. Chandra Kumar, 1997","Kesavananda, 1973","Minerva Mills, 1980","S.R. Bommai, 1994"],0,"Tribunals can't fully replace HCs."],
+ [3,"Pioneers of PIL",["P.N. Bhagwati and V.R. Krishna Iyer","A.N. Ray and M.H. Beg","H.R. Khanna and Chelameswar","D.Y. Chandrachud and Ruma Pal"],0,"Late 1970s–80s."],
+ [3,"Treating letters as petitions is called…",["Epistolary jurisdiction","Curative jurisdiction","Original jurisdiction","Advisory jurisdiction"],0,"Locus standi relaxed."],
+ [3,"PIL case on bonded labour",["Bandhua Mukti Morcha, 1984","Hussainara Khatoon, 1979","M.C. Mehta","PUCL, 2001"],0,"Hussainara: undertrials."],
+ [3,"PUCL (2001) PIL concerned…",["Right to food, mid-day meals","Bonded labour","Environment","Electoral bonds"],0,"Art 21."],
+ [3,"\"Social action litigation\"; a \"Supreme Court for Indians\"",["Upendra Baxi","Pratap Bhanu Mehta","Granville Austin","Ivor Jennings"],0,"Taking Suffering Seriously, 1985."],
+ [3,"\"The Rise of Judicial Sovereignty\" (2007): SC as policy-maker",["Pratap Bhanu Mehta","Upendra Baxi","Madhav Khosla","Rajni Kothari"],0,"Unpredictable; displaces democratic politics."],
+ [3,"Example often cited as judicial overreach",["Liquor ban near highways, 2016","Kesavananda, 1973","Vishaka guidelines","Maneka Gandhi"],0,"Also anthem in cinemas, BCCI reforms."],
+ [3,"Four senior judges' press conference over the \"master of the roster\"",["January 2018","June 1975","November 1949","2015"],0,"Raised questions of internal transparency."],
+ [3,"Cases pending across all courts",["Over 5 crore","About 5 lakh","About 50,000","Over 50 crore"],0,"About 80,000+ in the SC."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("u2q4",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){disarm();$("#rl").hidden=S.phase==="end";$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lapScore=S.score;S.lapBest=S.best;S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best,lapScore:S.score,lapBest:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+const CTL={rl:"↺ Restart lap",ro:"⟲ Start over"};let armT=null;
+function disarm(){clearTimeout(armT);for(const k in CTL){const b=$("#"+k);b.classList.remove("arm");b.textContent=CTL[k]}}
+function arm(id,msg,fn){const b=$("#"+id);if(b.classList.contains("arm")){disarm();fn();return}
+ disarm();b.classList.add("arm");b.textContent=msg;armT=setTimeout(disarm,3500)}
+function restartLap(){S.picked=null;S.order=null;S.streak=0;
+ if(S.lapScore!=null)S.score=S.lapScore;if(S.lapBest!=null)S.best=S.lapBest;
+ if(S.retry){S.wrong=S.wrong.filter(id=>!S.queue.includes(id));S.pos=0;S.phase="q"}
+ else{const r=cur().r,ids=Q.filter(q=>q.r===r).map(q=>q.id);S.wrong=S.wrong.filter(id=>!ids.includes(id));S.pos=S.queue.findIndex(id=>Q[id].r===r);S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function startOver(){S=fresh();save();render();window.scrollTo({top:0,behavior:"smooth"})}
+$("#rl").onclick=()=>arm("rl","Tap again to restart this lap",restartLap);
+$("#ro").onclick=()=>arm("ro","Tap again to wipe all progress",startOver);
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("u2q4")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Integrated": "One single chain of courts for the whole country, applying both central and state laws.", "Supreme Court": "The highest court in India.", "25 High Courts": "The top courts of the states.", "8": "The Supreme Court's original number of judges (CJI + 7).", "34": "The Supreme Court's current number of judges (CJI + 33).", "65": "Retirement age for Supreme Court judges.", "62": "Retirement age for High Court judges.", "Consolidated Fund": "The government's main account. Spending from it isn't voted on, so salaries can't be cut to pressure judges.", "contempt": "Disobeying or disrespecting a court, which the court can punish.", "Art 50": "A DPSP asking the state to keep the judiciary separate from the executive.", "Art 124(2)": "The Article on how Supreme Court judges are appointed.", "consultation": "Asking for views. The SC later debated whether this means the CJI's opinion must be followed.", "Art 217": "The Article on how High Court judges are appointed.", "5 years": "Years needed as a High Court judge to qualify for the Supreme Court.", "10 years": "Years needed as a High Court lawyer to qualify for the Supreme Court.", "distinguished jurist": "An outstanding legal scholar, in the President's view.", "Supersession": "Skipping senior judges to appoint a junior one as Chief Justice.", "A.N. Ray": "Made CJI in 1973 over three senior judges who had ruled against the government.", "M.H. Beg": "Made CJI in 1977 over H.R. Khanna.", "H.R. Khanna": "The judge who dissented in ADM Jabalpur and was then passed over.", "First (S.P. Gupta, 1981)": "The First Judges Case.", "executive primacy": "The government has the final say in appointing judges.", "Second (1993)": "The Second Judges Case, which reversed the first.", "CJI primacy": "The Chief Justice's opinion has the final say.", "collegium": "A group of the senior-most judges who choose new judges.", "Third (1998)": "The Third Judges Case, a presidential reference that set the collegium's size.", "CJI + 4": "The SC collegium: the Chief Justice and the four senior-most judges.", "CJI + 2": "The collegium for High Court appointments.", "NJAC": "National Judicial Appointments Commission: a proposed body mixing judges, government and outsiders to pick judges.", "99th Amd, 2014": "The amendment that created the NJAC.", "Law Minister": "The Union minister in charge of law and justice.", "eminent persons": "Respected public figures from outside the judiciary and government.", "Fourth (2015)": "The Fourth Judges Case, which struck down the NJAC.", "struck down 4:1": "Four judges against, one in favour.", "Chelameswar": "Justice J. Chelameswar, the lone judge who upheld the NJAC.", "judicial independence": "Courts deciding cases free from government pressure.", "opacity": "Lack of transparency: no one knows how or why judges are chosen.", "uncle judges": "Relatives of judges getting appointed: a nepotism charge.", "Fathima Beevi": "The first woman judge of the Supreme Court (1989).", "Removal (Art 124(4))": "How Parliament can remove a Supreme Court judge.", "proved misbehaviour or incapacity": "The only grounds for removing a judge: proven wrongdoing or inability to work.", "V. Ramaswami": "The first judge to face a removal motion (1993). It failed.", "Soumitra Sen": "A Calcutta HC judge who resigned in 2011 before the Lok Sabha voted on removal.", "Original (Art 131)": "Cases that start directly in the SC, like Centre vs state.", "Writ (Art 32)": "Going straight to the SC to enforce Fundamental Rights.", "Appellate (Art 132–134)": "Hearing appeals from High Courts in constitutional, civil and criminal cases.", "Special Leave (Art 136)": "The SC's discretion to hear an appeal from almost any court.", "Advisory (Art 143)": "Giving its opinion when the President asks.", "Ayodhya": "The Ram Janmabhoomi–Babri Masjid dispute. The SC refused the 1993 reference.", "Court of record (Art 129)": "Its judgments are permanent records and it can punish contempt.", "Art 141": "Supreme Court rulings bind every court in India.", "Complete justice (Art 142)": "The SC can pass any order needed to do full justice in a case.", "overreach": "Courts going beyond their role into the work of government or Parliament.", "Curative petition": "A last chance to fix a grave error after a review petition fails.", "judicial review": "Courts checking whether laws and actions are constitutional.", "HCs: Art 226": "The High Courts' power to issue writs.", "wider": "Covers more than Art 32: legal rights, not just Fundamental Rights.", "any other purpose": "HCs can enforce any legal right, not only FRs.", "Art 227": "High Courts supervise all lower courts and tribunals in their area.", "Art 215": "High Courts are courts of record and can punish contempt.", "L. Chandra Kumar (1997)": "Held that tribunals can't take away the High Courts' writ powers.", "basic structure": "Core features Parliament can't remove.", "PIL": "Public Interest Litigation: cases filed for the public good, often for the poor.", "P.N. Bhagwati": "Supreme Court judge (later CJI) who pioneered PIL.", "V.R. Krishna Iyer": "Supreme Court judge known for pro-poor, rights-based judgments.", "locus standi": "The right to bring a case. PIL lets anyone file on behalf of others.", "epistolary jurisdiction": "Treating a letter or postcard to the court as a petition.", "right to food": "Read into Art 21 in PUCL (2001); led to mid-day meals.", "Upendra Baxi": "Leading Indian legal scholar.", "social action litigation": "Baxi's preferred name for PIL: litigation for social change.", "Supreme Court for Indians": "A court for ordinary people, not just the rich and powerful.", "Pratap Bhanu Mehta": "Indian political scientist and commentator.", "policy-maker": "Making government policy, which is normally the job of elected bodies.", "Overreach": "Courts going too far into areas meant for government or legislature.", "Master of the roster": "The CJI's power to decide which judges hear which cases.", "January 2018": "When four senior judges publicly criticised how cases were allotted.", "Pendency": "Cases waiting to be decided.", "5 crore": "50 million cases pending across Indian courts.", "guardian of the Constitution": "The judiciary's role of protecting the Constitution and rights."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
+</script>

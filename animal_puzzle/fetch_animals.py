@@ -195,7 +195,7 @@ def score_cutout(rgba):
 
 # ------------------------------------------------------------------- main ---
 
-def fetch(name, out_dir, credits, tries=10):
+def fetch(name, out_dir, credits, tries=10, candidates=0):
     taxon = ANIMALS.get(name.lower(), name)
     try:
         photos = inat_photos(taxon, n=tries)
@@ -203,6 +203,7 @@ def fetch(name, out_dir, credits, tries=10):
         print(f"  {name}: iNaturalist search failed ({e})")
         return None
     best, best_score = None, 0
+    scored = []
     for ph in photos:
         try:
             img = Image.open(io.BytesIO(get(ph["url"])))
@@ -211,8 +212,19 @@ def fetch(name, out_dir, credits, tries=10):
             continue
         rgba = cutout(img)
         sc = score_cutout(rgba)
+        if sc > 0:
+            scored.append((sc, rgba, ph))
         if sc > best_score:
             best, best_score = (rgba, ph), sc
+    if candidates:
+        # save the top few so a person can pick the right one by eye
+        scored.sort(key=lambda t: -t[0])
+        for k, (_, rgba, ph) in enumerate(scored[:candidates], 1):
+            rgba = rgba.crop(rgba.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox())
+            rgba.save(os.path.join(out_dir, f"{name}__{k}.png"))
+            credits.append(f"{name}__{k}: {ph['credit']} - {ph['page']}")
+        print(f"  {name}: saved {min(len(scored), candidates)} candidates")
+        return None
     if not best:
         print(f"  {name}: no usable photo found")
         return None
@@ -230,6 +242,8 @@ def main():
     ap.add_argument("animals", nargs="*", help=f"animal names, e.g. lion owl. Known: {', '.join(ANIMALS)}")
     ap.add_argument("--random", type=int, default=0, help="pick N random animals from the built-in list")
     ap.add_argument("--out", default=os.path.join(HERE, "animals"))
+    ap.add_argument("--candidates", type=int, default=0,
+                    help="save the top N cut-outs per animal (name__1.png ...) to choose from by hand")
     ap.add_argument("--tries", type=int, default=10, help="photos to try per animal (more = better odds, slower)")
     a = ap.parse_args()
 
@@ -238,7 +252,7 @@ def main():
     os.makedirs(a.out, exist_ok=True)
     credits, got = [], []
     for n in names:
-        p = fetch(n, a.out, credits, tries=a.tries)
+        p = fetch(n, a.out, credits, tries=a.tries, candidates=a.candidates)
         if p:
             got.append(p)
         time.sleep(1)  # be polite to iNaturalist

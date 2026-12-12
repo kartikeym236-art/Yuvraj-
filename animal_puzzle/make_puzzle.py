@@ -242,6 +242,13 @@ def main():
         block = paths[:]
         rng.shuffle(block)
         order += block
+    # a repeated animal must not repeat an answer: reshuffle until that holds
+    totals = totals[:a.count]
+    for _ in range(10000):
+        pairs = list(zip(order[:a.count], totals))
+        if len(set(pairs)) == len(pairs):
+            break
+        rng.shuffle(totals)
     out_dir = a.out or "puzzles"
     key = []
     for i in range(a.count):

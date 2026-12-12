@@ -11,3 +11,31 @@ hedgehog: (c) Frank Sengpiel, some rights reserved (CC BY) - https://www.inatura
 alpaca: (c) Nicolás Villaseca Merino, some rights reserved (CC BY-SA) - https://www.inaturalist.org/photos/354725654
 capybara: (c) Dean Hester, some rights reserved (CC BY) - https://www.inaturalist.org/photos/598573864
 bear: (c) Nathan Ruser, some rights reserved (CC BY) - https://www.inaturalist.org/photos/334287109
+bison: (c) Syd Cannings, some rights reserved (CC BY) - https://www.inaturalist.org/photos/13215591
+camel: no rights reserved - https://www.inaturalist.org/photos/105974064
+cat: (c) Siya ul haque, some rights reserved (CC BY) - https://www.inaturalist.org/photos/455393628
+cheetah: (c) Karim Haddad, some rights reserved (CC BY) - https://www.inaturalist.org/photos/58544633
+chicken: (c) Jonathan Layman, some rights reserved (CC BY) - https://www.inaturalist.org/photos/356160890
+crocodile: (c) William Stephens, some rights reserved (CC BY) - https://www.inaturalist.org/photos/64719879
+eagle: no rights reserved - https://www.inaturalist.org/photos/237064888
+giraffe: (c) Tony Rebelo, some rights reserved (CC BY-SA) - https://www.inaturalist.org/photos/137981139
+gorilla: (c) Robert Hoehndorf, some rights reserved (CC BY) - https://www.inaturalist.org/photos/676508725
+hippo: (c) Morten Ross, some rights reserved (CC BY) - https://www.inaturalist.org/photos/187733006
+horse: no rights reserved - https://www.inaturalist.org/photos/121483510
+kangaroo: (c) dhfischer, some rights reserved (CC BY) - https://www.inaturalist.org/photos/109828874
+koala: (c) Coen, some rights reserved (CC BY) - https://www.inaturalist.org/photos/770854554
+lemur: (c) William Stephens, some rights reserved (CC BY) - https://www.inaturalist.org/photos/64427268
+llama: (c) Daniel Colas, some rights reserved (CC BY) - https://www.inaturalist.org/photos/349728489
+lynx: (c) Julia Moning, some rights reserved (CC BY) - https://www.inaturalist.org/photos/246545089
+monkey: (c) Daniel Carr, some rights reserved (CC BY) - https://www.inaturalist.org/photos/616559799
+ostrich: no rights reserved - https://www.inaturalist.org/photos/97591380
+owl: (c) Rob Foster, some rights reserved (CC BY) - https://www.inaturalist.org/photos/613184933
+parrot: (c) Eric Klug, some rights reserved (CC BY) - https://www.inaturalist.org/photos/625153580
+penguin: (c) Seig, some rights reserved (CC BY) - https://www.inaturalist.org/photos/49216706
+pig: (c) Cullen Hanks, some rights reserved (CC BY) - https://www.inaturalist.org/photos/34825790
+rabbit: (c) Barry Walter, some rights reserved (CC BY) - https://www.inaturalist.org/photos/244913859
+rhino: (c) Bob, some rights reserved (CC BY) - https://www.inaturalist.org/photos/250164023
+seal: (c) nbasargin, some rights reserved (CC BY) - https://www.inaturalist.org/photos/331671523
+swan: no rights reserved - https://www.inaturalist.org/photos/772297459
+tiger: (c) Luciano Massa, some rights reserved (CC BY) - https://www.inaturalist.org/photos/487071031
+turkey: no rights reserved - https://www.inaturalist.org/photos/208721346

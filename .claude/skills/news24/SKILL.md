@@ -21,6 +21,13 @@ the captions house style (Anton captions the whole time, spoken word in #FFD23F,
   transcribe, tighten), render each spec; the music file is `<out>-music.mp4`, compress that one.
 The YouTube long video (12–15 min, Script B) is unchanged.
 
+## Square (1:1) news posts (from 14 Dec 2026)
+Also make one 1080x1080 post per main story (about 8-10 a day): full-bleed photo, dark fade, a rule with the
+"WORLD IN 24H" mark, and a short uppercase Anton headline (6-9 words, a fact the sources support).
+Write `days/<date>/posts.json` (see the 14 Dec one; `focus` moves the crop up/down, `[word]` draws it yellow)
+and run `python3 engine/post.py days/<date>/posts.json` → `days/<date>/posts/*.jpg`. Check them on a contact sheet.
+Never use another outlet's logo.
+
 ## 1. Setup (fresh container)
 ```bash
 pip install -q edge-tts

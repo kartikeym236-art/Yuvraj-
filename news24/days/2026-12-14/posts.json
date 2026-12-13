@@ -1,0 +1,12 @@
+{"posts": [
+ {"name": "01-israel", "photo": "img/protest.jpg", "focus": 0.3, "headline": "Police fire water cannon at pro-Netanyahu rally"},
+ {"name": "02-g20", "photo": "img/xi.jpg", "focus": 0.3, "headline": "Xi Jinping lands in Miami for Trump's G20 summit"},
+ {"name": "03-ukraine", "photo": "img/zelensky.jpg", "focus": 0.3, "headline": "Russia fired 1,740 drones at Ukraine in a week"},
+ {"name": "04-serbia", "photo": "img/baric.jpg", "focus": 0.35, "headline": "Serbia factory blast death toll rises to 13"},
+ {"name": "05-pope", "photo": "img/pope.jpg", "focus": 0.2, "headline": "Pope Leo names his first 7 new cardinals"},
+ {"name": "06-kenya", "photo": "img/kenya.jpg", "focus": 0.4, "headline": "12 killed in bus crash on Kenya highway"},
+ {"name": "07-tiger", "photo": "img/tiger.jpg", "focus": 0.45, "headline": "Runaway tiger caught after 8-day hunt in Chennai"},
+ {"name": "08-cricket", "photo": "img/kohli.jpg", "focus": 0.3, "headline": "Kohli hits 136 but Sri Lanka stun India"},
+ {"name": "09-arsenal", "photo": "img/arsenal.jpg", "focus": 0.3, "headline": "Arsenal go six points clear at the top"},
+ {"name": "10-majors", "photo": "img/majors.jpg", "focus": 0.2, "headline": "'Six Million Dollar Man' Lee Majors dies at 87"}
+]}

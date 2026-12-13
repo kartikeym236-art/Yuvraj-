@@ -1,0 +1,320 @@
+{
+  "date_label": "Monday, 14 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours. Part three."
+  },
+  "voiceover": "voiceover-part3.mp3",
+  "stories": [
+    {
+      "kicker": "Sport · Cricket",
+      "title": "Sri Lanka stun India in Visakhapatnam",
+      "camera": {
+        "center": [
+          81.0,
+          14.0
+        ],
+        "span": 22
+      },
+      "location": [
+        83.22,
+        17.69
+      ],
+      "beats": [
+        {
+          "say": "In cricket, Sri Lanka chased down three hundred and forty-one to beat India by six wickets in Visakhapatnam.",
+          "sub": "Sri Lanka win by [6 wickets]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "highlight",
+              "country": "LKA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Visakhapatnam",
+              "sub": "first ODI",
+              "at": [
+                83.22,
+                17.69
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/kohli.jpg",
+              "archive": "Visakhapatnam",
+              "title": "Virat Kohli",
+              "place": "136 off 96 balls",
+              "tag": "56th ODI hundred"
+            }
+          ]
+        },
+        {
+          "say": "Virat Kohli hit one hundred and thirty-six, but two Sri Lankans scored centuries.",
+          "sub": "[136] for Kohli",
+          "show": [
+            {
+              "type": "stat",
+              "value": "136",
+              "from": 0,
+              "caption": "Kohli's runs",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Arsenal go six points clear",
+      "camera": {
+        "center": [
+          -1.5,
+          52.5
+        ],
+        "span": 9
+      },
+      "location": [
+        -0.11,
+        51.55
+      ],
+      "beats": [
+        {
+          "say": "In the Premier League, Arsenal beat Bournemouth four-one, with two goals from Martin Odegaard. They're now six points clear at the top.",
+          "sub": "Arsenal [6 points] clear",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Emirates Stadium",
+              "at": [
+                -0.11,
+                51.55
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/arsenal.jpg",
+              "archive": "Emirates Stadium",
+              "title": "Arsenal 4–1 Bournemouth",
+              "place": "London",
+              "tag": "Odegaard scores twice"
+            }
+          ]
+        },
+        {
+          "say": "It ended a six-game winless run.",
+          "sub": "Winless run [over]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "4",
+                  "Arsenal"
+                ],
+                [
+                  "1",
+                  "Bournemouth"
+                ]
+              ],
+              "footer": "Premier League",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Italy win Under-17 World Cup",
+      "camera": {
+        "center": [
+          30.0,
+          35.0
+        ],
+        "span": 40
+      },
+      "location": [
+        51.53,
+        25.29
+      ],
+      "beats": [
+        {
+          "say": "Italy won the Under-17 World Cup for the first time, beating Spain three-one in the final in Qatar.",
+          "sub": "Italy are [world champions]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ITA"
+            },
+            {
+              "type": "highlight",
+              "country": "ESP",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Qatar",
+              "sub": "the final",
+              "at": [
+                51.53,
+                25.29
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "First U-17 title",
+              "delay": 1.2,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Tennis",
+      "title": "Landaluce wins Next Gen title",
+      "camera": {
+        "center": [
+          -3.7,
+          40.4
+        ],
+        "span": 14
+      },
+      "location": [
+        -3.7,
+        40.42
+      ],
+      "beats": [
+        {
+          "say": "In tennis, Spain's Martin Landaluce won the Next Gen ATP Finals without losing a match.",
+          "sub": "[Unbeaten] champion",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ESP"
+            },
+            {
+              "type": "badge",
+              "text": "Next Gen ATP Finals",
+              "delay": 0.9,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Skiing",
+      "title": "Pinheiro Braathen's Val d'Isere double",
+      "camera": {
+        "center": [
+          7.0,
+          46.0
+        ],
+        "span": 8
+      },
+      "location": [
+        6.98,
+        45.45
+      ],
+      "beats": [
+        {
+          "say": "In skiing, Brazil's Lucas Pinheiro Braathen won the slalom in Val d'Isere, a day after winning the giant slalom there.",
+          "sub": "A Val d'Isere [double]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "FRA"
+            },
+            {
+              "type": "pin",
+              "name": "Val d'Isere",
+              "sub": "World Cup",
+              "at": [
+                6.98,
+                45.45
+              ],
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Culture · United States",
+      "title": "Lee Majors dies at 87",
+      "camera": {
+        "center": [
+          -98.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -118.24,
+        34.05
+      ],
+      "beats": [
+        {
+          "say": "And Lee Majors, star of The Six Million Dollar Man and The Fall Guy, has died at the age of eighty-seven.",
+          "sub": "Lee Majors, [1939–2026]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "photo",
+              "path": "img/majors.jpg",
+              "archive": "Archive",
+              "title": "Lee Majors",
+              "place": "The Six Million Dollar Man",
+              "tag": "Died aged 87"
+            }
+          ]
+        },
+        {
+          "say": "His wife, Faith, said he passed away peacefully on Saturday, surrounded by love.",
+          "sub": "Died [peacefully]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tributes pour in",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for your daily world briefing."
+  },
+  "captions": true,
+  "caption_y": 0.895,
+  "caption_style": {
+    "font": "Anton-Regular.ttf",
+    "size": 64,
+    "upper": true,
+    "highlight": "#FFD23F",
+    "stroke": 5
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/else-paris.mp3"
+}

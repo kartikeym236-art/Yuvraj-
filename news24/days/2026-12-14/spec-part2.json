@@ -1,0 +1,366 @@
+{
+  "date_label": "Monday, 14 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours. Part two."
+  },
+  "voiceover": "voiceover-part2.mp3",
+  "stories": [
+    {
+      "kicker": "Middle East · Yemen",
+      "title": "Saudi strike kills children in Saada",
+      "camera": {
+        "center": [
+          44.5,
+          19.0
+        ],
+        "span": 14
+      },
+      "location": [
+        43.76,
+        16.94
+      ],
+      "beats": [
+        {
+          "say": "In Yemen, Houthi officials say a Saudi air strike on a house in Saada province killed nine people, including six children.",
+          "sub": "[6] children among dead",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "YEMEN",
+              "at": [
+                47.5,
+                15.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Saada",
+              "sub": "Sahar district",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "stat",
+              "value": "9",
+              "from": 0,
+              "caption": "Killed, Houthis say",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Vatican",
+      "title": "Pope Leo names his first cardinals",
+      "camera": {
+        "center": [
+          12.0,
+          30.0
+        ],
+        "span": 70
+      },
+      "location": [
+        12.45,
+        41.9
+      ],
+      "beats": [
+        {
+          "say": "At the Vatican, Pope Leo the Fourteenth named his first new cardinals, seven of them, including the archbishops of New York, Paris and Westminster.",
+          "sub": "[7] new cardinals",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "VAT"
+            },
+            {
+              "type": "highlight",
+              "country": "ITA",
+              "fill": 0.1
+            },
+            {
+              "type": "pin",
+              "name": "Vatican",
+              "sub": "Angelus",
+              "at": [
+                12.45,
+                41.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "New York",
+              "sub": "Ronald Hicks",
+              "at": [
+                -73.99,
+                40.71
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Paris",
+              "sub": "Laurent Ulrich",
+              "at": [
+                2.35,
+                48.86
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/pope.jpg",
+              "archive": "Archive",
+              "title": "Archbishop Ronald Hicks",
+              "place": "New York",
+              "tag": "Named a cardinal"
+            }
+          ]
+        },
+        {
+          "say": "They'll be made cardinals in February.",
+          "sub": "Ceremony in [February]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "First consistory",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Pacific",
+      "title": "US strike on drug boat kills 2",
+      "camera": {
+        "center": [
+          -90.0,
+          15.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -95.0,
+        10.0
+      ],
+      "beats": [
+        {
+          "say": "The US military says another strike on a suspected drug boat in the eastern Pacific killed two people.",
+          "sub": "[2] killed at sea",
+          "show": [
+            {
+              "type": "label",
+              "text": "EASTERN PACIFIC",
+              "at": [
+                -95.0,
+                8.0
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "ring",
+              "at": [
+                -95.0,
+                10.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "stat",
+              "value": "2",
+              "from": 0,
+              "caption": "Killed in boat strike",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Kenya",
+      "title": "12 killed in Kenya highway crash",
+      "camera": {
+        "center": [
+          38.0,
+          -2.5
+        ],
+        "span": 7
+      },
+      "location": [
+        37.25,
+        -1.75
+      ],
+      "beats": [
+        {
+          "say": "In Kenya, twelve people were killed when a minibus and a bus collided head-on on the Nairobi to Mombasa highway.",
+          "sub": "[12] killed on highway",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "KEN"
+            },
+            {
+              "type": "label",
+              "text": "KENYA",
+              "at": [
+                38.2,
+                0.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Nairobi",
+              "sub": "capital",
+              "at": [
+                36.82,
+                -1.29
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Mombasa",
+              "sub": "port city",
+              "at": [
+                39.67,
+                -4.04
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "ring",
+              "at": [
+                37.25,
+                -1.75
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "photo",
+              "path": "img/kenya.jpg",
+              "archive": "Mlima Kiu, Kenya",
+              "title": "Crash site",
+              "place": "Near Salama, Makueni County",
+              "tag": "12 killed"
+            }
+          ]
+        },
+        {
+          "say": "Police say two survivors are in critical condition.",
+          "sub": "[2] in critical condition",
+          "show": [
+            {
+              "type": "stat",
+              "value": "12",
+              "from": 0,
+              "caption": "Killed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Runaway tiger caught in Chennai",
+      "camera": {
+        "center": [
+          80.0,
+          15.0
+        ],
+        "span": 14
+      },
+      "location": [
+        80.27,
+        13.08
+      ],
+      "beats": [
+        {
+          "say": "And in India, a tiger that escaped from a zoo in Chennai has been caught, after an eight-day search with thermal drones and trained elephants.",
+          "sub": "Tiger [caught]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "pin",
+              "name": "Chennai",
+              "sub": "Vandalur zoo",
+              "at": [
+                80.27,
+                13.08
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/tiger.jpg",
+              "archive": "Chennai, India",
+              "title": "The runaway tiger",
+              "place": "Vandalur, Chennai",
+              "tag": "Caught after 8 days"
+            }
+          ]
+        },
+        {
+          "say": "Rescuers darted the twelve-year-old tiger, after a court blocked an order allowing it to be killed.",
+          "sub": "Saved by a [court]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "12",
+              "from": 0,
+              "caption": "Years old",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for part three."
+  },
+  "captions": true,
+  "caption_y": 0.895,
+  "caption_style": {
+    "font": "Anton-Regular.ttf",
+    "size": 64,
+    "upper": true,
+    "highlight": "#FFD23F",
+    "stroke": 5
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/else-paris.mp3"
+}

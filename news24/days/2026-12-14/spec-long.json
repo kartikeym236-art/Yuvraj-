@@ -1,0 +1,2036 @@
+{
+  "date_label": "Monday, 14 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Welcome to World in 24h. Here's what happened in the world in the last 24 hours, from protests in Tel Aviv to Xi Jinping's arrival in Miami."
+  },
+  "voiceover": "voiceover-long.mp3",
+  "cta": "SUBSCRIBE",
+  "stories": [
+    {
+      "kicker": "Middle East · Israel",
+      "title": "Netanyahu rally rocks Tel Aviv",
+      "camera": {
+        "center": [
+          35.0,
+          31.6
+        ],
+        "span": 3.2
+      },
+      "location": [
+        34.78,
+        32.08
+      ],
+      "beats": [
+        {
+          "say": "In Israel, thousands of Benjamin Netanyahu's supporters rallied in Tel Aviv against the new government of Gadi Eisenkot. Police used water cannon, and thirty people were detained.",
+          "sub": "[Water cannon] in Tel Aviv",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ISR"
+            },
+            {
+              "type": "label",
+              "text": "ISRAEL",
+              "at": [
+                35.25,
+                30.9
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                34.78,
+                32.08
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Tel Aviv",
+              "sub": "protest",
+              "at": [
+                34.78,
+                32.08
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "photo",
+              "path": "img/protest.jpg",
+              "archive": "Tel Aviv",
+              "title": "Pro-Netanyahu rally",
+              "place": "Tel Aviv, Israel",
+              "tag": "30 detained"
+            }
+          ]
+        },
+        {
+          "say": "Netanyahu had called the protest, and he told the crowd, we've only just begun.",
+          "sub": "'We've only just [begun]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Netanyahu vows to fight on",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Police say five officers were hurt. The far-right politician Itamar Ben-Gvir was soaked by a water cannon as police cleared the crowd.",
+          "sub": "[5] officers hurt",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "30",
+                  "Detained"
+                ],
+                [
+                  "5",
+                  "Officers hurt"
+                ]
+              ],
+              "footer": "Tel Aviv, overnight into Sunday",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Some protesters blocked a highway through Tel Aviv, waving flags and holding up pictures of Netanyahu, who lost power after the new coalition was formed.",
+          "sub": "Highway [blocked]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Netanyahu out of office",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Prime Minister Eisenkot said freedom of protest is not a licence to incite violence.",
+          "sub": "'Not a licence for [violence]'",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Jerusalem",
+              "sub": "Eisenkot government",
+              "at": [
+                35.21,
+                31.77
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Eisenkot was sworn in on Thursday, after the Knesset backed his government by fifty-eight votes to fifty. It is a minority government, relying on Arab-led parties for support.",
+          "sub": "Won [58 to 50]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "58",
+                  "For"
+                ],
+                [
+                  "50",
+                  "Against"
+                ]
+              ],
+              "footer": "Knesset vote, Thursday",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "The former army chief is Israel's fifteenth prime minister, and his government's survival depends on keeping a fragile coalition together.",
+          "sub": "Israel's [15th] prime minister",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Fragile coalition",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "He has promised an independent inquiry into the October the seventh attacks, and he is expected to meet Donald Trump in Florida later this month.",
+          "sub": "Inquiry into [October 7]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Trump meeting this month",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The European Union's Ursula von der Leyen congratulated him and said she is ready to reset ties with Israel.",
+          "sub": "EU ready to [reset]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "EU reaches out",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "In his first major speech, the new foreign minister, Yair Lapid, said relations with the Palestinians are not a zero-sum game.",
+          "sub": "'Not a [zero-sum] game'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Foreign minister Lapid",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "But he ruled out a Palestinian state. He acknowledged that Palestinians in Gaza face dire conditions, and he pledged to end settler violence in the occupied West Bank.",
+          "sub": "No Palestinian [state]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PSE",
+              "fill": 0.3
+            },
+            {
+              "type": "badge",
+              "text": "Pledge on settler violence",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gaza",
+      "title": "Girl, 7, killed in central Gaza",
+      "camera": {
+        "center": [
+          34.45,
+          31.4
+        ],
+        "span": 2.6
+      },
+      "location": [
+        34.35,
+        31.42
+      ],
+      "beats": [
+        {
+          "say": "In Gaza, a hospital says a seven-year-old girl was killed by Israeli gunfire east of Deir al-Balah on Sunday, one of at least six people reported killed in similar incidents across the territory.",
+          "sub": "Girl, [7], killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PSE"
+            },
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.15
+            },
+            {
+              "type": "label",
+              "text": "GAZA",
+              "at": [
+                34.25,
+                31.45
+              ],
+              "delay": 0.9,
+              "size": 24
+            },
+            {
+              "type": "pin",
+              "name": "Deir al-Balah",
+              "sub": "central Gaza",
+              "at": [
+                34.35,
+                31.42
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Gaza's health authority says one thousand seven hundred and seventy-three Palestinians have been killed since the ceasefire of October twenty twenty-five.",
+          "sub": "[1,773] killed since truce",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1773",
+              "from": 0,
+              "caption": "Killed since the ceasefire",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Xi lands in Miami for the G20",
+      "camera": {
+        "center": [
+          -30.0,
+          38.0
+        ],
+        "span": 110
+      },
+      "location": [
+        -80.36,
+        25.82
+      ],
+      "beats": [
+        {
+          "say": "Xi Jinping has landed in Miami for the G20 summit, which Donald Trump hosts at his Doral resort on Monday and Tuesday.",
+          "sub": "Xi lands for [G20]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "highlight",
+              "country": "CHN",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Miami",
+              "sub": "G20 summit",
+              "at": [
+                -80.36,
+                25.82
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Beijing",
+              "sub": "Xi Jinping",
+              "at": [
+                116.4,
+                39.9
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "arc",
+              "from": [
+                116.4,
+                39.9
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/xi.jpg",
+              "archive": "Archive",
+              "title": "Donald Trump and Xi Jinping",
+              "place": "Fourth meeting this year",
+              "tag": "G20 Miami"
+            }
+          ]
+        },
+        {
+          "say": "He arrived on Sunday with his foreign minister, Wang Yi, and his top trade negotiator, He Lifeng. Trump was not there to greet him.",
+          "sub": "With [Wang Yi]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Top team on board",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Other leaders are arriving too, including from Poland, Azerbaijan and Kazakhstan. Germany's Chancellor, Friedrich Merz, says his expectations are low.",
+          "sub": "Leaders [arrive]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "DEU",
+              "fill": 0.2
+            },
+            {
+              "type": "badge",
+              "text": "Merz: low expectations",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Trump will host the leaders for dinner on Monday at his Mar-a-Lago club in Palm Beach, about seventy miles up the coast, with major road closures planned.",
+          "sub": "Dinner at [Mar-a-Lago]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Palm Beach",
+              "sub": "Mar-a-Lago dinner",
+              "at": [
+                -80.04,
+                26.68
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "stat",
+              "value": "70",
+              "from": 0,
+              "caption": "Miles from Doral",
+              "y": 0.76,
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Then on Tuesday, Trump and Xi have a private dinner, their fourth meeting this year. Their trade truce runs out on January the tenth, but no big announcements are expected.",
+          "sub": "Truce ends [10 January]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Trump–Xi dinner Tuesday",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Vladimir Putin will join by video, while Sergei Lavrov leads Russia's team in person. Reuters says a weakened Trump goes into the summit in search of a win.",
+          "sub": "Putin joins by [video]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Moscow",
+              "sub": "joins by video",
+              "at": [
+                37.62,
+                55.75
+              ],
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The two leaders have already met in Beijing in May, in Washington in September, and in Shenzhen last month.",
+          "sub": "Fourth meeting [this year]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Beijing · Washington · Shenzhen",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Vietnam",
+      "title": "Vietnam to scrap tariffs on US goods",
+      "camera": {
+        "center": [
+          -20.0,
+          30.0
+        ],
+        "span": 150
+      },
+      "location": [
+        105.85,
+        21.03
+      ],
+      "beats": [
+        {
+          "say": "Also at the summit, Vietnam and the United States will sign a trade deal. The top US trade negotiator, Jamieson Greer, says Vietnam will cut tariffs on all American industrial goods to zero.",
+          "sub": "Tariffs cut to [zero]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "VNM"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Hanoi",
+              "sub": "trade deal",
+              "at": [
+                105.85,
+                21.03
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                105.85,
+                21.03
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.1
+            }
+          ]
+        },
+        {
+          "say": "Vietnam will also remove duties on almost all US farm goods. Greer did not say what tariff the US will charge on goods from Vietnam.",
+          "sub": "Farm duties [removed]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Deal to be signed at G20",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Under the deal, Vietnamese goods could face a capped US tariff of twenty percent, rather than thirty-five percent if talks had failed. Deals in aviation could also be announced.",
+          "sub": "Capped at [20%]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "20",
+                  "% if deal"
+                ],
+                [
+                  "35",
+                  "% if no deal"
+                ]
+              ],
+              "footer": "US tariff on Vietnam",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Britain",
+      "title": "Burnham's AI push at the G20",
+      "camera": {
+        "center": [
+          -2.0,
+          53.0
+        ],
+        "span": 12
+      },
+      "location": [
+        -0.13,
+        51.5
+      ],
+      "beats": [
+        {
+          "say": "Britain's Prime Minister, Andy Burnham, is heading to Miami hoping to lead a global push for rules to keep artificial intelligence under human control.",
+          "sub": "Keep AI under [human control]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Andy Burnham",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Britain takes over the G20 presidency in Miami, and Burnham hopes to agree a deal on AI by next year's summit in Manchester.",
+          "sub": "Next stop: [Manchester]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Manchester",
+              "sub": "G20 2027",
+              "at": [
+                -2.24,
+                53.48
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "badge",
+              "text": "UK G20 presidency",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Zelensky: don't welcome Russia back",
+      "camera": {
+        "center": [
+          32.0,
+          50.0
+        ],
+        "span": 22
+      },
+      "location": [
+        30.52,
+        50.45
+      ],
+      "beats": [
+        {
+          "say": "Volodymyr Zelensky says Russia fired around seventeen hundred and forty drones and more than eighty missiles at Ukraine in a week, and he warned allies not to welcome Moscow back onto the world stage.",
+          "sub": "[1,740] drones in a week",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "UKRAINE",
+              "at": [
+                31.5,
+                48.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "Zelensky",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "stat",
+              "value": "1740",
+              "from": 0,
+              "caption": "Russian drones in a week",
+              "y": 0.76,
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/zelensky.jpg",
+              "archive": "Archive",
+              "title": "Volodymyr Zelensky",
+              "place": "President of Ukraine",
+              "tag": "Warns allies"
+            }
+          ]
+        },
+        {
+          "say": "Russia also dropped nearly fifteen hundred glide bombs, and overnight it damaged power and water systems in six regions.",
+          "sub": "[6] regions hit",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "1740",
+                  "Drones"
+                ],
+                [
+                  "80",
+                  "Missiles"
+                ]
+              ],
+              "footer": "Past week, says Zelensky",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Zelensky said Ukraine has answered every serious peace proposal, and is ready for an unconditional ceasefire, but that Russia keeps delaying. Ukraine also needs more American Patriot interceptors, which Washington says are running short.",
+          "sub": "Ready for a [ceasefire]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Patriots running short",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Donald Trump says he told Zelensky, Russia is a big, big country, and Ukraine is not. You've got to make a deal.",
+          "sub": "'You've got to make a [deal]'",
+          "show": [
+            {
+              "type": "arc",
+              "from": [
+                -80.36,
+                25.82
+              ],
+              "to": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Trump also says Putin agreed to two short holiday ceasefires, from December the thirty-first to January the second, and from January the sixth to the eighth.",
+          "sub": "Two [holiday] ceasefires",
+          "show": [
+            {
+              "type": "badge",
+              "text": "31 Dec – 2 Jan · 6–8 Jan",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Zelensky says he spoke to Trump for more than fifty minutes, and that a third pause, over Christmas, from the twenty-fourth to the twenty-sixth, is also being discussed.",
+          "sub": "Christmas pause [discussed]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "24–26 December?",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "And a prisoner swap of seventeen hundred and two people from each side is due on Tuesday and Wednesday, the biggest of the war.",
+          "sub": "Biggest [prisoner swap]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1702",
+              "from": 0,
+              "caption": "Prisoners each side",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Zelensky also accused Russia of using a local humanitarian ceasefire around Oleshky to move up weapons, saying attacks on the city of Kherson rose by up to thirty percent.",
+          "sub": "Kherson attacks [up 30%]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Kherson",
+              "sub": "under fire",
+              "at": [
+                32.62,
+                46.64
+              ],
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Serbia",
+      "title": "Serbia blasts: death toll rises",
+      "camera": {
+        "center": [
+          20.4,
+          44.4
+        ],
+        "span": 7
+      },
+      "location": [
+        20.26,
+        44.65
+      ],
+      "beats": [
+        {
+          "say": "And in Serbia, the death toll from the explosions at an explosives factory near Belgrade has risen to at least thirteen. Security has been tightened at military sites.",
+          "sub": "Toll rises to [13]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SRB"
+            },
+            {
+              "type": "label",
+              "text": "SERBIA",
+              "at": [
+                20.9,
+                43.7
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                20.26,
+                44.65
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Baric",
+              "sub": "near Belgrade",
+              "at": [
+                20.26,
+                44.65
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "photo",
+              "path": "img/baric.jpg",
+              "archive": "Baric, Serbia",
+              "title": "Damaged homes",
+              "place": "Baric, near Belgrade",
+              "tag": "13 killed"
+            }
+          ]
+        },
+        {
+          "say": "More than seventeen hundred people have been checked for injuries, including one hundred and twenty-one children.",
+          "sub": "[121] children checked",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "13",
+                  "Killed"
+                ],
+                [
+                  "1727",
+                  "Checked for injuries"
+                ]
+              ],
+              "footer": "Baric, Serbia",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Residents are still banned from the evacuation zone, and tap water is not safe to drink. Displaced families are staying at an exhibition hall in Belgrade.",
+          "sub": "Town still [off limits]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tap water unsafe",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Acting President Aleksandar Cupic said security has been stepped up at all military and defence industry sites, after a meeting of the National Security Council.",
+          "sub": "Security [stepped up]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Belgrade",
+              "sub": "Security Council",
+              "at": [
+                20.46,
+                44.82
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "The cause is still unclear. Sabotage has not been ruled out, and the case has been handed to prosecutors for organised crime.",
+          "sub": "Sabotage [not ruled out]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Organised crime prosecutors",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "In Baric, residents have been sifting through the rubble of their homes, and some have started to rebuild. Reuters reports the toll has now reached fourteen.",
+          "sub": "Survivors [rebuild]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Reuters: toll now 14",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Yemen",
+      "title": "Saudi strike kills children in Saada",
+      "camera": {
+        "center": [
+          44.5,
+          19.0
+        ],
+        "span": 14
+      },
+      "location": [
+        43.76,
+        16.94
+      ],
+      "beats": [
+        {
+          "say": "In Yemen, Houthi officials say a Saudi air strike on a house in Saada province killed nine people, including six children.",
+          "sub": "[6] children among dead",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "YEMEN",
+              "at": [
+                47.5,
+                15.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Saada",
+              "sub": "Sahar district",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "stat",
+              "value": "9",
+              "from": 0,
+              "caption": "Killed, Houthis say",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "The Houthi-run health ministry says the strike hit the Sahar district early on Sunday. It comes a day after Houthi media said a strike on a detention centre in Saada killed fifty-five people.",
+          "sub": "Second strike in [two days]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Saada hit again",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Saudi Arabia has fought the Houthis since twenty fifteen, and the war reignited this summer as a spillover of America's conflict with Iran, which backs the Houthis.",
+          "sub": "War [reignited]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Riyadh",
+              "sub": "Saudi capital",
+              "at": [
+                46.68,
+                24.71
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "badge",
+              "text": "Iran backs the Houthis",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World in 24h",
+      "title": "Stay updated every day",
+      "camera": {
+        "center": [
+          20.0,
+          20.0
+        ],
+        "R": 300
+      },
+      "location": [
+        20.0,
+        20.0
+      ],
+      "beats": [
+        {
+          "say": "On this channel, I upload the last 24 hours of world updates every day, so subscribe if you want to stay updated.",
+          "sub": "New briefing [every day]",
+          "show": [
+            {
+              "type": "subscribe",
+              "delay": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · DR Congo",
+      "title": "Fighting reaches MSF camp clinic",
+      "camera": {
+        "center": [
+          29.0,
+          0.0
+        ],
+        "span": 14
+      },
+      "location": [
+        30.25,
+        1.56
+      ],
+      "beats": [
+        {
+          "say": "In the Democratic Republic of Congo, Doctors Without Borders says fighting between armed groups reached its health post at the Plaine Savo camp for displaced people in Ituri province.",
+          "sub": "Fighting hits [health post]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "COD"
+            },
+            {
+              "type": "label",
+              "text": "DR CONGO",
+              "at": [
+                23.5,
+                -2.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Ituri",
+              "sub": "Plaine Savo camp",
+              "at": [
+                30.25,
+                1.56
+              ],
+              "delay": 1.0
+            }
+          ]
+        },
+        {
+          "say": "The charity says the clashes have disrupted its work at the camp.",
+          "sub": "Aid work [disrupted]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "MSF operations hit",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Vatican",
+      "title": "Pope Leo names his first cardinals",
+      "camera": {
+        "center": [
+          12.0,
+          30.0
+        ],
+        "span": 70
+      },
+      "location": [
+        12.45,
+        41.9
+      ],
+      "beats": [
+        {
+          "say": "At the Vatican, Pope Leo the Fourteenth named his first new cardinals, seven of them, including the archbishops of New York, Paris and Westminster.",
+          "sub": "[7] new cardinals",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "VAT"
+            },
+            {
+              "type": "highlight",
+              "country": "ITA",
+              "fill": 0.1
+            },
+            {
+              "type": "pin",
+              "name": "Vatican",
+              "sub": "Angelus",
+              "at": [
+                12.45,
+                41.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "New York",
+              "sub": "Ronald Hicks",
+              "at": [
+                -73.99,
+                40.71
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Paris",
+              "sub": "Laurent Ulrich",
+              "at": [
+                2.35,
+                48.86
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/pope.jpg",
+              "archive": "Archive",
+              "title": "Archbishop Ronald Hicks",
+              "place": "New York",
+              "tag": "Named a cardinal"
+            }
+          ]
+        },
+        {
+          "say": "He announced them after his Sunday Angelus prayer. They will be made cardinals at a ceremony in February.",
+          "sub": "Ceremony in [February]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "First consistory",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "They include Ronald Hicks of New York, Laurent Ulrich of Paris, Richard Moth of Westminster, and Filippo Iannone, who helps the pope choose bishops.",
+          "sub": "New York, Paris, [London]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Richard Moth",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Leo himself appointed Richard Moth to Westminster last December, and Filippo Iannone heads the Vatican office that vets new bishops, so these are close allies of the pope.",
+          "sub": "Leo's [own picks]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Close allies",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The others are the archbishops of Zagreb in Croatia, Addis Ababa in Ethiopia, and Saurimo in Angola.",
+          "sub": "Croatia, Ethiopia, [Angola]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "HRV",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "ETH",
+              "fill": 0.4
+            },
+            {
+              "type": "highlight",
+              "country": "AGO",
+              "fill": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Pacific",
+      "title": "US strike on drug boat kills 2",
+      "camera": {
+        "center": [
+          -90.0,
+          15.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -95.0,
+        10.0
+      ],
+      "beats": [
+        {
+          "say": "The US military says another strike on a suspected drug boat in the eastern Pacific killed two people.",
+          "sub": "[2] killed at sea",
+          "show": [
+            {
+              "type": "label",
+              "text": "EASTERN PACIFIC",
+              "at": [
+                -95.0,
+                8.0
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "ring",
+              "at": [
+                -95.0,
+                10.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "stat",
+              "value": "2",
+              "from": 0,
+              "caption": "Killed in boat strike",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Southern Command said the boat was carrying drugs along a known trafficking route. Critics in Congress say the strikes are illegal.",
+          "sub": "[Southern Command] strike",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Strikes continue",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It is the latest in a long US campaign of strikes on boats the administration says are smuggling drugs, which has killed dozens of people.",
+          "sub": "A long [campaign]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Dozens killed so far",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Kenya",
+      "title": "12 killed in Kenya highway crash",
+      "camera": {
+        "center": [
+          38.0,
+          -2.5
+        ],
+        "span": 7
+      },
+      "location": [
+        37.25,
+        -1.75
+      ],
+      "beats": [
+        {
+          "say": "In Kenya, twelve people were killed when a minibus and a bus collided head-on on the Nairobi to Mombasa highway.",
+          "sub": "[12] killed on highway",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "KEN"
+            },
+            {
+              "type": "label",
+              "text": "KENYA",
+              "at": [
+                38.2,
+                0.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Nairobi",
+              "sub": "capital",
+              "at": [
+                36.82,
+                -1.29
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Mombasa",
+              "sub": "port city",
+              "at": [
+                39.67,
+                -4.04
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "ring",
+              "at": [
+                37.25,
+                -1.75
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "photo",
+              "path": "img/kenya.jpg",
+              "archive": "Mlima Kiu, Kenya",
+              "title": "Crash site",
+              "place": "Near Salama, Makueni County",
+              "tag": "12 killed"
+            }
+          ]
+        },
+        {
+          "say": "It happened at Mlima Kiu, near Salama, on Sunday morning. Police say two survivors are in critical condition.",
+          "sub": "[2] in critical condition",
+          "show": [
+            {
+              "type": "stat",
+              "value": "12",
+              "from": 0,
+              "caption": "Killed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Somalia",
+      "title": "Somali Airlines flies again",
+      "camera": {
+        "center": [
+          46.0,
+          4.0
+        ],
+        "span": 14
+      },
+      "location": [
+        45.32,
+        2.05
+      ],
+      "beats": [
+        {
+          "say": "In Somalia, the national airline is flying again for the first time in thirty-five years. Three Somali Airlines planes landed at Aden Adde International Airport in Mogadishu on Sunday.",
+          "sub": "Back after [35 years]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SOM"
+            },
+            {
+              "type": "pin",
+              "name": "Mogadishu",
+              "sub": "Aden Adde airport",
+              "at": [
+                45.32,
+                2.05
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "stat",
+              "value": "35",
+              "from": 0,
+              "caption": "Years grounded",
+              "y": 0.76,
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "The state-owned carrier had been grounded since the government of Mohamed Siad Barre was overthrown in nineteen ninety-one, plunging the country into decades of conflict.",
+          "sub": "Grounded since [1991]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "National carrier returns",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Fed's Kashkari: AI not a bubble",
+      "camera": {
+        "center": [
+          -95.0,
+          40.0
+        ],
+        "span": 35
+      },
+      "location": [
+        -93.27,
+        44.98
+      ],
+      "beats": [
+        {
+          "say": "In the United States, Minneapolis Federal Reserve President Neel Kashkari says he is not seeing signs that the artificial intelligence industry is a complete bubble.",
+          "sub": "AI [not a bubble]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Minneapolis",
+              "sub": "Federal Reserve",
+              "at": [
+                -93.27,
+                44.98
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Speaking on CBS, he said he does expect some short-term hiccups and bad investments along the way.",
+          "sub": "Expect some [hiccups]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Kashkari on CBS",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Runaway tiger caught in Chennai",
+      "camera": {
+        "center": [
+          80.0,
+          15.0
+        ],
+        "span": 14
+      },
+      "location": [
+        80.27,
+        13.08
+      ],
+      "beats": [
+        {
+          "say": "And in India, a tiger that escaped from a zoo in Chennai has been caught, after an eight-day search with thermal drones and trained elephants.",
+          "sub": "Tiger [caught]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "pin",
+              "name": "Chennai",
+              "sub": "Vandalur zoo",
+              "at": [
+                80.27,
+                13.08
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/tiger.jpg",
+              "archive": "Chennai, India",
+              "title": "The runaway tiger",
+              "place": "Vandalur, Chennai",
+              "tag": "Caught after 8 days"
+            }
+          ]
+        },
+        {
+          "say": "Rescuers darted the twelve-year-old tiger, after a court blocked an order allowing it to be killed.",
+          "sub": "Saved by a [court]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "12",
+              "from": 0,
+              "caption": "Years old",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The aging, injured tiger escaped from the Arignar Anna Zoological Park on December the fifth, and hundreds of rescuers joined the hunt.",
+          "sub": "Loose since [5 December]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Hundreds of rescuers",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Nearby neighbourhoods were put on alert during the search. Officials say the tiger is now being checked by vets.",
+          "sub": "Now with [vets]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Residents relieved",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Cricket",
+      "title": "Sri Lanka stun India in Visakhapatnam",
+      "camera": {
+        "center": [
+          81.0,
+          14.0
+        ],
+        "span": 22
+      },
+      "location": [
+        83.22,
+        17.69
+      ],
+      "beats": [
+        {
+          "say": "In cricket, Sri Lanka chased down three hundred and forty-one to beat India by six wickets in Visakhapatnam.",
+          "sub": "Sri Lanka win by [6 wickets]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "highlight",
+              "country": "LKA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Visakhapatnam",
+              "sub": "first ODI",
+              "at": [
+                83.22,
+                17.69
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/kohli.jpg",
+              "archive": "Visakhapatnam",
+              "title": "Virat Kohli",
+              "place": "136 off 96 balls",
+              "tag": "56th ODI hundred"
+            }
+          ]
+        },
+        {
+          "say": "Virat Kohli hit one hundred and thirty-six, his fifty-sixth one-day hundred, and Rohit Sharma also made a century.",
+          "sub": "[136] for Kohli",
+          "show": [
+            {
+              "type": "stat",
+              "value": "136",
+              "from": 0,
+              "caption": "Kohli's runs",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "But Sri Lanka's captain Kusal Mendis made one hundred and twenty-three, and Pavan Rathnayake one hundred and nineteen, in a stand of two hundred and forty-three. They won with forty-seven balls to spare.",
+          "sub": "A [243] stand",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "123",
+                  "Mendis"
+                ],
+                [
+                  "119",
+                  "Rathnayake"
+                ]
+              ],
+              "footer": "Sri Lanka 345 for 4",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "India had been three hundred and two for three, but collapsed to three hundred and forty all out, with Asitha Fernando taking three wickets in the final over. It's the first of three one-day games, ahead of the twenty twenty-seven World Cup.",
+          "sub": "India [collapse]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "3 wickets in the last over",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Arsenal go six points clear",
+      "camera": {
+        "center": [
+          -1.5,
+          52.5
+        ],
+        "span": 9
+      },
+      "location": [
+        -0.11,
+        51.55
+      ],
+      "beats": [
+        {
+          "say": "In the Premier League, Arsenal beat Bournemouth four-one, with two goals from Martin Odegaard. They're now six points clear at the top.",
+          "sub": "Arsenal [6 points] clear",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Emirates Stadium",
+              "at": [
+                -0.11,
+                51.55
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "photo",
+              "path": "img/arsenal.jpg",
+              "archive": "Emirates Stadium",
+              "title": "Arsenal 4–1 Bournemouth",
+              "place": "London",
+              "tag": "Odegaard scores twice"
+            }
+          ]
+        },
+        {
+          "say": "It ended a run of six games without a win. Kai Havertz and Bruno Guimaraes also scored.",
+          "sub": "Winless run [over]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "4",
+                  "Arsenal"
+                ],
+                [
+                  "1",
+                  "Bournemouth"
+                ]
+              ],
+              "footer": "Premier League",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Bournemouth had levelled at one-one in the first half, but Arsenal took over after the break, with Odegaard scoring a penalty and then a fine finish to seal it.",
+          "sub": "Second-half [surge]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Odegaard double",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Italy win Under-17 World Cup",
+      "camera": {
+        "center": [
+          30.0,
+          35.0
+        ],
+        "span": 40
+      },
+      "location": [
+        51.53,
+        25.29
+      ],
+      "beats": [
+        {
+          "say": "Italy won the Under-17 World Cup for the first time, beating Spain three-one in the final in Qatar.",
+          "sub": "Italy are [world champions]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ITA"
+            },
+            {
+              "type": "highlight",
+              "country": "ESP",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Qatar",
+              "sub": "the final",
+              "at": [
+                51.53,
+                25.29
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "First U-17 title",
+              "delay": 1.2,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Jacopo Landi scored in the second minute of the final.",
+          "sub": "Goal in [minute 2]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "3",
+                  "Italy"
+                ],
+                [
+                  "1",
+                  "Spain"
+                ]
+              ],
+              "footer": "U-17 World Cup final",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "The final was played at the Ahmad Bin Ali Stadium, and Spain had been chasing a second title of their own.",
+          "sub": "Spain [beaten]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Azzurrini crowned",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Tennis",
+      "title": "Landaluce wins Next Gen title",
+      "camera": {
+        "center": [
+          -3.7,
+          40.4
+        ],
+        "span": 14
+      },
+      "location": [
+        -3.7,
+        40.42
+      ],
+      "beats": [
+        {
+          "say": "In tennis, Spain's Martin Landaluce won the Next Gen ATP Finals without losing a match.",
+          "sub": "[Unbeaten] champion",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ESP"
+            },
+            {
+              "type": "badge",
+              "text": "Next Gen ATP Finals",
+              "delay": 0.9,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The top seed beat the American Darwin Blanch in the final, and takes home five hundred and forty thousand dollars.",
+          "sub": "[$540,000] prize",
+          "show": [
+            {
+              "type": "stat",
+              "value": "540000",
+              "from": 0,
+              "caption": "Dollars in prize money",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "He dropped only one set all week, in the semi-final against Japan's Rei Sakamoto, and joins past winners including Jannik Sinner and Carlos Alcaraz.",
+          "sub": "Joins [Sinner] and [Alcaraz]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "One set dropped",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Skiing",
+      "title": "Pinheiro Braathen's Val d'Isere double",
+      "camera": {
+        "center": [
+          7.0,
+          46.0
+        ],
+        "span": 8
+      },
+      "location": [
+        6.98,
+        45.45
+      ],
+      "beats": [
+        {
+          "say": "In skiing, Brazil's Lucas Pinheiro Braathen won the slalom in Val d'Isere, a day after winning the giant slalom there.",
+          "sub": "A Val d'Isere [double]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "FRA"
+            },
+            {
+              "type": "pin",
+              "name": "Val d'Isere",
+              "sub": "World Cup",
+              "at": [
+                6.98,
+                45.45
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It's his fifth World Cup win of the season. He said, I'm so hyped.",
+          "sub": "[5th] win this season",
+          "show": [
+            {
+              "type": "stat",
+              "value": "5",
+              "from": 0,
+              "caption": "Wins this season",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Culture · United States",
+      "title": "Lee Majors dies at 87",
+      "camera": {
+        "center": [
+          -98.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -118.24,
+        34.05
+      ],
+      "beats": [
+        {
+          "say": "And Lee Majors, star of The Six Million Dollar Man and The Fall Guy, has died at the age of eighty-seven.",
+          "sub": "Lee Majors, [1939–2026]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "photo",
+              "path": "img/majors.jpg",
+              "archive": "Archive",
+              "title": "Lee Majors",
+              "place": "The Six Million Dollar Man",
+              "tag": "Died aged 87"
+            }
+          ]
+        },
+        {
+          "say": "His wife, Faith, said he passed away peacefully on Saturday, surrounded by love.",
+          "sub": "Died [peacefully]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tributes pour in",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "He also starred in The Big Valley, and played the bionic astronaut Steve Austin from nineteen seventy-four to nineteen seventy-eight.",
+          "sub": "The [bionic] man",
+          "show": [
+            {
+              "type": "stat",
+              "value": "87",
+              "from": 0,
+              "caption": "Years old",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "In the eighties he played the stuntman and bounty hunter Colt Seavers in The Fall Guy. A celebration of his life is planned for the new year.",
+          "sub": "[The Fall Guy]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "1981 to 1986",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Majors was married to Farrah Fawcett during the height of his fame, and he is survived by his wife Faith and four children.",
+          "sub": "Survived by [Faith]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "A TV icon",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "That's the world in the last 24 hours. Subscribe for your daily world briefing."
+  }
+}

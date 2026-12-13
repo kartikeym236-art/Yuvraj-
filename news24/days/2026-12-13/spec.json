@@ -1,0 +1,929 @@
+{
+  "date_label": "Sunday, 13 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover.mp3",
+  "stories": [
+    {
+      "kicker": "Europe · Serbia",
+      "title": "Blasts at Serbian explosives plant",
+      "camera": {
+        "center": [
+          20.4,
+          44.4
+        ],
+        "span": 7
+      },
+      "location": [
+        20.26,
+        44.65
+      ],
+      "beats": [
+        {
+          "say": "In Serbia, a series of explosions tore through an explosives factory near Belgrade, killing eleven people, including a firefighter.",
+          "sub": "[11] killed near Belgrade",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SRB"
+            },
+            {
+              "type": "label",
+              "text": "SERBIA",
+              "at": [
+                20.9,
+                43.7
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                20.26,
+                44.65
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Baric",
+              "sub": "near Belgrade",
+              "at": [
+                20.26,
+                44.65
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "More than seventeen hundred people sought treatment, and a mushroom cloud could be seen for miles.",
+          "sub": "[1,700+] sought treatment",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/serbia.jpg",
+              "archive": "Baric, near Belgrade",
+              "title": "Explosives plant",
+              "place": "Baric, Serbia",
+              "tag": "11 killed"
+            }
+          ]
+        },
+        {
+          "say": "Serbia has declared three days of mourning, and the defence minister isn't ruling out sabotage.",
+          "sub": "Sabotage [not ruled out]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "3 days of mourning",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Yemen",
+      "title": "Saudi strike kills 55 in Saada",
+      "camera": {
+        "center": [
+          43.5,
+          19.5
+        ],
+        "span": 15
+      },
+      "location": [
+        43.76,
+        16.94
+      ],
+      "beats": [
+        {
+          "say": "In Yemen, the Houthi-run news agency says a Saudi air strike on a detention centre in the northern city of Saada killed at least fifty-five people.",
+          "sub": "[55] killed in Saada",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "YEMEN",
+              "at": [
+                47.5,
+                15.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "label",
+              "text": "SAUDI ARABIA",
+              "at": [
+                45.0,
+                23.0
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "ring",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "pin",
+              "name": "Saada",
+              "sub": "detention centre",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "Saudi Arabia says it's looking into it. It would be one of the deadliest attacks since the war reignited this summer.",
+          "sub": "Riyadh [looking into it]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "55",
+              "from": 0,
+              "caption": "Killed, Houthi media say",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The Houthis then claimed attacks on the port of Jeddah, and on a key Saudi oil pipeline.",
+          "sub": "Houthis target [Jeddah]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Jeddah",
+              "sub": "port targeted",
+              "at": [
+                39.17,
+                21.49
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "arc",
+              "from": [
+                44.21,
+                15.35
+              ],
+              "to": [
+                39.17,
+                21.49
+              ],
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "G20 summit opens in Miami",
+      "camera": {
+        "center": [
+          -30.0,
+          40.0
+        ],
+        "span": 95
+      },
+      "location": [
+        -80.36,
+        25.82
+      ],
+      "beats": [
+        {
+          "say": "World leaders are heading to Miami for the G20 summit, which Donald Trump is hosting at his own Doral golf resort on Monday and Tuesday.",
+          "sub": "G20 at [Trump Doral]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "label",
+              "text": "USA",
+              "at": [
+                -98.0,
+                39.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Miami",
+              "sub": "G20 summit",
+              "at": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/doral.jpg",
+              "archive": "Archive · Trump National Doral",
+              "title": "Trump National Doral",
+              "place": "Miami, Florida",
+              "tag": "G20 host"
+            }
+          ]
+        },
+        {
+          "say": "Trump says his call with Zelensky had a very good tone, and that he told him to get a peace deal done.",
+          "sub": "'Get the deal [done]'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "Zelensky",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "arc",
+              "from": [
+                -80.36,
+                25.82
+              ],
+              "to": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Zelensky accepted Trump's idea of holiday ceasefires, and says the biggest prisoner swap of the war is being prepared.",
+          "sub": "Holiday [ceasefires]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Biggest prisoner swap",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "But Ukraine wasn't invited, and Vladimir Putin will only join by video.",
+          "sub": "Ukraine [not invited]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Moscow",
+              "sub": "Putin joins by video",
+              "at": [
+                37.62,
+                55.75
+              ],
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Russian drone hits Zaporizhzhia bus",
+      "camera": {
+        "center": [
+          33.0,
+          48.5
+        ],
+        "span": 14
+      },
+      "location": [
+        35.14,
+        47.84
+      ],
+      "beats": [
+        {
+          "say": "In Ukraine, the death toll from a Russian drone strike on a city bus in Zaporizhzhia has risen to twenty-seven.",
+          "sub": "[27] killed on a bus",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "UKRAINE",
+              "at": [
+                31.5,
+                49.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Zaporizhzhia",
+              "sub": "bus hit",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "Hours earlier, another drone hit a minibus in the city, killing six.",
+          "sub": "A [second] strike",
+          "show": [
+            {
+              "type": "stat",
+              "value": "27",
+              "from": 0,
+              "caption": "Killed on the bus",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Belgium",
+      "title": "Belgian PM resigns over budget",
+      "camera": {
+        "center": [
+          4.5,
+          50.6
+        ],
+        "span": 5
+      },
+      "location": [
+        4.35,
+        50.85
+      ],
+      "beats": [
+        {
+          "say": "In Belgium, Prime Minister Bart De Wever has resigned, after his five-party coalition failed to agree on a budget.",
+          "sub": "PM [resigns]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BEL"
+            },
+            {
+              "type": "label",
+              "text": "BELGIUM",
+              "at": [
+                4.8,
+                50.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Brussels",
+              "sub": "government falls",
+              "at": [
+                4.35,
+                50.85
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "photo",
+              "path": "img/dewever.jpg",
+              "archive": "Archive · Belgian parliament",
+              "title": "Bart De Wever",
+              "place": "Brussels",
+              "tag": "Resigned"
+            }
+          ]
+        },
+        {
+          "say": "The king accepted his resignation, and the government will now handle only day-to-day business.",
+          "sub": "[€13bn] in cuts blocked",
+          "show": [
+            {
+              "type": "stat",
+              "value": "13",
+              "from": 0,
+              "caption": "Billion euros in planned cuts",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Spain",
+      "title": "Puigdemont returns from exile",
+      "camera": {
+        "center": [
+          2.5,
+          45.5
+        ],
+        "span": 14
+      },
+      "location": [
+        2.17,
+        41.39
+      ],
+      "beats": [
+        {
+          "say": "In Spain, Catalan separatist leader Carles Puigdemont has returned to Barcelona, after nine years in exile in Belgium.",
+          "sub": "Back after [9 years]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ESP"
+            },
+            {
+              "type": "label",
+              "text": "SPAIN",
+              "at": [
+                -3.7,
+                40.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Barcelona",
+              "sub": "Catalan parliament",
+              "at": [
+                2.17,
+                41.39
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "arc",
+              "from": [
+                4.35,
+                50.85
+              ],
+              "to": [
+                2.17,
+                41.39
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "photo",
+              "path": "img/puig.jpg",
+              "archive": "Catalonia",
+              "title": "Carles Puigdemont",
+              "place": "Catalonia",
+              "tag": "Home from exile"
+            }
+          ]
+        },
+        {
+          "say": "Thousands of supporters cheered him outside the Catalan parliament.",
+          "sub": "[Thousands] cheer",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Amnesty decision",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Wisconsin",
+      "title": "Gunman attacks Milwaukee mosque",
+      "camera": {
+        "center": [
+          -88.0,
+          43.0
+        ],
+        "span": 10
+      },
+      "location": [
+        -87.91,
+        43.04
+      ],
+      "beats": [
+        {
+          "say": "In Milwaukee, a gunman opened fire outside a mosque during Friday prayers, killing a twenty-one-year-old volunteer guard, David Alston.",
+          "sub": "Mosque guard [killed]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Milwaukee",
+              "sub": "Islamic Dawah Center",
+              "at": [
+                -87.91,
+                43.04
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/milw.jpg",
+              "archive": "Milwaukee, Wisconsin",
+              "title": "Islamic Dawah Center",
+              "place": "Milwaukee",
+              "tag": "Targeted attack"
+            }
+          ]
+        },
+        {
+          "say": "Police called it a targeted attack. The nineteen-year-old gunman was shot dead by a bystander.",
+          "sub": "A [targeted] attack",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Gunman shot by bystander",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Canada",
+      "title": "Canada and India seal trade deal",
+      "camera": {
+        "center": [
+          -15.0,
+          48.0
+        ],
+        "span": 130
+      },
+      "location": [
+        -75.7,
+        45.42
+      ],
+      "beats": [
+        {
+          "say": "Canada and India have concluded talks on a trade deal, after Narendra Modi met Mark Carney in Ottawa.",
+          "sub": "Trade deal [done]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CAN"
+            },
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "label",
+              "text": "INDIA",
+              "at": [
+                79.0,
+                22.0
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Ottawa",
+              "sub": "Modi meets Carney",
+              "at": [
+                -75.7,
+                45.42
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                77.21,
+                28.61
+              ],
+              "to": [
+                -75.7,
+                45.42
+              ],
+              "delay": 1.5
+            }
+          ]
+        },
+        {
+          "say": "India will buy Canadian lentils and peas tariff-free, helping Canada rely less on the US.",
+          "sub": "Lentils and [peas]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tariff-free pulses",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Haiti",
+      "title": "Haitians flee by boat",
+      "camera": {
+        "center": [
+          -72.6,
+          18.8
+        ],
+        "span": 5
+      },
+      "location": [
+        -72.4,
+        18.54
+      ],
+      "beats": [
+        {
+          "say": "In Haiti, thousands have been evacuated by boat from Carrefour, near the capital, as an international force battles gangs.",
+          "sub": "[Thousands] evacuated",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "HTI"
+            },
+            {
+              "type": "label",
+              "text": "HAITI",
+              "at": [
+                -72.3,
+                19.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Carrefour",
+              "sub": "gang fighting",
+              "at": [
+                -72.4,
+                18.54
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/haiti.jpg",
+              "archive": "Port-au-Prince",
+              "title": "Evacuated by boat",
+              "place": "Port-au-Prince",
+              "tag": "Fleeing gangs"
+            }
+          ]
+        },
+        {
+          "say": "Families with small children were ferried to the main port in Port-au-Prince.",
+          "sub": "Ferried to [safety]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Port-au-Prince",
+              "sub": "main port",
+              "at": [
+                -72.34,
+                18.55
+              ],
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Italy",
+      "title": "Water cannon at Rome protest",
+      "camera": {
+        "center": [
+          12.5,
+          42.0
+        ],
+        "span": 9
+      },
+      "location": [
+        12.49,
+        41.89
+      ],
+      "beats": [
+        {
+          "say": "In Italy, police used water cannon on protesters near Rome's Colosseum, at a march against rising living costs.",
+          "sub": "Water cannon in [Rome]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ITA"
+            },
+            {
+              "type": "label",
+              "text": "ITALY",
+              "at": [
+                13.5,
+                42.8
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Rome",
+              "sub": "Colosseum",
+              "at": [
+                12.49,
+                41.89
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/rome.jpg",
+              "archive": "Rome",
+              "title": "Water cannon",
+              "place": "Near the Colosseum",
+              "tag": "Cost of living"
+            }
+          ]
+        },
+        {
+          "say": "Hooded youths threw flares at police lines.",
+          "sub": "Anger at [living costs]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Housing and wages",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Netflix wins World Cup rights",
+      "camera": {
+        "focus": [
+          "USA"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        -121.96,
+        37.23
+      ],
+      "beats": [
+        {
+          "say": "Netflix has reportedly won the US rights to the men's football World Cup in two thousand thirty and two thousand thirty-four.",
+          "sub": "[Netflix] gets the World Cup",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Netflix",
+              "sub": "World Cup rights",
+              "at": [
+                -121.96,
+                37.23
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "2030 and 2034",
+              "delay": 1.3,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The deal is reported to be worth up to four billion dollars.",
+          "sub": "[$3.75bn+] deal",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Reported $3.75bn+",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Japan",
+      "title": "Fans mourn Punch the monkey",
+      "camera": {
+        "center": [
+          139.0,
+          36.0
+        ],
+        "span": 6
+      },
+      "location": [
+        139.93,
+        35.72
+      ],
+      "beats": [
+        {
+          "say": "And in Japan, fans are mourning Punch, a baby macaque who went viral clinging to a stuffed orangutan toy, after his mother abandoned him.",
+          "sub": "Goodbye, [Punch]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JPN"
+            },
+            {
+              "type": "pin",
+              "name": "Ichikawa City Zoo",
+              "sub": "near Tokyo",
+              "at": [
+                139.93,
+                35.72
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/punch2.jpg",
+              "archive": "Ichikawa City Zoo",
+              "title": "Punch",
+              "place": "Ichikawa, Japan",
+              "tag": "Viral monkey"
+            }
+          ]
+        },
+        {
+          "say": "The zoo says he died on Friday, at just sixteen months old.",
+          "sub": "Died at [16 months]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tributes pour in",
+              "delay": 0.5,
+              "y": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/punch.jpg",
+              "archive": "Ichikawa City Zoo",
+              "title": "Punch",
+              "place": "Ichikawa, Japan",
+              "tag": "16 months old"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for your daily world briefing."
+  }
+}

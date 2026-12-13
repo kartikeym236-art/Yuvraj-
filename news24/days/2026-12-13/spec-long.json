@@ -1,0 +1,2198 @@
+{
+  "date_label": "Sunday, 13 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Welcome to World in 24h. Here's what happened in the world in the last 24 hours, from deadly explosions in Serbia to a G20 summit in Miami."
+  },
+  "voiceover": "voiceover-long.mp3",
+  "cta": "SUBSCRIBE",
+  "stories": [
+    {
+      "kicker": "Europe · Serbia",
+      "title": "Blasts at Serbian explosives plant",
+      "camera": {
+        "center": [
+          20.4,
+          44.4
+        ],
+        "span": 7
+      },
+      "location": [
+        20.26,
+        44.65
+      ],
+      "beats": [
+        {
+          "say": "In Serbia, a series of explosions tore through an explosives factory near Belgrade, killing eleven people, including a firefighter.",
+          "sub": "[11] killed near Belgrade",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SRB"
+            },
+            {
+              "type": "label",
+              "text": "SERBIA",
+              "at": [
+                20.9,
+                43.7
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                20.26,
+                44.65
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Baric",
+              "sub": "near Belgrade",
+              "at": [
+                20.26,
+                44.65
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "More than one thousand seven hundred people sought medical treatment, and a mushroom cloud could be seen from miles away.",
+          "sub": "[1,700+] sought treatment",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/serbia.jpg",
+              "archive": "Baric, near Belgrade",
+              "title": "Explosives plant",
+              "place": "Baric, Serbia",
+              "tag": "11 killed"
+            }
+          ]
+        },
+        {
+          "say": "The government has declared three days of national mourning, starting today, and defence minister Bratislav Gasic says sabotage has not been ruled out.",
+          "sub": "Sabotage [not ruled out]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "3 days of mourning",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Officials say the first blast hit a unit where explosives are dried, setting off a chain reaction. Fourteen Chinese workers are among those in hospital.",
+          "sub": "A [chain reaction]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "11",
+                  "Killed"
+                ],
+                [
+                  "1700",
+                  "Sought treatment"
+                ]
+              ],
+              "footer": "Prva Iskra plant, Baric",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "The blasts damaged hundreds of homes, and the whole town of Baric, home to about six thousand people, was evacuated. Forty-one children are being treated in hospitals in Belgrade.",
+          "sub": "Whole town [evacuated]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "6000",
+              "from": 0,
+              "caption": "Residents evacuated",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "It comes at a tense time. A student-backed movement won October's election, ousting Aleksandar Vucic, but has not yet formed a government. Acting President Aleksandar Cupic called the National Security Council together.",
+          "sub": "Security Council [meets]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "No new government yet",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The European Union, the United States, Britain and Russia have all offered help.",
+          "sub": "Offers of [help]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "EU, US, UK, Russia",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Yemen",
+      "title": "Saudi strike kills 55 in Saada",
+      "camera": {
+        "center": [
+          43.5,
+          19.5
+        ],
+        "span": 15
+      },
+      "location": [
+        43.76,
+        16.94
+      ],
+      "beats": [
+        {
+          "say": "In Yemen, the Houthi-run news agency says a Saudi air strike on a detention centre in the northern city of Saada killed at least fifty-five people.",
+          "sub": "[55] killed in Saada",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "YEMEN",
+              "at": [
+                47.5,
+                15.6
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "label",
+              "text": "SAUDI ARABIA",
+              "at": [
+                45.0,
+                23.0
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "ring",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "pin",
+              "name": "Saada",
+              "sub": "detention centre",
+              "at": [
+                43.76,
+                16.94
+              ],
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "Saudi Arabia says it is looking into the report. It would be one of the deadliest attacks since the war in Yemen reignited this summer.",
+          "sub": "Riyadh [looking into it]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "55",
+              "from": 0,
+              "caption": "Killed, Houthi media say",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Reuters confirmed the location of the strike using satellite images. The Houthis seized the capital, Sanaa, in two thousand fourteen, and Saudi Arabia has fought them since the following year.",
+          "sub": "Location [verified]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Sanaa",
+              "sub": "Houthi-held capital",
+              "at": [
+                44.21,
+                15.35
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "badge",
+              "text": "Satellite images",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The Houthis then claimed five operations against Saudi targets, including the port of Jeddah, and a pumping station on the East-West oil pipeline.",
+          "sub": "Houthis target [Jeddah]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Jeddah",
+              "sub": "port targeted",
+              "at": [
+                39.17,
+                21.49
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "arc",
+              "from": [
+                44.21,
+                15.35
+              ],
+              "to": [
+                39.17,
+                21.49
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "That pipeline carries crude oil across the desert to the Red Sea port of Yanbu, letting Saudi Arabia avoid the Strait of Hormuz.",
+          "sub": "The [Hormuz] bypass",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Yanbu",
+              "sub": "pipeline terminal",
+              "at": [
+                38.06,
+                24.09
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "badge",
+              "text": "East-West pipeline",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The fighting is a spillover of America's conflict with Iran, which backs the Houthis. There has been no Saudi comment on the Houthi claims.",
+          "sub": "Spillover from [Iran] war",
+          "show": [
+            {
+              "type": "badge",
+              "text": "No Saudi comment yet",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Saudi Arabia",
+      "title": "Saudi nuclear deal tied to Israel",
+      "camera": {
+        "center": [
+          42.0,
+          27.0
+        ],
+        "span": 22
+      },
+      "location": [
+        46.68,
+        24.71
+      ],
+      "beats": [
+        {
+          "say": "Also on Saudi Arabia: a US official says a deal to share nuclear power technology with Riyadh will not be finalised until Saudi Arabia recognises Israel and joins the Abraham Accords.",
+          "sub": "Nuclear deal [on hold]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SAU"
+            },
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Riyadh",
+              "sub": "nuclear talks",
+              "at": [
+                46.68,
+                24.71
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Jerusalem",
+              "sub": "Israel",
+              "at": [
+                35.21,
+                31.77
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "A Saudi source denied that recognising Israel is a condition of the deal.",
+          "sub": "Riyadh [denies] link",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Saudi denial",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The agreement had already survived a challenge in the US Congress.",
+          "sub": "Survived [Congress]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Congress challenge failed",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gaza",
+      "title": "Strikes kill 10 in Gaza",
+      "camera": {
+        "center": [
+          34.6,
+          31.4
+        ],
+        "span": 2.6
+      },
+      "location": [
+        34.45,
+        31.5
+      ],
+      "beats": [
+        {
+          "say": "In Gaza, health officials say Israeli strikes killed ten people, including the basketball player Musa Khaled Musa.",
+          "sub": "[10] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PSE"
+            },
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.15
+            },
+            {
+              "type": "label",
+              "text": "GAZA",
+              "at": [
+                34.25,
+                31.45
+              ],
+              "delay": 0.9,
+              "size": 24
+            },
+            {
+              "type": "stat",
+              "value": "10",
+              "from": 0,
+              "caption": "Killed in strikes",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Doctors also delivered a baby boy by caesarean section, after his mother was killed.",
+          "sub": "Baby [saved]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Born after mother killed",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "G20 summit opens in Miami",
+      "camera": {
+        "center": [
+          -30.0,
+          40.0
+        ],
+        "span": 95
+      },
+      "location": [
+        -80.36,
+        25.82
+      ],
+      "beats": [
+        {
+          "say": "World leaders are heading to Miami for the G20 summit, which Donald Trump is hosting at his own Doral golf resort on Monday and Tuesday.",
+          "sub": "G20 at [Trump Doral]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "label",
+              "text": "USA",
+              "at": [
+                -98.0,
+                39.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Miami",
+              "sub": "G20 summit",
+              "at": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/doral.jpg",
+              "archive": "Archive · Trump National Doral",
+              "title": "Trump National Doral",
+              "place": "Miami, Florida",
+              "tag": "G20 host"
+            }
+          ]
+        },
+        {
+          "say": "Trump says his call with Volodymyr Zelensky had a very good tone, telling him to get a deal done, in a war he says is killing twenty-five thousand people a month.",
+          "sub": "'Get the deal [done]'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "Zelensky",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "arc",
+              "from": [
+                -80.36,
+                25.82
+              ],
+              "to": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Zelensky says he accepted Trump's proposal for holiday ceasefires, and that the largest prisoner exchange of the war is being prepared.",
+          "sub": "Holiday [ceasefires]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Biggest prisoner swap",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "But Ukraine was not invited to the summit, which has frustrated Zelensky. Vladimir Putin will join by video link, with Sergei Lavrov leading Russia's team. Trump said, Russia's a member of the G20, Zelensky's not.",
+          "sub": "Ukraine [not invited]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Moscow",
+              "sub": "Putin joins by video",
+              "at": [
+                37.62,
+                55.75
+              ],
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "China's Xi Jinping and India's Narendra Modi will attend in person. Trump is expected to sign a trade deal with Vietnam, but no announcements are expected between the US and China.",
+          "sub": "[Vietnam] trade deal",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Hanoi",
+              "sub": "trade deal",
+              "at": [
+                105.85,
+                21.03
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "badge",
+              "text": "Xi and Modi attend",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The summit will focus on economic growth, energy security and new technology. British Prime Minister Andy Burnham is heading there hoping to make progress on artificial intelligence.",
+          "sub": "Growth, energy and [AI]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Three working sessions",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "And Vice President JD Vance told business leaders in Florida that the era of globalism is over, warning companies to reward their workers better, or face a revolt.",
+          "sub": "'Era of [globalism] is over'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Vance warns CEOs",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Russian drone hits Zaporizhzhia bus",
+      "camera": {
+        "center": [
+          33.0,
+          48.5
+        ],
+        "span": 14
+      },
+      "location": [
+        35.14,
+        47.84
+      ],
+      "beats": [
+        {
+          "say": "In Ukraine, the death toll from a Russian drone strike on a city bus in Zaporizhzhia has risen to twenty-seven.",
+          "sub": "[27] killed on a bus",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "UKRAINE",
+              "at": [
+                31.5,
+                49.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Zaporizhzhia",
+              "sub": "bus hit",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "The bus was hit on Friday evening, just hours after another Russian drone struck a minibus in the city, killing six people.",
+          "sub": "A [second] strike",
+          "show": [
+            {
+              "type": "stat",
+              "value": "27",
+              "from": 0,
+              "caption": "Killed on the bus",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Zelensky says Russia also fired twenty-eight missiles and more than one hundred and fifty drones at twelve regions overnight, mainly targeting electricity, heating and water. The US Embassy in Kyiv suspended in-person services, citing the missile threat.",
+          "sub": "[28] missiles, [150+] drones",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "28",
+                  "Missiles"
+                ],
+                [
+                  "150",
+                  "Drones"
+                ]
+              ],
+              "footer": "Across 12 regions",
+              "y": 0.78,
+              "delay": 0.4
+            },
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "US Embassy shut",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Ukraine, for its part, kept up strikes on Russia's arms industry, in the Novgorod and Tula regions.",
+          "sub": "Strikes on [Russia]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Novgorod and Tula",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Belgium",
+      "title": "Belgian PM resigns over budget",
+      "camera": {
+        "center": [
+          4.5,
+          50.6
+        ],
+        "span": 5
+      },
+      "location": [
+        4.35,
+        50.85
+      ],
+      "beats": [
+        {
+          "say": "In Belgium, Prime Minister Bart De Wever has resigned, after his five-party coalition failed to agree on a budget.",
+          "sub": "PM [resigns]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BEL"
+            },
+            {
+              "type": "label",
+              "text": "BELGIUM",
+              "at": [
+                4.8,
+                50.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Brussels",
+              "sub": "government falls",
+              "at": [
+                4.35,
+                50.85
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "photo",
+              "path": "img/dewever.jpg",
+              "archive": "Archive · Belgian parliament",
+              "title": "Bart De Wever",
+              "place": "Brussels",
+              "tag": "Resigned"
+            }
+          ]
+        },
+        {
+          "say": "He wanted about thirteen billion euros in cuts. The king accepted his resignation, and the government will now handle only day-to-day business.",
+          "sub": "[€13bn] in cuts blocked",
+          "show": [
+            {
+              "type": "stat",
+              "value": "13",
+              "from": 0,
+              "caption": "Billion euros in planned cuts",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Belgium's debt is more than a hundred and thirteen percent of its economy. And the country holds the world record for the longest time without a government: five hundred and forty-one days.",
+          "sub": "Record: [541] days",
+          "show": [
+            {
+              "type": "stat",
+              "value": "541",
+              "from": 0,
+              "caption": "Days without a government, 2010 to 2011",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The main opponent of the cuts was Vooruit, a Flemish socialist party in the coalition. Belgium is also home to the headquarters of the European Union and NATO.",
+          "sub": "Coalition [split]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Vooruit said no",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Spain",
+      "title": "Puigdemont returns from exile",
+      "camera": {
+        "center": [
+          2.5,
+          45.5
+        ],
+        "span": 14
+      },
+      "location": [
+        2.17,
+        41.39
+      ],
+      "beats": [
+        {
+          "say": "In Spain, Catalan separatist leader Carles Puigdemont has returned to Barcelona, after nine years in exile in Belgium.",
+          "sub": "Back after [9 years]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ESP"
+            },
+            {
+              "type": "label",
+              "text": "SPAIN",
+              "at": [
+                -3.7,
+                40.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Barcelona",
+              "sub": "Catalan parliament",
+              "at": [
+                2.17,
+                41.39
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "arc",
+              "from": [
+                4.35,
+                50.85
+              ],
+              "to": [
+                2.17,
+                41.39
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "photo",
+              "path": "img/puig.jpg",
+              "archive": "Catalonia",
+              "title": "Carles Puigdemont",
+              "place": "Catalonia",
+              "tag": "Home from exile"
+            }
+          ]
+        },
+        {
+          "say": "He came home after a Supreme Court amnesty decision, and thousands of supporters cheered him outside the Catalan parliament.",
+          "sub": "[Thousands] cheer",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Amnesty decision",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "He fled Spain in two thousand seventeen, after a failed independence bid. He says he will unveil a new independence drive on the seventeenth of December, although polls put support for independence at about forty-three percent.",
+          "sub": "Support at [43%]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "43",
+              "from": 0,
+              "caption": "Percent back independence",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "He also made an emotional visit to his hometown of Amer, in the Catalan countryside.",
+          "sub": "Home to [Amer]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Hometown visit",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "His return comes as the conservative People's Party and the far-right Vox negotiate to form Spain's next government, after winning November's election.",
+          "sub": "A new [government] in Madrid",
+          "show": [
+            {
+              "type": "badge",
+              "text": "PP and Vox in talks",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World in 24h",
+      "title": "Stay updated every day",
+      "camera": {
+        "center": [
+          20.0,
+          20.0
+        ],
+        "R": 300
+      },
+      "location": [
+        20.0,
+        20.0
+      ],
+      "beats": [
+        {
+          "say": "On this channel, I upload the last 24 hours of world updates every day, so subscribe if you want to stay updated.",
+          "sub": "New briefing [every day]",
+          "show": [
+            {
+              "type": "subscribe",
+              "delay": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · France",
+      "title": "Lecornu survives no-confidence votes",
+      "camera": {
+        "center": [
+          2.3,
+          47.0
+        ],
+        "span": 10
+      },
+      "location": [
+        2.35,
+        48.86
+      ],
+      "beats": [
+        {
+          "say": "In France, Prime Minister Sebastien Lecornu survived two no-confidence votes over his budget, after the National Rally dropped its threat to bring down the government.",
+          "sub": "Lecornu [survives]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "FRA"
+            },
+            {
+              "type": "label",
+              "text": "FRANCE",
+              "at": [
+                2.5,
+                46.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Paris",
+              "sub": "National Assembly",
+              "at": [
+                2.35,
+                48.86
+              ],
+              "delay": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Wisconsin",
+      "title": "Gunman attacks Milwaukee mosque",
+      "camera": {
+        "center": [
+          -88.0,
+          43.0
+        ],
+        "span": 10
+      },
+      "location": [
+        -87.91,
+        43.04
+      ],
+      "beats": [
+        {
+          "say": "In the US city of Milwaukee, a gunman opened fire outside a mosque during Friday prayers, killing a twenty-one-year-old volunteer security guard, David Alston.",
+          "sub": "Mosque guard [killed]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Milwaukee",
+              "sub": "Islamic Dawah Center",
+              "at": [
+                -87.91,
+                43.04
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/milw.jpg",
+              "archive": "Milwaukee, Wisconsin",
+              "title": "Islamic Dawah Center",
+              "place": "Milwaukee",
+              "tag": "Targeted attack"
+            }
+          ]
+        },
+        {
+          "say": "Police say it was a targeted attack on the Muslim community. The nineteen-year-old gunman wore body armour with a swastika on it, and was shot dead by a bystander.",
+          "sub": "A [targeted] attack",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Gunman shot by bystander",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Mosque leaders say Alston's sacrifice saved lives. Hundreds of people gathered outside the mosque on Saturday, to support the Muslim community.",
+          "sub": "'He [saved lives]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Hundreds show support",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Police say the gunman livestreamed the attack. On Saturday, a far-right activist, Jake Lang, was detained after confronting people gathered at the mosque.",
+          "sub": "Activist [detained]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Jake Lang detained",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Louisiana",
+      "title": "Republicans win Louisiana run-offs",
+      "camera": {
+        "center": [
+          -91.5,
+          31.0
+        ],
+        "span": 8
+      },
+      "location": [
+        -91.19,
+        30.45
+      ],
+      "beats": [
+        {
+          "say": "Also in the US, Republicans won both House run-off elections in Louisiana, settling the balance of power in the House of Representatives.",
+          "sub": "Republicans [win] both seats",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Louisiana",
+              "sub": "run-off elections",
+              "at": [
+                -91.19,
+                30.45
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "And the Senate voted to avoid a government shutdown.",
+          "sub": "Shutdown [averted]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Senate vote",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Gabe Firment won the fifth district, and Blake Miguez the sixth.",
+          "sub": "[Firment] and [Miguez]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Both seats Republican",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · New York",
+      "title": "Rallies honour subway victim",
+      "camera": {
+        "center": [
+          -74.0,
+          40.7
+        ],
+        "span": 6
+      },
+      "location": [
+        -73.99,
+        40.71
+      ],
+      "beats": [
+        {
+          "say": "Rallies and vigils were held across America for Liang Jiecai, the Chinese chef who was beaten to death by youths in the New York subway.",
+          "sub": "Rallies across [America]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "New York",
+              "sub": "vigils",
+              "at": [
+                -73.99,
+                40.71
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "President Trump granted emergency visas so that his eleven-year-old son and his elderly mother could travel from China to attend.",
+          "sub": "Emergency [visas]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN",
+              "fill": 0.3
+            },
+            {
+              "type": "badge",
+              "text": "Family travels from China",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "USA · Washington",
+      "title": "Judge saves DC golf course",
+      "camera": {
+        "center": [
+          -77.03,
+          38.88
+        ],
+        "span": 2
+      },
+      "location": [
+        -77.03,
+        38.87
+      ],
+      "beats": [
+        {
+          "say": "In Washington, a federal judge blocked the Trump administration from closing East Potomac Park, putting a halt to the President's plans to turn its public golf course into a championship course.",
+          "sub": "Golf plan [blocked]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "East Potomac Park",
+              "sub": "Washington DC",
+              "at": [
+                -77.03,
+                38.87
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "Judge Ana Reyes ordered the park to stay open to the public. In October, park officials had cut down more than four hundred trees there over a holiday weekend.",
+          "sub": "[400+] trees cut",
+          "show": [
+            {
+              "type": "stat",
+              "value": "400",
+              "from": 0,
+              "caption": "Trees cut down in October",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Canada",
+      "title": "Canada and India seal trade deal",
+      "camera": {
+        "center": [
+          -15.0,
+          48.0
+        ],
+        "span": 130
+      },
+      "location": [
+        -75.7,
+        45.42
+      ],
+      "beats": [
+        {
+          "say": "Canada and India have concluded talks on a trade deal, after Narendra Modi met Mark Carney in Ottawa.",
+          "sub": "Trade deal [done]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CAN"
+            },
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "label",
+              "text": "INDIA",
+              "at": [
+                79.0,
+                22.0
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Ottawa",
+              "sub": "Modi meets Carney",
+              "at": [
+                -75.7,
+                45.42
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                77.21,
+                28.61
+              ],
+              "to": [
+                -75.7,
+                45.42
+              ],
+              "delay": 1.5
+            }
+          ]
+        },
+        {
+          "say": "Under the deal, India will buy Canadian lentils and yellow peas without tariffs, up to a set amount. It helps Canada rely less on trade with the United States.",
+          "sub": "Lentils and [peas]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tariff-free pulses",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The deal also includes pledges of new investment between the two countries.",
+          "sub": "New [investment]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Investment pledges",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Relations between the two countries collapsed only a few years ago, after a row over the killing of a Sikh activist in Canada.",
+          "sub": "A [reset]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Ties rebuilt",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Modi now heads to Miami for the G20 summit, where he is also expected to meet Donald Trump.",
+          "sub": "Next stop: [Miami]",
+          "show": [
+            {
+              "type": "arc",
+              "from": [
+                -75.7,
+                45.42
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "badge",
+              "text": "On to the G20",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Haiti",
+      "title": "Haitians flee by boat",
+      "camera": {
+        "center": [
+          -72.6,
+          18.8
+        ],
+        "span": 5
+      },
+      "location": [
+        -72.4,
+        18.54
+      ],
+      "beats": [
+        {
+          "say": "In Haiti, thousands of people have been evacuated by boat from Carrefour, near the capital, as an international force battles armed gangs.",
+          "sub": "[Thousands] evacuated",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "HTI"
+            },
+            {
+              "type": "label",
+              "text": "HAITI",
+              "at": [
+                -72.3,
+                19.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Carrefour",
+              "sub": "gang fighting",
+              "at": [
+                -72.4,
+                18.54
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/haiti.jpg",
+              "archive": "Port-au-Prince",
+              "title": "Evacuated by boat",
+              "place": "Port-au-Prince",
+              "tag": "Fleeing gangs"
+            }
+          ]
+        },
+        {
+          "say": "Families, many with small children, were ferried to the main port in Port-au-Prince, as the Gang Suppression Force fights to retake the area.",
+          "sub": "Ferried to [safety]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Port-au-Prince",
+              "sub": "main port",
+              "at": [
+                -72.34,
+                18.55
+              ],
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Reuters saw dozens of people, including children, packed onto a single vessel, while Haitian soldiers carried young children off the boats.",
+          "sub": "Packed [boats]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Soldiers help children ashore",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Gangs control most of the capital, and the violence has forced more than a million Haitians from their homes.",
+          "sub": "[1 million+] displaced",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1",
+              "from": 0,
+              "caption": "Million+ Haitians displaced",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Peru",
+      "title": "Peru moves to end mining scheme",
+      "camera": {
+        "focus": [
+          "PER"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        -77.04,
+        -12.05
+      ],
+      "beats": [
+        {
+          "say": "In Peru, the Senate voted forty to thirteen to end a programme that lets informal miners keep working while they seek permits.",
+          "sub": "Senate votes [40–13]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PER"
+            },
+            {
+              "type": "label",
+              "text": "PERU",
+              "at": [
+                -75.0,
+                -9.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Lima",
+              "sub": "Senate vote",
+              "at": [
+                -77.04,
+                -12.05
+              ],
+              "delay": 1.0
+            }
+          ]
+        },
+        {
+          "say": "It covers thirty-one thousand five hundred registered miners, and about half a million people work in informal mining. The bill now goes to President Keiko Fujimori.",
+          "sub": "[500,000] informal miners",
+          "show": [
+            {
+              "type": "stat",
+              "value": "500000",
+              "from": 0,
+              "caption": "People in informal mining",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Informal gold mining has spread across the Amazon, and is linked to pollution and organised crime.",
+          "sub": "Linked to [crime]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Gold rush",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Italy",
+      "title": "Water cannon at Rome protest",
+      "camera": {
+        "center": [
+          12.5,
+          42.0
+        ],
+        "span": 9
+      },
+      "location": [
+        12.49,
+        41.89
+      ],
+      "beats": [
+        {
+          "say": "In Italy, police used water cannon on protesters near Rome's Colosseum, after a march by tens of thousands against rising living costs.",
+          "sub": "Water cannon in [Rome]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ITA"
+            },
+            {
+              "type": "label",
+              "text": "ITALY",
+              "at": [
+                13.5,
+                42.8
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Rome",
+              "sub": "Colosseum",
+              "at": [
+                12.49,
+                41.89
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/rome.jpg",
+              "archive": "Rome",
+              "title": "Water cannon",
+              "place": "Near the Colosseum",
+              "tag": "Cost of living"
+            }
+          ]
+        },
+        {
+          "say": "Hooded youths threw flares at police lines. The march targeted Prime Minister Giorgia Meloni's government, over housing costs and wages.",
+          "sub": "Anger at [living costs]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Housing and wages",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Philippines",
+      "title": "Kanlaon volcano erupts",
+      "camera": {
+        "center": [
+          123.5,
+          10.8
+        ],
+        "span": 6
+      },
+      "location": [
+        123.13,
+        10.41
+      ],
+      "beats": [
+        {
+          "say": "In the Philippines, the Kanlaon volcano on Negros Island erupted twice early this morning, sending ash about three kilometres into the sky.",
+          "sub": "Ash [3 km] high",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PHL"
+            },
+            {
+              "type": "label",
+              "text": "PHILIPPINES",
+              "at": [
+                122.5,
+                12.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                123.13,
+                10.41
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Kanlaon",
+              "sub": "two eruptions",
+              "at": [
+                123.13,
+                10.41
+              ],
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "Separately, the coast guard rescued all three hundred and forty-five passengers from a ferry that ran aground on a reef off Leyte.",
+          "sub": "[345] rescued",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Bato, Leyte",
+              "sub": "ferry aground",
+              "at": [
+                124.8,
+                10.33
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "stat",
+              "value": "345",
+              "from": 0,
+              "caption": "Passengers rescued",
+              "y": 0.76,
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Ash from Kanlaon fell on nearby towns, including La Carlota.",
+          "sub": "[Ashfall]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Ash on nearby towns",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Iran",
+      "title": "Khamenei rejects top cleric title",
+      "camera": {
+        "focus": [
+          "IRN"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        51.39,
+        35.69
+      ],
+      "beats": [
+        {
+          "say": "In Iran, Supreme Leader Mojtaba Khamenei has rejected calls from clerics to act as a marja, one of the highest religious authorities in Shia Islam.",
+          "sub": "Rejects [marja] title",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN"
+            },
+            {
+              "type": "label",
+              "text": "IRAN",
+              "at": [
+                54.0,
+                32.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Tehran",
+              "sub": "Supreme Leader",
+              "at": [
+                51.39,
+                35.69
+              ],
+              "delay": 1.0
+            }
+          ]
+        },
+        {
+          "say": "He took over after the death of his father, Ali Khamenei, and some critics have questioned his religious standing.",
+          "sub": "Questions over [standing]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Succeeded his father",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "A marja is a senior cleric whose religious rulings are followed by millions of Shia Muslims.",
+          "sub": "What is a [marja]?",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Top religious authority",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Egypt",
+      "title": "IMF releases $2.3bn for Egypt",
+      "camera": {
+        "focus": [
+          "EGY"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        31.24,
+        30.04
+      ],
+      "beats": [
+        {
+          "say": "The International Monetary Fund has approved about two point three billion dollars for Egypt, after completing its final reviews of two loan programmes.",
+          "sub": "[$2.3bn] for Egypt",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "EGY"
+            },
+            {
+              "type": "label",
+              "text": "EGYPT",
+              "at": [
+                29.5,
+                26.5
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Cairo",
+              "sub": "IMF payout",
+              "at": [
+                31.24,
+                30.04
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "badge",
+              "text": "$2.3 billion",
+              "delay": 1.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Egypt has leaned on IMF support as it struggles with heavy debt and a shortage of foreign currency.",
+          "sub": "Heavy [debt]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Foreign currency squeeze",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Business · Pharma",
+      "title": "AstraZeneca nears $10bn deal",
+      "camera": {
+        "center": [
+          -35.0,
+          47.0
+        ],
+        "span": 70
+      },
+      "location": [
+        0.12,
+        52.2
+      ],
+      "beats": [
+        {
+          "say": "In business, the Financial Times reports that AstraZeneca is close to a deal worth around ten billion dollars to buy Rhythm Pharmaceuticals, an American biotech that treats rare diseases.",
+          "sub": "[$10bn] deal",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Cambridge",
+              "sub": "AstraZeneca",
+              "at": [
+                0.12,
+                52.2
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "pin",
+              "name": "Boston",
+              "sub": "Rhythm",
+              "at": [
+                -71.06,
+                42.36
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                0.12,
+                52.2
+              ],
+              "to": [
+                -71.06,
+                42.36
+              ],
+              "delay": 1.5
+            }
+          ]
+        },
+        {
+          "say": "A deal could be announced as soon as next week.",
+          "sub": "Deal [next week]?",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Could come next week",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It would value Rhythm at more than one hundred and twenty-four dollars a share, with more to come if targets are met.",
+          "sub": "[$124+] a share",
+          "show": [
+            {
+              "type": "stat",
+              "value": "124",
+              "from": 0,
+              "caption": "Dollars a share, at least",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Netflix wins World Cup rights",
+      "camera": {
+        "focus": [
+          "USA"
+        ],
+        "zoom": 1.0
+      },
+      "location": [
+        -121.96,
+        37.23
+      ],
+      "beats": [
+        {
+          "say": "Netflix has reportedly won the US rights to the men's football World Cup in two thousand thirty and two thousand thirty-four.",
+          "sub": "[Netflix] gets the World Cup",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Netflix",
+              "sub": "World Cup rights",
+              "at": [
+                -121.96,
+                37.23
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "2030 and 2034",
+              "delay": 1.3,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The New York Post says the deal is worth more than three point seven five billion dollars. Netflix already has the next two women's World Cups. Critics worry fans without a subscription will miss out.",
+          "sub": "[$3.75bn+] deal",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Reported $3.75bn+",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It would take the World Cup away from traditional broadcast television in America, at a time when interest in football there is booming.",
+          "sub": "Off [broadcast TV]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Streaming takes over",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · College football",
+      "title": "Jeremiah Smith wins the Heisman",
+      "camera": {
+        "center": [
+          -80.0,
+          40.0
+        ],
+        "span": 12
+      },
+      "location": [
+        -73.99,
+        40.71
+      ],
+      "beats": [
+        {
+          "say": "In American college football, Ohio State wide receiver Jeremiah Smith has won the Heisman Trophy, the sport's top individual prize.",
+          "sub": "[Heisman] for Smith",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "New York",
+              "sub": "Heisman ceremony",
+              "at": [
+                -73.99,
+                40.71
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "He caught twenty touchdown passes this season, the most in the country.",
+          "sub": "[20] touchdowns",
+          "show": [
+            {
+              "type": "stat",
+              "value": "20",
+              "from": 0,
+              "caption": "Touchdown catches",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "He is Ohio State's first Heisman winner since two thousand six, and he also won the Biletnikoff and Maxwell awards on Friday.",
+          "sub": "First since [2006]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Three awards",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Boxing",
+      "title": "Bivol keeps his titles",
+      "camera": {
+        "center": [
+          60.6,
+          56.8
+        ],
+        "span": 30
+      },
+      "location": [
+        60.6,
+        56.84
+      ],
+      "beats": [
+        {
+          "say": "In boxing, Dmitry Bivol kept his light heavyweight world titles, beating Britain's Callum Smith on a unanimous decision in Yekaterinburg, Russia.",
+          "sub": "Bivol [retains]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS"
+            },
+            {
+              "type": "pin",
+              "name": "Yekaterinburg",
+              "sub": "title fight",
+              "at": [
+                60.6,
+                56.84
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "badge",
+              "text": "WBA, IBF, WBO",
+              "delay": 1.3,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Bivol now has twenty-five wins and just one defeat as a professional.",
+          "sub": "[25] wins, [1] loss",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "25",
+                  "Wins"
+                ],
+                [
+                  "1",
+                  "Loss"
+                ]
+              ],
+              "footer": "Dmitry Bivol",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Japan",
+      "title": "Fans mourn Punch the monkey",
+      "camera": {
+        "center": [
+          139.0,
+          36.0
+        ],
+        "span": 6
+      },
+      "location": [
+        139.93,
+        35.72
+      ],
+      "beats": [
+        {
+          "say": "And in Japan, fans are mourning Punch, a baby macaque who went viral clinging to a stuffed orangutan toy, after his mother abandoned him.",
+          "sub": "Goodbye, [Punch]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JPN"
+            },
+            {
+              "type": "pin",
+              "name": "Ichikawa City Zoo",
+              "sub": "near Tokyo",
+              "at": [
+                139.93,
+                35.72
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/punch2.jpg",
+              "archive": "Ichikawa City Zoo",
+              "title": "Punch",
+              "place": "Ichikawa, Japan",
+              "tag": "Viral monkey"
+            }
+          ]
+        },
+        {
+          "say": "Ichikawa City Zoo, near Tokyo, says Punch died on Friday, at just sixteen months old. Fans around the world have shared tributes online.",
+          "sub": "Died at [16 months]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Tributes pour in",
+              "delay": 0.5,
+              "y": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/punch.jpg",
+              "archive": "Ichikawa City Zoo",
+              "title": "Punch",
+              "place": "Ichikawa, Japan",
+              "tag": "16 months old"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "That's the world in the last 24 hours. Subscribe for your daily world briefing."
+  }
+}

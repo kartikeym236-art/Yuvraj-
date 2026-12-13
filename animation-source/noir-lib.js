@@ -195,6 +195,7 @@ function person(x, y, o = {}) {
     if (o.hat === 'bicorne') { circle(0, hy - 40, 6); fillOut('#d8d4ca', 1.5); }
   }
   if (o.hat === 'top') { rr(-24, hy - 84, 48, 60, 4); fillOut('#1d1d21'); rr(-40, hy - 30, 80, 10, 4); fillOut('#1d1d21'); }
+  if (o.head) o.head(hy);
   ctx.restore();
   arm(ra, o.itemR, true);
   ctx.restore();

@@ -33,7 +33,7 @@ for k,t in P:
     lh=int(sz*1.06);ty=H-50-lh*len(L)
     for i,l in enumerate(L): d.text((W/2,ty+i*lh),l,font=f,fill='white',anchor='ma')
     # tag line
-    ly=ty-48;tf=ImageFont.truetype(F,30);tag="WORLD IN LAST 24H";tw=d.textlength(tag,font=tf)
+    ly=ty-48;tf=ImageFont.truetype(F,30);tag="THINGS EXPLAINED";tw=d.textlength(tag,font=tf)
     d.line([(60,ly),(W/2-tw/2-22,ly)],fill=(200,200,200),width=2);d.line([(W/2+tw/2+22,ly),(W-60,ly)],fill=(200,200,200),width=2)
     d.text((W/2,ly),tag,font=tf,fill='white',anchor='mm')
     c.save(f'out/{k}.jpg',quality=95)

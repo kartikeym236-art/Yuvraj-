@@ -35,7 +35,7 @@ First render downloads ~200 imagery tiles into `news24/assets/cache/` (gitignore
 - The intro shows a strip of popular country flags automatically (see README, "Intro flags").
 - The intro line always shows word-synced captions (on by default). Keep it in the form
   "Here's what happened in the world in the last 24 hours." Don't caption other beats
-  unless the user asks.
+  in the Follow/Subscribe/long videos (the captions version below captions everything).
 - Every beat gets a `sub` line (5-7 words, key word in [brackets] → yellow).
 - Visuals follow the words: highlight the country when it's named, a stat card when a
   number is spoken, an arc when movement between places is described, a badge for the
@@ -72,8 +72,18 @@ for island nations). Then the full render (~6-8 min on 4 cores):
 ```bash
 python3 engine/render.py days/<date>/spec.json days/<date>/world-in-24h-<date>.mp4 --workers 4
 ```
-Deliver THREE voice-only videos every time (no music unless the user asks again):
+Deliver these every time (only the captions version has music):
 1. `world-in-24h-<date>.mp4`: the user's recording as is (outro "Follow…", FOLLOW button).
+1b. `world-in-24h-<date>-captions.mp4`: the CAPTIONS version of video 1 (Follow CTA). House style,
+   standing rule from the user: word captions the whole time, placed below badges/panels so they
+   cover no content; a different caption font (Anton, uppercase, spoken word in yellow); a
+   DIFFERENT photo for every photo beat (save alternates as `img/alt/<same file name>`, one per
+   photo used in the short); and the music bed `assets/music/else-paris.mp3` under the voice.
+   `python3 engine/captions_variant.py days/<date>/spec.json` writes `spec-captions.json`
+   (it lists any photo still missing an alternate), then
+   `python3 engine/render.py days/<date>/spec-captions.json days/<date>/world-in-24h-<date>-captions-raw.mp4 --voiceover days/<date>/voiceover.mp3`
+   writes the raw video plus `...-captions-raw-music.mp4`; compress the -music one to
+   `world-in-24h-<date>-captions.mp4`.
 2. `world-in-24h-<date>-subscribe.mp4`: splice the user's saved "subscribe" clip
    (`assets/voice/subscribe.mp3`, a single word "SUBSCRIBE!") over the "Follow" outro with
    `python3 engine/cta_swap.py days/<date>/voiceover.mp3 assets/voice/subscribe.mp3 days/<date>/voiceover-subscribe.mp3`,
@@ -107,5 +117,5 @@ downloads the speech model (~500 MB, cached).
 
 ## 6. Deliver
 Commit `days/<date>/` (specs, scripts, sources.md, all three mp4s) on the session's working branch and push.
-Send all three MP4s (follow, subscribe, long) to the user with SendUserFile and list the stories with their sources.
+Send the MP4s (follow, follow + captions, subscribe, long) to the user with SendUserFile and list the stories with their sources.
 Remind them to check the facts before posting. Never post to social accounts unless asked.

@@ -406,8 +406,36 @@ def caption_chunks(words, max_words=3, max_chars=20):
         t0 = c[0][0]
         t1 = chunks[i + 1][0][0] if i + 1 < len(chunks) else c[-1][1] + 0.35
         text = " ".join(x[2] for x in c).strip(" .,;:!?")
-        out.append((t0, t1, text))
+        out.append((t0, t1, text, [x[0] for x in c]))
     return out
+
+
+CAPTION_STYLE = {}  # spec "caption_style": {"font": "Anton-Regular.ttf", "size": 64, "upper": true, "highlight": "#FFD23F"}
+
+
+def caption_patch_styled(text, active):
+    """Bold display-font caption; the word being spoken is drawn in the highlight colour."""
+    st = CAPTION_STYLE
+    def make():
+        f = ImageFont.truetype(os.path.join(FONT_DIR, st.get("font", "Anton-Regular.ttf")), st.get("size", 64))
+        words = text.split()
+        if st.get("upper", True):
+            words = [w.upper() for w in words]
+        sp = f.getlength(" ")
+        ws = [f.getlength(w) for w in words]
+        stroke = st.get("stroke", 5)
+        w = int(sum(ws) + sp * (len(words) - 1)) + 2 * stroke + 24
+        h = int(st.get("size", 64) * 1.45) + 2 * stroke
+        img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        hl = st.get("highlight", "#FFD23F")
+        x = 12 + stroke
+        for i, (word, ww) in enumerate(zip(words, ws)):
+            d.text((x, stroke + 4), word, font=f, fill=hl if i == active else (255, 255, 255),
+                   stroke_width=stroke, stroke_fill=(0, 0, 0))
+            x += ww + sp
+        return shadowed(img, 6, 220)
+    return cached(("cap_s", text, active, st.get("font"), st.get("size")), make)
 
 
 def caption_patch(text):
@@ -425,8 +453,9 @@ CAPTION_Y = 0.78  # spec "caption_y" moves word captions (e.g. below badges/pane
 
 
 def add_captions(tl, t, words):
-    for (c0, c1, text) in caption_chunks(words):
-        tl.items.append(dict(type="caption", text=text, t0=t + c0, t1=t + c1, y=CAPTION_Y))
+    for (c0, c1, text, starts) in caption_chunks(words):
+        tl.items.append(dict(type="caption", text=text, t0=t + c0, t1=t + c1, y=CAPTION_Y,
+                             starts=[t + x for x in starts]))
 
 
 # ------------------------------------------------------------------ timeline
@@ -556,8 +585,9 @@ CTA = "FOLLOW"  # end-card button text; set by --cta (e.g. SUBSCRIBE)
 
 
 def build_timeline(spec, work):
-    global CAPTION_Y
+    global CAPTION_Y, CAPTION_STYLE
     CAPTION_Y = spec.get("caption_y", 0.78)
+    CAPTION_STYLE = spec.get("caption_style") or {}
     tl = Timeline(spec, work)
     voice = Voice(spec, tl)
     t = voice.start(0.35)
@@ -904,7 +934,11 @@ def draw_frame(tl: Timeline, t: float) -> np.ndarray:
             draw_sub_card(img, it, t)
     for it in items:
         if it["type"] == "caption" and it["t0"] <= t < it["t1"]:
-            p, pad = caption_patch(it["text"])
+            if CAPTION_STYLE:
+                active = sum(1 for x in it.get("starts", []) if x <= t) - 1
+                p, pad = caption_patch_styled(it["text"], active)
+            else:
+                p, pad = caption_patch(it["text"])
             paste(img, p, W / 2 - p.width / 2, H * it.get("y", 0.78) - p.height / 2)
 
     return np.asarray(img.convert("RGB"))

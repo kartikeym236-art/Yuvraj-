@@ -65,7 +65,7 @@
           "show": [
             {
               "type": "photo",
-              "path": "img/serbia.jpg",
+              "path": "img/alt/serbia.jpg",
               "archive": "Baric, near Belgrade",
               "title": "Explosives plant",
               "place": "Baric, Serbia",
@@ -241,7 +241,7 @@
             },
             {
               "type": "photo",
-              "path": "img/doral.jpg",
+              "path": "img/alt/doral.jpg",
               "archive": "Archive · Trump National Doral",
               "title": "Trump National Doral",
               "place": "Miami, Florida",
@@ -434,7 +434,7 @@
             },
             {
               "type": "photo",
-              "path": "img/dewever.jpg",
+              "path": "img/alt/dewever.jpg",
               "archive": "Archive · Belgian parliament",
               "title": "Bart De Wever",
               "place": "Brussels",
@@ -514,7 +514,7 @@
             },
             {
               "type": "photo",
-              "path": "img/puig.jpg",
+              "path": "img/alt/puig.jpg",
               "archive": "Catalonia",
               "title": "Carles Puigdemont",
               "place": "Catalonia",
@@ -571,7 +571,7 @@
             },
             {
               "type": "photo",
-              "path": "img/milw.jpg",
+              "path": "img/alt/milw.jpg",
               "archive": "Milwaukee, Wisconsin",
               "title": "Islamic Dawah Center",
               "place": "Milwaukee",
@@ -711,7 +711,7 @@
             },
             {
               "type": "photo",
-              "path": "img/haiti.jpg",
+              "path": "img/alt/haiti.jpg",
               "archive": "Port-au-Prince",
               "title": "Evacuated by boat",
               "place": "Port-au-Prince",
@@ -781,7 +781,7 @@
             },
             {
               "type": "photo",
-              "path": "img/rome.jpg",
+              "path": "img/alt/rome.jpg",
               "archive": "Rome",
               "title": "Water cannon",
               "place": "Near the Colosseum",
@@ -892,7 +892,7 @@
             },
             {
               "type": "photo",
-              "path": "img/punch2.jpg",
+              "path": "img/alt/punch2.jpg",
               "archive": "Ichikawa City Zoo",
               "title": "Punch",
               "place": "Ichikawa, Japan",
@@ -912,7 +912,7 @@
             },
             {
               "type": "photo",
-              "path": "img/punch.jpg",
+              "path": "img/alt/punch.jpg",
               "archive": "Ichikawa City Zoo",
               "title": "Punch",
               "place": "Ichikawa, Japan",
@@ -927,5 +927,13 @@
     "say": "Follow for your daily world briefing."
   },
   "captions": true,
-  "caption_y": 0.895
+  "caption_y": 0.895,
+  "caption_style": {
+    "font": "Anton-Regular.ttf",
+    "size": 64,
+    "upper": true,
+    "highlight": "#FFD23F",
+    "stroke": 5
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/else-paris.mp3"
 }

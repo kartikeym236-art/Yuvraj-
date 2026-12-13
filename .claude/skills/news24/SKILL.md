@@ -14,7 +14,7 @@ the captions house style (Anton captions the whole time, spoken word in #FFD23F,
 `assets/music/else-paris.mp3`). No separate Follow / Subscribe / captions copies, and no alternate photo set.
 - Split the short stories across parts 1–3 (story key `part`); each part about 150–166 words (0:55–1:00, never over 1:00).
 - Intro: "Here's what happened in the world in the last 24 hours. Part one." (two, three).
-- Outros: "Follow for part two." / "Follow for part three." / "Follow for your daily world briefing."
+- Outro (all three parts): "Follow for everyday news."
 - `days/2026-12-14/make_specs.py` is the template: it writes `spec-part{1,2,3}.json` already in house style
   (via `captions_variant.variant`), `elevenlabs-short-part{1,2,3}.txt`, and the long spec as before.
 - Voiceovers arrive as three files → `voiceover-part{N}.mp3` (copy the original to `voiceover-part{N}-orig.mp3`,

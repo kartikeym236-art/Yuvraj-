@@ -25,7 +25,7 @@ Three separate recordings, one per part (target 0:55–1:00 each, never over 1:0
 8. And in Serbia, the death toll from the explosions at an explosives factory near Belgrade has risen to at least thirteen. Security has been tightened at military sites.
 
 **OUTRO**
-9. Follow for part two.
+9. Follow for everyday news.
 
 ---
 
@@ -53,7 +53,7 @@ Three separate recordings, one per part (target 0:55–1:00 each, never over 1:0
 9. Rescuers darted the twelve-year-old tiger, after a court blocked an order allowing it to be killed.
 
 **OUTRO**
-10. Follow for part three.
+10. Follow for everyday news.
 
 ---
 
@@ -84,7 +84,7 @@ Three separate recordings, one per part (target 0:55–1:00 each, never over 1:0
 10. His wife, Faith, said he passed away peacefully on Saturday, surrounded by love.
 
 **OUTRO**
-11. Follow for your daily world briefing.
+11. Follow for everyday news.
 
 ---
 

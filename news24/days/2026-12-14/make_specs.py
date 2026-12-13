@@ -293,7 +293,7 @@ for k, st in long_only.items():
 
 DATE = "Monday, 14 December 2026"
 NUM = {1: "one", 2: "two", 3: "three"}
-OUTRO = {1: "Follow for part two.", 2: "Follow for part three.", 3: "Follow for your daily world briefing."}
+OUTRO = {1: "Follow for everyday news.", 2: "Follow for everyday news.", 3: "Follow for everyday news."}
 
 
 def clean(b):

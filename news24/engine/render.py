@@ -421,9 +421,12 @@ def caption_patch(text):
     return cached(("cap_w", text), make)
 
 
+CAPTION_Y = 0.78  # spec "caption_y" moves word captions (e.g. below badges/panels)
+
+
 def add_captions(tl, t, words):
     for (c0, c1, text) in caption_chunks(words):
-        tl.items.append(dict(type="caption", text=text, t0=t + c0, t1=t + c1))
+        tl.items.append(dict(type="caption", text=text, t0=t + c0, t1=t + c1, y=CAPTION_Y))
 
 
 # ------------------------------------------------------------------ timeline
@@ -553,6 +556,8 @@ CTA = "FOLLOW"  # end-card button text; set by --cta (e.g. SUBSCRIBE)
 
 
 def build_timeline(spec, work):
+    global CAPTION_Y
+    CAPTION_Y = spec.get("caption_y", 0.78)
     tl = Timeline(spec, work)
     voice = Voice(spec, tl)
     t = voice.start(0.35)
@@ -602,7 +607,7 @@ def build_timeline(spec, work):
         beat_times = []
         for bi, b in enumerate(s["beats"]):
             t = voice.start(t)
-            d, words = voice.speak(b["say"], t, words=bool(b.get("captions")))
+            d, words = voice.speak(b["say"], t, words=bool(b.get("captions") or spec.get("captions")))
             if words:
                 add_captions(tl, t, words)
             beat_times.append((t, t + d))

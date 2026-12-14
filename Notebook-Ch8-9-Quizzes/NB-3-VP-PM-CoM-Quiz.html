@@ -1,0 +1,281 @@
+<title>VP, PM and Ministers Quest</title>
+<meta name="claude:search" content="A DSC-9 study game (Chapters 8–9 notebook) on the Vice-President (qualifications, election, term, removal, functions), the Prime Minister (position, appointment, term, powers, roles) and the Council of Ministers (composition, ranks and functions). You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+.ctl{display:flex;justify-content:flex-end;gap:8px;padding-top:8px;flex-wrap:wrap}
+.ctlb{min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 15px/1 Barlow,sans-serif;cursor:pointer}
+.ctlb:hover{border-color:var(--track)}
+.ctlb.arm{background:var(--track);border-color:var(--track);color:#fff}
+.ctlb[hidden]{display:none}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>VP, PM and Ministers Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div><div class="ctl"><button class="ctlb" id="rl" type="button">↺ Restart lap</button><button class="ctlb" id="ro" type="button">⟲ Start over</button></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Vice-President",learn:`<ul>
+<li><b>Art 63</b>: there shall be a Vice-President, the <b>second-highest office</b>.</li>
+<li><b>Art 64</b>: <b>ex-officio Chairman</b> of the <b>Rajya Sabha</b>.</li>
+<li><b>Qualifications (Art 66)</b>: citizen · <b>35 years</b> · qualified for <b>Rajya Sabha membership</b> · no office of profit.</li>
+<li><b>Election</b>: by <b>all MPs</b> (elected <b>and nominated</b>, MLAs have no role) · PR by <b>STV</b> · secret ballot.</li>
+<li><b>Term</b>: 5 years · continues until the successor takes over · can be re-elected any number of times · resigns to the <b>President</b>.</li>
+<li><b>Acting President (Art 65)</b>: during a vacancy, up to 6 months; then he does not act as Rajya Sabha Chairman: the <b>Deputy Chairman</b> does.</li>
+<li><b>Removal</b>: <b>no grounds</b> stated · resolution only in the <b>Rajya Sabha</b> · passed by <b>effective majority</b> · <b>agreed</b> to by the Lok Sabha (simple majority) · <b>14 days' notice</b>. No impeachment.</li></ul>`},
+ {n:"Lap 2 · Prime Minister",learn:`<ul>
+<li>The PM is the <b>real executive</b> (<b>de facto</b>); the President is the <b>de jure</b> (nominal) head.</li>
+<li><b>Ambedkar</b>: the President is head of the State; the PM is head of the Government. The PM is the <b>pivot</b> of the parliamentary system.</li>
+<li><b>Appointment (Art 75)</b>: appointed by the President · normally the <b>leader of the majority</b> in the Lok Sabha · if no clear majority, the President uses <b>limited discretion</b>.</li>
+<li>No special qualifications · if not an MP, must become one within <b>6 months</b>.</li>
+<li>Takes the <b>oath of office and secrecy</b>, administered by the President.</li>
+<li><b>Term</b>: not fixed; holds office <b>during the pleasure of the President</b>, which in practice means as long as he has <b>Lok Sabha majority</b> support.</li>
+<li>PM's <b>resignation</b> or death → the whole Council of Ministers dissolves. The PM is the <b>keystone</b> of the Cabinet arch.</li></ul>`},
+ {n:"Lap 3 · PM's powers and the Council of Ministers",learn:`<ul>
+<li><b>Over ministers</b>: recommends appointments · allocates and <b>reshuffles portfolios</b> · presides over <b>Cabinet</b> meetings · can ask a minister to resign · coordinates all ministries.</li>
+<li><b>Art 78</b>: the PM is the link between the President and the Cabinet: informs the President of decisions.</li>
+<li><b>In Parliament</b>: <b>Leader of the House</b> (Lok Sabha) · advises the President on summoning, proroguing and <b>dissolution</b>.</li>
+<li><b>Other roles</b>: leader of the ruling party · India's face abroad (<b>G20</b>, <b>BRICS</b>, <b>QUAD</b>, UN) · chairs <b>NITI Aayog</b>, <b>Inter-State Council</b>, National Integration Council, National Water Resources Council, Cabinet committees.</li>
+<li><b>Council of Ministers (Art 74)</b>: aids and advises the President; size capped at <b>15%</b> of the Lok Sabha (<b>91st Amendment</b>, 2003). <b>Collective responsibility</b> to the Lok Sabha (<b>Art 75(3)</b>).</li>
+<li><b>Cabinet Ministers</b>: highest rank · key ministries (Home, Defence, Finance, External Affairs) · decide policy.</li>
+<li><b>Ministers of State (Independent Charge)</b>: run smaller ministries on their own · attend Cabinet only when invited.</li>
+<li><b>Ministers of State</b> attached to Cabinet ministers · <b>Deputy Ministers</b>: assist, now rarely appointed · <b>Parliamentary Secretaries</b>: not recognised at Union level.</li>
+<li><b>Functions</b>: policy · administration · law-making (most bills) · economy (<b>Budget</b>, taxes, trade, welfare).</li></ul>`}
+];
+const Q=[
+ [0,"'There shall be a Vice-President of India': Article",["63","64","52","66"],0,"Second-highest office."],
+ [0,"The VP is ex-officio Chairman of the Rajya Sabha under…",["Art 64","Art 89 only","Art 93","Art 65"],0,"Ex officio = because of holding the office."],
+ [0,"VP qualifications (Art 66) include being qualified for…",["Rajya Sabha membership","Lok Sabha membership","A judge's post","State legislature"],0,"President: Lok Sabha membership."],
+ [0,"Minimum age for VP",["35","30","25","40"],0,"Same as the President."],
+ [0,"Who elects the VP?",["All MPs, elected and nominated","Elected MPs and MLAs","Only the Rajya Sabha","The people"],0,"MLAs have no role."],
+ [0,"Method of VP election",["PR by STV, secret ballot","FPTP","Open ballot","Show of hands"],0,"Like the President's."],
+ [0,"The VP resigns by writing to the…",["President","PM","Speaker","CJI"],0,"And the President to the VP."],
+ [0,"While acting as President, the VP…",["Doesn't act as Rajya Sabha Chairman; the Deputy Chairman does","Chairs both roles","Chairs the Lok Sabha","Stops being VP"],0,"Art 65."],
+ [0,"Grounds for removing the VP",["None stated","Violation of the Constitution","Misbehaviour","Incapacity"],0,"No impeachment needed."],
+ [0,"Removal resolution for the VP can start only in…",["Rajya Sabha","Lok Sabha","Either House","Joint sitting"],0,"Passed by effective majority, agreed by the Lok Sabha."],
+ [0,"Notice before the VP removal resolution",["14 days","7 days","30 days","None"],0,"Same as for the Speaker."],
+ [1,"The real (de facto) executive",["Prime Minister","President","Vice-President","Speaker"],0,"The President is de jure."],
+ [1,"'President is head of the State, PM head of the Government' was said by…",["Ambedkar","Nehru","Patel","Rajendra Prasad"],0,"Constituent Assembly."],
+ [1,"PM's appointment: Article",["75","74","78","52"],0,"By the President."],
+ [1,"Normally appointed as PM",["Leader of the Lok Sabha majority","Senior-most MP","Leader of the Rajya Sabha","Anyone the President likes"],0,"Discretion only when no clear majority."],
+ [1,"A non-MP appointed PM must become an MP within…",["6 months","1 year","3 months","30 days"],0,"Otherwise ceases to be PM."],
+ [1,"Who administers the PM's oath?",["The President","The CJI","The Speaker","The VP"],0,"Oath of office and secrecy."],
+ [1,"PM's term",["Not fixed: during the pleasure of the President","5 years fixed","6 years","Until 65"],0,"In practice, while he has Lok Sabha majority."],
+ [1,"If the PM resigns…",["The whole Council of Ministers dissolves","Only he leaves","The Lok Sabha dissolves","The President resigns"],0,"The PM is the keystone."],
+ [1,"The PM is called the 'keystone of the Cabinet arch' because…",["The ministry rises and falls with him","He is elected directly","He chairs the Rajya Sabha","He appoints judges"],0,"Central to the system."],
+ [2,"Who allocates and reshuffles portfolios?",["The PM","The President alone","The Speaker","Parliament"],0,"Formally the President on his advice."],
+ [2,"Link between the President and the Cabinet",["The PM (Art 78)","The VP","The Cabinet Secretary","The Speaker"],0,"Informs the President of decisions."],
+ [2,"The PM advises the President on…",["Summoning, proroguing, dissolving the Lok Sabha","Appointing the Speaker","Removing judges","Impeaching the VP"],0,"Parliamentary role."],
+ [2,"PM chairs…",["NITI Aayog","Finance Commission","Election Commission","UPSC"],0,"Also the Inter-State Council."],
+ [2,"Council of Ministers aids and advises the President under…",["Art 74","Art 75","Art 78","Art 53"],0,"Advice binding (42nd/44th Amd)."],
+ [2,"Size cap on the Council of Ministers",["15% of the Lok Sabha (91st Amd, 2003)","10% of Parliament","20% of the Lok Sabha","No limit"],0,"Max about 81."],
+ [2,"Collective responsibility to the Lok Sabha: Article",["75(3)","74(1)","78","63"],0,"They sink or swim together."],
+ [2,"Highest-ranked ministers",["Cabinet Ministers","Ministers of State","Deputy Ministers","Parliamentary Secretaries"],0,"Home, Defence, Finance, External Affairs."],
+ [2,"Ministers of State (Independent Charge)…",["Run smaller ministries on their own; attend Cabinet when invited","Always sit in Cabinet","Have no department","Are not ministers"],0,"Independent charge."],
+ [2,"Now rarely appointed; only assist",["Deputy Ministers","Cabinet Ministers","MoS (IC)","Governors"],0,"No independent department."],
+ [2,"Not recognised at the Union level",["Parliamentary Secretaries","Deputy Ministers","Ministers of State","Cabinet Ministers"],0,"Some states use them."],
+ [2,"Which is a function of the Council of Ministers?",["Preparing the Budget and introducing most bills","Electing the President","Deciding court cases","Conducting elections"],0,"Policy, administration, law-making, economy."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("nbq3",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){disarm();$("#rl").hidden=S.phase==="end";$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lapScore=S.score;S.lapBest=S.best;S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best,lapScore:S.score,lapBest:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+const CTL={rl:"↺ Restart lap",ro:"⟲ Start over"};let armT=null;
+function disarm(){clearTimeout(armT);for(const k in CTL){const b=$("#"+k);b.classList.remove("arm");b.textContent=CTL[k]}}
+function arm(id,msg,fn){const b=$("#"+id);if(b.classList.contains("arm")){disarm();fn();return}
+ disarm();b.classList.add("arm");b.textContent=msg;armT=setTimeout(disarm,3500)}
+function restartLap(){S.picked=null;S.order=null;S.streak=0;
+ if(S.lapScore!=null)S.score=S.lapScore;if(S.lapBest!=null)S.best=S.lapBest;
+ if(S.retry){S.wrong=S.wrong.filter(id=>!S.queue.includes(id));S.pos=0;S.phase="q"}
+ else{const r=cur().r,ids=Q.filter(q=>q.r===r).map(q=>q.id);S.wrong=S.wrong.filter(id=>!ids.includes(id));S.pos=S.queue.findIndex(id=>Q[id].r===r);S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function startOver(){S=fresh();save();render();window.scrollTo({top:0,behavior:"smooth"})}
+$("#rl").onclick=()=>arm("rl","Tap again to restart this lap",restartLap);
+$("#ro").onclick=()=>arm("ro","Tap again to wipe all progress",startOver);
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("nbq3")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Art 63": "Says India shall have a Vice-President.", "second-highest office": "Ranks just below the President.", "Art 64": "Makes the VP Chairman of the Rajya Sabha.", "ex-officio Chairman": "Chairman automatically, because of being Vice-President.", "Rajya Sabha": "The upper House of Parliament.", "Qualifications (Art 66)": "What a person needs to become Vice-President.", "35 years": "Minimum age for VP.", "Rajya Sabha membership": "Must meet the conditions for being a Rajya Sabha member.", "Election": "How the VP is chosen.", "all MPs": "Every member of both Houses.", "and nominated": "Nominated MPs also vote, unlike in the President's election.", "STV": "Single transferable vote: voters rank candidates.", "Term": "How long the office lasts.", "President": "India's head of state.", "Acting President (Art 65)": "The VP fills in when the President's office is vacant.", "Deputy Chairman": "Presides over the Rajya Sabha in the Chairman's place.", "Removal": "How the VP is taken out of office.", "no grounds": "The Constitution doesn't list reasons for removing the VP.", "effective majority": "A majority of the House's then members (excluding vacancies).", "agreed": "The Lok Sabha must also approve the resolution.", "14 days' notice": "Advance notice needed before moving the resolution.", "real executive": "The one who actually runs the government.", "de facto": "In actual fact; real.", "de jure": "By law, in name; formal.", "Ambedkar": "Chairman of the Drafting Committee of the Constitution.", "pivot": "The central point on which the whole system turns.", "Appointment (Art 75)": "The President appoints the PM and, on the PM's advice, other ministers.", "leader of the majority": "The leader of the party or alliance with most Lok Sabha seats.", "limited discretion": "Some freedom of choice when no one has a clear majority.", "6 months": "Time a non-MP minister has to get elected to Parliament.", "oath of office and secrecy": "Promises to do the job faithfully and keep government secrets.", "during the pleasure of the President": "Holds office as long as the President allows, i.e. while he has majority support.", "Lok Sabha majority": "Support of more than half the Lok Sabha.", "resignation": "Stepping down from office.", "keystone": "The central stone holding an arch together.", "Over ministers": "The PM's powers over his own team.", "reshuffles portfolios": "Changes which minister handles which department.", "Cabinet": "The inner group of senior ministers that makes key decisions.", "Art 78": "The PM's duty to keep the President informed.", "In Parliament": "The PM's role in the legislature.", "Leader of the House": "Manages government business in the House.", "dissolution": "Ending the Lok Sabha's term early, leading to elections.", "Other roles": "The PM's wider roles beyond the Cabinet.", "G20": "Group of 20 major economies.", "BRICS": "Brazil, Russia, India, China, South Africa (plus newer members).", "QUAD": "India, US, Japan, Australia: a security dialogue.", "NITI Aayog": "The government's policy think tank; replaced the Planning Commission.", "Inter-State Council": "Body for Centre–state coordination (Art 263).", "Council of Ministers (Art 74)": "All ministers together, who advise the President.", "15%": "The maximum size, as a share of Lok Sabha strength.", "91st Amendment": "2003 amendment that capped the number of ministers.", "Collective responsibility": "All ministers stand or fall together in the Lok Sabha.", "Art 75(3)": "The Article on collective responsibility to the Lok Sabha.", "Cabinet Ministers": "Senior-most ministers heading key ministries.", "Ministers of State (Independent Charge)": "Junior ministers who run a ministry on their own.", "Ministers of State": "Junior ministers who help Cabinet ministers.", "Deputy Ministers": "The most junior rank, assisting other ministers.", "Parliamentary Secretaries": "Helpers to ministers, used in some states but not at the Union level.", "Functions": "What the Council of Ministers does.", "Budget": "The government's yearly plan of income and spending."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
+</script>

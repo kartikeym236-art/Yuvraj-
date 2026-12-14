@@ -1,0 +1,305 @@
+<title>Parliament Organisation Quest</title>
+<meta name="claude:search" content="A DSC-9 study game (Chapters 8–9 notebook) on the organisation of Parliament: Article 79, the President's role in Parliament, composition and duration of both Houses, qualifications and disqualifications of members, anti-defection, vacation of seats, the Speaker and presiding officers, leaders, whips and sessions. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+.ctl{display:flex;justify-content:flex-end;gap:8px;padding-top:8px;flex-wrap:wrap}
+.ctlb{min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 15px/1 Barlow,sans-serif;cursor:pointer}
+.ctlb:hover{border-color:var(--track)}
+.ctlb.arm{background:var(--track);border-color:var(--track);color:#fff}
+.ctlb[hidden]{display:none}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>Parliament Organisation Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div><div class="ctl"><button class="ctlb" id="rl" type="button">↺ Restart lap</button><button class="ctlb" id="ro" type="button">⟲ Start over</button></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Composition",learn:`<ul>
+<li><b>Article 79</b>: Parliament = <b>President</b> + <b>Lok Sabha</b> (House of the People) + <b>Rajya Sabha</b> (Council of States).</li>
+<li>The President is an <b>integral part</b> of Parliament but <b>not a member</b> of either House.</li>
+<li>President's role: <b>summons</b> (Art 85) · <b>prorogues</b> · <b>dissolves</b> the Lok Sabha · addresses Parliament · gives <b>assent</b> to bills · promulgates <b>ordinances</b> (Art 123) · nominates members.</li>
+<li><b>Lok Sabha</b> (lower house): max <b>550</b> = <b>530</b> from states + <b>20</b> from UTs; present <b>543</b>; directly elected by <b>universal adult franchise</b> and <b>FPTP</b>. UT members under the <b>UT Act 1965</b>.</li>
+<li>2 nominated <b>Anglo-Indian</b> seats ended by the <b>104th Amendment</b> (2019, in force Jan 2020).</li>
+<li><b>Rajya Sabha</b> (upper house): represents <b>states and UTs</b>; max <b>250</b> (238 + 12); present <b>245</b> (233 + 12). Elected by <b>MLAs</b> through <b>proportional representation</b> by <b>single transferable vote</b>.</li>
+<li><b>12 nominated</b> by the President: science, literature, art, social service.</li></ul>`},
+ {n:"Lap 2 · Duration and membership",learn:`<ul>
+<li><b>Art 83(2)</b>: Lok Sabha is a <b>temporary house</b>, normally <b>5 years</b>. In an <b>emergency</b> it can be extended <b>1 year at a time</b>, but not beyond <b>6 months</b> after the emergency ends.</li>
+<li>Rajya Sabha is a <b>permanent house</b>: cannot be dissolved; <b>1/3 retire every 2 years</b>; each member serves <b>6 years</b>.</li>
+<li><b>Qualifications (Art 84)</b>: citizen of India · take <b>oath</b> before an authorised person · age <b>25</b> (LS) / <b>30</b> (RS).</li>
+<li><b>RPA 1951</b> adds: must be a <b>registered voter</b>; must be SC/ST to contest a reserved seat.</li>
+<li><b>Disqualifications (Art 102)</b>: holds an <b>office of profit</b> · <b>unsound mind</b> · <b>undischarged insolvent</b> · voluntarily acquired <b>foreign citizenship</b>.</li>
+<li>Under RPA: <b>corrupt practices</b> · conviction with <b>2+ years</b>' jail · promoting <b>enmity</b>.</li>
+<li><b>Anti-defection law</b> (<b>52nd Amd 1985</b>, <b>10th Schedule</b>): disqualified if a member gives up party membership · votes against the party <b>whip</b> · an <b>independent</b> joins a party · a <b>nominated</b> member joins a party after <b>6 months</b>.</li>
+<li>Decided by the <b>Speaker</b> (LS) / <b>Chairman</b> (RS), subject to <b>judicial review</b>.</li></ul>`},
+ {n:"Lap 3 · Seats, oath and the Speaker",learn:`<ul>
+<li><b>Vacation of seat (Art 101)</b>: <b>double membership</b> · defection · disqualification · <b>resignation</b> · absent for <b>60 days</b> without permission · death.</li>
+<li><b>Oath or affirmation</b>: in the <b>3rd Schedule</b>; taken before taking the seat; swears to uphold sovereignty, integrity, faith in the Constitution.</li>
+<li><b>Salaries</b>: fixed by <b>Parliament by law</b> (<b>Art 106</b>): Salaries, Allowances and Pension of MPs Act <b>1954</b>.</li>
+<li><b>Speaker (Art 93–97)</b>: <b>elected by the Lok Sabha</b>; removed by an <b>effective majority</b> with <b>14 days' notice</b>.</li>
+<li>Speaker's powers: presides · keeps discipline · interprets rules · <b>certifies money bills</b> · decides <b>anti-defection</b> cases · adjourns for lack of <b>quorum</b>.</li>
+<li>Speaker can't be criticised except by a <b>substantive motion</b>. Current Speaker: <b>Om Birla</b>.</li>
+<li><b>Speaker pro tem</b>: appointed by the President when the post is vacant (e.g. a new House) · <b>Deputy Speaker</b>: acts in the Speaker's absence · <b>Panel of Chairpersons</b> (up to <b>10</b>, nominated by the Speaker).</li></ul>`},
+ {n:"Lap 4 · Officers, leaders and sessions",learn:`<ul>
+<li><b>Rajya Sabha officers (Art 89)</b>: <b>Chairman</b> = <b>Vice-President</b> (not a member of RS); presides; no ordinary vote but a <b>casting vote</b> in a tie.</li>
+<li><b>Deputy Chairman</b> (elected by the House) · <b>Panel of Vice-Chairpersons</b> (nominated by the Chairman) · <b>Secretariat</b> headed by the <b>Secretary-General</b>.</li>
+<li><b>Leader of the House</b>: LS → the <b>PM</b> (or a minister if PM is in RS); RS → PM or a nominated minister.</li>
+<li><b>Leader of Opposition</b>: recognised if the party has <b>10%</b> of the House's seats.</li>
+<li><b>Whip</b>: ensures attendance and voting discipline; defying it may attract <b>anti-defection</b>.</li>
+<li><b>Sessions (Art 85)</b>: the President summons; max gap <b>6 months</b>; usually <b>Budget, Monsoon, Winter</b>.</li>
+<li><b>Adjournment</b> ends a sitting · <b>adjournment sine die</b> ends a sitting with no date to meet again · <b>prorogation</b> ends the session · <b>dissolution</b> (LS only) ends the House → fresh elections.</li>
+<li><b>Quorum (Art 100)</b>: <b>1/10</b> of members · <b>Language (Art 120)</b>: Hindi or English.</li></ul>`}
+];
+const Q=[
+ [0,"Which Article says what Parliament consists of?",["Article 79","Article 52","Article 85","Article 120"],0,"President + Lok Sabha + Rajya Sabha."],
+ [0,"The President's place in Parliament",["Integral part, but not a member of either House","A member of the Rajya Sabha","A member of the Lok Sabha","Not part of Parliament"],0,"No bill becomes law without assent."],
+ [0,"President summons Parliament under…",["Art 85","Art 79","Art 100","Art 123"],0,"Also prorogues and dissolves the Lok Sabha."],
+ [0,"Which is NOT a role of the President in Parliament?",["Electing the Speaker","Giving assent to bills","Promulgating ordinances","Dissolving the Lok Sabha"],0,"The Lok Sabha elects its own Speaker."],
+ [0,"Maximum strength of the Lok Sabha",["550 (530 states + 20 UTs)","543","552","500"],0,"Present strength: 543."],
+ [0,"Lok Sabha members are elected by…",["Universal adult franchise, FPTP","MLAs, STV","Nomination","Indirect election by MPs"],0,"Directly by the people."],
+ [0,"The 2 nominated Anglo-Indian seats were ended by…",["104th Amendment","106th Amendment","101st Amendment","42nd Amendment"],0,"Passed 2019, in force January 2020."],
+ [0,"Rajya Sabha maximum strength",["250 (238 + 12)","245 (233 + 12)","550","300"],0,"Present: 245 (233 + 12)."],
+ [0,"Rajya Sabha elected members are chosen by…",["Elected MLAs, by PR through single transferable vote","The people directly","The Lok Sabha","The President"],0,"Indirect election."],
+ [0,"Fields for the 12 nominated Rajya Sabha members",["Science, literature, art, social service","Army, police, judiciary","Sports, film, business","Religion, law, medicine"],0,"Nominated by the President."],
+ [1,"Lok Sabha's duration is fixed by…",["Art 83(2): 5 years","Art 79","Art 85","Art 101"],0,"A temporary house."],
+ [1,"In an emergency the Lok Sabha's term can be extended…",["1 year at a time","5 years at a time","Only once, by 6 months","Never"],0,"Not beyond 6 months after the emergency ends."],
+ [1,"After an emergency ends, an extended Lok Sabha can't continue beyond…",["6 months","1 year","2 years","3 months"],0,"Then fresh elections."],
+ [1,"Rajya Sabha members serve…",["6 years; 1/3 retire every 2 years","5 years; all retire together","4 years","Life"],0,"A permanent house, never dissolved."],
+ [1,"Qualifications of MPs are in…",["Art 84","Art 102","Art 101","Art 58"],0,"Citizen, oath, age."],
+ [1,"Minimum age: Lok Sabha / Rajya Sabha",["25 / 30","21 / 25","30 / 35","18 / 25"],0,"Art 84."],
+ [1,"Under the RPA 1951, a candidate must also be…",["A registered voter","A graduate","A party member","A taxpayer"],0,"And SC/ST for a reserved seat."],
+ [1,"Disqualifications of MPs are in…",["Art 102","Art 84","Art 120","Art 93"],0,"Office of profit, unsound mind, insolvent, foreign citizenship."],
+ [1,"Which is a disqualification under Art 102?",["Holding an office of profit","Being under 40","Being unmarried","Being a nominated member"],0,"Also undischarged insolvent."],
+ [1,"Under the RPA, conviction disqualifies if the sentence is…",["2 years or more","Any fine","1 month","10 years or more"],0,"Also corrupt practices and promoting enmity."],
+ [1,"Anti-defection law came by the…",["52nd Amendment, 1985 (10th Schedule)","42nd Amendment, 1976","61st Amendment, 1988","91st Amendment, 2003"],0,"10th Schedule."],
+ [1,"A nominated member is disqualified if they join a party…",["After 6 months","Within 6 months","Ever","After 1 year"],0,"An independent is disqualified on joining any party."],
+ [1,"Who decides defection cases?",["Speaker (LS) / Chairman (RS), subject to judicial review","The President","The Election Commission","The PM"],0,"Courts can review."],
+ [2,"Vacation of seats is under…",["Art 101","Art 102","Art 84","Art 106"],0,"Double membership, resignation, absence…"],
+ [2,"A seat falls vacant if a member is absent without permission for…",["60 days","30 days","6 months","1 year"],0,"Art 101."],
+ [2,"Oath or affirmation of MPs is in the…",["3rd Schedule","2nd Schedule","10th Schedule","7th Schedule"],0,"Taken before taking the seat."],
+ [2,"MPs' salaries and allowances are fixed by…",["Parliament by law (Art 106)","The President alone","The Speaker","The Finance Commission"],0,"Salaries, Allowances and Pension of MPs Act 1954."],
+ [2,"Speaker of the Lok Sabha: Articles",["93–97","89","79–85","52–62"],0,"Rajya Sabha officers: Art 89."],
+ [2,"The Speaker is elected by…",["The Lok Sabha","The President","Both Houses","The people"],0,"From among its members."],
+ [2,"Removing the Speaker needs…",["Effective majority, 14 days' notice","2/3 of both Houses","Presidential order","Simple majority, no notice"],0,"Effective majority = majority of the House's then members."],
+ [2,"Who certifies a money bill?",["The Speaker","The President","The Finance Minister","The Rajya Sabha Chairman"],0,"The Speaker's certificate is final."],
+ [2,"The Speaker can be criticised only through…",["A substantive motion","A press statement","A writ","Question Hour"],0,"Protects the office's dignity."],
+ [2,"Current Lok Sabha Speaker",["Om Birla","Sumitra Mahajan","Meira Kumar","Jagdeep Dhankhar"],0,"Re-elected 2024."],
+ [2,"Speaker pro tem is appointed by…",["The President","The Lok Sabha","The PM","The CJI"],0,"Works when the Speaker's post is vacant, e.g. in a new House."],
+ [2,"Panel of Chairpersons (up to 10) is nominated by…",["The Speaker","The President","The PM","The Deputy Speaker"],0,"Presides when Speaker and Deputy are absent."],
+ [3,"Rajya Sabha officers are under…",["Art 89","Art 93","Art 64 only","Art 120"],0,"Chairman and Deputy Chairman."],
+ [3,"Chairman of the Rajya Sabha",["Vice-President","Speaker","President","PM"],0,"Not a member of the Rajya Sabha."],
+ [3,"The Chairman's vote",["No ordinary vote; casting vote in a tie","Votes on every bill","No vote ever","Two votes"],0,"Casting vote breaks a tie."],
+ [3,"Rajya Sabha Secretariat is headed by the…",["Secretary-General","Deputy Chairman","Chief Whip","Cabinet Secretary"],0,"Administrative staff."],
+ [3,"Leader of the House in the Lok Sabha",["The PM (or a minister if the PM is in the Rajya Sabha)","The Speaker","The Leader of Opposition","The President"],0,"Rajya Sabha: PM or a nominated minister."],
+ [3,"Leader of Opposition is recognised if the party has…",["10% of the House's seats","5%","25%","Any seats"],0,"Not recognised in 2014 and 2019."],
+ [3,"The whip ensures…",["Attendance and voting discipline","Money bills","Quorum","Language"],0,"Defying it may attract anti-defection."],
+ [3,"Maximum gap between two sessions",["6 months","3 months","1 year","1 month"],0,"Art 85."],
+ [3,"Ends the whole session",["Prorogation","Adjournment","Adjournment sine die","Quorum"],0,"Done by the President."],
+ [3,"Ends a sitting without fixing a date to meet again",["Adjournment sine die","Prorogation","Dissolution","Adjournment"],0,"By the presiding officer."],
+ [3,"Only the Lok Sabha can be…",["Dissolved","Adjourned","Prorogued","Summoned"],0,"Fresh elections needed."],
+ [3,"Quorum (Art 100)",["1/10 of members","1/4","1/2","2/3"],0,"Minimum for a sitting."],
+ [3,"Language of Parliament",["Art 120: Hindi or English","Art 343 only Hindi","Any language","Only English"],0,"Members may use their mother tongue with permission."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("nbq1",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){disarm();$("#rl").hidden=S.phase==="end";$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lapScore=S.score;S.lapBest=S.best;S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best,lapScore:S.score,lapBest:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+const CTL={rl:"↺ Restart lap",ro:"⟲ Start over"};let armT=null;
+function disarm(){clearTimeout(armT);for(const k in CTL){const b=$("#"+k);b.classList.remove("arm");b.textContent=CTL[k]}}
+function arm(id,msg,fn){const b=$("#"+id);if(b.classList.contains("arm")){disarm();fn();return}
+ disarm();b.classList.add("arm");b.textContent=msg;armT=setTimeout(disarm,3500)}
+function restartLap(){S.picked=null;S.order=null;S.streak=0;
+ if(S.lapScore!=null)S.score=S.lapScore;if(S.lapBest!=null)S.best=S.lapBest;
+ if(S.retry){S.wrong=S.wrong.filter(id=>!S.queue.includes(id));S.pos=0;S.phase="q"}
+ else{const r=cur().r,ids=Q.filter(q=>q.r===r).map(q=>q.id);S.wrong=S.wrong.filter(id=>!ids.includes(id));S.pos=S.queue.findIndex(id=>Q[id].r===r);S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function startOver(){S=fresh();save();render();window.scrollTo({top:0,behavior:"smooth"})}
+$("#rl").onclick=()=>arm("rl","Tap again to restart this lap",restartLap);
+$("#ro").onclick=()=>arm("ro","Tap again to wipe all progress",startOver);
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("nbq1")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Article 79": "The Article that says what Parliament is made of.", "President": "The head of state, who is also a formal part of Parliament.", "Lok Sabha": "The lower House, directly elected by the people.", "Rajya Sabha": "The upper House, representing the states and UTs.", "integral part": "An essential part: Parliament can't function without the President.", "not a member": "The President doesn't sit or vote in either House.", "summons": "Calls Parliament to meet.", "prorogues": "Ends a session of Parliament.", "dissolves": "Ends the Lok Sabha's life, so fresh elections are held.", "assent": "The President's signature, which turns a bill into law.", "ordinances": "Temporary laws the President issues when Parliament is not sitting.", "550": "The maximum number of Lok Sabha members allowed.", "530": "Maximum members from the states.", "20": "Maximum members from Union Territories.", "543": "The number of Lok Sabha seats today.", "universal adult franchise": "Every adult citizen (18+) has a vote.", "FPTP": "First-past-the-post: whoever gets the most votes wins the seat.", "UT Act 1965": "The law under which Union Territories elect their Lok Sabha members directly.", "Anglo-Indian": "People of mixed British and Indian descent. Two seats were once filled by nomination.", "104th Amendment": "Ended the Anglo-Indian nominated seats (passed 2019, in force January 2020).", "states and UTs": "The Rajya Sabha represents the states and Union Territories, not the people directly.", "250": "The maximum Rajya Sabha size: 238 elected + 12 nominated.", "245": "Today's Rajya Sabha size: 233 elected + 12 nominated.", "MLAs": "Members of state Legislative Assemblies, who elect Rajya Sabha members.", "proportional representation": "Seats are shared in line with each party's strength.", "single transferable vote": "Voters rank candidates; votes transfer by preference until seats are filled.", "12 nominated": "Members the President chooses for special knowledge or experience.", "Art 83(2)": "Sets the Lok Sabha's normal term of 5 years.", "temporary house": "It has a fixed term and can be dissolved early.", "5 years": "The Lok Sabha's normal term.", "emergency": "A national emergency under Art 352.", "1 year at a time": "Parliament can extend the Lok Sabha's life in yearly steps during an emergency.", "6 months": "The limit after the emergency ends; also the maximum gap between sessions.", "permanent house": "The Rajya Sabha is never dissolved.", "1/3 retire every 2 years": "Members retire in batches, so the House is renewed gradually.", "6 years": "A Rajya Sabha member's term.", "Qualifications (Art 84)": "What a person needs to become an MP.", "oath": "A solemn promise to uphold the Constitution.", "25": "Minimum age for the Lok Sabha.", "30": "Minimum age for the Rajya Sabha.", "RPA 1951": "Representation of the People Act 1951: the main law on elections.", "registered voter": "Someone whose name is on the electoral roll.", "Disqualifications (Art 102)": "Reasons that bar a person from being an MP.", "office of profit": "A paid government post that could create a conflict of interest.", "unsound mind": "Declared mentally unfit by a court.", "undischarged insolvent": "A bankrupt person whose debts are not yet settled.", "foreign citizenship": "Becoming a citizen of another country.", "corrupt practices": "Election wrongdoing like bribery or misuse of religion.", "2+ years": "Conviction with a jail term of two years or more leads to disqualification.", "enmity": "Spreading hatred between groups.", "Anti-defection law": "Punishes elected members who switch parties.", "52nd Amd 1985": "The amendment that brought in the anti-defection law.", "10th Schedule": "The part of the Constitution containing the anti-defection law.", "Whip": "A party official, or a party instruction, that makes sure members attend and vote as the party wants.", "whip": "A party's instruction to its members on how to vote.", "independent": "A member elected without a party.", "nominated": "A member chosen by the President, not elected.", "Speaker": "The Lok Sabha's presiding officer.", "Chairman": "The Rajya Sabha's presiding officer (the Vice-President).", "judicial review": "Courts can check whether the decision was lawful.", "Vacation of seat (Art 101)": "When an MP's seat becomes empty.", "double membership": "Being a member of both Houses, or of Parliament and a state legislature, at once. Not allowed.", "resignation": "Giving up the seat voluntarily, in writing to the Speaker or Chairman.", "60 days": "Absence from all meetings for 60 days without permission can cost the seat.", "Oath or affirmation": "A promise either sworn in God's name or solemnly affirmed.", "3rd Schedule": "The Schedule containing forms of oaths.", "Salaries": "MPs' pay and allowances.", "Parliament by law": "Parliament itself decides MPs' pay through a law.", "Art 106": "The Article on MPs' salaries and allowances.", "1954": "The year of the Act on MPs' salaries, allowances and pension.", "Speaker (Art 93–97)": "The Articles on the Lok Sabha's Speaker and Deputy Speaker.", "elected by the Lok Sabha": "Members choose the Speaker from among themselves.", "effective majority": "A majority of all the House's members at that time (excluding vacant seats).", "14 days' notice": "Advance notice required before a removal resolution.", "certifies money bills": "Officially declares a bill to be a money bill. Final.", "anti-defection": "Cases about members switching parties.", "quorum": "The minimum number of members needed for a sitting (1/10).", "substantive motion": "A formal, self-contained proposal debated on its own merits.", "Om Birla": "Current Speaker of the Lok Sabha.", "Speaker pro tem": "A temporary Speaker, appointed by the President, e.g. to swear in members of a new House.", "Deputy Speaker": "Presides when the Speaker is absent.", "Panel of Chairpersons": "Senior members who take the chair when both Speaker and Deputy are away.", "10": "The Panel of Chairpersons has up to ten members.", "Rajya Sabha officers (Art 89)": "The Article naming the Rajya Sabha's Chairman and Deputy Chairman.", "Vice-President": "India's second-highest constitutional office; chairs the Rajya Sabha.", "casting vote": "A deciding vote used only when votes are tied.", "Deputy Chairman": "Presides over the Rajya Sabha when the Chairman is absent.", "Panel of Vice-Chairpersons": "Members who preside when both Chairman and Deputy are absent.", "Secretariat": "The office staff that runs the House's work.", "Secretary-General": "The senior official heading the Secretariat.", "Leader of the House": "The person who manages the government's business in a House.", "PM": "The Prime Minister.", "Leader of Opposition": "Leader of the largest party not in government.", "10%": "A party needs a tenth of the House's seats for its leader to be official Leader of Opposition.", "Sessions (Art 85)": "Periods when Parliament meets.", "Budget, Monsoon, Winter": "Parliament's three usual sessions in a year.", "Adjournment": "Ending a sitting for hours or days.", "adjournment sine die": "Ending a sitting with no date fixed to meet again.", "prorogation": "The formal end of a whole session, ordered by the President.", "dissolution": "Ending the Lok Sabha's term, leading to elections.", "Quorum (Art 100)": "The Article setting the minimum attendance for a sitting.", "1/10": "One-tenth of the House's total members.", "Language (Art 120)": "Parliament's business is done in Hindi or English."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
+</script>

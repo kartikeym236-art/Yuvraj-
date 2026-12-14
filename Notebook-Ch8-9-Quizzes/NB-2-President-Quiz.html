@@ -1,0 +1,309 @@
+<title>President Power Quest</title>
+<meta name="claude:search" content="A DSC-9 study game (Chapters 8–9 notebook) on the President of India: position, qualifications, conditions, term, election, vacancy, impeachment, executive, legislative, financial, judicial, military, diplomatic and emergency powers, pardons, vetoes and discretionary powers. You run laps on a race track by answering quick questions; each lap opens with a short revision card where every highlighted term can be tapped for a simple meaning, every answer explains the fact, and the finish shows what to revise.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a playful study game, bright and quick
+   IDEA an athletics race: equality's own image is the fair race with one starting line
+   PICTURE a running track across the top; your runner moves lap by lap, hurdles mark rounds
+   COLOUR white ground, track red, grass green, ink, lane-line yellow for the win moments
+   TYPE Barlow Condensed (race bibs, scoreboards) + Barlow
+   LAYOUT top bar with score, track band, then one large question card; same order on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#1a1916,#f2f0ea);--mute:light-dark(#5c5a54,#a9b3ac);--track:light-dark(#d64a2c,#c2452a);--trackd:light-dark(#b33a20,#97341f);--grass:light-dark(#2f9b57,#1f6b3c);--grassd:light-dark(#257f47,#18552f);--gold:#ffc62e;--card:light-dark(#ffffff,#16251c);--line:light-dark(#e4e1da,#2c3d32);--ok:light-dark(#1f8a4a,#4fd18a);--bad:light-dark(#c4321c,#ff7a62);--okbg:light-dark(#e6f6ec,#173826);--badbg:light-dark(#fdeae6,#3d1d17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{padding-block:14px 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:800 clamp(32px,6vw,44px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+.stats{display:flex;gap:8px}
+.stat{background:var(--track);color:#fff;border-radius:10px;padding:4px 12px;text-align:center;min-width:64px}
+.stat b{display:block;font:800 24px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;opacity:.9}
+.stat.alt{background:var(--grass)}
+.fig{position:relative;height:clamp(130px,24vw,190px);border-radius:14px;overflow:hidden;margin-top:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.rlab{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);padding:6px 2px 0;gap:8px}
+main{padding-block:14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}
+.kick{font:600 15px/1.2 Barlow,sans-serif;color:var(--track);margin:0 0 6px}
+h2{font:800 clamp(26px,4.6vw,34px)/1.1 "Barlow Condensed",sans-serif;margin:0 0 12px}
+.q{font:600 clamp(20px,3.4vw,24px)/1.3 Barlow,sans-serif;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+button{font:inherit;color:inherit;cursor:pointer}
+.opt{min-height:52px;text-align:left;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.opt .k{font:800 16px/1.5 "Barlow Condensed",sans-serif;color:var(--mute);flex:none;width:16px}
+.opts.two .opt{justify-content:center;text-align:center;font:800 22px/1.2 "Barlow Condensed",sans-serif}
+.opt:hover:not(:disabled){border-color:var(--track)}
+.opt:focus-visible,.go:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;font-size:16px}
+.fb.ok{background:var(--okbg)}
+.fb.no{background:var(--badbg)}
+.fb strong{display:block;font:800 22px/1.2 "Barlow Condensed",sans-serif;margin-bottom:2px}
+.go{margin-top:16px;min-height:50px;padding:10px 26px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:800 20px/1 "Barlow Condensed",sans-serif}
+.go.sec{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:0 0 8px}
+.learn b{color:var(--track)}
+.tbl{overflow-x:auto;margin:6px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+.big{font:800 clamp(56px,12vw,84px)/1 "Barlow Condensed",sans-serif;color:var(--track)}
+.miss{margin:12px 0 0;padding:0;list-style:none}
+.miss li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.miss li b{display:block;font-size:16px}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#runner{transition:none!important}}
+.learn b{cursor:pointer;border-bottom:1.5px dotted currentColor;border-radius:2px}
+.learn b:hover,.learn b.on{background:color-mix(in srgb,var(--track) 14%,transparent)}
+.learn p.tiphint{font-size:14px;color:var(--mute);margin:-4px 0 10px}
+#tip{position:absolute;left:16px;top:0;opacity:0;visibility:hidden;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--track);border-radius:14px;box-shadow:0 10px 30px rgb(0 0 0/.22);padding:12px 42px 12px 14px;transition:opacity .15s;z-index:50}
+#tip.show{opacity:1;visibility:visible}
+#tip h3{margin:0 0 4px;font:800 20px/1.15 "Barlow Condensed",sans-serif;color:var(--track)}
+#tip p{margin:0;font-size:16px;line-height:1.45}
+#tip button{position:absolute;top:8px;right:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--line);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#tip{transition:none}}
+.ctl{display:flex;justify-content:flex-end;gap:8px;padding-top:8px;flex-wrap:wrap}
+.ctlb{min-height:36px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:600 15px/1 Barlow,sans-serif;cursor:pointer}
+.ctlb:hover{border-color:var(--track)}
+.ctlb.arm{background:var(--track);border-color:var(--track);color:#fff}
+.ctlb[hidden]{display:none}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="top">
+    <h1>President Power Quest</h1>
+    <div class="stats">
+      <div class="stat"><b id="sc">0</b><span>points</span></div>
+      <div class="stat alt"><b id="st">0</b><span>streak</span></div>
+    </div>
+  </div>
+  <div class="fig" id="fig" aria-label="Race track showing your progress"></div>
+  <div class="rlab"><span id="rname"></span><span id="rpos"></span></div><div class="ctl"><button class="ctlb" id="rl" type="button">↺ Restart lap</button><button class="ctlb" id="ro" type="button">⟲ Start over</button></div>
+</header>
+<main><div class="card" id="card"></div></main>
+</div>
+
+<script>
+{
+const ROUNDS=[
+ {n:"Lap 1 · Position, election and term",learn:`<ul>
+<li><b>Union Executive</b> = President, Vice-President, PM, Council of Ministers, <b>Attorney General</b>.</li>
+<li><b>Art 52</b>: there shall be a President. He is the <b>constitutional head</b> (<b>formal head</b>), the <b>first citizen</b>, and acts on the <b>aid and advice</b> of the PM and Council of Ministers. <b>Art 53</b>: the Union's <b>executive power</b> is vested in him.</li>
+<li><b>Qualifications (Art 58)</b>: citizen · <b>35 years</b> · qualified to be a <b>Lok Sabha member</b> · no <b>office of profit</b>.</li>
+<li><b>Conditions (Art 59)</b>: not an <b>MP or MLA</b> · holds no other office of profit.</li>
+<li><b>Term (Art 56)</b>: <b>5 years</b> · continues until the <b>successor</b> takes charge · resigns by writing to the <b>Vice-President</b>.</li>
+<li><b>Re-election (Art 57)</b>: allowed, no limit.</li>
+<li><b>Election (Art 54, 55)</b>: indirect, by an <b>electoral college</b> of <b>elected</b> MPs + elected MLAs (incl. Delhi and Puducherry) · <b>PR by single transferable vote</b> · <b>secret ballot</b>.</li></ul>`},
+ {n:"Lap 2 · Vacancy and impeachment",learn:`<ul>
+<li><b>Vacancy (Art 62)</b>: expiry of term · death · resignation · removal · election declared <b>void</b>.</li>
+<li>Who acts: the <b>Vice-President</b>; if both posts are vacant → the <b>CJI</b>; if not available → the <b>senior-most SC judge</b>. A new election within <b>6 months</b>.</li>
+<li><b>Impeachment (Art 61)</b>: the only ground is <b>violation of the Constitution</b>. It is a <b>quasi-judicial</b> process and may start in <b>either House</b>.</li>
+<li>Step 1: charges in a resolution · <b>14 days' notice</b> · signed by <b>1/4</b> of the House's total members.</li>
+<li>Step 2: passed by <b>2/3 of total membership</b> of that House.</li>
+<li>Step 3: the <b>other House investigates</b>; the President may <b>appear or be represented</b>.</li>
+<li>Step 4: the other House also passes it by 2/3 of total membership → <b>removed</b> from that date.</li>
+<li><b>Nominated</b> members take part in impeachment though they don't vote in the election. No President has been impeached so far.</li></ul>`},
+ {n:"Lap 3 · Powers",learn:`<ul>
+<li><b>Executive</b>: appoints the <b>PM</b> and ministers · <b>Attorney General</b> · <b>CAG</b> · <b>Governors</b> · <b>Election Commission</b>, <b>UPSC</b>, <b>Finance Commission</b> members · seeks information from the PM (<b>Art 78</b>) · may set up the <b>Inter-State Council (Art 263)</b> · administers <b>UTs</b>.</li>
+<li><b>Legislative</b>: summons and prorogues Parliament (<b>Art 85</b>), dissolves the Lok Sabha · addresses the first session after each general election and each year (<b>Art 87</b>) · nominates <b>12</b> to the Rajya Sabha.</li>
+<li>Bills: gives, withholds or returns assent (not a <b>money bill</b>; must assent to a <b>Constitution amendment bill</b>) · decides on state bills <b>reserved</b> by a Governor.</li>
+<li><b>Ordinance (Art 123)</b>: only when Parliament is not in session · same force as an Act · must be approved within <b>6 weeks</b> of reassembly · can't amend the Constitution.</li>
+<li><b>Financial</b>: has the <b>Annual Financial Statement</b> (Budget) laid · money bills and <b>demands for grants</b> need his recommendation · <b>Contingency Fund</b> advances · <b>Finance Commission</b> every 5 years (<b>Art 280</b>).</li>
+<li><b>Judicial</b>: appoints SC/HC judges · seeks SC's advice (<b>Art 143</b>) · pardons (<b>Art 72</b>).</li>
+<li><b>Military</b>: <b>Supreme Commander</b> of the armed forces · <b>Diplomatic</b>: treaties made in his name; sends and receives <b>envoys</b>.</li>
+<li><b>Emergency</b>: national (<b>Art 352</b>) · President's rule (<b>Art 356</b>) · financial (<b>Art 360</b>).</li></ul>`},
+ {n:"Lap 4 · Pardons, vetoes and discretion",learn:`<ul>
+<li><b>Art 72</b>: five kinds of clemency.</li>
+<li><b>Pardon</b>: removes both the sentence and the conviction completely.</li>
+<li><b>Commutation</b>: a lighter form of punishment (death → life imprisonment).</li>
+<li><b>Remission</b>: shorter period, same kind (20 years → 10 years).</li>
+<li><b>Respite</b>: lesser sentence due to a special fact (disability, pregnancy).</li>
+<li><b>Reprieve</b>: temporary stay of a (death) sentence.</li>
+<li><b>Absolute veto</b>: withholds assent; the bill ends.</li>
+<li><b>Suspensive veto</b>: returns the bill; if Parliament passes it again (with or without changes), he <b>must assent</b>. Not for money bills.</li>
+<li><b>Pocket veto</b>: neither assents, rejects nor returns, simply keeps it; the Constitution sets <b>no time limit</b>. Used by <b>Zail Singh</b> on the <b>Indian Post Office (Amendment) Bill 1986</b>.</li>
+<li>Must assent to a Constitution amendment bill (<b>24th Amendment</b>, 1971).</li>
+<li><b>Discretion</b>: <b>hung parliament</b> (appointing a PM when no party has a majority) · a government that has lost its majority (accept dissolution or seek an alternative) · return a bill or advice once for <b>reconsideration</b> (<b>44th Amendment</b>).</li></ul>`}
+];
+const Q=[
+ [0,"Which office is NOT part of the Union Executive?",["Chief Justice of India","Attorney General","Vice-President","Council of Ministers"],0,"The CJI heads the judiciary."],
+ [0,"'There shall be a President of India': Article",["52","53","54","61"],0,"Art 53 vests the executive power in him."],
+ [0,"The President's position",["Constitutional (formal) head, acting on ministers' aid and advice","Real head of government","Head of the Lok Sabha","Head of the judiciary"],0,"First citizen; de jure head."],
+ [0,"Executive power of the Union is vested in the President by…",["Art 53","Art 52","Art 74","Art 78"],0,"Exercised through officers under him."],
+ [0,"Minimum age for President",["35","25","30","40"],0,"Art 58."],
+ [0,"Qualifications of the President are in…",["Art 58","Art 59","Art 56","Art 84"],0,"Also: qualified to be a Lok Sabha member."],
+ [0,"Under Art 59 the President cannot be…",["An MP or MLA","Above 60","A party member","A graduate"],0,"Must vacate the seat on taking office."],
+ [0,"President's term (Art 56)",["5 years, continues until the successor takes charge","6 years","Until 65","4 years"],0,"Can be removed earlier by impeachment."],
+ [0,"The President resigns by writing to the…",["Vice-President","PM","CJI","Speaker"],0,"The VP informs the Lok Sabha Speaker."],
+ [0,"Re-election of the President",["Allowed, no limit (Art 57)","Only once","Not allowed","Twice"],0,"Rajendra Prasad served two terms."],
+ [0,"Who is NOT in the President's electoral college?",["Nominated MPs","Elected MPs","Elected MLAs","Elected MLAs of Delhi"],0,"Only elected members vote."],
+ [0,"Method of presidential election",["PR by single transferable vote, secret ballot","FPTP","Open ballot by MPs","Direct election"],0,"Indirect (Art 54, 55)."],
+ [1,"Vacancy in the President's office: Article",["62","61","56","65"],0,"Death, resignation, removal, end of term, void election."],
+ [1,"If both President and VP posts are vacant, who acts?",["Chief Justice of India","Speaker","PM","Attorney General"],0,"Then the senior-most SC judge."],
+ [1,"If the CJI is also unavailable…",["Senior-most SC judge","Speaker","Deputy Chairman","Cabinet Secretary"],0,"Art 62 / 1969 law."],
+ [1,"A vacancy must be filled within…",["6 months","1 year","3 months","30 days"],0,"Through a fresh election."],
+ [1,"Impeachment of the President: Article",["61","124","94","67"],0,"Ground: violation of the Constitution."],
+ [1,"The only ground for impeachment",["Violation of the Constitution","Misbehaviour","Incapacity","Loss of majority"],0,"Judges: misbehaviour or incapacity."],
+ [1,"Impeachment can begin in…",["Either House","Only the Lok Sabha","Only the Rajya Sabha","A joint sitting"],0,"Quasi-judicial process."],
+ [1,"Notice before an impeachment resolution",["14 days, signed by 1/4 of the House's total members","7 days, 50 MPs","30 days, 100 MPs","No notice"],0,"Step 1."],
+ [1,"Majority to pass the impeachment resolution",["2/3 of the House's total membership","2/3 present and voting","Simple majority","3/4 of total membership"],0,"Total membership, in each House."],
+ [1,"Role of the second House",["Investigates the charges; President may appear or be represented","Elects a new President","Has no role","Only votes"],0,"Then passes by 2/3 of total membership."],
+ [1,"Nominated MPs in impeachment",["Take part","Cannot take part","Only in the Rajya Sabha","Only investigate"],0,"Unlike the election."],
+ [2,"Who appoints the CAG, Attorney General and Governors?",["The President","The PM","Parliament","The CJI"],0,"Executive power."],
+ [2,"PM's duty to inform the President: Article",["78","74","75","263"],0,"About Cabinet decisions."],
+ [2,"Inter-State Council can be set up by the President under…",["Art 263","Art 280","Art 356","Art 143"],0,"For Centre–state coordination."],
+ [2,"President addresses Parliament's first session each year: Article",["87","85","79","123"],0,"Also after each general election."],
+ [2,"Ordinance power: Article",["123","72","143","213"],0,"Art 213 is the Governor's."],
+ [2,"An ordinance must be approved by Parliament within…",["6 weeks of reassembly","6 months","30 days of issue","1 year"],0,"Otherwise it lapses."],
+ [2,"Which can an ordinance NOT do?",["Amend the Constitution","Have the force of an Act","Be withdrawn","Be issued when Parliament is not in session"],0,"Ordinances are temporary laws."],
+ [2,"Which bill can't be introduced without the President's recommendation?",["Money bill","Private member's bill","Ordinary bill","Constitution amendment bill"],0,"Also demands for grants."],
+ [2,"Finance Commission is set up every 5 years under…",["Art 280","Art 360","Art 112","Art 266"],0,"Recommends tax sharing."],
+ [2,"President seeks the Supreme Court's advice under…",["Art 143","Art 72","Art 32","Art 124"],0,"Advisory jurisdiction."],
+ [2,"Supreme Commander of the armed forces",["The President","The PM","Defence Minister","Chief of Defence Staff"],0,"Military power."],
+ [2,"Match: national emergency, President's rule, financial emergency",["352, 356, 360","356, 352, 360","360, 352, 356","352, 360, 356"],0,"Emergency powers."],
+ [3,"Pardoning power: Article",["72","161","143","123"],0,"Art 161 is the Governor's."],
+ [3,"Removes both sentence and conviction",["Pardon","Remission","Respite","Reprieve"],0,"Complete clearance."],
+ [3,"Death sentence → life imprisonment",["Commutation","Remission","Respite","Pardon"],0,"Lighter form of punishment."],
+ [3,"20 years → 10 years, same kind",["Remission","Commutation","Reprieve","Respite"],0,"Shorter period, same character."],
+ [3,"Lesser sentence because of pregnancy or disability",["Respite","Reprieve","Pardon","Remission"],0,"Special fact."],
+ [3,"Temporary stay of a death sentence",["Reprieve","Respite","Commutation","Pardon"],0,"Time to seek pardon."],
+ [3,"Withholds assent; the bill ends",["Absolute veto","Suspensive veto","Pocket veto","Qualified veto"],0,"Used on private members' bills or when the cabinet changes."],
+ [3,"Returns the bill; must sign if Parliament passes it again",["Suspensive veto","Absolute veto","Pocket veto","Qualified veto"],0,"Not for money bills."],
+ [3,"Keeps the bill pending with no time limit",["Pocket veto","Absolute veto","Suspensive veto","Qualified veto"],0,"The Indian President's pocket is bigger than the US one."],
+ [3,"Pocket veto was used by Zail Singh on…",["Indian Post Office (Amendment) Bill 1986","Lokpal Bill","Hindu Code Bill","GST Bill"],0,"Famous example."],
+ [3,"Made it compulsory to assent to Constitution amendment bills",["24th Amendment, 1971","42nd","44th","52nd"],0,"No veto here."],
+ [3,"Allowed the President to return advice once for reconsideration",["44th Amendment","42nd Amendment","24th Amendment","61st Amendment"],0,"42nd had made advice binding."],
+ [3,"Which is a discretionary power?",["Appointing a PM in a hung parliament","Signing a re-passed bill","Following Cabinet advice","Assenting to a money bill"],0,"No party with a clear majority."]
+].map((x,i)=>({id:i,r:x[0],q:x[1],o:x[2],a:x[3],why:x[4]}));
+
+const $=s=>document.querySelector(s);
+let S;
+const fresh=()=>({queue:Q.map(q=>q.id),pos:0,phase:"learn",score:0,streak:0,best:0,wrong:[],picked:null,order:null,lastR:-1,retry:false});
+function save(){try{localStorage.setItem("nbq2",JSON.stringify(S))}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cur=()=>Q[S.queue[S.pos]];
+
+/* track */
+const fig=$("#fig");
+function drawTrack(){
+ const W=fig.clientWidth,H=fig.clientHeight,lanes=3,ty=H*.3,th=H*.6,lh=th/lanes;
+ const x0=44,x1=W-30,done=S.phase==="end"?1:(S.pos/(S.queue.length||1));
+ const rx=x0+(x1-x0)*done,ry=ty+lh*1.5;
+ let h=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--grass)"/>`;
+ for(let i=0;i<W;i+=36)h+=`<rect x="${i}" y="0" width="18" height="${H}" fill="var(--grassd)" opacity=".35"/>`;
+ h+=`<rect x="0" y="${ty}" width="${W}" height="${th}" fill="var(--track)"/>`;
+ for(let l=0;l<=lanes;l++)h+=`<line x1="0" x2="${W}" y1="${ty+l*lh}" y2="${ty+l*lh}" stroke="#fff" stroke-width="2" opacity=".85"/>`;
+ h+=`<line x1="${x0}" x2="${x0}" y1="${ty}" y2="${ty+th}" stroke="#fff" stroke-width="4"/>`;
+ for(let i=0;i<th/8;i++)for(let k=0;k<2;k++)h+=`<rect x="${x1+k*8}" y="${ty+i*8}" width="8" height="8" fill="${(i+k)%2?"#1a1916":"#fff"}"/>`;
+ if(!S.retry){const per=ROUNDS.map((_,r)=>Q.filter(q=>q.r===r).length);let acc=0;
+  for(let r=0;r<per.length-1;r++){acc+=per[r];const hx=x0+(x1-x0)*acc/Q.length;
+   for(let l=0;l<lanes;l++){const y=ty+l*lh+lh*.22;h+=`<g opacity="${l===1?1:.55}"><rect x="${hx-2}" y="${y}" width="4" height="${lh*.62}" fill="#fff"/><rect x="${hx-9}" y="${y}" width="18" height="5" fill="var(--gold)"/></g>`}}}
+ const s=Math.min(lh*.46,22);
+ h+=`<g id="runner" style="transition:transform .6s cubic-bezier(.3,1.4,.5,1)" transform="translate(${rx},${ry})">
+ <ellipse cx="0" cy="${s*1.05}" rx="${s*.9}" ry="${s*.18}" fill="#000" opacity=".25"/>
+ <line x1="0" y1="${s*.2}" x2="${-s*.55}" y2="${s}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${s*.2}" x2="${s*.5}" y2="${s*.9}" stroke="var(--ink)" stroke-width="${s*.22}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${s*.6}" y2="${-s*.15}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <line x1="0" y1="${-s*.5}" x2="${-s*.55}" y2="${-s*.05}" stroke="var(--ink)" stroke-width="${s*.2}" stroke-linecap="round"/>
+ <rect x="${-s*.32}" y="${-s*.7}" width="${s*.64}" height="${s*.95}" rx="${s*.2}" fill="var(--gold)"/>
+ <circle cx="${s*.08}" cy="${-s*1.02}" r="${s*.34}" fill="var(--ink)"/></g>`;
+ h+=`<text x="${x0+6}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15">START</text>`;
+ h+=`<text x="${x1-4}" y="${ty-8}" fill="#fff" font-family="Barlow Condensed" font-weight="800" font-size="15" text-anchor="end">FINISH</text></svg>`;
+ fig.innerHTML=h;
+}
+const roTrack=new ResizeObserver(drawTrack);roTrack.observe(fig);
+
+function stats(){disarm();$("#rl").hidden=S.phase==="end";$("#sc").textContent=S.score;$("#st").textContent=S.streak;
+ const q=S.phase==="end"?null:cur();
+ $("#rname").textContent=S.phase==="end"?"Finished":(S.retry?"Rematch: your misses":ROUNDS[q.r].n);
+ $("#rpos").textContent=S.phase==="end"?"":`Question ${S.pos+1} of ${S.queue.length}`;}
+
+function render(){
+ stats();drawTrack();const c=$("#card");
+ if(S.phase==="end")return end(c);
+ const q=cur();
+ if(S.phase==="learn"){
+  c.innerHTML=`<div class="learn"><p class="kick">Read for a minute, then race</p><h2>${ROUNDS[q.r].n}</h2>${ROUNDS[q.r].learn}<button class="go" id="go">Start the lap</button></div>`;
+  $("#go").onclick=()=>{S.phase="q";S.lapScore=S.score;S.lapBest=S.best;S.lastR=q.r;save();render()};$("#go").focus({preventScroll:true});return;}
+ const two=q.o.length===2;
+ if(!S.order||S.order.length!==q.o.length)S.order=two?[0,1]:shuffle(q.o.length);
+ const ans=S.picked!==null;
+ c.innerHTML=`<p class="kick">${two?"Sort it":"Pick one"}</p><p class="q">${q.q}</p>
+ <div class="opts${two?" two":""}">${S.order.map((oi,k)=>{let cls="opt";if(ans){if(oi===q.a)cls+=" right";else if(oi===S.picked)cls+=" wrong"}
+ return `<button class="${cls}" data-i="${oi}" ${ans?"disabled":""}>${two?"":`<span class="k">${k+1}</span>`}<span>${q.o[oi]}</span></button>`}).join("")}</div>
+ ${ans?`<div class="fb ${S.picked===q.a?"ok":"no"}"><strong>${S.picked===q.a?(S.streak>=3?`Streak ${S.streak}! +${10+Math.min(S.streak,5)*2}`:"Correct"):"Not quite: "+q.o[q.a]}</strong>${q.why}</div><button class="go" id="nx">${S.pos+1<S.queue.length?"Next":"Cross the finish"}</button>`:`<p class="hint">Keys 1–${q.o.length} work too.</p>`}`;
+ c.querySelectorAll(".opt").forEach(b=>b.onclick=()=>pick(+b.dataset.i));
+ if(ans){$("#nx").onclick=next;$("#nx").focus({preventScroll:true})}
+}
+function pick(i){if(S.picked!==null)return;const q=cur();S.picked=i;
+ if(i===q.a){S.streak++;S.best=Math.max(S.best,S.streak);S.score+=10+Math.min(S.streak,5)*2}
+ else{S.streak=0;if(!S.wrong.includes(q.id))S.wrong.push(q.id)}
+ save();render()}
+function next(){S.picked=null;S.order=null;S.pos++;
+ if(S.pos>=S.queue.length){S.phase="end"}
+ else if(!S.retry&&cur().r!==S.lastR){S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function end(c){
+ const tot=S.queue.length,miss=S.wrong.filter(id=>S.queue.includes(id)),got=tot-miss.length,pct=Math.round(got/tot*100);
+ const verdict=pct>=90?"Exam ready. Skim the misses once more tonight.":pct>=70?"Strong lap. Replay your misses until they stick.":"Good start. Replay the misses, then run the full race again.";
+ c.innerHTML=`<p class="kick">Race over</p><div class="big">${got}/${tot}</div><h2>${verdict}</h2>
+ <p>${S.score} points · best streak ${S.best}</p>
+ ${miss.length?`<p class="kick" style="margin-top:14px">Revise these</p><ul class="miss">${miss.map(id=>`<li><b>${Q[id].q.replace(/"/g,"")}</b>${Q[id].o[Q[id].a]}. ${Q[id].why}</li>`).join("")}</ul>`:`<p>No misses. Every fact is yours.</p>`}
+ ${miss.length?`<button class="go" id="rm">Replay my ${miss.length} misses</button>`:""}<button class="go ${miss.length?"sec":""}" id="rs">Run the full race again</button>`;
+ if(miss.length)$("#rm").onclick=()=>{const m=[...miss];S={...fresh(),queue:m,phase:"q",retry:true,score:S.score,best:S.best,lapScore:S.score,lapBest:S.best};save();render()};
+ $("#rs").onclick=()=>{S=fresh();save();render()};
+}
+document.addEventListener("keydown",e=>{if(S.phase!=="q")return;const q=cur();
+ if(S.picked===null){const n=+e.key;if(n>=1&&n<=q.o.length)pick(S.order[n-1])}});
+
+const CTL={rl:"↺ Restart lap",ro:"⟲ Start over"};let armT=null;
+function disarm(){clearTimeout(armT);for(const k in CTL){const b=$("#"+k);b.classList.remove("arm");b.textContent=CTL[k]}}
+function arm(id,msg,fn){const b=$("#"+id);if(b.classList.contains("arm")){disarm();fn();return}
+ disarm();b.classList.add("arm");b.textContent=msg;armT=setTimeout(disarm,3500)}
+function restartLap(){S.picked=null;S.order=null;S.streak=0;
+ if(S.lapScore!=null)S.score=S.lapScore;if(S.lapBest!=null)S.best=S.lapBest;
+ if(S.retry){S.wrong=S.wrong.filter(id=>!S.queue.includes(id));S.pos=0;S.phase="q"}
+ else{const r=cur().r,ids=Q.filter(q=>q.r===r).map(q=>q.id);S.wrong=S.wrong.filter(id=>!ids.includes(id));S.pos=S.queue.findIndex(id=>Q[id].r===r);S.phase="learn"}
+ save();render();window.scrollTo({top:0,behavior:"smooth"})}
+function startOver(){S=fresh();save();render();window.scrollTo({top:0,behavior:"smooth"})}
+$("#rl").onclick=()=>arm("rl","Tap again to restart this lap",restartLap);
+$("#ro").onclick=()=>arm("ro","Tap again to wipe all progress",startOver);
+function start(d){
+ let st=d&&d.queue?d:null;
+ if(!st){try{const v=JSON.parse(localStorage.getItem("nbq2")||"null");if(v&&v.queue)st=v}catch(e){}}
+ S=st||fresh();render();
+}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+<div id="tip" role="dialog" aria-live="polite"><h3 id="tipt"></h3><p id="tipd"></p><button id="tipx" aria-label="Close">×</button></div>
+<script>
+(()=>{const G={"Union Executive": "The part of government that carries out Union laws.", "Attorney General": "India's top law officer, who advises the government on law.", "Art 52": "Says India shall have a President.", "constitutional head": "Head in name; real power lies with the ministers.", "formal head": "Head by title and ceremony, not real power.", "first citizen": "The highest-ranked citizen of India.", "aid and advice": "The President must act on the Council of Ministers' advice.", "Art 53": "Vests the Union's executive power in the President.", "executive power": "Power to run the government and carry out laws.", "Qualifications (Art 58)": "What a person needs to become President.", "35 years": "Minimum age to become President or Vice-President.", "Lok Sabha member": "Must meet the conditions for being elected to the Lok Sabha.", "office of profit": "A paid government post.", "Conditions (Art 59)": "Rules the President must follow while in office.", "MP or MLA": "A member of Parliament or of a state legislature.", "Term (Art 56)": "How long the President holds office.", "5 years": "The President's term.", "successor": "The next President.", "Vice-President": "The second-highest office; acts as President during a vacancy.", "Re-election (Art 57)": "A President may be elected again.", "Election (Art 54, 55)": "Articles on who elects the President and how.", "electoral college": "The group of elected representatives who vote for the President.", "elected": "Only elected members vote; nominated members don't.", "PR by single transferable vote": "Voters rank candidates; a winner needs a quota of votes.", "secret ballot": "Nobody knows how a member voted.", "Vacancy (Art 62)": "When the President's office becomes empty.", "void": "Cancelled by a court as invalid.", "CJI": "Chief Justice of India.", "senior-most SC judge": "The longest-serving Supreme Court judge.", "6 months": "The deadline to elect a new President after a vacancy.", "Impeachment (Art 61)": "The process to remove the President.", "violation of the Constitution": "Breaking the Constitution: the only ground for impeachment.", "quasi-judicial": "Like a court trial, but done by Parliament.", "either House": "Lok Sabha or Rajya Sabha.", "14 days' notice": "Advance written notice before moving the resolution.", "1/4": "A quarter of the House's total members must sign.", "2/3 of total membership": "Two-thirds of all members of the House, not just those present.", "other House investigates": "The second House examines the charges.", "appear or be represented": "The President can defend himself, in person or through a lawyer.", "removed": "Out of office from the date the resolution is passed.", "Nominated": "Members chosen by the President rather than elected.", "Executive": "Powers to run the government.", "PM": "Prime Minister, the head of the government.", "CAG": "Comptroller and Auditor General: audits government accounts.", "Governors": "Heads of states, appointed by the President.", "Election Commission": "The body that conducts elections.", "UPSC": "Union Public Service Commission: recruits civil servants.", "Finance Commission": "Recommends how taxes are shared between Centre and states.", "Art 78": "The PM must keep the President informed.", "Inter-State Council (Art 263)": "A body to improve coordination between Centre and states.", "UTs": "Union Territories, run by the Centre.", "Legislative": "Powers relating to Parliament and law-making.", "Art 85": "Summoning, proroguing and dissolving.", "Art 87": "The President's special address to Parliament.", "12": "Rajya Sabha members nominated by the President.", "money bill": "A bill only about taxes or government spending.", "Constitution amendment bill": "A bill to change the Constitution. Assent can't be refused.", "reserved": "A Governor sends a state bill to the President for decision.", "Ordinance (Art 123)": "A temporary law the President issues when Parliament isn't sitting.", "6 weeks": "An ordinance lapses six weeks after Parliament reassembles unless approved.", "Financial": "Powers over money and the budget.", "Annual Financial Statement": "The official name of the Budget.", "demands for grants": "Requests to Parliament for money for ministries.", "Contingency Fund": "An emergency fund for unexpected spending.", "Art 280": "The Article on the Finance Commission.", "Judicial": "Powers relating to courts and justice.", "Art 143": "The President can ask the Supreme Court for its opinion.", "Art 72": "The President's power to pardon.", "Military": "Powers over the armed forces.", "Supreme Commander": "The formal top commander of the Army, Navy and Air Force.", "Diplomatic": "Powers over foreign relations.", "envoys": "Ambassadors and diplomats.", "Emergency": "Special powers in a crisis.", "Art 352": "National emergency (war, external aggression, armed rebellion).", "Art 356": "President's rule in a state.", "Art 360": "Financial emergency.", "Pardon": "Wipes out both the punishment and the conviction.", "Commutation": "Swapping a punishment for a lighter kind.", "Remission": "Cutting the length of a sentence without changing its type.", "Respite": "A lighter sentence because of special circumstances.", "Reprieve": "A temporary pause in carrying out a (death) sentence.", "Absolute veto": "Refusing assent outright; the bill dies.", "Suspensive veto": "Sending a bill back; overruled if Parliament passes it again.", "must assent": "The President has no choice but to sign.", "Pocket veto": "Sitting on a bill indefinitely without acting.", "no time limit": "The Constitution gives no deadline for the President to decide.", "Zail Singh": "President 1982–87.", "Indian Post Office (Amendment) Bill 1986": "A bill on intercepting post, kept pending by Zail Singh.", "24th Amendment": "Made the President's assent compulsory for Constitution amendment bills (1971).", "Discretion": "Situations where the President can use his own judgement.", "hung parliament": "No party or alliance has a clear majority.", "reconsideration": "Sending advice back to the Cabinet once to think again.", "44th Amendment": "1978 amendment allowing the President to return advice once."};const tip=document.getElementById('tip');let cur=null;
+const hide=()=>{tip.classList.remove('show');if(cur)cur.classList.remove('on');cur=null};
+document.addEventListener('click',e=>{if(e.target.closest('#tipx')){hide();return}
+const b=e.target.closest('.learn b');if(!b){if(!e.target.closest('#tip'))hide();return}
+const k=b.textContent.trim(),d=G[k];if(!d)return;if(cur===b){hide();return}
+if(cur)cur.classList.remove('on');cur=b;b.classList.add('on');
+document.getElementById('tipt').textContent=k.replace(/:$/,'');document.getElementById('tipd').textContent=d;place(b);tip.classList.add('show')});
+function place(b){const r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,w=tip.offsetWidth,h=tip.offsetHeight;
+let x=Math.max(16,Math.min(r.left,vw-16-w)),y=r.bottom+8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+tip.style.left=(x+scrollX)+'px';tip.style.top=(y+scrollY)+'px'}
+addEventListener('resize',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+const mark=()=>{if(cur&&!document.contains(cur))hide();const l=document.querySelector('.learn');if(l&&!l.querySelector('.tiphint')){const h=document.createElement('p');h.className='tiphint';h.textContent='Tip: tap any highlighted term for a simple meaning.';l.querySelector('h2')?.after(h)}
+document.querySelectorAll('.learn b:not([tabindex])').forEach(x=>{if(G[x.textContent.trim()]){x.tabIndex=0;x.setAttribute('role','button')}})};mark();new MutationObserver(mark).observe(document.getElementById('card'),{childList:true,subtree:true});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('.learn b')){e.preventDefault();e.target.click()}});
+})();
+</script>

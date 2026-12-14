@@ -1,4 +1,4 @@
-STYLE=("Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere.")
+STYLE=("Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.")
 NOP=" NO people unless described."
 S=[
 ("Did you know","DRAMATIC hook: a giant stylised world map on a war-room table, one country in the Middle East glowing red and cracking like glass, shockwave rings spreading out across the map toward Asia.",0),
@@ -12,10 +12,10 @@ S=[
 ("explains everything.","THE ANALYST pulling back a curtain to reveal a giant glowing map covered in pins and red string, eyes wide.\nTHE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt.",1),
 ("Iran quietly supplies","A long line of oil tankers sailing silently at night out of a desert port with flare stacks burning.",0),
 ("10 to 15% of China's oil,","A huge oil pipeline drawn on a map, leading from the Persian Gulf to a giant red barrel-shaped storage tank in East Asia, oil flowing through it.",0),
-("often relabeled","A worker in orange overalls peeling off a sticker on an oil barrel and slapping a different blank sticker on, sneaky look.",1),
+("often relabeled","A worker with messy dark hair in orange overalls peeling off a sticker on an oil barrel and slapping a different blank sticker on, sneaky look.",1),
 ("through Gulf routes.","Top-down view of tankers weaving between islands in a turquoise gulf, dotted route lines behind them.",0),
-("That's why China","A serious East Asian official in a dark Mao-collar suit at a long red table, hands folded.",1),
-("signed a 25-year","Two officials shaking hands over a thick contract on a long table, one in a dark Mao-collar suit, one in a grey suit with a black beard; a large wax seal on the document (no readable text).",1),
+("That's why China","A serious East Asian official with thick neatly combed black hair, in a dark Mao-collar suit at a long red table, hands folded.",1),
+("signed a 25-year","Two officials shaking hands over a thick contract on a long table, one with thick combed black hair in a dark Mao-collar suit, one with thick black hair and a black beard in a grey suit; a large wax seal on the document (no readable text).",1),
 ("energy deal with Tehran.","A desert capital city skyline at sunset with a tall needle-shaped tower and snowy mountains behind, golden light, oil pipelines in the foreground.",0),
 ("Now imagine this:","THE ANALYST leaning in toward the viewer, one finger raised, intense spotlight.\nTHE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt.",1),
 ("Iran's regime collapses","A grand government palace crumbling, columns falling, dust clouds, dramatic red sky.",0),
@@ -37,13 +37,13 @@ S=[
 ("and pressure rises","A pressure gauge needle shooting into the red zone, steam hissing.",0),
 ("around Pakistan","A map of South Asia with a neighbouring western country highlighted, storm clouds gathering over it.",0),
 ("and Kashmir.","Snowy Himalayan mountain valley with a lake and houseboats, tense soldiers' watchtowers on the ridges, cold blue light.",1),
-("For China,","The East Asian official in a dark Mao-collar suit staring at a fuel gauge on the wall, sweating.",1),
+("For China,","The East Asian official with thick neatly combed black hair, in a dark Mao-collar suit staring at a fuel gauge on the wall, sweating.",1),
 ("it's an energy trap.","A giant oil barrel inside a huge steel bear trap snapping shut.",0),
 ("Iran gone","The orange highlighted Middle Eastern country on the map fading into grey smoke.",0),
 ("means most of China's oil sources","A map with tanker routes from many regions all converging on East Asia, each route passing a checkpoint.",0),
 ("are indirectly controlled","Puppet strings coming down from the sky attached to oil tankers on a map.",0),
 ("by the U.S.","A giant shadowy hand in a grey suit sleeve holding all the puppet strings above the map.",1),
-("For Russia,","A tall stern official in a dark overcoat standing in front of a snowy onion-domed fortress.",1),
+("For Russia,","A tall stern official with thick swept-back grey hair, in a dark overcoat standing in front of a snowy onion-domed fortress.",1),
 ("Iran is a southern shield.","A giant medieval shield planted on the southern border of a vast snowy country on a map, protecting it.",0),
 ("Lose Iran,","The giant shield cracking and falling over in the snow.",0),
 ("lose drones,","Small military drones dropping out of a grey sky and crashing into snow.",0),

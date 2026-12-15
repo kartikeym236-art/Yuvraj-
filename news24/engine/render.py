@@ -414,28 +414,45 @@ CAPTION_STYLE = {}  # spec "caption_style": {"font": "Anton-Regular.ttf", "size"
 
 
 def caption_patch_styled(text, active):
-    """Bold display-font caption; the word being spoken is drawn in the highlight colour."""
+    """Display-font caption; the word being spoken is drawn in the highlight colour, or in
+    "active_font" (e.g. bold) when the style sets one. "wrap" (px) breaks it into lines."""
     st = CAPTION_STYLE
     def make():
-        f = ImageFont.truetype(os.path.join(FONT_DIR, st.get("font", "Anton-Regular.ttf")), st.get("size", 64))
+        size = st.get("size", 64)
+        f = ImageFont.truetype(os.path.join(FONT_DIR, st.get("font", "Anton-Regular.ttf")), size)
+        fa = ImageFont.truetype(os.path.join(FONT_DIR, st["active_font"]), size) if st.get("active_font") else f
         words = text.split()
         if st.get("upper", True):
             words = [w.upper() for w in words]
-        sp = f.getlength(" ")
-        ws = [f.getlength(w) for w in words]
+        sp = f.getlength(" ") * st.get("space", 1.0)
+        ws = [max(f.getlength(w), fa.getlength(w)) for w in words]
+        # break into lines
+        wrap = st.get("wrap", 10 ** 6)
+        lines, cur, cw = [], [], 0
+        for i, ww in enumerate(ws):
+            if cur and cw + sp + ww > wrap:
+                lines.append(cur); cur, cw = [], 0
+            cw = cw + (sp if cur else 0) + ww
+            cur.append(i)
+        lines.append(cur)
         stroke = st.get("stroke", 5)
-        w = int(sum(ws) + sp * (len(words) - 1)) + 2 * stroke + 24
-        h = int(st.get("size", 64) * 1.45) + 2 * stroke
+        lh = int(size * st.get("line_h", 1.2))
+        lw = [sum(ws[i] for i in ln) + sp * (len(ln) - 1) for ln in lines]
+        w = int(max(lw)) + 2 * stroke + 24
+        h = lh * (len(lines) - 1) + int(size * 1.45) + 2 * stroke
         img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
         hl = st.get("highlight", "#FFD23F")
-        x = 12 + stroke
-        for i, (word, ww) in enumerate(zip(words, ws)):
-            d.text((x, stroke + 4), word, font=f, fill=hl if i == active else (255, 255, 255),
-                   stroke_width=stroke, stroke_fill=(0, 0, 0))
-            x += ww + sp
-        return shadowed(img, 6, 220)
-    return cached(("cap_s", text, active, st.get("font"), st.get("size")), make)
+        for li, ln in enumerate(lines):
+            x = (w - lw[li]) / 2
+            for i in ln:
+                on = i == active
+                d.text((x, stroke + 4 + li * lh), words[i], font=fa if on else f,
+                       fill=hl if on else (255, 255, 255),
+                       stroke_width=stroke, stroke_fill=(0, 0, 0))
+                x += ws[i] + sp
+        return shadowed(img, st.get("shadow", 6), 220)
+    return cached(("cap_s", text, active, st.get("font"), st.get("active_font"), st.get("size")), make)
 
 
 def caption_patch(text):
@@ -453,7 +470,8 @@ CAPTION_Y = 0.78  # spec "caption_y" moves word captions (e.g. below badges/pane
 
 
 def add_captions(tl, t, words):
-    for (c0, c1, text, starts) in caption_chunks(words):
+    st = CAPTION_STYLE
+    for (c0, c1, text, starts) in caption_chunks(words, st.get("max_words", 3), st.get("max_chars", 20)):
         tl.items.append(dict(type="caption", text=text, t0=t + c0, t1=t + c1, y=CAPTION_Y,
                              starts=[t + x for x in starts]))
 

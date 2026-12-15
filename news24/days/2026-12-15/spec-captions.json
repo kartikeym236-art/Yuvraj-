@@ -581,13 +581,20 @@
     "say": "Follow for everyday news."
   },
   "captions": true,
-  "caption_y": 0.895,
+  "caption_y": 0.3,
   "caption_style": {
-    "font": "Anton-Regular.ttf",
-    "size": 64,
-    "upper": true,
-    "highlight": "#FFD23F",
-    "stroke": 5
+    "font": "TikTokSans-Medium.ttf",
+    "active_font": "TikTokSans-Bold.ttf",
+    "size": 52,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 3,
+    "shadow": 4,
+    "wrap": 420,
+    "line_h": 1.12,
+    "space": 0.8,
+    "max_words": 4,
+    "max_chars": 24
   },
   "music": "/home/user/Yuvraj-/news24/assets/music/else-paris.mp3"
 }

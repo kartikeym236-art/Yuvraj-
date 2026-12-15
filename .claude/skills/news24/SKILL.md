@@ -11,8 +11,10 @@ Read `news24/README.md` for the full spec format before writing one.
 ## Shorts: always TWO versions (from 15 Dec 2026, the user's standing rule; overrides below)
 Every short is delivered twice, from the same voiceover and spec:
 1. `world-in-24h-<date>.mp4`: old style. Captions on the intro line only, no music.
-2. `world-in-24h-<date>-captions.mp4`: the same video with Anton captions the whole time
-   (spoken word in #FFD23F) and the track `assets/music/else-paris.mp3` under the voice.
+2. `world-in-24h-<date>-captions.mp4`: the same video with Reels-style captions the whole time
+   (user's reference video, 15 Dec: white sentence-case TikTok Sans, thin dark outline, the
+   spoken word in bold, 1-2 lines in the upper part of the frame; settings in
+   `engine/captions_variant.py` STYLE) and the track `assets/music/else-paris.mp3` under the voice.
    Build it with `captions_variant.variant(spec.json, spec-captions.json)`, render with
    `--voiceover`, and compress the `-music.mp4` output.
 Latest format (15 Dec): one ~2-minute short + one 16:9 long (7–8 min), Follow outro on the short.

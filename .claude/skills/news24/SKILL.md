@@ -18,6 +18,10 @@ Every short is delivered as the original plus two clones, from the same voiceove
    revealed word by word: upcoming words grey, spoken white, numbers and key verbs red) and the
    track `assets/music/a_good_man_with_a_broken_heart.mp3`.
    Spec: `variant(spec.json, spec-captions2.json, "karaoke")`.
+Photo framing (user's rule, 15 Dec): every photo must show its subject (faces) in the vertical
+frame. The renderer centres crops on faces it detects (OpenCV), but ALWAYS check each photo beat in
+a preview and set `focus: [fx, fy]` (subject position as fractions of the image) on the photo item;
+for two people too far apart for a vertical crop add `zoom: 0.7` (shows more, blurred fill).
 Styles live in `engine/captions_variant.py` STYLES. Render each clone spec with `--voiceover`,
 then compress its `-music.mp4` output. Send all three.
 Latest format (15 Dec): one ~2-minute short + one 16:9 long (7–8 min), Follow outro on the short.

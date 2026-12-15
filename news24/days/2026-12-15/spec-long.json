@@ -74,7 +74,11 @@
               "archive": "Doral, Florida",
               "title": "Vladimir Putin",
               "place": "Speaking by video link",
-              "tag": "G20 summit"
+              "tag": "G20 summit",
+              "focus": [
+                0.76,
+                0.33
+              ]
             }
           ]
         },
@@ -336,7 +340,12 @@
               "archive": "Doral, Florida",
               "title": "Xi Jinping and Donald Trump",
               "place": "G20 Leaders' Summit",
-              "tag": "Dinner tonight"
+              "tag": "Dinner tonight",
+              "focus": [
+                0.51,
+                0.3
+              ],
+              "zoom": 0.72
             }
           ]
         },
@@ -432,7 +441,11 @@
               "archive": "Doral, Florida",
               "title": "Narendra Modi and Donald Trump",
               "place": "Trade deal signing",
-              "tag": "G20 summit"
+              "tag": "G20 summit",
+              "focus": [
+                0.51,
+                0.28
+              ]
             }
           ]
         },

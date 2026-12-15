@@ -305,18 +305,71 @@ def caption_band(yfrac):
 _photos = {}
 
 
-def load_photo(path):
-    if path not in _photos:
+def photo_focus(im):
+    """Where the subject is, as (fx, fy) fractions of the image: the faces found by OpenCV
+    (all of them if they fit in a portrait crop, else the biggest), or None."""
+    try:
+        import cv2
+    except ImportError:
+        return None
+    g = np.asarray(im.convert("L"))
+    k = 900 / max(g.shape)
+    if k < 1:
+        g = cv2.resize(g, (int(g.shape[1] * k), int(g.shape[0] * k)))
+    else:
+        k = 1.0
+    faces = []
+    for name in ("haarcascade_frontalface_default.xml", "haarcascade_profileface.xml"):
+        cc = cv2.CascadeClassifier(cv2.data.haarcascades + name)
+        mn = max(24, int(min(g.shape) * 0.06))
+        for (x, y, w, h) in cc.detectMultiScale(g, 1.1, 6, minSize=(mn, mn)):
+            faces.append((x / k, y / k, w / k, h / k))
+    if not faces:
+        return None
+    big = max(f[2] for f in faces)
+    faces = [f for f in faces if f[2] >= 0.45 * big]      # drop small background faces
+    x0 = min(f[0] for f in faces); x1 = max(f[0] + f[2] for f in faces)
+    y0 = min(f[1] for f in faces); y1 = max(f[1] + f[3] for f in faces)
+    crop_w = im.height * W / H                              # width a cover-fit portrait crop keeps
+    if x1 - x0 > crop_w * 0.9:
+        f = max(faces, key=lambda f: f[2]); x0, x1, y0, y1 = f[0], f[0] + f[2], f[1], f[1] + f[3]
+    return ((x0 + x1) / 2 / im.width, (y0 + y1) / 2 / im.height)
+
+
+def load_photo(path, focus=None, zoom=1.0):
+    """Cover-fit a photo into the frame. The crop is centred on `focus` ([fx, fy] fractions,
+    from the spec) or else on the faces in the picture, so people are never cropped out."""
+    key = (path, tuple(focus) if focus else None, zoom)
+    if key not in _photos:
         im = Image.open(path).convert("RGB")
+        fx, fy = focus or photo_focus(im) or (0.5, 0.5)
         # cover-fit into a slightly oversized canvas for the Ken Burns move
         tw, th = int(W * 1.12), int(H * 1.12)
         s = max(tw / im.width, th / im.height)
+        if zoom < 1.0 and W < H:  # vertical only; 16:9 already fits both
+            # zoom out (spec "zoom" < 1) so subjects far apart both fit; a blurred, darkened copy
+            # of the photo fills the space above and below
+            bg = im.resize((int(im.width * s + 1), int(im.height * s + 1)), Image.LANCZOS)
+            bl, bt = (bg.width - tw) // 2, (bg.height - th) // 2
+            bg = bg.crop((bl, bt, bl + tw, bt + th)).filter(ImageFilter.GaussianBlur(28))
+            bg = Image.fromarray((np.asarray(bg).astype(np.float32) * 0.55).astype(np.uint8))
+            s2 = s * zoom
+            fg = im.resize((int(im.width * s2 + 1), int(im.height * s2 + 1)), Image.LANCZOS)
+            fx, fy = focus or photo_focus(im) or (0.5, 0.5)
+            l = int(np.clip(fx * fg.width - tw / 2, 0, max(0, fg.width - tw)))
+            fg = fg.crop((l, 0, l + min(tw, fg.width), fg.height))
+            bg.paste(fg, ((tw - fg.width) // 2, int(th * 0.56 - fg.height / 2)))
+            arr = np.asarray(bg).astype(np.float32) * 0.82
+            _photos[key] = Image.fromarray(arr.astype(np.uint8))
+            return _photos[key]
         im = im.resize((int(im.width * s + 1), int(im.height * s + 1)), Image.LANCZOS)
-        l, t = (im.width - tw) // 2, (im.height - th) // 2
+        # faces sit a little above the middle of the frame
+        l = int(np.clip(fx * im.width - tw / 2, 0, im.width - tw))
+        t = int(np.clip(fy * im.height - th * 0.42, 0, im.height - th))
         im = im.crop((l, t, l + tw, t + th))
         arr = np.asarray(im).astype(np.float32) * 0.82
-        _photos[path] = Image.fromarray(arr.astype(np.uint8))
-    return _photos[path]
+        _photos[key] = Image.fromarray(arr.astype(np.uint8))
+    return _photos[key]
 
 
 def bell_patch():
@@ -840,7 +893,7 @@ def draw_frame(tl: Timeline, t: float) -> np.ndarray:
     photo_a = 0.0
     if photo_it:
         photo_a = life(t, photo_it["t0"], photo_it["t1"], 0.45, 0.4)
-        ph = load_photo(photo_it["path"])
+        ph = load_photo(photo_it["path"], photo_it.get("focus"), photo_it.get("zoom", 1.0))
         u = clamp((t - photo_it["t0"]) / max(photo_it["t1"] - photo_it["t0"], 1))
         s = 1.0 + 0.06 * u
         cw_, ch_ = int(ph.width / s), int(ph.height / s)

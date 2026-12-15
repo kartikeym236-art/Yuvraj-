@@ -23,7 +23,11 @@ def badge(t, delay=0.6, at=None, dy=-110, y=0.8):
     return d
 def stat(v, cap, delay=0.6): return {"type": "stat", "value": v, "from": 0, "caption": cap, "y": 0.76, "delay": delay}
 def panel(stats, footer, delay=0.4): return {"type": "panel", "stats": stats, "footer": footer, "y": 0.78, "delay": delay}
-def photo(p, arch, title, place, tag): return {"type": "photo", "path": p, "archive": arch, "title": title, "place": place, "tag": tag}
+def photo(p, arch, title, place, tag, focus=None, zoom=None):
+    d = {"type": "photo", "path": p, "archive": arch, "title": title, "place": place, "tag": tag}
+    if focus: d["focus"] = focus  # [fx, fy] of the subject's face(s) in the image: the crop centres on it
+    if zoom: d["zoom"] = zoom    # < 1 zooms out so people far apart both stay in the frame
+    return d
 def ring(at, delay=1.6): return {"type": "ring", "at": at, "delay": delay}
 def arc(a, b, delay=1.0): return {"type": "arc", "from": a, "to": b, "delay": delay}
 def beat(say, sub, *show, S=None, Ssub=None):
@@ -48,7 +52,7 @@ stories = [
   beat("At Donald Trump's G20 summit in Florida, Vladimir Putin spoke to world leaders by video from his residence in Russia, and said Moscow is open to peace with Ukraine.",
        "Putin joins by [video]",
        hl("RUS"), hl("USA", 0.2), pin("Doral", "G20 summit", DORAL, 0.8), pin("Valdai", "Putin's residence", VALDAI, 1.1), arc(VALDAI, DORAL, 1.3),
-       photo("img/putin.jpg", "Doral, Florida", "Vladimir Putin", "Speaking by video link", "G20 summit"), S=True),
+       photo("img/putin.jpg", "Doral, Florida", "Vladimir Putin", "Speaking by video link", "G20 summit", focus=[0.76, 0.33]), S=True),
   beat("But he also told them the war is not an invasion, and Western leaders hit back hard.",
        "'Not an [invasion]'", badge("Western leaders hit back", 0.5), S=True),
   beat("Britain's Prime Minister, Andy Burnham, said there is one person who could end the killing now, and that is President Putin.",
@@ -77,7 +81,7 @@ stories = [
   beat("Tonight, Trump and China's Xi Jinping meet for dinner at Doral, their fourth meeting this year, with their trade truce due to run out on January the tenth.",
        "Trump and Xi, [round 4]",
        hl("CHN"), hl("USA", 0.2), pin("Doral", "Trump–Xi dinner", DORAL, 0.8), pin("Beijing", "Xi Jinping", BEIJING, 1.0), arc(BEIJING, DORAL, 1.2),
-       photo("img/xi.jpg", "Doral, Florida", "Xi Jinping and Donald Trump", "G20 Leaders' Summit", "Dinner tonight"), S=True),
+       photo("img/xi.jpg", "Doral, Florida", "Xi Jinping and Donald Trump", "G20 Leaders' Summit", "Dinner tonight", focus=[0.51, 0.30], zoom=0.72), S=True),
   beat("On Monday night, Trump hosted the leaders for dinner at his Mar-a-Lago club, and Xi was the only one he greeted personally. A highway was shut in both directions for the event.",
        "Red carpet at [Mar-a-Lago]", pin("Palm Beach", "Mar-a-Lago", PALMBEACH, 0.5), badge("Xi greeted personally", 0.9)),
   beat("In his opening speech, Xi said protectionism is not the way to fix trade imbalances, and called for stable supply chains.",
@@ -87,7 +91,7 @@ stories = [
   beat("India and the United States have signed an interim trade deal at the summit, aiming to more than double trade between them to five hundred billion dollars a year by twenty thirty.",
        "Target: [$500 billion]",
        hl("IND"), hl("USA", 0.2), pin("New Delhi", "Narendra Modi", DELHI, 0.8), arc(DELHI, DORAL, 1.1),
-       photo("img/modi.jpg", "Doral, Florida", "Narendra Modi and Donald Trump", "Trade deal signing", "G20 summit"), S=True),
+       photo("img/modi.jpg", "Doral, Florida", "Narendra Modi and Donald Trump", "Trade deal signing", "G20 summit", focus=[0.51, 0.28]), S=True),
   beat("India will cut or remove tariffs on all American industrial goods, and has promised to buy five hundred billion dollars of US energy, aircraft, technology and coal over five years.",
        "[$500 bn] in US goods", stat("500", "Billion dollars of US purchases", 0.5)),
   beat("Trump called it one of the biggest deals ever. The final US tariff on Indian goods is still unclear, but it could be capped at seventeen percent, down from fifty percent this year.",

@@ -290,6 +290,7 @@ base = {"date_label": DATE, "brand": "World in 24h", "tagline": "DAILY WORLD BRI
 short = dict(base, intro={"say": "Here's what happened in the world in the last 24 hours."},
              voiceover="voiceover.mp3", stories=build(True), outro={"say": "Follow for everyday news."})
 json.dump(short, open(f"{D}/spec.json", "w"), indent=2, ensure_ascii=False)
+variant(f"{D}/spec.json", f"{D}/spec-captions.json")  # second short: Anton captions + else-paris track
 long = dict(base, intro={"say": "Welcome to World in 24h. Here's what happened in the world in the last 24 hours, from Putin's message to the G20 to an earthquake in China."},
             voiceover="voiceover-long.mp3", cta="SUBSCRIBE", stories=build(False),
             outro={"say": "That's the world in the last 24 hours. Subscribe for your daily world briefing."})

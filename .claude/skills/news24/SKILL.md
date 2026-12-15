@@ -8,7 +8,16 @@ description: Make today's "World in 24h" vertical news video (satellite globe + 
 Everything lives in `news24/`. The engine renders a 720x1280 30fps MP4 from a JSON spec.
 Read `news24/README.md` for the full spec format before writing one.
 
-## Shorts format (from 14 Dec 2026, the user's standing rule)
+## Shorts: always TWO versions (from 15 Dec 2026, the user's standing rule; overrides below)
+Every short is delivered twice, from the same voiceover and spec:
+1. `world-in-24h-<date>.mp4`: old style. Captions on the intro line only, no music.
+2. `world-in-24h-<date>-captions.mp4`: the same video with Anton captions the whole time
+   (spoken word in #FFD23F) and the track `assets/music/else-paris.mp3` under the voice.
+   Build it with `captions_variant.variant(spec.json, spec-captions.json)`, render with
+   `--voiceover`, and compress the `-music.mp4` output.
+Latest format (15 Dec): one ~2-minute short + one 16:9 long (7–8 min), Follow outro on the short.
+
+## Shorts format (14 Dec 2026, superseded by the rule above)
 Make **three 1-minute shorts per day** instead of one 3-minute short, in **one style only**:
 the captions house style (Anton captions the whole time, spoken word in #FFD23F, music bed
 `assets/music/else-paris.mp3`). No separate Follow / Subscribe / captions copies, and no alternate photo set.

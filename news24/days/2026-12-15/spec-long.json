@@ -1,0 +1,1320 @@
+{
+  "date_label": "Tuesday, 15 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Welcome to World in 24h. Here's what happened in the world in the last 24 hours, from Putin's message to the G20 to an earthquake in China."
+  },
+  "voiceover": "voiceover-long.mp3",
+  "cta": "SUBSCRIBE",
+  "stories": [
+    {
+      "kicker": "Americas · G20",
+      "title": "Putin addresses Trump's G20",
+      "camera": {
+        "center": [
+          -20.0,
+          45.0
+        ],
+        "span": 120
+      },
+      "location": [
+        -80.36,
+        25.82
+      ],
+      "beats": [
+        {
+          "say": "At Donald Trump's G20 summit in Florida, Vladimir Putin spoke to world leaders by video from his residence in Russia, and said Moscow is open to peace with Ukraine.",
+          "sub": "Putin joins by [video]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Doral",
+              "sub": "G20 summit",
+              "at": [
+                -80.36,
+                25.82
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Valdai",
+              "sub": "Putin's residence",
+              "at": [
+                33.24,
+                57.98
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "arc",
+              "from": [
+                33.24,
+                57.98
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/putin.jpg",
+              "archive": "Doral, Florida",
+              "title": "Vladimir Putin",
+              "place": "Speaking by video link",
+              "tag": "G20 summit"
+            }
+          ]
+        },
+        {
+          "say": "But he also told them the war is not an invasion, and Western leaders hit back hard.",
+          "sub": "'Not an [invasion]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Western leaders hit back",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Britain's Prime Minister, Andy Burnham, said there is one person who could end the killing now, and that is President Putin.",
+          "sub": "'End the [killing] now'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Andy Burnham",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Burnham, whose country takes over the G20 next year, later said Britain does not seek escalation with Russia, but will stand by Ukraine until the end.",
+          "sub": "'By Ukraine until the [end]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "UK chairs G20 in 2027",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The leaders of Germany, France, Italy and Canada made the same call.",
+          "sub": "Allies [united]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "DEU",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "FRA",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "ITA",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "CAN",
+              "fill": 0.2
+            },
+            {
+              "type": "badge",
+              "text": "Merz · Macron · Meloni · Carney",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Trump announced a new Christmas ceasefire in Ukraine, from December the twenty-fourth to the twenty-sixth.",
+          "sub": "[Christmas] ceasefire",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "badge",
+              "text": "24–26 December",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Kyiv and Moscow have now confirmed three forty-eight-hour truces over the holidays, including one for Orthodox Christmas in January. France's Emmanuel Macron proposed turning them into a permanent armistice.",
+          "sub": "Three [48-hour] truces",
+          "show": [
+            {
+              "type": "stat",
+              "value": "3",
+              "from": 0,
+              "caption": "Holiday truces",
+              "y": 0.76,
+              "delay": 0.5
+            },
+            {
+              "type": "badge",
+              "text": "Macron: make it permanent",
+              "delay": 1.0,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Volodymyr Zelensky, who was not invited to the summit, said this is an opportunity to talk more broadly about peace.",
+          "sub": "A chance for [peace]?",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "Zelensky",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Belarus",
+      "title": "Biggest prisoner swap of the war",
+      "camera": {
+        "center": [
+          30.0,
+          52.5
+        ],
+        "span": 18
+      },
+      "location": [
+        27.56,
+        53.9
+      ],
+      "beats": [
+        {
+          "say": "Russia and Ukraine are carrying out their biggest prisoner exchange of the war, today and tomorrow, in Belarus.",
+          "sub": "Biggest [prisoner swap]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BLR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "UKR",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Minsk",
+              "sub": "Belarus",
+              "at": [
+                27.56,
+                53.9
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Trump says about seventeen hundred and two prisoners will be freed by each side. The deal was agreed in talks last month.",
+          "sub": "[1,702] each side",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1702",
+              "from": 0,
+              "caption": "Prisoners from each side",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Trump and Xi's trade dinner",
+      "camera": {
+        "center": [
+          -20.0,
+          32.0
+        ],
+        "span": 150
+      },
+      "location": [
+        -80.36,
+        25.82
+      ],
+      "beats": [
+        {
+          "say": "Tonight, Trump and China's Xi Jinping meet for dinner at Doral, their fourth meeting this year, with their trade truce due to run out on January the tenth.",
+          "sub": "Trump and Xi, [round 4]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Doral",
+              "sub": "Trump–Xi dinner",
+              "at": [
+                -80.36,
+                25.82
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Beijing",
+              "sub": "Xi Jinping",
+              "at": [
+                116.4,
+                39.9
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "arc",
+              "from": [
+                116.4,
+                39.9
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "photo",
+              "path": "img/xi.jpg",
+              "archive": "Doral, Florida",
+              "title": "Xi Jinping and Donald Trump",
+              "place": "G20 Leaders' Summit",
+              "tag": "Dinner tonight"
+            }
+          ]
+        },
+        {
+          "say": "On Monday night, Trump hosted the leaders for dinner at his Mar-a-Lago club, and Xi was the only one he greeted personally. A highway was shut in both directions for the event.",
+          "sub": "Red carpet at [Mar-a-Lago]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Palm Beach",
+              "sub": "Mar-a-Lago",
+              "at": [
+                -80.04,
+                26.68
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "badge",
+              "text": "Xi greeted personally",
+              "delay": 0.9,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "In his opening speech, Xi said protectionism is not the way to fix trade imbalances, and called for stable supply chains.",
+          "sub": "Xi warns on [protectionism]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "'Unfettered trade'",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "India and US sign trade deal",
+      "camera": {
+        "center": [
+          -5.0,
+          28.0
+        ],
+        "span": 160
+      },
+      "location": [
+        77.21,
+        28.61
+      ],
+      "beats": [
+        {
+          "say": "India and the United States have signed an interim trade deal at the summit, aiming to more than double trade between them to five hundred billion dollars a year by twenty thirty.",
+          "sub": "Target: [$500 billion]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "New Delhi",
+              "sub": "Narendra Modi",
+              "at": [
+                77.21,
+                28.61
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                77.21,
+                28.61
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "photo",
+              "path": "img/modi.jpg",
+              "archive": "Doral, Florida",
+              "title": "Narendra Modi and Donald Trump",
+              "place": "Trade deal signing",
+              "tag": "G20 summit"
+            }
+          ]
+        },
+        {
+          "say": "India will cut or remove tariffs on all American industrial goods, and has promised to buy five hundred billion dollars of US energy, aircraft, technology and coal over five years.",
+          "sub": "[$500 bn] in US goods",
+          "show": [
+            {
+              "type": "stat",
+              "value": "500",
+              "from": 0,
+              "caption": "Billion dollars of US purchases",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Trump called it one of the biggest deals ever. The final US tariff on Indian goods is still unclear, but it could be capped at seventeen percent, down from fifty percent this year.",
+          "sub": "'One of the [biggest]'",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "17",
+                  "% cap"
+                ],
+                [
+                  "50",
+                  "% this year"
+                ]
+              ],
+              "footer": "US tariff on India",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "The United States is already India's biggest trading partner, with trade between them worth about two hundred and forty billion dollars last year.",
+          "sub": "Biggest [trading partner]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "240",
+              "from": 0,
+              "caption": "Billion dollars of trade in 2025",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Trump also signed a trade document with Vietnam's President To Lam.",
+          "sub": "Vietnam [signs] too",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "VNM",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Hanoi",
+              "sub": "To Lam",
+              "at": [
+                105.85,
+                21.03
+              ],
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Gansu earthquake kills 62",
+      "camera": {
+        "center": [
+          104.5,
+          36.0
+        ],
+        "span": 14
+      },
+      "location": [
+        105.05,
+        35.69
+      ],
+      "beats": [
+        {
+          "say": "In China, an earthquake has killed at least sixty-two people in the north-west.",
+          "sub": "[62] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN"
+            },
+            {
+              "type": "label",
+              "text": "CHINA",
+              "at": [
+                100.0,
+                34.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                105.05,
+                35.69
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Huining",
+              "sub": "Gansu province",
+              "at": [
+                105.05,
+                35.69
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/quake.jpg",
+              "archive": "Huining, Gansu",
+              "title": "Rescue workers",
+              "place": "Gansu province, China",
+              "tag": "62 killed"
+            }
+          ]
+        },
+        {
+          "say": "It struck Huining County in Gansu province at five thirteen on Monday morning, bringing down buildings and trapping people inside.",
+          "sub": "Struck at [5:13 a.m.]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Magnitude 5.8",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Sixty people died in Gansu and two in neighbouring Ningxia, and more than a hundred were injured. It is China's deadliest quake in years.",
+          "sub": "[100+] injured",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "60",
+                  "Gansu"
+                ],
+                [
+                  "2",
+                  "Ningxia"
+                ]
+              ],
+              "footer": "Deaths by region",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "Rescuers have largely finished searching, and thousands of homes are damaged. People who lost their homes now face freezing temperatures.",
+          "sub": "Homeless in the [freeze]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Thousands of homes damaged",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "50 miners trapped in India",
+      "camera": {
+        "center": [
+          86.5,
+          23.5
+        ],
+        "span": 9
+      },
+      "location": [
+        86.98,
+        23.68
+      ],
+      "beats": [
+        {
+          "say": "In eastern India, rescue teams are racing to reach around fifty coal miners trapped underground after an explosion late on Sunday.",
+          "sub": "[50] miners trapped",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "label",
+              "text": "WEST BENGAL",
+              "at": [
+                88.0,
+                22.6
+              ],
+              "delay": 0.9,
+              "size": 22
+            },
+            {
+              "type": "ring",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Asansol",
+              "sub": "Chinakuri mine",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/mine.jpg",
+              "archive": "Asansol, West Bengal",
+              "title": "Chinakuri No. 3 mine",
+              "place": "West Bengal, India",
+              "tag": "Rescue under way"
+            }
+          ]
+        },
+        {
+          "say": "At least one person has died at the Chinakuri mine in West Bengal. Thirty-six hours on, there's been no contact with the trapped men.",
+          "sub": "[No contact] in 36 hours",
+          "show": [
+            {
+              "type": "stat",
+              "value": "36",
+              "from": 0,
+              "caption": "Hours without contact",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Thick smoke and toxic gas are slowing the rescue. Teams have pumped air down to the twenty-seventh of thirty-two levels, close to where the miners are thought to be.",
+          "sub": "Level [27] of 32",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Smoke and toxic gas",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Desperate relatives have clashed with police outside the mine. In nineteen fifty-eight, an explosion at Chinakuri's number one and two pits killed one hundred and seventy-six miners.",
+          "sub": "Families [wait]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "176 died here in 1958",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "One man told Reuters his son-in-law is among those trapped, and that he will not eat or drink until he hears news.",
+          "sub": "'Nobody is telling us [anything]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Relatives on hunger strike",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "World in 24h",
+      "title": "Stay updated every day",
+      "camera": {
+        "center": [
+          20.0,
+          20.0
+        ],
+        "R": 300
+      },
+      "location": [
+        20.0,
+        20.0
+      ],
+      "beats": [
+        {
+          "say": "On this channel, I upload the last 24 hours of world updates every day, so subscribe if you want to stay updated.",
+          "sub": "New briefing [every day]",
+          "show": [
+            {
+              "type": "subscribe",
+              "delay": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gulf",
+      "title": "Gas tanker hit in Hormuz",
+      "camera": {
+        "center": [
+          54.5,
+          26.0
+        ],
+        "span": 9
+      },
+      "location": [
+        56.4,
+        26.55
+      ],
+      "beats": [
+        {
+          "say": "In the Gulf, a Qatari gas tanker, the Al Kharsaah, was hit by an unidentified object while sailing through the Strait of Hormuz on Monday.",
+          "sub": "Tanker hit in [Hormuz]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "QAT"
+            },
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "OMN",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "STRAIT OF HORMUZ",
+              "at": [
+                56.6,
+                25.6
+              ],
+              "delay": 0.9,
+              "size": 20
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.4,
+                26.55
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Doha",
+              "sub": "Nakilat",
+              "at": [
+                51.53,
+                25.29
+              ],
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "Its owner, Nakilat, says the crew are safe but the ship was damaged. It is the third attack on a Qatari gas carrier in recent weeks, as the war with Iran goes on.",
+          "sub": "[3rd] attack in weeks",
+          "show": [
+            {
+              "type": "stat",
+              "value": "3",
+              "from": 0,
+              "caption": "Qatari gas carriers hit",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Britain's maritime agency says the projectile started a fire in the ship's engine room.",
+          "sub": "[Fire] in engine room",
+          "show": [
+            {
+              "type": "badge",
+              "text": "UKMTO alert",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Colombia",
+      "title": "Massacre at a party in Colombia",
+      "camera": {
+        "center": [
+          -75.0,
+          4.0
+        ],
+        "span": 12
+      },
+      "location": [
+        -76.31,
+        3.22
+      ],
+      "beats": [
+        {
+          "say": "In Colombia, gunmen burst into a house where young people had gathered for a party, and opened fire, killing at least thirteen.",
+          "sub": "At least [13] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "COL"
+            },
+            {
+              "type": "ring",
+              "at": [
+                -76.31,
+                3.22
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Padilla",
+              "sub": "Cauca",
+              "at": [
+                -76.31,
+                3.22
+              ],
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "It happened late on Sunday in Padilla, in the south-western region of Cauca, where armed groups fight over drug routes. The regional governor now puts the death toll at fourteen.",
+          "sub": "Toll now [14]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Cauca region",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "President Abelardo de la Espriella said violence cannot keep taking lives in Cauca. His crackdown has been met by the worst wave of violence in a decade.",
+          "sub": "'Those responsible must face [justice]'",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Bogota",
+              "sub": "de la Espriella",
+              "at": [
+                -74.07,
+                4.71
+              ],
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Hours earlier, a drone packed with explosives killed six soldiers in Norte de Santander, near the border with Venezuela.",
+          "sub": "[6] soldiers killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "VEN",
+              "fill": 0.2
+            },
+            {
+              "type": "stat",
+              "value": "6",
+              "from": 0,
+              "caption": "Soldiers killed by a drone",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Venezuela",
+      "title": "Venezuela pardons over 1,000",
+      "camera": {
+        "center": [
+          -66.0,
+          8.0
+        ],
+        "span": 12
+      },
+      "location": [
+        -66.9,
+        10.48
+      ],
+      "beats": [
+        {
+          "say": "Venezuela's interim president, Delcy Rodriguez, has pardoned more than a thousand people prosecuted over political unrest, calling it the largest pardon in the country's history.",
+          "sub": "[1,000+] pardoned",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "VEN"
+            },
+            {
+              "type": "pin",
+              "name": "Caracas",
+              "sub": "Delcy Rodriguez",
+              "at": [
+                -66.9,
+                10.48
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "1000",
+              "from": 0,
+              "caption": "People pardoned",
+              "y": 0.76,
+              "delay": 1.1
+            }
+          ]
+        },
+        {
+          "say": "More than three hundred of them are in detention, and the first prisoners walked free on Monday.",
+          "sub": "[300+] in detention",
+          "show": [
+            {
+              "type": "badge",
+              "text": "First releases Monday",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Rodriguez says about two hundred more people will get other legal measures, bringing the total to around twelve hundred.",
+          "sub": "Around [1,200] in all",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1200",
+              "from": 0,
+              "caption": "People to benefit",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia-Pacific · Australia",
+      "title": "Hack empties Woolworths shelves",
+      "camera": {
+        "center": [
+          140.0,
+          -28.0
+        ],
+        "span": 40
+      },
+      "location": [
+        151.21,
+        -33.87
+      ],
+      "beats": [
+        {
+          "say": "In Australia, shoppers are facing empty shelves at Woolworths, the country's biggest supermarket chain, after cyberattacks disrupted its deliveries.",
+          "sub": "Shelves [empty]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "AUS"
+            },
+            {
+              "type": "pin",
+              "name": "Sydney",
+              "sub": "Woolworths",
+              "at": [
+                151.21,
+                -33.87
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Hackers struck on December the fourth and the eighth, exposing records of about fourteen million customers, and online shopping has been halted.",
+          "sub": "[14 million] customers",
+          "show": [
+            {
+              "type": "stat",
+              "value": "14",
+              "from": 0,
+              "caption": "Million customer records",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "The attack has drawn attention in New Zealand too, because it threatens something basic: food on supermarket shelves.",
+          "sub": "Food supply [hit]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Online shopping halted",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Planes collide at JFK",
+      "camera": {
+        "center": [
+          -74.0,
+          40.7
+        ],
+        "span": 4
+      },
+      "location": [
+        -73.78,
+        40.64
+      ],
+      "beats": [
+        {
+          "say": "In New York, two planes collided on the ground at JFK airport just after midnight, leaving three people with minor injuries.",
+          "sub": "Tails [collide] at JFK",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "ring",
+              "at": [
+                -73.78,
+                40.64
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "JFK Airport",
+              "sub": "New York",
+              "at": [
+                -73.78,
+                40.64
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Officials say the tails of an El Al Dreamliner and a smaller Endeavor Air jet touched on a taxiway. Passengers were taken back to the terminal.",
+          "sub": "[3] minor injuries",
+          "show": [
+            {
+              "type": "badge",
+              "text": "El Al · Endeavor Air",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "More than a hundred and forty firefighters and medics were sent to the scene.",
+          "sub": "[141] responders",
+          "show": [
+            {
+              "type": "stat",
+              "value": "141",
+              "from": 0,
+              "caption": "Fire and EMS personnel",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Brazil",
+      "title": "Chief Raoni dies at 94",
+      "camera": {
+        "center": [
+          -52.0,
+          -12.0
+        ],
+        "span": 30
+      },
+      "location": [
+        -53.0,
+        -10.5
+      ],
+      "beats": [
+        {
+          "say": "And Raoni Metuktire, the Amazon chief who took the fight to save the rainforest to the world, has died at an estimated age of ninety-four.",
+          "sub": "Chief Raoni, [aged 94]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BRA"
+            },
+            {
+              "type": "label",
+              "text": "AMAZON",
+              "at": [
+                -60.0,
+                -5.0
+              ],
+              "delay": 0.9,
+              "size": 24
+            },
+            {
+              "type": "photo",
+              "path": "img/raoni.jpg",
+              "archive": "Archive",
+              "title": "Raoni Metuktire",
+              "place": "Kayapo chief, Brazil",
+              "tag": "Died aged 94"
+            }
+          ]
+        },
+        {
+          "say": "A chief of the Kayapo people, he became famous in the nineteen eighties campaigning alongside the singer Sting. He died on Monday after a battle with cancer.",
+          "sub": "Campaigned with [Sting]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Defender of the Amazon",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "His people live along the Xingu River, where the savannah meets the rainforest, and for decades he fought logging, dams and cattle ranching in the Amazon.",
+          "sub": "Fought for the [forest]",
+          "show": [
+            {
+              "type": "label",
+              "text": "XINGU RIVER",
+              "at": [
+                -52.5,
+                -8.5
+              ],
+              "delay": 0.6,
+              "size": 20
+            }
+          ]
+        },
+        {
+          "say": "President Lula has declared three days of national mourning.",
+          "sub": "[3] days of mourning",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Brasilia",
+              "sub": "President Lula",
+              "at": [
+                -47.88,
+                -15.79
+              ],
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Hull stun Tottenham",
+      "camera": {
+        "center": [
+          -1.5,
+          53.0
+        ],
+        "span": 8
+      },
+      "location": [
+        -0.37,
+        53.74
+      ],
+      "beats": [
+        {
+          "say": "And in the Premier League, Hull City beat Tottenham two-nil, with both goals in the first twenty-one minutes.",
+          "sub": "Hull [2–0] Spurs",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "Hull",
+              "sub": "MKM Stadium",
+              "at": [
+                -0.37,
+                53.74
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "2",
+                  "Hull"
+                ],
+                [
+                  "0",
+                  "Spurs"
+                ]
+              ],
+              "footer": "Premier League",
+              "y": 0.78,
+              "delay": 1.0
+            }
+          ]
+        },
+        {
+          "say": "An own goal by goalkeeper Antonin Kinsky and a penalty from Oli McBurnie lift Hull to sixth, while Tottenham drop to twelfth despite eighty percent of the ball.",
+          "sub": "Hull up to [sixth]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Unbeaten at home",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Hull are now just two points off the top four, and they're still unbeaten at home this season.",
+          "sub": "[2 points] off top four",
+          "show": [
+            {
+              "type": "stat",
+              "value": "24",
+              "from": 0,
+              "caption": "Hull's points",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "That's the world in the last 24 hours. Subscribe for your daily world briefing."
+  }
+}

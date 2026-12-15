@@ -1,0 +1,600 @@
+{
+  "date_label": "Tuesday, 15 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover.mp3",
+  "stories": [
+    {
+      "kicker": "Americas · G20",
+      "title": "Putin addresses Trump's G20",
+      "camera": {
+        "center": [
+          -20.0,
+          45.0
+        ],
+        "span": 120
+      },
+      "location": [
+        -80.36,
+        25.82
+      ],
+      "beats": [
+        {
+          "say": "At Donald Trump's G20 summit in Florida, Vladimir Putin spoke to world leaders by video from his residence in Russia, and said Moscow is open to peace with Ukraine.",
+          "sub": "Putin joins by [video]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Doral",
+              "sub": "G20 summit",
+              "at": [
+                -80.36,
+                25.82
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Valdai",
+              "sub": "Putin's residence",
+              "at": [
+                33.24,
+                57.98
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "arc",
+              "from": [
+                33.24,
+                57.98
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/putin.jpg",
+              "archive": "Doral, Florida",
+              "title": "Vladimir Putin",
+              "place": "Speaking by video link",
+              "tag": "G20 summit"
+            }
+          ]
+        },
+        {
+          "say": "But he also told them the war is not an invasion, and Western leaders hit back hard.",
+          "sub": "'Not an [invasion]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Western leaders hit back",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Britain's Andy Burnham said there is one person who could end the killing now, and that is President Putin.",
+          "sub": "'End the [killing] now'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Andy Burnham",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "Trump announced a new Christmas ceasefire in Ukraine, from December the twenty-fourth to the twenty-sixth.",
+          "sub": "[Christmas] ceasefire",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "badge",
+              "text": "24–26 December",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Belarus",
+      "title": "Biggest prisoner swap of the war",
+      "camera": {
+        "center": [
+          30.0,
+          52.5
+        ],
+        "span": 18
+      },
+      "location": [
+        27.56,
+        53.9
+      ],
+      "beats": [
+        {
+          "say": "Russia and Ukraine are carrying out their biggest prisoner exchange of the war, today and tomorrow, in Belarus.",
+          "sub": "Biggest [prisoner swap]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BLR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "UKR",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Minsk",
+              "sub": "Belarus",
+              "at": [
+                27.56,
+                53.9
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Trump says about seventeen hundred and two prisoners will be freed by each side.",
+          "sub": "[1,702] each side",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1702",
+              "from": 0,
+              "caption": "Prisoners from each side",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Trump and Xi's trade dinner",
+      "camera": {
+        "center": [
+          -20.0,
+          32.0
+        ],
+        "span": 150
+      },
+      "location": [
+        -80.36,
+        25.82
+      ],
+      "beats": [
+        {
+          "say": "Tonight, Trump and China's Xi Jinping meet for dinner at Doral, their fourth meeting this year, with their trade truce due to run out on January the tenth.",
+          "sub": "Trump and Xi, [round 4]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Doral",
+              "sub": "Trump–Xi dinner",
+              "at": [
+                -80.36,
+                25.82
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Beijing",
+              "sub": "Xi Jinping",
+              "at": [
+                116.4,
+                39.9
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "arc",
+              "from": [
+                116.4,
+                39.9
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "photo",
+              "path": "img/xi.jpg",
+              "archive": "Doral, Florida",
+              "title": "Xi Jinping and Donald Trump",
+              "place": "G20 Leaders' Summit",
+              "tag": "Dinner tonight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "India and US sign trade deal",
+      "camera": {
+        "center": [
+          -5.0,
+          28.0
+        ],
+        "span": 160
+      },
+      "location": [
+        77.21,
+        28.61
+      ],
+      "beats": [
+        {
+          "say": "India and the United States have signed an interim trade deal at the summit, aiming to more than double trade between them to five hundred billion dollars a year by twenty thirty.",
+          "sub": "Target: [$500 billion]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "New Delhi",
+              "sub": "Narendra Modi",
+              "at": [
+                77.21,
+                28.61
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                77.21,
+                28.61
+              ],
+              "to": [
+                -80.36,
+                25.82
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "photo",
+              "path": "img/modi.jpg",
+              "archive": "Doral, Florida",
+              "title": "Narendra Modi and Donald Trump",
+              "place": "Trade deal signing",
+              "tag": "G20 summit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Gansu earthquake kills 62",
+      "camera": {
+        "center": [
+          104.5,
+          36.0
+        ],
+        "span": 14
+      },
+      "location": [
+        105.05,
+        35.69
+      ],
+      "beats": [
+        {
+          "say": "In China, an earthquake has killed at least sixty-two people in the north-west.",
+          "sub": "[62] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN"
+            },
+            {
+              "type": "label",
+              "text": "CHINA",
+              "at": [
+                100.0,
+                34.0
+              ],
+              "delay": 0.9
+            },
+            {
+              "type": "ring",
+              "at": [
+                105.05,
+                35.69
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Huining",
+              "sub": "Gansu province",
+              "at": [
+                105.05,
+                35.69
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/quake.jpg",
+              "archive": "Huining, Gansu",
+              "title": "Rescue workers",
+              "place": "Gansu province, China",
+              "tag": "62 killed"
+            }
+          ]
+        },
+        {
+          "say": "It struck Gansu province before dawn on Monday, bringing down homes, and survivors now face freezing temperatures.",
+          "sub": "Struck at [5:13 a.m.]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Magnitude 5.8",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "50 miners trapped in India",
+      "camera": {
+        "center": [
+          86.5,
+          23.5
+        ],
+        "span": 9
+      },
+      "location": [
+        86.98,
+        23.68
+      ],
+      "beats": [
+        {
+          "say": "In eastern India, rescue teams are racing to reach around fifty coal miners trapped underground after an explosion late on Sunday.",
+          "sub": "[50] miners trapped",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "label",
+              "text": "WEST BENGAL",
+              "at": [
+                88.0,
+                22.6
+              ],
+              "delay": 0.9,
+              "size": 22
+            },
+            {
+              "type": "ring",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Asansol",
+              "sub": "Chinakuri mine",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/mine.jpg",
+              "archive": "Asansol, West Bengal",
+              "title": "Chinakuri No. 3 mine",
+              "place": "West Bengal, India",
+              "tag": "Rescue under way"
+            }
+          ]
+        },
+        {
+          "say": "At least one person has died, and thirty-six hours on, there's been no contact with the trapped men.",
+          "sub": "[No contact] in 36 hours",
+          "show": [
+            {
+              "type": "stat",
+              "value": "36",
+              "from": 0,
+              "caption": "Hours without contact",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Colombia",
+      "title": "Massacre at a party in Colombia",
+      "camera": {
+        "center": [
+          -75.0,
+          4.0
+        ],
+        "span": 12
+      },
+      "location": [
+        -76.31,
+        3.22
+      ],
+      "beats": [
+        {
+          "say": "In Colombia, gunmen burst into a house where young people had gathered for a party, and opened fire, killing at least thirteen.",
+          "sub": "At least [13] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "COL"
+            },
+            {
+              "type": "ring",
+              "at": [
+                -76.31,
+                3.22
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "pin",
+              "name": "Padilla",
+              "sub": "Cauca",
+              "at": [
+                -76.31,
+                3.22
+              ],
+              "delay": 1.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Brazil",
+      "title": "Chief Raoni dies at 94",
+      "camera": {
+        "center": [
+          -52.0,
+          -12.0
+        ],
+        "span": 30
+      },
+      "location": [
+        -53.0,
+        -10.5
+      ],
+      "beats": [
+        {
+          "say": "And Raoni Metuktire, the Amazon chief who took the fight to save the rainforest to the world, has died at an estimated age of ninety-four.",
+          "sub": "Chief Raoni, [aged 94]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BRA"
+            },
+            {
+              "type": "label",
+              "text": "AMAZON",
+              "at": [
+                -60.0,
+                -5.0
+              ],
+              "delay": 0.9,
+              "size": 24
+            },
+            {
+              "type": "photo",
+              "path": "img/raoni.jpg",
+              "archive": "Archive",
+              "title": "Raoni Metuktire",
+              "place": "Kayapo chief, Brazil",
+              "tag": "Died aged 94"
+            }
+          ]
+        },
+        {
+          "say": "He became famous campaigning alongside the singer Sting in the nineteen eighties.",
+          "sub": "Campaigned with [Sting]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Defender of the Amazon",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

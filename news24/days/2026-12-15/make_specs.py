@@ -291,6 +291,7 @@ short = dict(base, intro={"say": "Here's what happened in the world in the last 
              voiceover="voiceover.mp3", stories=build(True), outro={"say": "Follow for everyday news."})
 json.dump(short, open(f"{D}/spec.json", "w"), indent=2, ensure_ascii=False)
 variant(f"{D}/spec.json", f"{D}/spec-captions.json")  # second short: Anton captions + else-paris track
+variant(f"{D}/spec.json", f"{D}/spec-captions2.json", "karaoke")  # third short: karaoke captions + broken-heart track
 long = dict(base, intro={"say": "Welcome to World in 24h. Here's what happened in the world in the last 24 hours, from Putin's message to the G20 to an earthquake in China."},
             voiceover="voiceover-long.mp3", cta="SUBSCRIBE", stories=build(False),
             outro={"say": "That's the world in the last 24 hours. Subscribe for your daily world briefing."})

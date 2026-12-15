@@ -8,15 +8,18 @@ description: Make today's "World in 24h" vertical news video (satellite globe + 
 Everything lives in `news24/`. The engine renders a 720x1280 30fps MP4 from a JSON spec.
 Read `news24/README.md` for the full spec format before writing one.
 
-## Shorts: always TWO versions (from 15 Dec 2026, the user's standing rule; overrides below)
-Every short is delivered twice, from the same voiceover and spec:
-1. `world-in-24h-<date>.mp4`: old style. Captions on the intro line only, no music.
-2. `world-in-24h-<date>-captions.mp4`: the same video with Reels-style captions the whole time
-   (user's reference video, 15 Dec: white sentence-case TikTok Sans, thin dark outline, the
-   spoken word in bold, 1-2 lines in the upper part of the frame; settings in
-   `engine/captions_variant.py` STYLE) and the track `assets/music/else-paris.mp3` under the voice.
-   Build it with `captions_variant.variant(spec.json, spec-captions.json)`, render with
-   `--voiceover`, and compress the `-music.mp4` output.
+## Shorts: always THREE versions (from 15 Dec 2026, the user's standing rule; overrides below)
+Every short is delivered as the original plus two clones, from the same voiceover and spec:
+1. `world-in-24h-<date>.mp4`: original, old style. Caption on the intro line only, no music.
+2. `world-in-24h-<date>-captions.mp4`: clone 1, Reels-style captions the whole time (white
+   sentence-case TikTok Sans, thin outline, spoken word bold, 1-2 lines, upper frame) and the
+   track `assets/music/else-paris.mp3`. Spec: `variant(spec.json, spec-captions.json, "reels")`.
+3. `world-in-24h-<date>-captions2.mp4`: clone 2, karaoke captions (one line of Inter SemiBold
+   revealed word by word: upcoming words grey, spoken white, numbers and key verbs red) and the
+   track `assets/music/a_good_man_with_a_broken_heart.mp3`.
+   Spec: `variant(spec.json, spec-captions2.json, "karaoke")`.
+Styles live in `engine/captions_variant.py` STYLES. Render each clone spec with `--voiceover`,
+then compress its `-music.mp4` output. Send all three.
 Latest format (15 Dec): one ~2-minute short + one 16:9 long (7–8 min), Follow outro on the short.
 
 ## Shorts format (14 Dec 2026, superseded by the rule above)

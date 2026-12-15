@@ -443,12 +443,18 @@ def caption_patch_styled(text, active):
         img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
         hl = st.get("highlight", "#FFD23F")
+        fut = st.get("future")          # karaoke: words not yet spoken in this colour
+        keys = st.get("keys")           # regex of key words drawn in key_color once spoken
         for li, ln in enumerate(lines):
             x = (w - lw[li]) / 2
             for i in ln:
                 on = i == active
-                d.text((x, stroke + 4 + li * lh), words[i], font=fa if on else f,
-                       fill=hl if on else (255, 255, 255),
+                col = hl if on else (255, 255, 255)
+                if fut:
+                    col = (255, 255, 255) if i <= active else fut
+                    if keys and i <= active and re.fullmatch(keys, re.sub(r"[^\w'-]", "", words[i]).lower()):
+                        col = st.get("key_color", "#E3262F")
+                d.text((x, stroke + 4 + li * lh), words[i], font=fa if on else f, fill=col,
                        stroke_width=stroke, stroke_fill=(0, 0, 0))
                 x += ws[i] + sp
         return shadowed(img, st.get("shadow", 6), 220)

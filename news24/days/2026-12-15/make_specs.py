@@ -62,7 +62,7 @@ stories = [
        "[Christmas] ceasefire", hl("UKR"), badge("24–26 December", 0.5), S=True),
   beat("Kyiv and Moscow have now confirmed three forty-eight-hour truces over the holidays, including one for Orthodox Christmas in January. France's Emmanuel Macron proposed turning them into a permanent armistice.",
        "Three [48-hour] truces", stat("3", "Holiday truces", 0.5), badge("Macron: make it permanent", 1.0)),
-  beat("Volodymyr Zelensky, who was not invited to the summit, said this is an opportunity to talk more broadly about peace.",
+  beat("Volodymyr Zelensky, who was not at the summit, said this is an opportunity to talk more broadly about peace.",
        "A chance for [peace]?", pin("Kyiv", "Zelensky", KYIV, 0.5)),
  ),
  story("Europe · Belarus", "Biggest prisoner swap of the war", {"center": [30.0, 52.5], "span": 18}, MINSK,

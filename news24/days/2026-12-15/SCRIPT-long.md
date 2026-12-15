@@ -17,7 +17,7 @@ Read it top to bottom at your normal pace (target 7–8 minutes). Long pauses be
 6. The leaders of Germany, France, Italy and Canada made the same call.
 7. Trump announced a new Christmas ceasefire in Ukraine, from December the twenty-fourth to the twenty-sixth.
 8. Kyiv and Moscow have now confirmed three forty-eight-hour truces over the holidays, including one for Orthodox Christmas in January. France's Emmanuel Macron proposed turning them into a permanent armistice.
-9. Volodymyr Zelensky, who was not invited to the summit, said this is an opportunity to talk more broadly about peace.
+9. Volodymyr Zelensky, who was not at the summit, said this is an opportunity to talk more broadly about peace.
 
 **BELARUS**
 10. Russia and Ukraine are carrying out their biggest prisoner exchange of the war, today and tomorrow, in Belarus.

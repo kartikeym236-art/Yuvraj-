@@ -579,15 +579,5 @@
   ],
   "outro": {
     "say": "Follow for everyday news."
-  },
-  "captions": true,
-  "caption_y": 0.895,
-  "caption_style": {
-    "font": "Anton-Regular.ttf",
-    "size": 64,
-    "upper": true,
-    "highlight": "#FFD23F",
-    "stroke": 5
-  },
-  "music": "/home/user/Yuvraj-/news24/assets/music/else-paris.mp3"
+  }
 }

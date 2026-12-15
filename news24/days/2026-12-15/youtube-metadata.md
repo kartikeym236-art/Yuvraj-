@@ -1,9 +1,9 @@
 # YouTube metadata — 15 December 2026 (long video)
 
 ## Title (pick one)
-1. Putin Addresses Trump's G20, India–US Trade Deal, China Earthquake & More | World in 24 Hours (15 Dec 2026)
+1. Putin Addresses Trump's G20, India–US Trade Deal, China Quake & More | World in 24 Hours (15 Dec)
 2. Putin Speaks to the G20, 62 Killed in China Quake, 50 Miners Trapped in India | World News 15 Dec
-3. The World in 24 Hours: G20 Christmas Ceasefire, $500bn India–US Deal, Gansu Quake | 15 December 2026
+3. The World in 24 Hours: G20 Christmas Ceasefire, $500bn India–US Deal, Gansu Quake | 15 Dec 2026
 
 ## Description
 Putin addresses Trump's G20 summit by video and says Moscow is open to peace, Trump announces a Christmas ceasefire in Ukraine, India and the US sign a $500 billion trade deal, and an earthquake kills at least 62 people in China's Gansu province. Here's everything that happened in the world in the last 24 hours, in 7 minutes, on a satellite globe.

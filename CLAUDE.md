@@ -309,3 +309,13 @@ including projects with {"watermark": false} where remove_marks.py isn't run.
 Every reel: speed 1.08x and pauses between words/sentences capped at 0.11 s (the user's range is
 0.10-0.12). These are now the make_video.py reel defaults; don't put "speed" or "max_gap" in a new
 reel's settings.json unless the user asks for a different value.
+
+## Twin reels: Brian original + Adam clone (user, Dec 17 2026; the pipeline for future reels)
+
+The user sends one Brian voiceover file and one Adam voiceover file, each holding ALL the scripts back to
+back in order. Align the whole file against the joined scripts (--align-only in a scratch project) and cut
+between the last "along" of one reel and the first word of the next. Each reel gets two projects:
+- projects/<name>: Brian, yellow lowercase captions (reference look), music/paris.mp3 from the start.
+- projects/<name>_adam: Adam, same images and scenes.json, {"caption_color": "white"},
+  music/experience.mp3 with {"music": 103} (its first big spike is at ~111 s, so it hits about 8 s in).
+Both: watermark false after remove_marks.py, grade null, speech_check false. Example: projects/geo301(+_adam).

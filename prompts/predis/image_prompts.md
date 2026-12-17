@@ -1,200 +1,161 @@
-# Predis.ai sponsored reel: image prompts and shot list
+# Predis.ai sponsored reel: image prompts ('52!' creamy stick-figure style, 18 images)
 
-Generate each image as a square (1:1). Lines marked SCREEN RECORDING are filmed in Predis (no image needed).
+Each prompt is complete on its own. Lines marked SCREEN RECORDING are filmed in Predis, no image needed.
 
-## 01  ·  "This soda can"
+---
 
-```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads. NO people unless described.
-
-Scene: Close-up of a single bright pastel soda can on a white table, dramatic spotlight, tiny sparkles around it.
-```
-
-## 02  ·  "just became 30 ads."
+### 1. "This soda can"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads. NO people unless described.
-
-Scene: The soda can photo exploding into thirty colourful social-media style poster cards flying out like a deck of cards.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A single small soda can standing on a flat rock in a quiet meadow, a stick figure kneeling beside it holding up a phone to photograph it. No text or letters anywhere in the image.
 ```
 
-## 03  ·  "Explained:"
+### 2. "just became 30 ads."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: THE ANALYST at a glowing chalkboard in a cosy studio, turning to the viewer with a curious grin.
-THE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. The same soda can on the rock with thirty small blank paper posters fluttering up around it into the sky like leaves. A small hand-lettered label reading "30" in thin dark-charcoal pencil, and no other text anywhere in the image.
 ```
 
-## 04  ·  "how small brands"
+### 3. "Explained:"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads. NO people unless described.
-
-Scene: A row of tiny colourful shopfronts on a street: a bakery, a soda shop, a candle store, a plant shop, warm morning light.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A stick figure standing beside a small easel on a hilltop, turning to look at the viewer with a curious face. No text or letters anywhere in the image.
 ```
 
-## 05  ·  "are beating the big ones on Instagram."
+### 4. "how small brands"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: A tiny shopkeeper on a stool arm-wrestling a giant suited corporate robot on a table, and winning.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A row of tiny hand-drawn market stalls along a sandy path by the sea: a bakery stall, a soda stall, a candle stall, a plant stall. No text or letters anywhere in the image.
 ```
 
-## 06  ·  "Big brands post every single day."
+### 5. "are beating the big ones on Instagram."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: A huge glass office with a large team of designers at long desks, screens everywhere, posters rolling off printers.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A tiny stick figure on a hill pushing over a giant tall stone tower, the tower tipping. No text or letters anywhere in the image.
 ```
 
-## 07  ·  "They've got designers, editors,"
+### 6. "Big brands post every single day."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: Three busy creatives with full heads of hair: one at a drawing tablet, one at a video timeline, one holding a camera.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A huge stone building on a far hill with dozens of small paper posters flying out of its windows every direction. No text or letters anywhere in the image.
 ```
 
-## 08  ·  "a whole team."
+### 7. "They've got designers, editors,"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: Wide shot of a crowded marketing war room with sticky notes and big screens.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. Three stick figures on a meadow: one drawing on a big sketch pad, one cutting a long film strip with scissors, one holding an old camera. No text or letters anywhere in the image.
 ```
 
-## 09  ·  "But the guy running a soda shop?"
+### 8. "a whole team."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: A young shop owner with messy dark hair in a green apron behind the counter of a small soda shop, looking at the viewer.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A big crowd of busy stick figures carrying paper posters across a field like a line of ants. No text or letters anywhere in the image.
 ```
 
-## 10  ·  "It's just him,"
+### 9. "But the guy running a soda shop?"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: The shop owner alone, sweeping the floor with one hand and holding a phone in the other.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A single stick figure in a small apron standing behind a little wooden soda stall on the beach, looking at the viewer. No text or letters anywhere in the image.
 ```
 
-## 11  ·  "his phone,"
+### 10. "It's just him,"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: Close-up of his hand holding a cracked phone, battery icon nearly empty (no text).
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. The same stick figure alone at his stall, sweeping the sand with a broom in one hand. No text or letters anywhere in the image.
 ```
 
-## 12  ·  "and zero time."
+### 11. "his phone,"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads. NO people unless described.
-
-Scene: A wall clock with hands spinning in a blur above a counter piled with boxes.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. Close-up of the stick figure's thin hand holding a small phone with a nearly empty battery drawn on it. No text or letters anywhere in the image.
 ```
 
-## 13  ·  "So his page goes quiet."
+### 12. "and zero time."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads. NO people unless described.
-
-Scene: A phone lying face-up on a dusty counter showing an empty grey profile grid (no readable text), a cobweb on its corner.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A big old clock lying in the sand with its hands spinning in a blur, the stick figure running past it carrying boxes. No text or letters anywhere in the image.
 ```
 
-## 14  ·  "Here's what smart owners do now."
+### 13. "So his page goes quiet."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: THE ANALYST leaning in toward the viewer, one finger raised, a small spark of light beside him.
-THE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. The stick figure's small stall empty and quiet at dusk, a lone phone lying in the sand showing a blank screen, a small cobweb on it. No text or letters anywhere in the image.
 ```
 
-## 15  ·  "They paste their website into Predis.ai,"
+### 14. "Here's what smart owners do now."
+
+```
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A stick figure on a hilltop raising one finger with a knowing smile, looking at the viewer. No text or letters anywhere in the image.
+```
+
+### 15. "They paste their website into Predis.ai,"
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 16  ·  "and it learns the brand on its own:"
+### 16. "and it learns the brand on its own:"
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 17  ·  "the real photos,"
+### 17. "the real photos,"
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 18  ·  "the colours,"
+### 18. "the colours,"
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 19  ·  "the products."
+### 19. "the products."
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 20  ·  "Then it plans a whole month"
+### 20. "Then it plans a whole month"
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 21  ·  "right in a content calendar."
+### 21. "right in a content calendar."
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 22  ·  "Tap any day."
+### 22. "Tap any day."
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 23  ·  "Boom, a product ad."
+### 23. "Boom, a product ad."
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 24  ·  "Next one, a carousel."
+### 24. "Next one, a carousel."
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 25  ·  "This one's a video."
+### 25. "This one's a video."
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 26  ·  "Same photos, same brand,"
+### 26. "Same photos, same brand,"
 
 SCREEN RECORDING (see shot list in brief.md)
 
-## 27  ·  "a month of posts in minutes."
+### 27. "a month of posts in minutes."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: The shop owner grinning, holding up his phone, a line of customers now queuing outside his little soda shop.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. The soda-stall stick figure smiling, holding up his phone, a small line of stick-figure customers queuing at his stall on the beach. No text or letters anywhere in the image.
 ```
 
-## 28  ·  "Comment PREDIS below"
+### 28. "Comment PREDIS below"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: THE ANALYST pointing down toward the bottom of the frame, smiling at the viewer.
-THE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A smiling stick figure on a meadow pointing down toward the bottom of the frame at a small speech bubble. A small hand-lettered label reading "PREDIS" in thin dark-charcoal pencil, and no other text anywhere in the image.
 ```
 
-## 29  ·  "and I'll send you the link."
+### 29. "and I'll send you the link."
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: THE ANALYST holding a phone toward the viewer, a glowing paper-plane icon flying out of it.
-THE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A stick figure on a hill throwing a folded paper plane toward the viewer, the plane gliding over the grass. No text or letters anywhere in the image.
 ```
 
-## 30  ·  "You can try it free for three days!"
+### 30. "You can try it free for three days!"
 
 ```
-Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.
-
-Scene: THE ANALYST giving a thumbs-up next to a big glowing gift box with a ribbon.
-THE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt.
+Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. A stick figure giving a thumbs-up beside a small wrapped gift box on the grass. A small hand-lettered label reading "3 days free" in thin dark-charcoal pencil, and no other text anywhere in the image.
 ```

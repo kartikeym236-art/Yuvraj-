@@ -1,42 +1,36 @@
-STYLE=("Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.")
-NOP=" NO people unless described."
-A="\nTHE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt."
+exec(open('../batch29/build.py').read().split('FOLLOW=')[0].split('import re,sys')[1].replace('sys.path.insert(0,str(HERE.parent/\'batch28\'))','').replace('HERE=Path(__file__).parent','') if False else '')
+STYLE=("Hand-drawn storybook stick-figure doodle illustration on a smooth, plain, soft creamy off-white background with a creamy theme, "
+ "with no paper grain, no texture noise and no speckles. No title and no heading anywhere in the image. Characters are simple thin-line stick figures "
+ "drawn with a very thin, delicate dark-charcoal line, with round pale cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a "
+ "small tuft of hair strands on top. A soft painterly natural outdoor scene (beaches, meadows, hills, oceans, sky) with a very weak, subtle, muted and "
+ "desaturated palette: pale sage green, dusty gray-blue, light sand, soft cream and faded beige. Low saturation, low contrast, low brightness, soft and "
+ "quiet, no flash, no glow, no sparkles, no strong or vivid colors, no harsh shadows. Light pencil-sketch shading. Calm, curious, thoughtful mood. No watermark. ")
+NOTEXT=" No text or letters anywhere in the image."
+lab=lambda t:f' A small hand-lettered label reading "{t}" in thin dark-charcoal pencil, and no other text anywhere in the image.'
+SR=None
 S=[
-("This soda can","Close-up of a single bright pastel soda can on a white table, dramatic spotlight, tiny sparkles around it.",0),
-("just became 30 ads.","The soda can photo exploding into thirty colourful social-media style poster cards flying out like a deck of cards.",0),
-("Explained:","THE ANALYST at a glowing chalkboard in a cosy studio, turning to the viewer with a curious grin."+A,1),
-("how small brands","A row of tiny colourful shopfronts on a street: a bakery, a soda shop, a candle store, a plant shop, warm morning light.",0),
-("are beating the big ones on Instagram.","A tiny shopkeeper on a stool arm-wrestling a giant suited corporate robot on a table, and winning.",1),
-("Big brands post every single day.","A huge glass office with a large team of designers at long desks, screens everywhere, posters rolling off printers.",1),
-("They've got designers, editors,","Three busy creatives with full heads of hair: one at a drawing tablet, one at a video timeline, one holding a camera.",1),
-("a whole team.","Wide shot of a crowded marketing war room with sticky notes and big screens.",1),
-("But the guy running a soda shop?","A young shop owner with messy dark hair in a green apron behind the counter of a small soda shop, looking at the viewer.",1),
-("It's just him,","The shop owner alone, sweeping the floor with one hand and holding a phone in the other.",1),
-("his phone,","Close-up of his hand holding a cracked phone, battery icon nearly empty (no text).",1),
-("and zero time.","A wall clock with hands spinning in a blur above a counter piled with boxes.",0),
-("So his page goes quiet.","A phone lying face-up on a dusty counter showing an empty grey profile grid (no readable text), a cobweb on its corner.",0),
-("Here's what smart owners do now.","THE ANALYST leaning in toward the viewer, one finger raised, a small spark of light beside him."+A,1),
-("They paste their website into Predis.ai,",None,0),
-("and it learns the brand on its own:",None,0),
-("the real photos,",None,0),
-("the colours,",None,0),
-("the products.",None,0),
-("Then it plans a whole month",None,0),
-("right in a content calendar.",None,0),
-("Tap any day.",None,0),
-("Boom, a product ad.",None,0),
-("Next one, a carousel.",None,0),
-("This one's a video.",None,0),
-("Same photos, same brand,",None,0),
-("a month of posts in minutes.","The shop owner grinning, holding up his phone, a line of customers now queuing outside his little soda shop.",1),
-("Comment PREDIS below","THE ANALYST pointing down toward the bottom of the frame, smiling at the viewer."+A,1),
-("and I'll send you the link.","THE ANALYST holding a phone toward the viewer, a glowing paper-plane icon flying out of it."+A,1),
-("You can try it free for three days!","THE ANALYST giving a thumbs-up next to a big glowing gift box with a ribbon."+A,1),
+("This soda can","A single small soda can standing on a flat rock in a quiet meadow, a stick figure kneeling beside it holding up a phone to photograph it.",""),
+("just became 30 ads.","The same soda can on the rock with thirty small blank paper posters fluttering up around it into the sky like leaves.",lab("30")),
+("Explained:","A stick figure standing beside a small easel on a hilltop, turning to look at the viewer with a curious face.",""),
+("how small brands","A row of tiny hand-drawn market stalls along a sandy path by the sea: a bakery stall, a soda stall, a candle stall, a plant stall.",""),
+("are beating the big ones on Instagram.","A tiny stick figure on a hill pushing over a giant tall stone tower, the tower tipping.",""),
+("Big brands post every single day.","A huge stone building on a far hill with dozens of small paper posters flying out of its windows every direction.",""),
+("They've got designers, editors,","Three stick figures on a meadow: one drawing on a big sketch pad, one cutting a long film strip with scissors, one holding an old camera.",""),
+("a whole team.","A big crowd of busy stick figures carrying paper posters across a field like a line of ants.",""),
+("But the guy running a soda shop?","A single stick figure in a small apron standing behind a little wooden soda stall on the beach, looking at the viewer.",""),
+("It's just him,","The same stick figure alone at his stall, sweeping the sand with a broom in one hand.",""),
+("his phone,","Close-up of the stick figure's thin hand holding a small phone with a nearly empty battery drawn on it.",""),
+("and zero time.","A big old clock lying in the sand with its hands spinning in a blur, the stick figure running past it carrying boxes.",""),
+("So his page goes quiet.","The stick figure's small stall empty and quiet at dusk, a lone phone lying in the sand showing a blank screen, a small cobweb on it.",""),
+("Here's what smart owners do now.","A stick figure on a hilltop raising one finger with a knowing smile, looking at the viewer.",""),
+]+[(l,SR,"") for l in ["They paste their website into Predis.ai,","and it learns the brand on its own:","the real photos,","the colours,","the products.","Then it plans a whole month","right in a content calendar.","Tap any day.","Boom, a product ad.","Next one, a carousel.","This one's a video.","Same photos, same brand,"]]+[
+("a month of posts in minutes.","The soda-stall stick figure smiling, holding up his phone, a small line of stick-figure customers queuing at his stall on the beach.",""),
+("Comment PREDIS below","A smiling stick figure on a meadow pointing down toward the bottom of the frame at a small speech bubble.",lab("PREDIS")),
+("and I'll send you the link.","A stick figure on a hill throwing a folded paper plane toward the viewer, the plane gliding over the grass.",""),
+("You can try it free for three days!","A stick figure giving a thumbs-up beside a small wrapped gift box on the grass.",lab("3 days free")),
 ]
-out=["# Predis.ai sponsored reel: image prompts and shot list\n\nGenerate each image as a square (1:1). Lines marked SCREEN RECORDING are filmed in Predis (no image needed).\n"]
-for i,(l,sc,p) in enumerate(S,1):
-    if sc is None: out.append('## %02d  ·  "%s"\n\nSCREEN RECORDING (see shot list in brief.md)\n'%(i,l)); continue
-    out.append('## %02d  ·  "%s"\n\n```\n%s%s\n\nScene: %s\n```\n'%(i,l,STYLE,"" if p else NOP,sc))
+out=["# Predis.ai sponsored reel: image prompts ('52!' creamy stick-figure style, %d images)\n\nEach prompt is complete on its own. Lines marked SCREEN RECORDING are filmed in Predis, no image needed.\n\n---\n"%sum(1 for x in S if x[1])]
+for i,(l,d,x) in enumerate(S,1):
+    if d is None: out.append(f'### {i}. "{l}"\n\nSCREEN RECORDING (see shot list in brief.md)\n'); continue
+    out.append(f'### {i}. "{l}"\n\n```\n{STYLE}{d}{x or NOTEXT}\n```\n')
 open('image_prompts.md','w').write("\n".join(out))
-open('voiceover.txt','w').write(" ".join(l for l,_,_ in S)+"\n")
-print(len(S), sum(1 for x in S if x[1]))

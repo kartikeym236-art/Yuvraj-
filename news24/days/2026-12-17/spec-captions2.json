@@ -1,0 +1,682 @@
+{
+  "date_label": "Thursday, 17 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover.mp3",
+  "stories": [
+    {
+      "kicker": "Asia · Philippines",
+      "title": "Sara Duterte removed from office",
+      "camera": {
+        "center": [
+          121.5,
+          13.0
+        ],
+        "span": 16
+      },
+      "location": [
+        120.98,
+        14.6
+      ],
+      "beats": [
+        {
+          "say": "In the Philippines, Vice President Sara Duterte has been convicted by the Senate in her impeachment trial, and removed from office.",
+          "sub": "VP [convicted]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PHL"
+            },
+            {
+              "type": "pin",
+              "name": "Manila",
+              "sub": "Senate impeachment court",
+              "at": [
+                120.98,
+                14.6
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/duterte.jpg",
+              "archive": "Manila, Philippines",
+              "title": "Sara Duterte",
+              "place": "Vice President",
+              "tag": "Convicted",
+              "focus": [
+                0.47,
+                0.28
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Fifteen senators voted guilty, one more than needed, on charges that she amassed wealth she could not explain.",
+          "sub": "[15] votes to convict",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "15",
+                  "Guilty"
+                ],
+                [
+                  "14",
+                  "Needed"
+                ]
+              ],
+              "footer": "Senate verdict",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        },
+        {
+          "say": "She is now banned from public office for life, ending her plans to run for president in twenty twenty-eight.",
+          "sub": "Banned [for life]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "No 2028 presidential run",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Trump vetoes Epstein files bill",
+      "camera": {
+        "center": [
+          -85.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the United States, Donald Trump has vetoed a bill to force the release of more Epstein files, just twenty minutes before it would have become law.",
+          "sub": "Epstein bill [vetoed]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "White House",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/trump.jpg",
+              "archive": "Washington, DC",
+              "title": "Donald Trump",
+              "place": "US President",
+              "tag": "Veto",
+              "focus": [
+                0.53,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The bill passed Congress almost unanimously, and the House is expected to vote to override the veto today.",
+          "sub": "Passed [419–4]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "419",
+                  "Yes"
+                ],
+                [
+                  "4",
+                  "No"
+                ]
+              ],
+              "footer": "House vote",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Golan Heights",
+      "title": "UN peacekeepers killed",
+      "camera": {
+        "center": [
+          36.2,
+          33.2
+        ],
+        "span": 7
+      },
+      "location": [
+        35.85,
+        33.32
+      ],
+      "beats": [
+        {
+          "say": "In the Golan Heights, an Israeli artillery shell hit a United Nations position near Mount Hermon, killing four peacekeepers from Nepal and wounding twelve.",
+          "sub": "[4] peacekeepers killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SYR"
+            },
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "GOLAN HEIGHTS",
+              "at": [
+                36.6,
+                32.9
+              ],
+              "delay": 0.9,
+              "size": 20
+            },
+            {
+              "type": "ring",
+              "at": [
+                35.85,
+                33.32
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Mount Hermon",
+              "sub": "UN position",
+              "at": [
+                35.85,
+                33.32
+              ],
+              "delay": 1.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Strikes kill eight in Ukraine",
+      "camera": {
+        "center": [
+          33.5,
+          49.5
+        ],
+        "span": 16
+      },
+      "location": [
+        35.14,
+        47.84
+      ],
+      "beats": [
+        {
+          "say": "In Ukraine, Russian strikes killed at least eight people, four in the Zaporizhzhia region, including a child, and four in the Kharkiv region.",
+          "sub": "[8] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "ring",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Zaporizhzhia",
+              "sub": "4 killed",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "ring",
+              "at": [
+                36.23,
+                49.99
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "pin",
+              "name": "Kharkiv",
+              "sub": "4 killed",
+              "at": [
+                36.23,
+                49.99
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "It comes after the largest prisoner swap of the war, with more than two thousand prisoners exchanged in two days.",
+          "sub": "[2,004] prisoners swapped",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BLR",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Minsk",
+              "sub": "Belarus",
+              "at": [
+                27.56,
+                53.9
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "photo",
+              "path": "img/swap.jpg",
+              "archive": "Belarus–Ukraine border",
+              "title": "Freed Ukrainian prisoner",
+              "place": "Largest swap of the war",
+              "tag": "2,004 freed",
+              "focus": [
+                0.48,
+                0.42
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "India and EU sign trade deal",
+      "camera": {
+        "center": [
+          40.0,
+          38.0
+        ],
+        "span": 90
+      },
+      "location": [
+        4.35,
+        50.85
+      ],
+      "beats": [
+        {
+          "say": "India and the European Union have signed a free trade deal in Brussels, ending almost two decades of talks.",
+          "sub": "India–EU [deal signed]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "pin",
+              "name": "Brussels",
+              "sub": "EU–India summit",
+              "at": [
+                4.35,
+                50.85
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "New Delhi",
+              "sub": "Narendra Modi",
+              "at": [
+                77.21,
+                28.61
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "arc",
+              "from": [
+                77.21,
+                28.61
+              ],
+              "to": [
+                4.35,
+                50.85
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "photo",
+              "path": "img/modi.jpg",
+              "archive": "Brussels, Belgium",
+              "title": "Von der Leyen, Modi and Costa",
+              "place": "EU–India summit",
+              "tag": "Deal signed",
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "zoom": 0.42
+            }
+          ]
+        },
+        {
+          "say": "Ursula von der Leyen called it the mother of all deals. It covers a market of nearly two billion people and about a quarter of the world's economy.",
+          "sub": "'Mother of all [deals]'",
+          "show": [
+            {
+              "type": "stat",
+              "value": "2",
+              "from": 0,
+              "caption": "Billion people covered",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gulf",
+      "title": "Four tankers ablaze in Hormuz",
+      "camera": {
+        "center": [
+          52.5,
+          27.5
+        ],
+        "span": 14
+      },
+      "location": [
+        56.4,
+        26.55
+      ],
+      "beats": [
+        {
+          "say": "In the Gulf, Iran says four oil tankers are on fire in the Strait of Hormuz after explosions.",
+          "sub": "[4] tankers on fire",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN"
+            },
+            {
+              "type": "highlight",
+              "country": "OMN",
+              "fill": 0.2
+            },
+            {
+              "type": "label",
+              "text": "STRAIT OF HORMUZ",
+              "at": [
+                56.6,
+                25.6
+              ],
+              "delay": 0.9,
+              "size": 20
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.4,
+                26.55
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Hormuz",
+              "sub": "Tankers ablaze",
+              "at": [
+                56.4,
+                26.55
+              ],
+              "delay": 1.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Mine blast toll rises to 33",
+      "camera": {
+        "center": [
+          86.5,
+          23.5
+        ],
+        "span": 9
+      },
+      "location": [
+        86.98,
+        23.68
+      ],
+      "beats": [
+        {
+          "say": "In eastern India, the death toll from a coal mine explosion in West Bengal has risen to thirty-three.",
+          "sub": "[33] dead",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "label",
+              "text": "WEST BENGAL",
+              "at": [
+                88.0,
+                22.6
+              ],
+              "delay": 0.9,
+              "size": 22
+            },
+            {
+              "type": "ring",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 1.1
+            },
+            {
+              "type": "pin",
+              "name": "Asansol",
+              "sub": "Chinakuri mine",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 1.3
+            },
+            {
+              "type": "photo",
+              "path": "img/mine.jpg",
+              "archive": "Asansol, West Bengal",
+              "title": "Chinakuri No. 3 mine",
+              "place": "West Bengal, India",
+              "tag": "33 dead",
+              "focus": [
+                0.6,
+                0.6
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Nearly thirty miners are still trapped underground, and hopes of finding survivors are fading.",
+          "sub": "[~30] still trapped",
+          "show": [
+            {
+              "type": "stat",
+              "value": "30",
+              "from": 0,
+              "caption": "Miners still trapped",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Nigeria",
+      "title": "Nigeria plunged into darkness",
+      "camera": {
+        "center": [
+          8.0,
+          9.0
+        ],
+        "span": 14
+      },
+      "location": [
+        7.49,
+        9.07
+      ],
+      "beats": [
+        {
+          "say": "Nigeria has been hit by a nationwide blackout after its national power grid collapsed, affecting more than two hundred and forty million people.",
+          "sub": "[240 million] without power",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "NGA"
+            },
+            {
+              "type": "pin",
+              "name": "Abuja",
+              "sub": "Capital",
+              "at": [
+                7.49,
+                9.07
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Lagos",
+              "sub": "Biggest city",
+              "at": [
+                3.38,
+                6.52
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "photo",
+              "path": "img/nigeria.jpg",
+              "archive": "Nigeria",
+              "title": "Blackout",
+              "place": "Nationwide grid collapse",
+              "tag": "240m affected",
+              "focus": [
+                0.4,
+                0.4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Wales",
+      "title": "Banksy confirms Newport mural",
+      "camera": {
+        "center": [
+          -3.0,
+          51.6
+        ],
+        "span": 6
+      },
+      "location": [
+        -3.0,
+        51.59
+      ],
+      "beats": [
+        {
+          "say": "And Banksy has confirmed that a new mural in Newport, in Wales, is his work.",
+          "sub": "It's a [Banksy]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "Newport",
+              "sub": "Skinner Street",
+              "at": [
+                -3.0,
+                51.59
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/banksy.jpg",
+              "archive": "Newport, Wales",
+              "title": "The Office Party",
+              "place": "By Banksy",
+              "tag": "Confirmed",
+              "focus": [
+                0.5,
+                0.5
+              ],
+              "zoom": 0.75
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

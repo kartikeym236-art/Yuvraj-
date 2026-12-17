@@ -1,7 +1,7 @@
 # Predis.ai x your page: sponsored reel plan
 
 Go-live: 22 December. Send Predis a rough cut before posting.
-Length: about 45 seconds (125 words).
+Length: about 45 seconds (131 words).
 
 ## What Predis asked for (from their emails)
 - Hook: educational explainer, "Explained: how small businesses can turn one product photo into multiple social media ads."
@@ -15,24 +15,18 @@ Length: about 45 seconds (125 words).
 
 ## Voiceover script
 
-Explained: how small businesses turn one product photo into dozens of ads.
+This soda can just became 30 ads. Explained: how small brands are beating the big ones on Instagram. Big brands post every single day. They've got designers, editors, a whole team. But the guy running a soda shop? It's just him, his phone, and zero time. So his page goes quiet. Here's what smart owners do now. They paste their website into Predis.ai, and it learns the brand on its own: the real photos, the colours, the products. Then it plans a whole month right in a content calendar. Tap any day. Boom, a product ad. Next one, a carousel. This one's a video. Same photos, same brand, a month of posts in minutes. Comment PREDIS below and I'll send you the link. You can try it free for three days!
 
-Here's the problem. Big brands have whole teams making new posts every day. A small shop owner has one phone and no time. So her page goes quiet, and customers forget her.
+## Screen-recording shot list (lines 15-26 in image_prompts.md)
+Record on the demo link (predis.ai/im-demos/poppi), vertical or cropped to square, cursor visible, fast cuts.
+1. "They paste their website into Predis.ai": pasting the poppi link into the box.
+2. "and it learns the brand on its own": the brand screen loading.
+3. "the real photos, the colours, the products": zoom on the photos, then the colour swatches, then the product list.
+4. "Then it plans a whole month right in a content calendar": the full calendar view.
+5. "Tap any day": clicking one day.
+6. "Boom, a product ad": generated post 1, full screen.
+7. "Next one, a carousel": generated post 2, swiping through.
+8. "This one's a video": generated post 3 playing.
+9. "Same photos, same brand": quick scroll across the calendar.
 
-Now there's a shortcut. Tools like Predis.ai start with just your website. It pulls your real photos, brand colours and products, then builds a whole month of posts in a content calendar. Pick a day, and the post is already made: a product ad, a carousel, even a short video. All in your brand's style.
-
-That's how one photo becomes a month of marketing.
-
-Comment PREDIS below and I'll send you the link. You can try it free for three days!
-
-## Screen-recording shot list (lines 13-24 in image_prompts.md)
-Record on the demo link (predis.ai/im-demos/poppi), vertical or cropped to square, cursor visible, no personal tabs.
-1. "Tools like Predis.ai": the Predis start screen.
-2. "start with just your website": pasting the poppi website link into the box.
-3. "It pulls your real photos, brand colours and products": the brand screen loading photos and colours.
-4. "then builds a whole month of posts in a content calendar": the full calendar view.
-5. "Pick a day, and the post is already made": clicking one day.
-6. "a product ad": generated post 1, full screen.
-7. "a carousel": generated post 2, swipe through.
-8. "even a short video": generated post 3 playing.
-9. "All in your brand's style": quick scroll across the calendar.
+Note: line 1 says "This soda can just became 30 ads." Change 30 to the number of posts the calendar really makes.

@@ -51,8 +51,8 @@ Read it top to bottom at your normal pace (target 7–8 minutes). Long pauses be
 28. In the Gulf, Iran's Revolutionary Guards say four oil tankers are on fire in the Strait of Hormuz after explosions, and they've announced a new phase of management of the waterway.
 29. Drones also hit two tankers loading fuel near Iraq's port of Basra, and another tanker was struck off Saudi Arabia.
 30. Separately, a Houthi attack hit a power plant in Jazan, in southern Saudi Arabia.
-31. And at the United Nations, the Security Council failed for the eleventh time to agree on who should succeed Secretary-General Antonio Guterres.
-32. Oil prices jumped more than three percent, with Brent crude settling at eighty-six dollars a barrel.
+31. Oil prices jumped more than three percent, with Brent crude settling at eighty-six dollars a barrel.
+32. And at the United Nations, the Security Council failed for the eleventh time to agree on who should succeed Secretary-General Antonio Guterres.
 
 **INDIA**
 33. In eastern India, the death toll from a coal mine explosion in West Bengal has risen to thirty-three.

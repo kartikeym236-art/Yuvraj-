@@ -761,20 +761,6 @@
           ]
         },
         {
-          "say": "And at the United Nations, the Security Council failed for the eleventh time to agree on who should succeed Secretary-General Antonio Guterres.",
-          "sub": "UN vote fails, [11th] time",
-          "show": [
-            {
-              "type": "stat",
-              "value": "11",
-              "from": 0,
-              "caption": "Failed votes on a new UN chief",
-              "y": 0.76,
-              "delay": 0.5
-            }
-          ]
-        },
-        {
           "say": "Oil prices jumped more than three percent, with Brent crude settling at eighty-six dollars a barrel.",
           "sub": "Oil [+3%]",
           "show": [
@@ -783,6 +769,20 @@
               "value": "86",
               "from": 0,
               "caption": "Dollars a barrel, Brent",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "And at the United Nations, the Security Council failed for the eleventh time to agree on who should succeed Secretary-General Antonio Guterres.",
+          "sub": "UN vote fails, [11th] time",
+          "show": [
+            {
+              "type": "stat",
+              "value": "11",
+              "from": 0,
+              "caption": "Failed votes on a new UN chief",
               "y": 0.76,
               "delay": 0.5
             }

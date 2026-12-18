@@ -1,0 +1,467 @@
+{
+  "date_label": "Friday, 18 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours. Part three."
+  },
+  "voiceover": "voiceover-part3.mp3",
+  "stories": [
+    {
+      "kicker": "Americas · United States",
+      "title": "Lutnick grilled over Nvidia chips",
+      "camera": {
+        "center": [
+          -85.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the United States, Commerce Secretary Howard Lutnick faced a three-hour grilling in the Senate over Nvidia chips smuggled to China.",
+          "sub": "[3-hour] grilling",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "Senate Banking Committee",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/lutnick.jpg",
+              "archive": "Washington, DC",
+              "title": "Howard Lutnick",
+              "place": "Commerce Secretary",
+              "tag": "Senate hearing",
+              "focus": [
+                0.58,
+                0.38
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Senator Andy Kim called on him to resign. Lutnick blamed other officials, and said he expects a suspect in the case to be charged very soon.",
+          "sub": "Calls to [resign]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN",
+              "fill": 0.2
+            },
+            {
+              "type": "badge",
+              "text": "Chips smuggled to China",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Philippines",
+      "title": "Duterte accepts verdict",
+      "camera": {
+        "center": [
+          121.5,
+          13.0
+        ],
+        "span": 16
+      },
+      "location": [
+        120.98,
+        14.6
+      ],
+      "beats": [
+        {
+          "say": "In the Philippines, Sara Duterte, removed as vice president on Thursday, says she accepts the verdict, but still calls the trial a power struggle.",
+          "sub": "'I have [accepted] it'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PHL"
+            },
+            {
+              "type": "pin",
+              "name": "Manila",
+              "sub": "Former vice president",
+              "at": [
+                120.98,
+                14.6
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/duterte.jpg",
+              "archive": "Manila, Philippines",
+              "title": "Sara Duterte",
+              "place": "Former Vice President",
+              "tag": "Accepts verdict",
+              "focus": [
+                0.47,
+                0.28
+              ]
+            }
+          ]
+        },
+        {
+          "say": "She was convicted of amassing wealth she could not explain, and is banned from office for life.",
+          "sub": "Banned [for life]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "15",
+                  "Guilty"
+                ],
+                [
+                  "20",
+                  "Senators"
+                ]
+              ],
+              "footer": "Impeachment verdict",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Nepal",
+      "title": "Protest over peacekeepers",
+      "camera": {
+        "center": [
+          60.0,
+          30.0
+        ],
+        "R": 200
+      },
+      "location": [
+        85.32,
+        27.7
+      ],
+      "beats": [
+        {
+          "say": "In Nepal, dozens protested outside Israel's embassy in Kathmandu, two days after an Israeli artillery shell killed four Nepali UN peacekeepers in Syria.",
+          "sub": "[4] peacekeepers killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "NPL"
+            },
+            {
+              "type": "highlight",
+              "country": "SYR",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Kathmandu",
+              "sub": "Israeli embassy",
+              "at": [
+                85.32,
+                27.7
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/nepal.jpg",
+              "archive": "Kathmandu, Nepal",
+              "title": "Candlelight vigil",
+              "place": "For the peacekeepers",
+              "tag": "4 killed",
+              "focus": [
+                0.55,
+                0.4
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Israel has apologised, and Nepal's foreign minister will travel to Syria and Israel for talks.",
+          "sub": "Israel [apologises]",
+          "show": [
+            {
+              "type": "arc",
+              "from": [
+                85.32,
+                27.7
+              ],
+              "to": [
+                35.85,
+                33.0
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "badge",
+              "text": "Minister to visit Syria and Israel",
+              "delay": 1.0,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Lebanon",
+      "title": "UN to wind down Lebanon force",
+      "camera": {
+        "center": [
+          35.6,
+          33.5
+        ],
+        "span": 5
+      },
+      "location": [
+        35.14,
+        33.12
+      ],
+      "beats": [
+        {
+          "say": "In Lebanon, the UN Security Council votes today on winding down its peacekeeping force, after nearly fifty years. The seven thousand five hundred troops start leaving on December the thirty-first.",
+          "sub": "[7,500] troops to leave",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "LBN"
+            },
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Naqoura",
+              "sub": "UNIFIL headquarters",
+              "at": [
+                35.14,
+                33.12
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "7500",
+              "from": 0,
+              "caption": "UN peacekeepers",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Meanwhile, Israeli warplanes struck three areas in southern Lebanon, despite the ceasefire.",
+          "sub": "[3] areas struck",
+          "show": [
+            {
+              "type": "ring",
+              "at": [
+                35.4,
+                33.2
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "badge",
+              "text": "Southern Lebanon",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · South Africa",
+      "title": "South Africa's G20 snub",
+      "camera": {
+        "center": [
+          10.0,
+          0.0
+        ],
+        "R": 230
+      },
+      "location": [
+        28.19,
+        -25.75
+      ],
+      "beats": [
+        {
+          "say": "In South Africa, the foreign minister has criticised Nigeria and Kenya for staying silent after the US barred South Africa from the G20 summit in Florida.",
+          "sub": "Silent on [G20] snub",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ZAF"
+            },
+            {
+              "type": "highlight",
+              "country": "NGA",
+              "fill": 0.3
+            },
+            {
+              "type": "highlight",
+              "country": "KEN",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Pretoria",
+              "sub": "Foreign ministry",
+              "at": [
+                28.19,
+                -25.75
+              ],
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Oil",
+      "title": "Oil heads for weekly gain",
+      "camera": {
+        "center": [
+          54.0,
+          26.5
+        ],
+        "span": 10
+      },
+      "location": [
+        56.4,
+        26.55
+      ],
+      "beats": [
+        {
+          "say": "Oil prices are heading for a five percent weekly gain, with Brent near ninety dollars a barrel, after Iran stepped up attacks on tankers in the Gulf.",
+          "sub": "Brent near [$90]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.3
+            },
+            {
+              "type": "label",
+              "text": "STRAIT OF HORMUZ",
+              "at": [
+                56.6,
+                25.6
+              ],
+              "delay": 0.8,
+              "size": 18
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.4,
+                26.55
+              ],
+              "delay": 1.0
+            },
+            {
+              "type": "stat",
+              "value": "5",
+              "from": 0,
+              "caption": "Percent weekly gain",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Mexico",
+      "title": "Influencers targeted by cartels",
+      "camera": {
+        "center": [
+          -102.0,
+          23.0
+        ],
+        "span": 18
+      },
+      "location": [
+        -107.39,
+        24.8
+      ],
+      "beats": [
+        {
+          "say": "And in Mexico, a new count shows at least thirty-nine social media influencers have been killed in the past decade, most in the last three years. Some were shot during live streams.",
+          "sub": "[39] influencers killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "MEX"
+            },
+            {
+              "type": "pin",
+              "name": "Culiacán",
+              "sub": "Sinaloa",
+              "at": [
+                -107.39,
+                24.8
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Irapuato",
+              "sub": "Guanajuato",
+              "at": [
+                -101.35,
+                20.67
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "stat",
+              "value": "39",
+              "from": 0,
+              "caption": "Influencers killed in a decade",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "Researchers say cartels target them to send a message, and also use their live-stream tips to launder money.",
+          "sub": "Tips used to [launder] money",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Cartels use live streams",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "date_label": "Friday, 18 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours. Part two."
+  },
+  "voiceover": "voiceover-part2.mp3",
+  "stories": [
+    {
+      "kicker": "Americas · United States",
+      "title": "US bans Chinese cars",
+      "camera": {
+        "center": [
+          -20.0,
+          40.0
+        ],
+        "R": 260
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the United States, Congress has passed a law banning Chinese cars from American roads until at least twenty forty-two. It now goes to President Trump.",
+          "sub": "Chinese cars [banned]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "highlight",
+              "country": "CHN",
+              "fill": 0.2
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "Congress",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/byd.jpg",
+              "archive": "Xi'an, China",
+              "title": "BYD factory",
+              "place": "Chinese EVs",
+              "tag": "Banned to 2042",
+              "focus": [
+                0.3,
+                0.55
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The ban also covers Russia, Iran and North Korea. China called it protectionism, while Senator Elissa Slotkin warned Chinese cars could be an extinction-level event for American carmakers.",
+          "sub": "'[Extinction-level]'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "PRK",
+              "fill": 0.2
+            },
+            {
+              "type": "badge",
+              "text": "China: 'protectionism'",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Russia–Ukraine",
+      "title": "Truce to cover the Black Sea",
+      "camera": {
+        "center": [
+          35.0,
+          47.0
+        ],
+        "span": 16
+      },
+      "location": [
+        36.5,
+        45.3
+      ],
+      "beats": [
+        {
+          "say": "In Russia, the Kremlin says the holiday ceasefires with Ukraine will also cover the Black Sea, as long as Ukraine holds fire there too.",
+          "sub": "Truce at [sea]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "label",
+              "text": "BLACK SEA",
+              "at": [
+                33.5,
+                43.3
+              ],
+              "delay": 0.9,
+              "size": 20
+            },
+            {
+              "type": "pin",
+              "name": "Moscow",
+              "sub": "Kremlin",
+              "at": [
+                37.62,
+                55.75
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "There will be three ceasefires of forty-eight hours each between December the twenty-fourth and January the eighth.",
+          "sub": "Three [48-hour] truces",
+          "show": [
+            {
+              "type": "stat",
+              "value": "3",
+              "from": 0,
+              "caption": "Holiday ceasefires",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        },
+        {
+          "say": "But overnight, Ukraine launched another air attack on the Kerch Bridge to Crimea, and traffic across it was halted.",
+          "sub": "Kerch Bridge [attacked]",
+          "show": [
+            {
+              "type": "ring",
+              "at": [
+                36.5,
+                45.3
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "pin",
+              "name": "Kerch Bridge",
+              "sub": "Traffic halted",
+              "at": [
+                36.5,
+                45.3
+              ],
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Economy",
+      "title": "ECB hikes, Bank of England holds",
+      "camera": {
+        "center": [
+          3.0,
+          51.0
+        ],
+        "span": 14
+      },
+      "location": [
+        8.68,
+        50.11
+      ],
+      "beats": [
+        {
+          "say": "In Europe, the European Central Bank raised interest rates for the third time this year, to two point seven five percent, as the energy shock from the Iran war keeps prices high.",
+          "sub": "ECB [hikes]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "DEU"
+            },
+            {
+              "type": "pin",
+              "name": "Frankfurt",
+              "sub": "European Central Bank",
+              "at": [
+                8.68,
+                50.11
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "Deposit rate 2.75%",
+              "delay": 1.1,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "But the Bank of England surprised markets and held rates at four percent, in a five to four vote.",
+          "sub": "BoE [holds] at 4%",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Bank of England",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "5",
+                  "Hold"
+                ],
+                [
+                  "4",
+                  "Hike"
+                ]
+              ],
+              "footer": "Bank of England vote",
+              "y": 0.78,
+              "delay": 0.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Southeast Asia",
+      "title": "Promised jobs, sent to war",
+      "camera": {
+        "center": [
+          75.0,
+          35.0
+        ],
+        "R": 230
+      },
+      "location": [
+        120.98,
+        14.6
+      ],
+      "beats": [
+        {
+          "say": "In Southeast Asia, the Philippines, Thailand and Cambodia are trying to bring home men who say they were promised jobs in Russia, but were sent to fight in Ukraine.",
+          "sub": "Sent to [war]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PHL"
+            },
+            {
+              "type": "highlight",
+              "country": "THA"
+            },
+            {
+              "type": "highlight",
+              "country": "KHM"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                100.5,
+                13.75
+              ],
+              "to": [
+                37.62,
+                55.75
+              ],
+              "delay": 0.9
+            }
+          ]
+        },
+        {
+          "say": "'They are offered a job, not a war,' one researcher said.",
+          "sub": "'A job, [not a war]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Philippines · Thailand · Cambodia",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Germany",
+      "title": "Compulsory reservist training",
+      "camera": {
+        "center": [
+          10.5,
+          51.0
+        ],
+        "span": 10
+      },
+      "location": [
+        13.4,
+        52.52
+      ],
+      "beats": [
+        {
+          "say": "In Germany, parliament has approved compulsory training for army reservists of up to twelve weeks a year. The reserve will grow from about sixty thousand to at least two hundred thousand by twenty thirty-three.",
+          "sub": "Reserve to [200,000]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "DEU"
+            },
+            {
+              "type": "pin",
+              "name": "Berlin",
+              "sub": "Bundestag",
+              "at": [
+                13.4,
+                52.52
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "60",
+                  "Thousand now"
+                ],
+                [
+                  "200",
+                  "Thousand by 2033"
+                ]
+              ],
+              "footer": "Army reserve",
+              "y": 0.78,
+              "delay": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · United Kingdom",
+      "title": "Royal passports exposed",
+      "camera": {
+        "center": [
+          5.0,
+          15.0
+        ],
+        "R": 240
+      },
+      "location": [
+        -0.13,
+        51.5
+      ],
+      "beats": [
+        {
+          "say": "And in Britain, the government is investigating after a security researcher published passport images of Prince Harry, Meghan and other famous people.",
+          "sub": "Passports [exposed]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Investigation",
+              "at": [
+                -0.13,
+                51.5
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/harry.jpg",
+              "archive": "London, UK",
+              "title": "Harry and Meghan",
+              "place": "Duke and Duchess of Sussex",
+              "tag": "Passports leaked",
+              "focus": [
+                0.42,
+                0.3
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "He says he took them from the immigration systems of six countries, including Nigeria, Ghana and Sri Lanka.",
+          "sub": "[6] countries hacked",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "NGA"
+            },
+            {
+              "type": "highlight",
+              "country": "GHA"
+            },
+            {
+              "type": "highlight",
+              "country": "LKA"
+            },
+            {
+              "type": "highlight",
+              "country": "ZMB"
+            },
+            {
+              "type": "highlight",
+              "country": "ETH"
+            },
+            {
+              "type": "highlight",
+              "country": "FJI"
+            },
+            {
+              "type": "stat",
+              "value": "6",
+              "from": 0,
+              "caption": "Immigration systems breached",
+              "y": 0.76,
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "date_label": "Friday, 18 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours. Part one."
+  },
+  "voiceover": "voiceover-part1.mp3",
+  "stories": [
+    {
+      "kicker": "Americas · United States",
+      "title": "Epstein veto overridden",
+      "camera": {
+        "center": [
+          -85.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the United States, Congress has overridden Donald Trump's veto of the Epstein files bill, the first override of his second term, so the bill is now law.",
+          "sub": "Veto [overridden]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "US Congress",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The House voted four hundred and fifteen to five, and the Senate ninety-eight to one. Trump said he has nothing to hide.",
+          "sub": "House [415–5]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "415",
+                  "House yes"
+                ],
+                [
+                  "98",
+                  "Senate yes"
+                ]
+              ],
+              "footer": "Override votes",
+              "y": 0.78,
+              "delay": 0.4
+            },
+            {
+              "type": "photo",
+              "path": "img/trump.jpg",
+              "archive": "Washington, DC",
+              "title": "Donald Trump",
+              "place": "US President",
+              "tag": "'Nothing to hide'",
+              "focus": [
+                0.5,
+                0.33
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Victims, members of Congress and states can now sue the Justice Department over files it still holds back, and some survivors have already filed.",
+          "sub": "Survivors [sue]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Lawsuits against the DOJ",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Japan",
+      "title": "Japan prepares for a long war",
+      "camera": {
+        "center": [
+          138.0,
+          36.0
+        ],
+        "span": 18
+      },
+      "location": [
+        139.69,
+        35.69
+      ],
+      "beats": [
+        {
+          "say": "In Japan, Prime Minister Sanae Takaichi's government has adopted a plan to prepare the country for a long war.",
+          "sub": "Ready for [long war]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JPN"
+            },
+            {
+              "type": "pin",
+              "name": "Tokyo",
+              "sub": "Security plan",
+              "at": [
+                139.69,
+                35.69
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/takaichi.jpg",
+              "archive": "Tokyo, Japan",
+              "title": "Sanae Takaichi",
+              "place": "Prime Minister",
+              "tag": "War plan",
+              "focus": [
+                0.5,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Civilian factories could switch to making weapons, the military will stockpile munitions and mass-produce drones, and more shelters will be built.",
+          "sub": "Factories to [weapons]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Drones · munitions · shelters",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It comes with a record defence budget of sixty-six trillion yen, about four hundred and ten billion dollars over five years, and Japan will even consider nuclear-powered submarines.",
+          "sub": "[$410 bn] defence budget",
+          "show": [
+            {
+              "type": "stat",
+              "value": "410",
+              "from": 0,
+              "caption": "Billion dollars over five years",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Coal mine toll rises to 42",
+      "camera": {
+        "center": [
+          85.0,
+          23.0
+        ],
+        "span": 14
+      },
+      "location": [
+        86.98,
+        23.68
+      ],
+      "beats": [
+        {
+          "say": "In India, the death toll in the Chinakuri coal mine near Asansol has risen to forty-two, on the sixth day of the rescue.",
+          "sub": "[42] dead",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "pin",
+              "name": "Asansol",
+              "sub": "Chinakuri mine",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/mine.jpg",
+              "archive": "West Bengal, India",
+              "title": "Chinakuri mine",
+              "place": "Rescue, day six",
+              "tag": "42 dead",
+              "focus": [
+                0.45,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "say": "More than a dozen miners are still trapped underground, with toxic gas slowing rescuers, who say reaching them could take five more days.",
+          "sub": "Dozen-plus [trapped]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "5",
+              "from": 0,
+              "caption": "More days to reach them",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Peru",
+      "title": "Mudslide in the Andes",
+      "camera": {
+        "center": [
+          -75.0,
+          -11.0
+        ],
+        "span": 16
+      },
+      "location": [
+        -74.97,
+        -12.79
+      ],
+      "beats": [
+        {
+          "say": "In Peru, a mudslide buried homes in the Andes region of Huancavelica, killing at least nineteen people. Thirteen more are missing.",
+          "sub": "[19] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PER"
+            },
+            {
+              "type": "pin",
+              "name": "Huancavelica",
+              "sub": "Andes",
+              "at": [
+                -74.97,
+                -12.79
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/peru.jpg",
+              "archive": "Huancavelica, Peru",
+              "title": "Rescue teams",
+              "place": "Andes mudslide",
+              "tag": "19 dead",
+              "focus": [
+                0.5,
+                0.4
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Forty homes were destroyed after heavy rain, and rescuers are digging through the mud by hand.",
+          "sub": "[40] homes destroyed",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "19",
+                  "Dead"
+                ],
+                [
+                  "13",
+                  "Missing"
+                ]
+              ],
+              "footer": "Huancavelica mudslide",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · European Union",
+      "title": "Record fine for TikTok",
+      "camera": {
+        "center": [
+          8.0,
+          50.0
+        ],
+        "span": 22
+      },
+      "location": [
+        4.35,
+        50.85
+      ],
+      "beats": [
+        {
+          "say": "In Europe, the EU has fined TikTok a record two billion dollars over its addictive design, which it says harms users. TikTok has until May to present a plan to fix it.",
+          "sub": "[$2 bn] fine",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BEL"
+            },
+            {
+              "type": "pin",
+              "name": "Brussels",
+              "sub": "European Commission",
+              "at": [
+                4.35,
+                50.85
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "2",
+              "from": 0,
+              "caption": "Billion dollar fine",
+              "y": 0.76,
+              "delay": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Netflix gets the World Cup",
+      "camera": {
+        "center": [
+          -40.0,
+          35.0
+        ],
+        "R": 260
+      },
+      "location": [
+        8.54,
+        47.37
+      ],
+      "beats": [
+        {
+          "say": "And in sport, FIFA has confirmed that Netflix will show the twenty thirty and twenty thirty-four men's World Cups in the United States, in English and Spanish.",
+          "sub": "World Cup on [Netflix]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "highlight",
+              "country": "MAR"
+            },
+            {
+              "type": "highlight",
+              "country": "PRT"
+            },
+            {
+              "type": "highlight",
+              "country": "ESP"
+            },
+            {
+              "type": "arc",
+              "from": [
+                8.54,
+                47.37
+              ],
+              "to": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "2030 and 2034 World Cups",
+              "delay": 1.0,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The deal is worth around four billion dollars, and all one hundred and four matches will be on every Netflix plan.",
+          "sub": "All [104] matches",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "4",
+                  "Billion dollars"
+                ],
+                [
+                  "104",
+                  "Matches"
+                ]
+              ],
+              "footer": "Netflix deal",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

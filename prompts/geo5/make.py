@@ -17,5 +17,5 @@ for t,S in R.items():
         if "THE ANALYST" in sc: sc+=A
         st=STYLE if '"' not in sc else STYLE.replace("NO text, letters, numbers or logos anywhere.","No other text or logos anywhere except the hand-lettered label described.")
         md.append('### %03d  ·  "%s"\n\n```\n%s%s\n\nScene: %s\n```\n'%(i,l,st,"" if p else NOP,sc))
-open('scripts_and_prompts.md','w').write("\n".join(md));open('scripts.txt','w').write("\n".join(txt))
+open('scripts_and_prompts.md','w').write("\n".join(md));open("scripts.txt","w").write("\n\n".join(t.split("\n\n",1)[1].strip() for t in txt)+"\n")
 print([len(S)+3 for S in R.values()])

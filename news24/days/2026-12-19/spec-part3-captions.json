@@ -1,0 +1,419 @@
+{
+  "date_label": "Saturday, 19 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part3.mp3",
+  "stories": [
+    {
+      "kicker": "Americas · United States",
+      "title": "Oklahoma sues over Epstein files",
+      "camera": {
+        "center": [
+          -92.0,
+          38.0
+        ],
+        "span": 34
+      },
+      "location": [
+        -97.52,
+        35.47
+      ],
+      "beats": [
+        {
+          "say": "In the United States, Oklahoma has become the first state to sue the Justice Department over the Epstein files, just a day after Congress overrode Trump's veto.",
+          "sub": "First state to [sue]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Oklahoma City",
+              "sub": "State lawsuit",
+              "at": [
+                -97.52,
+                35.47
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                -97.52,
+                35.47
+              ],
+              "to": [
+                -77.04,
+                38.9
+              ],
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "It's a rare clash between a deeply Republican state and the president. Survivors have also sued, saying poor redactions exposed their identities.",
+          "sub": "Survivors [sue] too",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Lawsuits against the DOJ",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Soldier convicted over Maduro bets",
+      "camera": {
+        "center": [
+          -72.0,
+          25.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -74.0,
+        40.71
+      ],
+      "beats": [
+        {
+          "say": "In New York, a US Special Forces soldier who was part of the team that captured Venezuela's Nicolás Maduro has been convicted of wire fraud.",
+          "sub": "Convicted of [wire fraud]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.3
+            },
+            {
+              "type": "highlight",
+              "country": "VEN"
+            },
+            {
+              "type": "pin",
+              "name": "New York",
+              "sub": "Federal court",
+              "at": [
+                -74.0,
+                40.71
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/soldier.jpg",
+              "archive": "New York, USA",
+              "title": "Gannon Van Dyke",
+              "place": "Courtroom sketch",
+              "tag": "Convicted",
+              "focus": [
+                0.5,
+                0.4
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Gannon Van Dyke won more than four hundred thousand dollars betting on Polymarket. The jury acquitted him of four other charges, including misusing classified information.",
+          "sub": "[$400,000] in bets",
+          "show": [
+            {
+              "type": "stat",
+              "value": "400",
+              "from": 0,
+              "caption": "Thousand dollars won on Polymarket",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Cuba",
+      "title": "Guantanamo detentions ruled illegal",
+      "camera": {
+        "center": [
+          -77.0,
+          24.0
+        ],
+        "span": 22
+      },
+      "location": [
+        -75.13,
+        19.9
+      ],
+      "beats": [
+        {
+          "say": "In Washington, a federal judge has ruled that the Trump administration broke the law by holding migrants awaiting deportation at the Guantanamo Bay naval base in Cuba.",
+          "sub": "Ruled [illegal]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CUB"
+            },
+            {
+              "type": "pin",
+              "name": "Guantanamo Bay",
+              "sub": "US naval base",
+              "at": [
+                -75.13,
+                19.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                -77.04,
+                38.9
+              ],
+              "to": [
+                -75.13,
+                19.9
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "photo",
+              "path": "img/gitmo.jpg",
+              "archive": "Guantanamo Bay, Cuba",
+              "title": "Migrant camp",
+              "place": "US naval base",
+              "tag": "Ruled illegal",
+              "focus": [
+                0.5,
+                0.55
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Judge Sparkle Sooknanan said Homeland Security went beyond its legal powers.",
+          "sub": "Beyond its [powers]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Judge Sparkle Sooknanan",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Yemen",
+      "title": "Two children killed in Taiz",
+      "camera": {
+        "center": [
+          45.0,
+          17.0
+        ],
+        "span": 14
+      },
+      "location": [
+        44.02,
+        13.58
+      ],
+      "beats": [
+        {
+          "say": "In Yemen, the Iran-backed Houthi rebels say an airstrike they blame on Saudi Arabia killed two children in the southwestern province of Taiz.",
+          "sub": "[2] children killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Taiz",
+              "sub": "Airstrike",
+              "at": [
+                44.02,
+                13.58
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "2",
+              "from": 0,
+              "caption": "Children killed",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Radar outage grounds LAX",
+      "camera": {
+        "center": [
+          -118.0,
+          35.0
+        ],
+        "span": 14
+      },
+      "location": [
+        -118.41,
+        33.94
+      ],
+      "beats": [
+        {
+          "say": "In California, a partial radar outage forced a ground stop at Los Angeles International Airport, halting flights for more than an hour on Friday evening.",
+          "sub": "Flights [halted]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Los Angeles",
+              "sub": "LAX",
+              "at": [
+                -118.41,
+                33.94
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "ring",
+              "at": [
+                -118.41,
+                33.94
+              ],
+              "delay": 1.2
+            },
+            {
+              "type": "badge",
+              "text": "Ground stop",
+              "delay": 1.6,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The Federal Aviation Administration says the equipment is working again, but it's still being tested.",
+          "sub": "Still being [tested]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "FAA: radar back up",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "Martínez to coach the USA",
+      "camera": {
+        "center": [
+          -40.0,
+          40.0
+        ],
+        "R": 250
+      },
+      "location": [
+        -87.63,
+        41.88
+      ],
+      "beats": [
+        {
+          "say": "And in football, the United States is finalising a deal to make Roberto Martínez the new head coach of its men's national team.",
+          "sub": "New [USA coach]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Chicago",
+              "sub": "US Soccer",
+              "at": [
+                -87.63,
+                41.88
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/martinez.jpg",
+              "archive": "United States",
+              "title": "Roberto Martínez",
+              "place": "Former Portugal coach",
+              "tag": "USA job",
+              "focus": [
+                0.5,
+                0.35
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The former Belgium and Portugal manager would replace Mauricio Pochettino, beating a shortlist that included former Germany coach Julian Nagelsmann. The deal is still waiting for board approval.",
+          "sub": "Replacing [Pochettino]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BEL",
+              "fill": 0.3
+            },
+            {
+              "type": "highlight",
+              "country": "PRT",
+              "fill": 0.3
+            },
+            {
+              "type": "badge",
+              "text": "Awaiting board approval",
+              "delay": 1.0,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.3,
+  "caption_style": {
+    "font": "TikTokSans-Medium.ttf",
+    "active_font": "TikTokSans-Bold.ttf",
+    "size": 52,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 3,
+    "shadow": 4,
+    "wrap": 420,
+    "line_h": 1.12,
+    "space": 0.8,
+    "max_words": 4,
+    "max_chars": 24
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/else-paris.mp3"
+}

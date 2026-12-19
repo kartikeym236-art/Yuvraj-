@@ -1,0 +1,432 @@
+{
+  "date_label": "Saturday, 19 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part2.mp3",
+  "stories": [
+    {
+      "kicker": "Americas · United States",
+      "title": "Mangione gets 35 years",
+      "camera": {
+        "center": [
+          -80.0,
+          40.0
+        ],
+        "span": 30
+      },
+      "location": [
+        -74.0,
+        40.71
+      ],
+      "beats": [
+        {
+          "say": "In New York, Luigi Mangione has been sentenced to thirty-five years and five months in federal prison for stalking and killing UnitedHealthcare chief Brian Thompson.",
+          "sub": "[35 years] in prison",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "New York",
+              "sub": "Federal court",
+              "at": [
+                -74.0,
+                40.71
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/mangione.jpg",
+              "archive": "New York, USA",
+              "title": "Luigi Mangione",
+              "place": "Sentenced",
+              "tag": "35 years",
+              "focus": [
+                0.62,
+                0.38
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Prosecutors had asked for life, while his lawyers wanted no more than twenty-five years. Mangione still faces a separate murder trial in a New York state court.",
+          "sub": "State [murder trial] next",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "35",
+                  "Years given"
+                ],
+                [
+                  "25",
+                  "Defence asked"
+                ]
+              ],
+              "footer": "Federal sentence",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gaza",
+      "title": "Baby dies from the cold",
+      "camera": {
+        "center": [
+          35.0,
+          31.5
+        ],
+        "span": 5
+      },
+      "location": [
+        34.45,
+        31.5
+      ],
+      "beats": [
+        {
+          "say": "In Gaza, a thirty-three-day-old baby girl has died from the extreme cold, the third child to die from exposure this winter.",
+          "sub": "Died from the [cold]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PSE"
+            },
+            {
+              "type": "pin",
+              "name": "Gaza",
+              "sub": "Winter storms",
+              "at": [
+                34.45,
+                31.5
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/gaza.jpg",
+              "archive": "Gaza",
+              "title": "Flooded tents",
+              "place": "Displaced families",
+              "tag": "3rd child dies of cold",
+              "focus": [
+                0.4,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Families are living in tents battered by winter storms. Separately, an Israeli strike killed a woman and a teenager, and Israel has sent more troops into the occupied West Bank.",
+          "sub": "Troops to [West Bank]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ISR",
+              "fill": 0.3
+            },
+            {
+              "type": "ring",
+              "at": [
+                35.25,
+                32.0
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "Occupied West Bank",
+              "delay": 1.2,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Serbia",
+      "title": "Factory blast toll rises to 16",
+      "camera": {
+        "center": [
+          20.5,
+          44.5
+        ],
+        "span": 8
+      },
+      "location": [
+        20.26,
+        44.65
+      ],
+      "beats": [
+        {
+          "say": "In Serbia, the death toll from the blasts at an explosives factory outside Belgrade has risen to sixteen. More than seventeen hundred people were injured, and thousands lost their homes.",
+          "sub": "Death toll [16]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SRB"
+            },
+            {
+              "type": "pin",
+              "name": "Barič",
+              "sub": "Explosives factory",
+              "at": [
+                20.26,
+                44.65
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/serbia.jpg",
+              "archive": "Barič, Serbia",
+              "title": "Blast site",
+              "place": "Prva Iskra factory",
+              "tag": "16 dead",
+              "focus": [
+                0.45,
+                0.55
+              ]
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "16",
+                  "Dead"
+                ],
+                [
+                  "1700",
+                  "Injured"
+                ]
+              ],
+              "footer": "Barič blasts",
+              "y": 0.78,
+              "delay": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Iraq",
+      "title": "Militia defies Baghdad",
+      "camera": {
+        "center": [
+          44.0,
+          33.0
+        ],
+        "span": 10
+      },
+      "location": [
+        44.17,
+        32.88
+      ],
+      "beats": [
+        {
+          "say": "In Iraq, an Iran-backed militia, Kataib Hezbollah, has defied the prime minister as his deadline ran out for its fighters to leave their stronghold, give up their weapons and disband.",
+          "sub": "Deadline [defied]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRQ"
+            },
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Jurf al-Sakhar",
+              "sub": "Militia stronghold",
+              "at": [
+                44.17,
+                32.88
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "pin",
+              "name": "Baghdad",
+              "sub": "Prime minister",
+              "at": [
+                44.37,
+                33.31
+              ],
+              "delay": 1.3
+            }
+          ]
+        },
+        {
+          "say": "Iraqi forces have moved toward the base, and the militia's leader vowed to keep defending Iran.",
+          "sub": "Forces [move in]",
+          "show": [
+            {
+              "type": "ring",
+              "at": [
+                44.17,
+                32.88
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "badge",
+              "text": "Kataib Hezbollah",
+              "delay": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Social media limits for children",
+      "camera": {
+        "center": [
+          79.0,
+          22.0
+        ],
+        "span": 26
+      },
+      "location": [
+        77.21,
+        28.61
+      ],
+      "beats": [
+        {
+          "say": "In India, the child-rights watchdog has proposed sweeping limits on social media for children, but not a ban.",
+          "sub": "Limits, [not a ban]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "pin",
+              "name": "New Delhi",
+              "sub": "Child-rights watchdog",
+              "at": [
+                77.21,
+                28.61
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "The plan would switch off AI chatbots for thirteen to fifteen-year-olds, stop endless scrolling and autoplay, and mute notifications during school hours and at night.",
+          "sub": "No [AI chatbots] for kids",
+          "show": [
+            {
+              "type": "badge",
+              "text": "No endless scroll · no autoplay",
+              "delay": 0.6,
+              "y": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "13",
+              "from": 0,
+              "caption": "Chatbots off for ages 13 to 15",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "Dune premiere cancelled",
+      "camera": {
+        "center": [
+          110.0,
+          33.0
+        ],
+        "span": 30
+      },
+      "location": [
+        116.4,
+        39.9
+      ],
+      "beats": [
+        {
+          "say": "And in China, the premiere of Dune: Part Three has been cancelled, along with some early screenings.",
+          "sub": "Premiere [cancelled]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN"
+            },
+            {
+              "type": "pin",
+              "name": "Beijing",
+              "sub": "Premiere cancelled",
+              "at": [
+                116.4,
+                39.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/dune.jpg",
+              "archive": "Beijing, China",
+              "title": "Dune: Part Three",
+              "place": "Cinema poster",
+              "tag": "Premiere off",
+              "focus": [
+                0.28,
+                0.5
+              ],
+              "zoom": 0.85
+            }
+          ]
+        },
+        {
+          "say": "It follows comments by the film's costume designer, who said she based one character on the Dalai Lama. China calls the Tibetan leader a separatist.",
+          "sub": "The [Dalai Lama] row",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Costume designer's remark",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

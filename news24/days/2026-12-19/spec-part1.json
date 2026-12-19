@@ -1,0 +1,461 @@
+{
+  "date_label": "Saturday, 19 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part1.mp3",
+  "stories": [
+    {
+      "kicker": "Asia · South Korea",
+      "title": "Trump threatens Korea troop pull-out",
+      "camera": {
+        "center": [
+          170.0,
+          35.0
+        ],
+        "R": 250
+      },
+      "location": [
+        126.98,
+        37.57
+      ],
+      "beats": [
+        {
+          "say": "In the United States, Donald Trump has threatened to pull American troops out of South Korea unless Seoul agrees a deal on trade and military costs.",
+          "sub": "Troops [out] of Korea?",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.3
+            },
+            {
+              "type": "highlight",
+              "country": "KOR"
+            },
+            {
+              "type": "pin",
+              "name": "Seoul",
+              "sub": "South Korea",
+              "at": [
+                126.98,
+                37.57
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                -80.04,
+                26.68
+              ],
+              "to": [
+                126.98,
+                37.57
+              ],
+              "delay": 1.2
+            }
+          ]
+        },
+        {
+          "say": "Hosting South Korea's President Lee Jae Myung at Mar-a-Lago, Trump said, \"They make a lot of money. They can pay us.\" He also said he will meet North Korea's Kim Jong Un sometime next year, their first meeting since twenty nineteen.",
+          "sub": "'They can [pay us]'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PRK",
+              "fill": 0.3
+            },
+            {
+              "type": "photo",
+              "path": "img/trump.jpg",
+              "archive": "Palm Beach, Florida",
+              "title": "Donald Trump",
+              "place": "Hosting Lee Jae Myung",
+              "tag": "'They can pay us'",
+              "focus": [
+                0.3,
+                0.3
+              ]
+            },
+            {
+              "type": "pin",
+              "name": "Pyongyang",
+              "sub": "Kim meeting next year",
+              "at": [
+                125.75,
+                39.02
+              ],
+              "delay": 1.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Russia",
+      "title": "Putin readies bases near NATO",
+      "camera": {
+        "center": [
+          30.0,
+          60.0
+        ],
+        "span": 22
+      },
+      "location": [
+        37.62,
+        55.75
+      ],
+      "beats": [
+        {
+          "say": "In Russia, Vladimir Putin has ordered the military to prepare bases for new troops near NATO's borders, blaming Finland and Sweden for joining the alliance.",
+          "sub": "Troops to [NATO's borders]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.3
+            },
+            {
+              "type": "highlight",
+              "country": "FIN"
+            },
+            {
+              "type": "highlight",
+              "country": "SWE"
+            },
+            {
+              "type": "pin",
+              "name": "Moscow",
+              "sub": "Kremlin order",
+              "at": [
+                37.62,
+                55.75
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/putin.jpg",
+              "archive": "Moscow, Russia",
+              "title": "Vladimir Putin",
+              "place": "President of Russia",
+              "tag": "New garrisons",
+              "focus": [
+                0.52,
+                0.33
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Russia is already expanding at least eight bases near Finland, which shares a border of more than thirteen hundred kilometres with Russia.",
+          "sub": "[8] bases expanding",
+          "show": [
+            {
+              "type": "stat",
+              "value": "1300",
+              "from": 0,
+              "caption": "Kilometres of border with Finland",
+              "y": 0.76,
+              "delay": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Shipping",
+      "title": "Eight nations: stop attacking ships",
+      "camera": {
+        "center": [
+          35.0,
+          35.0
+        ],
+        "R": 230
+      },
+      "location": [
+        13.4,
+        52.52
+      ],
+      "beats": [
+        {
+          "say": "In Germany, foreign ministers from eight countries, including Britain, France, Saudi Arabia and Turkey, met in Berlin and called for an end to attacks on ships.",
+          "sub": "[8] nations meet",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "DEU"
+            },
+            {
+              "type": "highlight",
+              "country": "GBR"
+            },
+            {
+              "type": "highlight",
+              "country": "FRA"
+            },
+            {
+              "type": "highlight",
+              "country": "ITA"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU"
+            },
+            {
+              "type": "highlight",
+              "country": "TUR"
+            },
+            {
+              "type": "highlight",
+              "country": "EGY"
+            },
+            {
+              "type": "highlight",
+              "country": "PAK"
+            },
+            {
+              "type": "pin",
+              "name": "Berlin",
+              "sub": "Foreign ministers",
+              "at": [
+                13.4,
+                52.52
+              ],
+              "delay": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It comes after Iran hit at least eight oil tankers in a single day, its most since the war began in February. Ships are also under fire in the Red Sea and the Black Sea.",
+          "sub": "[8] tankers hit in a day",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN",
+              "fill": 0.3
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.4,
+                26.55
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "label",
+              "text": "STRAIT OF HORMUZ",
+              "at": [
+                56.6,
+                25.0
+              ],
+              "delay": 0.8,
+              "size": 18
+            },
+            {
+              "type": "label",
+              "text": "RED SEA",
+              "at": [
+                38.5,
+                20.0
+              ],
+              "delay": 1.6,
+              "size": 18
+            },
+            {
+              "type": "label",
+              "text": "BLACK SEA",
+              "at": [
+                34.0,
+                43.3
+              ],
+              "delay": 2.2,
+              "size": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Japan",
+      "title": "Rates at a 31-year high",
+      "camera": {
+        "center": [
+          138.0,
+          36.0
+        ],
+        "span": 18
+      },
+      "location": [
+        139.69,
+        35.69
+      ],
+      "beats": [
+        {
+          "say": "In Japan, the central bank has raised interest rates to one point five percent, the highest level in thirty-one years, and signalled more hikes to come as the yen stays weak.",
+          "sub": "Highest in [31 years]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JPN"
+            },
+            {
+              "type": "pin",
+              "name": "Tokyo",
+              "sub": "Bank of Japan",
+              "at": [
+                139.69,
+                35.69
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/ueda.jpg",
+              "archive": "Tokyo, Japan",
+              "title": "Kazuo Ueda",
+              "place": "Bank of Japan Governor",
+              "tag": "Rate 1.5%",
+              "focus": [
+                0.5,
+                0.4
+              ]
+            },
+            {
+              "type": "badge",
+              "text": "Interest rate 1.5%",
+              "delay": 1.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Italy",
+      "title": "Shipwreck off Lampedusa",
+      "camera": {
+        "center": [
+          13.0,
+          37.0
+        ],
+        "span": 12
+      },
+      "location": [
+        12.6,
+        35.5
+      ],
+      "beats": [
+        {
+          "say": "In Italy, at least fifteen migrants, many of them children, died when their rubber boat hit rocks off the island of Lampedusa. The coast guard is still searching for the missing.",
+          "sub": "At least [15] dead",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ITA"
+            },
+            {
+              "type": "pin",
+              "name": "Lampedusa",
+              "sub": "Shipwreck",
+              "at": [
+                12.6,
+                35.5
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/lampedusa.jpg",
+              "archive": "Lampedusa, Italy",
+              "title": "Coast guard search",
+              "place": "Off Lampedusa",
+              "tag": "15 dead",
+              "focus": [
+                0.45,
+                0.65
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "15",
+              "from": 0,
+              "caption": "Migrants dead",
+              "y": 0.76,
+              "delay": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Cricket",
+      "title": "Head's fifth straight Adelaide ton",
+      "camera": {
+        "center": [
+          138.0,
+          -30.0
+        ],
+        "span": 30
+      },
+      "location": [
+        138.6,
+        -34.93
+      ],
+      "beats": [
+        {
+          "say": "And in cricket, Australia's Travis Head has scored his fifth century in a row at the Adelaide Oval, passing five thousand Test runs, as the second Test against New Zealand stays evenly poised.",
+          "sub": "[5th] straight century",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "AUS"
+            },
+            {
+              "type": "highlight",
+              "country": "NZL",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Adelaide",
+              "sub": "Adelaide Oval",
+              "at": [
+                138.6,
+                -34.93
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/head.jpg",
+              "archive": "Adelaide, Australia",
+              "title": "Travis Head",
+              "place": "Australia opener",
+              "tag": "5th Adelaide ton",
+              "focus": [
+                0.6,
+                0.4
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "5000",
+              "from": 0,
+              "caption": "Test runs passed",
+              "y": 0.76,
+              "delay": 1.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  }
+}

@@ -164,7 +164,7 @@ stories = [
  story("Sport · Football", "Martínez to coach the USA", {"center": [-40.0, 40.0], "R": 250}, CHICAGO,
   beat("And in football, the United States is finalising a deal to make Roberto Martínez the new head coach of its men's national team.",
        "New [USA coach]", hl("USA"), pin("Chicago", "US Soccer", CHICAGO, 0.8),
-       photo("img/martinez.jpg", "United States", "Roberto Martínez", "Former Portugal coach", "USA job", focus=[0.5, 0.35])),
+       photo("img/martinez.jpg", "United States", "Roberto Martínez", "Former Portugal coach", "USA job", focus=[0.5, 0.3], zoom=0.8)),
   beat("The former Belgium and Portugal manager would replace Mauricio Pochettino, beating a shortlist that included former Germany coach Julian Nagelsmann. The deal is still waiting for board approval.",
        "Replacing [Pochettino]", hl("BEL", 0.3), hl("PRT", 0.3), badge("Awaiting board approval", 1.0)),
   part=3),

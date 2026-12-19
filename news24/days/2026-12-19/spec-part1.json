@@ -76,9 +76,10 @@
               "place": "Hosting Lee Jae Myung",
               "tag": "'They can pay us'",
               "focus": [
-                0.3,
+                0.25,
                 0.3
-              ]
+              ],
+              "zoom": 0.75
             },
             {
               "type": "pin",
@@ -439,8 +440,9 @@
               "tag": "5th Adelaide ton",
               "focus": [
                 0.6,
-                0.4
-              ]
+                0.3
+              ],
+              "zoom": 0.8
             },
             {
               "type": "stat",

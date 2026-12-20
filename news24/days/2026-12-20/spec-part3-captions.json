@@ -1,0 +1,400 @@
+{
+  "date_label": "Sunday, 20 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part3.mp3",
+  "stories": [
+    {
+      "kicker": "Americas · United States",
+      "title": "Senate passes college sports law",
+      "camera": {
+        "center": [
+          -90.0,
+          38.0
+        ],
+        "span": 34
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the United States, the Senate has passed a sweeping overhaul of college sports, voting seventy-one to twenty-seven and sending it to President Trump to sign.",
+          "sub": "Passed [71–27]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "US Senate",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "71",
+                  "Yes"
+                ],
+                [
+                  "27",
+                  "No"
+                ]
+              ],
+              "footer": "Senate vote",
+              "y": 0.78,
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "The law sets national rules on how college athletes are paid and how they move between schools.",
+          "sub": "[National rules] for athletes",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Pay · transfers",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "In the same overnight session, senators confirmed more than one hundred of Trump's nominees and unanimously banned sexual relations between senators and their staff. But they blocked this year's defence policy bill.",
+          "sub": "[100+] nominees confirmed",
+          "show": [
+            {
+              "type": "stat",
+              "value": "100",
+              "from": 0,
+              "caption": "Nominees confirmed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Vance booed at AmericaFest",
+      "camera": {
+        "center": [
+          -112.0,
+          34.0
+        ],
+        "span": 14
+      },
+      "location": [
+        -112.07,
+        33.45
+      ],
+      "beats": [
+        {
+          "say": "In Arizona, Vice President JD Vance was booed and heckled by young conservatives at Turning Point's AmericaFest, with chants of \"Never Vance.\"",
+          "sub": "Chants of [Never Vance]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Phoenix",
+              "sub": "AmericaFest",
+              "at": [
+                -112.07,
+                33.45
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/vance.jpg",
+              "archive": "Phoenix, Arizona",
+              "title": "JD Vance",
+              "place": "Vice President",
+              "tag": "Booed on stage",
+              "focus": [
+                0.5,
+                0.3
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "Vance, seen as a likely presidential candidate in twenty twenty-eight, dismissed them as \"a few ankle biters\" and challenged one of them to come on stage.",
+          "sub": "'A few [ankle biters]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Likely 2028 candidate",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Jordan",
+      "title": "Largest mass execution since 2017",
+      "camera": {
+        "center": [
+          36.0,
+          31.5
+        ],
+        "span": 6
+      },
+      "location": [
+        35.7,
+        31.18
+      ],
+      "beats": [
+        {
+          "say": "In Jordan, three men convicted of a deadly attack on a church funeral in October have been hanged. Six others were executed in separate terrorism cases, the country's largest mass execution since twenty seventeen.",
+          "sub": "[9] executed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JOR"
+            },
+            {
+              "type": "pin",
+              "name": "Karak",
+              "sub": "Church attack",
+              "at": [
+                35.7,
+                31.18
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/jordan.jpg",
+              "archive": "Hmoud, Karak",
+              "title": "St George Church",
+              "place": "Attacked in October",
+              "tag": "9 executed",
+              "focus": [
+                0.5,
+                0.45
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Yemen",
+      "title": "Houthis threaten Saudi ports",
+      "camera": {
+        "center": [
+          41.0,
+          18.0
+        ],
+        "span": 14
+      },
+      "location": [
+        42.6,
+        15.2
+      ],
+      "beats": [
+        {
+          "say": "In Yemen, the Houthis have threatened to strike Jeddah and other Saudi ports on the Red Sea, after Saudi-led forces targeted ships at the Houthi-held port of Ras Isa.",
+          "sub": "Threat to [Jeddah]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "YEM"
+            },
+            {
+              "type": "highlight",
+              "country": "SAU",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Ras Isa",
+              "sub": "Ships targeted",
+              "at": [
+                42.6,
+                15.2
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "pin",
+              "name": "Jeddah",
+              "sub": "Threatened port",
+              "at": [
+                39.17,
+                21.54
+              ],
+              "delay": 1.4
+            },
+            {
+              "type": "arc",
+              "from": [
+                42.6,
+                15.2
+              ],
+              "to": [
+                39.17,
+                21.54
+              ],
+              "delay": 2.0
+            },
+            {
+              "type": "label",
+              "text": "RED SEA",
+              "at": [
+                38.5,
+                18.0
+              ],
+              "delay": 1.0,
+              "size": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia-Pacific · Australia",
+      "title": "Home Affairs cyberattack",
+      "camera": {
+        "center": [
+          140.0,
+          -28.0
+        ],
+        "span": 40
+      },
+      "location": [
+        149.13,
+        -35.28
+      ],
+      "beats": [
+        {
+          "say": "In Australia, the Home Affairs Department, which is responsible for national security, was hit by a cyberattack and took some online forms and portals offline.",
+          "sub": "[Cyberattack] on Home Affairs",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "AUS"
+            },
+            {
+              "type": "pin",
+              "name": "Canberra",
+              "sub": "Home Affairs",
+              "at": [
+                149.13,
+                -35.28
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "Forms and portals offline",
+              "delay": 1.4,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "It's the latest in a wave of attacks. Retailers Kmart and Aldi also reported cyber incidents this weekend.",
+          "sub": "[Kmart] and [Aldi] hit",
+          "show": [
+            {
+              "type": "badge",
+              "text": "A wave of attacks",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Caribbean",
+      "title": "Strike on alleged drug boat",
+      "camera": {
+        "center": [
+          -72.0,
+          16.0
+        ],
+        "span": 22
+      },
+      "location": [
+        -72.0,
+        15.0
+      ],
+      "beats": [
+        {
+          "say": "And in the Caribbean, the US military says it killed four people in a strike on a boat it accused of smuggling drugs.",
+          "sub": "[4] killed in strike",
+          "show": [
+            {
+              "type": "ring",
+              "at": [
+                -72.0,
+                15.0
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "label",
+              "text": "CARIBBEAN SEA",
+              "at": [
+                -72.0,
+                13.5
+              ],
+              "delay": 0.9,
+              "size": 18
+            },
+            {
+              "type": "stat",
+              "value": "4",
+              "from": 0,
+              "caption": "Killed on the boat",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.3,
+  "caption_style": {
+    "font": "TikTokSans-Medium.ttf",
+    "active_font": "TikTokSans-Bold.ttf",
+    "size": 52,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 3,
+    "shadow": 4,
+    "wrap": 420,
+    "line_h": 1.12,
+    "space": 0.8,
+    "max_words": 4,
+    "max_chars": 24
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/else-paris.mp3"
+}

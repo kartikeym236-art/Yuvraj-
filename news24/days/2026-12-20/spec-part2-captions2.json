@@ -1,0 +1,403 @@
+{
+  "date_label": "Sunday, 20 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part2.mp3",
+  "stories": [
+    {
+      "kicker": "Europe · France",
+      "title": "662 arrested in protests",
+      "camera": {
+        "center": [
+          2.5,
+          47.0
+        ],
+        "span": 10
+      },
+      "location": [
+        2.35,
+        48.86
+      ],
+      "beats": [
+        {
+          "say": "In France, police arrested six hundred and sixty-two people and fired tear gas, as protests over the cost of living hit cities across the country in the Christmas rush.",
+          "sub": "[662] arrested",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "FRA"
+            },
+            {
+              "type": "pin",
+              "name": "Paris",
+              "sub": "Cost-of-living protests",
+              "at": [
+                2.35,
+                48.86
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/france.jpg",
+              "archive": "Paris, France",
+              "title": "Protesters",
+              "place": "Cost of living",
+              "tag": "662 arrested",
+              "focus": [
+                0.45,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Seventy thousand officers were deployed, and shops on the Champs-Élysées were boarded up. The protests have been running since October.",
+          "sub": "[70,000] officers",
+          "show": [
+            {
+              "type": "stat",
+              "value": "70000",
+              "from": 0,
+              "caption": "Police officers deployed",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Bangladesh",
+      "title": "Deadly clashes in Gopalganj",
+      "camera": {
+        "center": [
+          90.0,
+          23.5
+        ],
+        "span": 8
+      },
+      "location": [
+        89.82,
+        23.0
+      ],
+      "beats": [
+        {
+          "say": "In Bangladesh, six people were killed and more than fifty injured as supporters of ousted Prime Minister Sheikh Hasina clashed with security forces.",
+          "sub": "[6] killed, [50+] injured",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BGD"
+            },
+            {
+              "type": "pin",
+              "name": "Gopalganj",
+              "sub": "Hasina's home district",
+              "at": [
+                89.82,
+                23.0
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/bangladesh.jpg",
+              "archive": "Gopalganj, Bangladesh",
+              "title": "Clashes",
+              "place": "Hasina supporters",
+              "tag": "6 killed",
+              "focus": [
+                0.35,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The violence broke out in Gopalganj, Hasina's ancestral home, where her supporters blocked highways ahead of her planned return from India. She was sentenced to death in absentia last year.",
+          "sub": "Hasina's [planned return]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND",
+              "fill": 0.3
+            },
+            {
+              "type": "ring",
+              "at": [
+                89.82,
+                23.0
+              ],
+              "delay": 0.5
+            },
+            {
+              "type": "badge",
+              "text": "Sentenced to death in absentia",
+              "delay": 1.2,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India–Pakistan",
+      "title": "Diplomats summoned over shooting",
+      "camera": {
+        "center": [
+          74.0,
+          30.0
+        ],
+        "span": 12
+      },
+      "location": [
+        74.45,
+        31.12
+      ],
+      "beats": [
+        {
+          "say": "India and Pakistan have summoned each other's diplomats over a deadly shooting on their border. Pakistan says Indian guards killed an unarmed farmer. India says the man was an armed intruder carrying drugs.",
+          "sub": "Border [shooting] row",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "highlight",
+              "country": "PAK"
+            },
+            {
+              "type": "ring",
+              "at": [
+                74.45,
+                31.12
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "Farmer or intruder?",
+              "delay": 1.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · India",
+      "title": "Coal mine families told: prepare",
+      "camera": {
+        "center": [
+          87.0,
+          23.5
+        ],
+        "span": 10
+      },
+      "location": [
+        86.98,
+        23.68
+      ],
+      "beats": [
+        {
+          "say": "Also in India, families of miners missing after a coal mine explosion have been told to prepare for the worst. Army divers have joined the search, a week after the blast that killed fifty people.",
+          "sub": "Army [divers] join search",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IND"
+            },
+            {
+              "type": "pin",
+              "name": "Asansol",
+              "sub": "Chinakuri coal mine",
+              "at": [
+                86.98,
+                23.68
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/mine.jpg",
+              "archive": "Asansol, India",
+              "title": "Rescue teams",
+              "place": "Chinakuri mine",
+              "tag": "50 killed",
+              "focus": [
+                0.4,
+                0.4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gaza",
+      "title": "Tanks cross the Yellow Line",
+      "camera": {
+        "center": [
+          34.6,
+          31.4
+        ],
+        "span": 3
+      },
+      "location": [
+        34.35,
+        31.42
+      ],
+      "beats": [
+        {
+          "say": "In Gaza, Israeli attacks killed at least twelve Palestinians despite the ceasefire.",
+          "sub": "At least [12] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PSE"
+            },
+            {
+              "type": "pin",
+              "name": "Deir el-Balah",
+              "sub": "Central Gaza",
+              "at": [
+                34.35,
+                31.42
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "12",
+              "from": 0,
+              "caption": "Palestinians killed",
+              "y": 0.76,
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "Israeli tanks also pushed beyond the so-called Yellow Line into Deir el-Balah in central Gaza, forcing displaced families to flee once again.",
+          "sub": "Beyond the [Yellow Line]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/gaza.jpg",
+              "archive": "Central Gaza",
+              "title": "Displaced families",
+              "place": "Fleeing again",
+              "tag": "Tanks advance",
+              "focus": [
+                0.55,
+                0.45
+              ],
+              "zoom": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Cricket",
+      "title": "Head offered record $15m",
+      "camera": {
+        "center": [
+          72.0,
+          20.0
+        ],
+        "span": 40
+      },
+      "location": [
+        71.47,
+        30.2
+      ],
+      "beats": [
+        {
+          "say": "And in cricket, Australia's Travis Head has been offered a record fifteen million dollar deal by Pakistan Super League side Multan Sultans. It would be the richest contract in franchise cricket history.",
+          "sub": "Record [$15m] offer",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PAK"
+            },
+            {
+              "type": "highlight",
+              "country": "AUS",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Multan",
+              "sub": "Multan Sultans",
+              "at": [
+                71.47,
+                30.2
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/head.jpg",
+              "archive": "Multan, Pakistan",
+              "title": "Travis Head",
+              "place": "Australia batter",
+              "tag": "Richest deal ever",
+              "focus": [
+                0.6,
+                0.3
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "The three-year deal would start in twenty twenty-eight, worth about five million dollars a season. Head has not yet made a decision.",
+          "sub": "[$5m] a season",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "15",
+                  "Million dollars"
+                ],
+                [
+                  "3",
+                  "Years from 2028"
+                ]
+              ],
+              "footer": "Multan Sultans offer",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

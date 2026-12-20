@@ -1,0 +1,429 @@
+{
+  "date_label": "Sunday, 20 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part1.mp3",
+  "stories": [
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Strikes hit seven regions",
+      "camera": {
+        "center": [
+          34.0,
+          48.0
+        ],
+        "span": 12
+      },
+      "location": [
+        35.14,
+        47.84
+      ],
+      "beats": [
+        {
+          "say": "In Ukraine, President Volodymyr Zelenskyy says Russian attacks killed four people and injured sixty-five over the past day, hitting seven regions, including the city of Zaporizhzhia.",
+          "sub": "[4] killed, [65] injured",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Zaporizhzhia",
+              "sub": "Russian strikes",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/zap.jpg",
+              "archive": "Zaporizhzhia, Ukraine",
+              "title": "Zaporizhzhia",
+              "place": "Russian strikes",
+              "tag": "7 regions hit",
+              "focus": [
+                0.55,
+                0.55
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Ukraine struck back at the Kerch Bridge to Crimea for the second time in days, firing more than two hundred drones and missiles. Russian-installed officials halted all traffic on the bridge.",
+          "sub": "[200+] drones and missiles",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Kerch Bridge",
+              "sub": "Traffic halted",
+              "at": [
+                36.5,
+                45.3
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "photo",
+              "path": "img/kerch.jpg",
+              "archive": "Kerch Strait",
+              "title": "Kerch Bridge",
+              "place": "Crimea",
+              "tag": "Traffic halted",
+              "focus": [
+                0.45,
+                0.5
+              ]
+            },
+            {
+              "type": "stat",
+              "value": "200",
+              "from": 0,
+              "caption": "Drones and missiles fired",
+              "y": 0.76,
+              "delay": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Vatican",
+      "title": "Pope welcomes Christmas truce",
+      "camera": {
+        "center": [
+          12.5,
+          42.0
+        ],
+        "span": 10
+      },
+      "location": [
+        12.45,
+        41.9
+      ],
+      "beats": [
+        {
+          "say": "At the Vatican, Pope Leo welcomed the Christmas truce agreed by Russia and Ukraine, praying it will open the way to a permanent ceasefire and a just and lasting peace.",
+          "sub": "A [Christmas truce]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ITA",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Vatican City",
+              "sub": "Pope Leo",
+              "at": [
+                12.45,
+                41.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/pope.jpg",
+              "archive": "Vatican City",
+              "title": "Pope Leo",
+              "place": "Angelus prayer",
+              "tag": "'A just and lasting peace'",
+              "focus": [
+                0.5,
+                0.35
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The truce covers three forty-eight-hour pauses, for Christmas, New Year, and Orthodox Christmas in early January.",
+          "sub": "Three [48-hour] pauses",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "3",
+                  "Pauses"
+                ],
+                [
+                  "48",
+                  "Hours each"
+                ]
+              ],
+              "footer": "Christmas · New Year · Orthodox Christmas",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Israel",
+      "title": "Netanyahu backers block highway",
+      "camera": {
+        "center": [
+          35.0,
+          31.8
+        ],
+        "span": 5
+      },
+      "location": [
+        34.78,
+        32.08
+      ],
+      "beats": [
+        {
+          "say": "In Israel, thousands of Benjamin Netanyahu's supporters blocked Tel Aviv's main highway and lit fires, in the biggest protest yet against new Prime Minister Gadi Eisenkot.",
+          "sub": "Biggest protest [yet]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ISR"
+            },
+            {
+              "type": "pin",
+              "name": "Tel Aviv",
+              "sub": "Ayalon highway",
+              "at": [
+                34.78,
+                32.08
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/telaviv.jpg",
+              "archive": "Tel Aviv, Israel",
+              "title": "Highway protest",
+              "place": "Netanyahu supporters",
+              "tag": "Fires lit",
+              "focus": [
+                0.45,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Police used water cannons and arrested dozens. Netanyahu has called for the new government to be toppled, while Eisenkot says it will not surrender.",
+          "sub": "'We will not [surrender]'",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Water cannons · dozens arrested",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Iran war",
+      "title": "Rubio: no closer to peace",
+      "camera": {
+        "center": [
+          54.0,
+          27.0
+        ],
+        "span": 14
+      },
+      "location": [
+        56.4,
+        26.55
+      ],
+      "beats": [
+        {
+          "say": "In the Gulf, US Secretary of State Marco Rubio says Washington is no closer to ending the war with Iran, even though oil flows through the Strait of Hormuz are about eighty percent restored.",
+          "sub": "[No closer] to ending war",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN"
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.4,
+                26.55
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "label",
+              "text": "STRAIT OF HORMUZ",
+              "at": [
+                56.6,
+                25.0
+              ],
+              "delay": 0.8,
+              "size": 18
+            },
+            {
+              "type": "photo",
+              "path": "img/rubio.jpg",
+              "archive": "Washington, USA",
+              "title": "Marco Rubio",
+              "place": "US Secretary of State",
+              "tag": "Oil flows ~80%",
+              "focus": [
+                0.4,
+                0.35
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Iran's Revolutionary Guards say four more tankers caught fire after explosions in the strait on Saturday.",
+          "sub": "[4] more tankers ablaze",
+          "show": [
+            {
+              "type": "stat",
+              "value": "4",
+              "from": 0,
+              "caption": "Tankers on fire",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Japan",
+      "title": "Record defence plan",
+      "camera": {
+        "center": [
+          130.0,
+          33.0
+        ],
+        "span": 30
+      },
+      "location": [
+        139.69,
+        35.69
+      ],
+      "beats": [
+        {
+          "say": "In Japan, the government has approved a record defence plan worth about four hundred and ten billion dollars over five years, a fifty-four percent rise, aimed largely at China. The United States has welcomed it.",
+          "sub": "Record [$410bn] plan",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "JPN"
+            },
+            {
+              "type": "highlight",
+              "country": "CHN",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Tokyo",
+              "sub": "Defence plan",
+              "at": [
+                139.69,
+                35.69
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/japan.jpg",
+              "archive": "Tokyo, Japan",
+              "title": "Sanae Takaichi",
+              "place": "Prime Minister of Japan",
+              "tag": "+54% defence",
+              "focus": [
+                0.55,
+                0.3
+              ]
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "410",
+                  "Billion dollars"
+                ],
+                [
+                  "54",
+                  "Percent rise"
+                ]
+              ],
+              "footer": "Five-year plan",
+              "y": 0.78,
+              "delay": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Surfing",
+      "title": "Picklum wins back-to-back",
+      "camera": {
+        "center": [
+          -158.0,
+          21.0
+        ],
+        "span": 8
+      },
+      "location": [
+        -158.05,
+        21.66
+      ],
+      "beats": [
+        {
+          "say": "And in surfing, Australia's Molly Picklum won back-to-back world titles, beating Hawaii's Carissa Moore at Pipeline, while Brazil's Gabriel Medina claimed his fourth world crown.",
+          "sub": "[Back-to-back] champion",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Pipeline",
+              "sub": "Oahu, Hawaii",
+              "at": [
+                -158.05,
+                21.66
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/picklum.jpg",
+              "archive": "Pipeline, Hawaii",
+              "title": "Molly Picklum",
+              "place": "2026 world champion",
+              "tag": "Back-to-back titles",
+              "focus": [
+                0.5,
+                0.35
+              ]
+            },
+            {
+              "type": "badge",
+              "text": "Medina: 4th world title",
+              "delay": 2.0,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  }
+}

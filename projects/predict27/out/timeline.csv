@@ -1,0 +1,53 @@
+scene,start,end,duration,line,image
+1,0.0,1.35,1.35,Here are ten predictions,001_1.png
+2,1.35,2.61,1.26,for {2027|twenty twenty seven}.,001_2.png
+3,2.61,3.48,0.87,"Not facts,",001_3.png
+4,3.48,4.53,1.05,just predictions.,001_4.png
+5,4.53,5.04,0.51,One:,002_1.png
+6,5.04,6.34,1.3,a huge cyberattack,002_2.png
+7,6.34,7.55,1.21,on American banks.,002_3.png
+8,7.55,9.02,1.47,Imagine opening your bank app,002_4.png
+9,9.02,10.45,1.43,and seeing zero.,003_1.png
+10,10.45,10.91,0.46,Two:,003_2.png
+11,10.91,12.09,1.18,"more flights grounded,",003_3.png
+12,12.09,12.75,0.66,and attacks,003_4.png
+13,12.75,14.04,1.29,on telecom networks.,004_1.png
+14,14.04,14.66,0.62,Three:,004_2.png
+15,14.66,16.08,1.42,"more surveillance at home,",004_3.png
+16,16.08,17.0,0.92,smart devices,004_4.png
+17,17.0,17.81,0.81,watching more.,005_1.png
+18,17.81,18.32,0.51,Four:,005_2.png
+19,18.32,19.77,1.45,food prices spike.,005_3.png
+20,19.77,20.26,0.49,"Droughts,",005_4.png
+21,20.26,20.93,0.67,and imports,006_1.png
+22,20.93,22.37,1.44,from unstable regions.,006_2.png
+23,22.37,23.0,0.63,Five:,006_3.png
+24,23.0,24.1,1.1,extreme weather.,006_4.png
+25,24.1,24.78,0.68,"Heat waves,",007_1.png
+26,24.78,25.62,0.84,"wildfires,",007_2.png
+27,25.62,26.55,0.93,hurricanes.,007_3.png
+28,26.55,27.21,0.66,Six:,007_4.png
+29,27.21,28.37,1.16,China and Taiwan,008_1.png
+30,28.37,29.61,1.24,dominate headlines.,008_2.png
+31,29.61,30.34,0.73,Any conflict,008_3.png
+32,30.34,31.02,0.68,hits chips,008_4.png
+33,31.02,31.97,0.95,and iPhones.,009_1.png
+34,31.97,32.63,0.66,Seven:,009_2.png
+35,32.63,33.45,0.82,a space race,009_3.png
+36,33.45,34.42,0.97,for cheap launches,009_4.png
+37,34.42,35.85,1.43,and internet from orbit.,010_1.png
+38,35.85,36.34,0.49,Eight:,010_2.png
+39,36.34,37.23,0.89,the AI bubble,010_3.png
+40,37.23,38.27,1.04,starts leaking.,010_4.png
+41,38.27,38.89,0.62,Nine:,011_1.png
+42,38.89,40.09,1.2,"more money printing,",011_2.png
+43,40.09,40.91,0.82,with US debt,011_3.png
+44,40.91,42.92,2.01,over {38|thirty eight} trillion dollars.,011_4.png
+45,42.92,43.61,0.69,And ten:,012_1.png
+46,43.61,44.54,0.93,AI replaces,012_2.png
+47,44.54,46.02,1.48,millions of office jobs.,012_3.png
+48,46.02,46.35,0.33,Which one,012_4.png
+49,46.35,47.14,0.79,do you believe?,013_1.png
+50,47.14,49.07,1.93,"If you want to understand geopolitics,",013_2.png
+51,49.07,50.69,1.62,"then this page is for you,",013_3.png
+52,50.69,51.86,1.17,so follow along.,013_4.png

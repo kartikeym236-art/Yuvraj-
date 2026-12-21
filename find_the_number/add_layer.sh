@@ -10,6 +10,6 @@ for f in "$@"; do
   b=$(basename "${f%.mp4}")
   ffmpeg -v error -y -i "$f" -i "$tmp/layer.mp4" -filter_complex \
     "[1:v]colorkey=0x000000:0.06:0.04[h];[0:v][h]overlay=0:0:shortest=1,format=yuv420p[v]" \
-    -map "[v]" -map 0:a -t 15 -c:v libx264 -crf 20 -c:a copy -movflags +faststart "$out/${b}_hand.mp4"
+    -map "[v]" -map 0:a -t 15 -c:v libx264 -crf "${CRF:-20}" -c:a copy -movflags +faststart "$out/${b}_hand.mp4"
   echo "done: $out/${b}_hand.mp4"
 done

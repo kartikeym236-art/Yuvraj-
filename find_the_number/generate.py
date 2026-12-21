@@ -15,6 +15,8 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1080, 1920            # 9:16 frame
 CW, CH = 1000, 1250          # 4:5 card
 COLS, ROWS = 9, 12
+# answer kept in rows 1..TARGET_MAX_ROW (hand layer covers the bottom rows)
+TARGET_MAX_ROW = int(os.environ.get("TARGET_MAX_ROW", ROWS))
 DURATION = 15
 FONT = "/usr/share/fonts/truetype/freefont/FreeSansBold.ttf"
 
@@ -66,7 +68,7 @@ def make_card(target, distractor, rng):
     cw, ch = (gx1 - gx0) / COLS, (gy1 - gy0) / ROWS
     squeeze = 0.86
     nf = fit_font("88", cw * 0.96, ch * 0.80, squeeze)
-    tr, tc = rng.randrange(ROWS), rng.randrange(COLS)
+    tr, tc = rng.randrange(TARGET_MAX_ROW), rng.randrange(COLS)
     for r in range(ROWS):
         for c in range(COLS):
             txt = target if (r, c) == (tr, tc) else distractor

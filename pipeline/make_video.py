@@ -427,7 +427,7 @@ def build_ass(title, script, al, speed, dur, out, captions="classic", font=None,
         w = re.sub(r"[,.:;\"“”—–]+$|^[\"“]", "", disp) if re.search(r"\d|\w\.\w", disp) else clean(disp)
         ev.append(f"Dialogue: 1,{ass_time(s)},{ass_time(end)},Cap,,0,0,0,,"
                   + (f"{{\\pos({W//2},{IMG_Y + IMG + 75 if cap_pos == 'below' else IMG_Y + IMG//2})\\fscx85\\fscy85\\t(0,80,\\fscx100\\fscy100)}}{w.upper()}"
-                     if classic else f"{{\\pos({W//2},{IMG_Y + IMG//2})}}{w.lower() if os.environ.get('CAP_LOWER') else w}" if yellow
+                     if classic else f"{{\\pos({W//2},{IMG_Y + IMG - 70 if cap_pos == 'bottom' else IMG_Y + IMG//2})}}{w.lower() if os.environ.get('CAP_LOWER') else w}" if yellow
                      else f"{{\\pos({W//2},{IMG_Y + IMG//2 if centre else CAP_Y})}}{w.lower()}"))
         srt.append(f"{len(srt)+1}\n{srt_time(s)} --> {srt_time(end)}\n{w.upper() if classic else w if yellow else w.lower()}\n")
     for f in ("title_probe.ass", "title_emoji.txt"):   # don't reuse an emoji from an earlier title

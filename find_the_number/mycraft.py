@@ -148,7 +148,8 @@ def main():
         lines.append(f"{n:03d}\tdesign {(n - 1) // PER_DESIGN + 1}\t{target}\t{distractor}\t"
                      f"row {pos[0]}, column {pos[1]}")
         print(lines[-1], flush=True)
-        if os.path.exists(mp4):          # already rendered (same seed gives the same puzzle)
+        if os.path.exists(mp4) or os.path.exists(mp4 + ".part.mp4") \
+                or n < int(os.environ.get("START_AT", 1)):   # same seed -> same puzzles
             continue
         png = os.path.join(tmp, "f.png"); frame.save(png)
         subprocess.run([

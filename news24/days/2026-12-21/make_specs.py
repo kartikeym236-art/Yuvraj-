@@ -84,14 +84,14 @@ stories = [
  # ---------------- SCRIPT 2 ----------------
  story("Africa · Sudan", "Drone strikes on Nyala", {"center": [27.0, 13.5], "span": 14}, NYALA,
   beat(p2[0], "[Dozens] killed", hl("SDN"), pin("Nyala", "South Darfur", NYALA, 0.8),
-       photo("img/nyala.jpg", "Darfur, Sudan (file)", "Displacement camp", "South Darfur", "Dozens killed", focus=[0.5, 0.55])),
+       photo("img/nyala.jpg", "Darfur, Sudan (file)", "Displacement camp", "South Darfur", "Dozens killed", focus=[0.62, 0.6])),
   beat(p2[1], "[13] killed on a football pitch", panel([["13", "Civilians killed"], ["4", "Children"]], "Football pitch strike, Nyala", 0.4)),
   part=2),
  story("Americas · United States", "Senate rejects Trump picks", {"center": [-90.0, 38.0], "span": 34}, WASHINGTON,
   beat(p2[2], "Rejected [44–54]", hl("USA"), pin("Washington", "US Senate", WASHINGTON, 0.8),
        panel([["44", "Yes"], ["54", "No"]], "Nate Morris vote", 1.4)),
   beat(p2[3], "New [surgeon general]",
-       photo("img/saphier.jpg", "Washington, USA", "Nicole Saphier", "US surgeon general", "Confirmed 50–47", focus=[0.68, 0.3])),
+       photo("img/saphier.jpg", "Washington, USA", "Nicole Saphier", "US surgeon general", "Confirmed 50–47", focus=[0.68, 0.3], zoom=0.8)),
   part=2),
  story("Americas · Colombia", "Massacre in Quinchía", {"center": [-75.0, 5.0], "span": 10}, QUINCHIA,
   beat(p2[4], "[8] killed, [7] wounded", hl("COL"), pin("Quinchía", "Risaralda", QUINCHIA, 0.8),
@@ -106,7 +106,7 @@ stories = [
   part=2),
  story("Sport · Cricket", "England crush South Africa", {"center": [26.0, -28.0], "span": 14}, JOBURG,
   beat(p2[8], "Won by [218] runs", hl("ZAF"), pin("Johannesburg", "Wanderers", JOBURG, 0.8),
-       photo("img/cricket.jpg", "Wanderers, Johannesburg", "England", "First Test win", "1–0 series lead", focus=[0.62, 0.3])),
+       photo("img/cricket.jpg", "Wanderers, Johannesburg", "England", "First Test win", "1–0 series lead", focus=[0.62, 0.3], zoom=0.8)),
   part=2),
 
  # ---------------- SCRIPT 3 ----------------
@@ -160,7 +160,7 @@ for p in PARTS:
     print(f"part{p}", len(spec["stories"]), "stories")
 
 # Captioned clones: zoom out face photos so the caption band (26-36%) doesn't cover faces.
-CAPTION_ZOOM = {f"img/{n}.jpg": 0.7 for n in ("manutd", "araghchi", "anwar", "sotto", "saphier", "cricket", "pope", "tinubu", "valli")}
+CAPTION_ZOOM = {f"img/{n}.jpg": 0.7 for n in ("manutd", "nyala", "araghchi", "anwar", "sotto", "saphier", "cricket", "pope", "tinubu", "valli")}
 for p in PARTS:
     for suf in ("captions", "captions2"):
         f = f"{D}/spec-part{p}-{suf}.json"

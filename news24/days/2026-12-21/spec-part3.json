@@ -67,8 +67,8 @@
               "type": "panel",
               "stats": [
                 [
-                  "20000",
-                  "People remain"
+                  "20",
+                  "Thousand people remain"
                 ],
                 [
                   "344",
@@ -337,10 +337,10 @@
       "title": "Frankie Valli dies at 92",
       "camera": {
         "center": [
-          -100.0,
-          38.0
+          -112.0,
+          36.5
         ],
-        "span": 40
+        "span": 22
       },
       "location": [
         -118.24,

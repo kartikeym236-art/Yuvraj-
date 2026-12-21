@@ -1,0 +1,416 @@
+{
+  "date_label": "Monday, 21 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part3.mp3",
+  "stories": [
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "'Pack your things'",
+      "camera": {
+        "center": [
+          37.5,
+          48.8
+        ],
+        "span": 6
+      },
+      "location": [
+        37.6,
+        48.85
+      ],
+      "beats": [
+        {
+          "say": "In Ukraine, the mayor of Sloviansk has urged families with children to pack their things and leave during the Christmas truce, as Russian forces step up attacks on the city.",
+          "sub": "Families told to [leave]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Sloviansk",
+              "sub": "Evacuation call",
+              "at": [
+                37.6,
+                48.85
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/sloviansk.jpg",
+              "archive": "Sloviansk, Ukraine",
+              "title": "Frontline city",
+              "place": "Donetsk region",
+              "tag": "Families urged to flee",
+              "focus": [
+                0.3,
+                0.55
+              ]
+            }
+          ]
+        },
+        {
+          "say": "About twenty thousand people remain in Sloviansk, including three hundred and forty-four children. Nearby Kramatorsk is also under heavy fire.",
+          "sub": "[344] children remain",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "20000",
+                  "People remain"
+                ],
+                [
+                  "344",
+                  "Children"
+                ]
+              ],
+              "footer": "Sloviansk",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Vatican",
+      "title": "'Let the guns fall silent'",
+      "camera": {
+        "center": [
+          12.5,
+          42.0
+        ],
+        "span": 10
+      },
+      "location": [
+        12.45,
+        41.9
+      ],
+      "beats": [
+        {
+          "say": "At the Vatican, Pope Leo said the guns must truly fall silent over Christmas, while Canada announced more than three billion dollars in new support for Ukraine.",
+          "sub": "Guns must [fall silent]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ITA",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Vatican City",
+              "sub": "Pope Leo",
+              "at": [
+                12.45,
+                41.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/pope.jpg",
+              "archive": "Vatican City",
+              "title": "Pope Leo",
+              "place": "Sunday Angelus",
+              "tag": "Christmas truce",
+              "focus": [
+                0.5,
+                0.35
+              ],
+              "zoom": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · South Korea",
+      "title": "No talks on US troop cuts",
+      "camera": {
+        "center": [
+          127.5,
+          37.0
+        ],
+        "span": 10
+      },
+      "location": [
+        126.98,
+        37.57
+      ],
+      "beats": [
+        {
+          "say": "In South Korea, the defence ministry says it has held no talks with the United States on withdrawing or cutting American troops stationed in the country.",
+          "sub": "[No talks] on troop cuts",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "KOR"
+            },
+            {
+              "type": "highlight",
+              "country": "PRK",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Seoul",
+              "sub": "Defence ministry",
+              "at": [
+                126.98,
+                37.57
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "~28,500 US troops in Korea",
+              "delay": 1.8,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Nigeria",
+      "title": "Election race heats up",
+      "camera": {
+        "center": [
+          8.0,
+          9.5
+        ],
+        "span": 14
+      },
+      "location": [
+        7.49,
+        9.06
+      ],
+      "beats": [
+        {
+          "say": "In Nigeria, campaigning is heating up ahead of next month's presidential election, where Bola Tinubu is seeking a second term against seventeen other candidates.",
+          "sub": "Tinubu seeks [second term]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "NGA"
+            },
+            {
+              "type": "pin",
+              "name": "Abuja",
+              "sub": "Presidential race",
+              "at": [
+                7.49,
+                9.06
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/tinubu.jpg",
+              "archive": "Nigeria",
+              "title": "Bola Tinubu",
+              "place": "President",
+              "tag": "18 candidates",
+              "focus": [
+                0.6,
+                0.3
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "More than one hundred million Nigerians are registered to vote on the sixteenth of January, but election violence rose by more than half in November.",
+          "sub": "Vote on [16 January]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "100",
+                  "Million voters"
+                ],
+                [
+                  "18",
+                  "Candidates"
+                ]
+              ],
+              "footer": "Election day: 16 January",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Gambia",
+      "title": "Opposition activists arrested",
+      "camera": {
+        "center": [
+          -15.5,
+          13.5
+        ],
+        "span": 6
+      },
+      "location": [
+        -16.58,
+        13.45
+      ],
+      "beats": [
+        {
+          "say": "In Gambia, the main opposition party says police arrested twenty-three of its activists at a rally, days after President Adama Barrow won a third term.",
+          "sub": "[23] arrested",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "GMB"
+            },
+            {
+              "type": "pin",
+              "name": "Banjul",
+              "sub": "UDP rally",
+              "at": [
+                -16.58,
+                13.45
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "23",
+              "from": 0,
+              "caption": "Opposition activists held",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · South Africa",
+      "title": "Two mass shootings",
+      "camera": {
+        "center": [
+          26.0,
+          -29.0
+        ],
+        "span": 16
+      },
+      "location": [
+        28.04,
+        -26.2
+      ],
+      "beats": [
+        {
+          "say": "In South Africa, at least seventeen people were killed in two separate mass shootings on Sunday night, in a country with one of the world's highest murder rates.",
+          "sub": "At least [17] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ZAF"
+            },
+            {
+              "type": "stat",
+              "value": "17",
+              "from": 0,
+              "caption": "Killed in two shootings",
+              "y": 0.76,
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Culture · Music",
+      "title": "Frankie Valli dies at 92",
+      "camera": {
+        "center": [
+          -100.0,
+          38.0
+        ],
+        "span": 40
+      },
+      "location": [
+        -118.24,
+        34.05
+      ],
+      "beats": [
+        {
+          "say": "And in music, Frankie Valli, lead singer of The Four Seasons, has died at home at the age of ninety-two.",
+          "sub": "Frankie Valli, [1934–2026]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Los Angeles",
+              "sub": "Died at home",
+              "at": [
+                -118.24,
+                34.05
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "photo",
+              "path": "img/valli.jpg",
+              "archive": "Los Angeles, USA",
+              "title": "Frankie Valli",
+              "place": "The Four Seasons",
+              "tag": "Dies at 92",
+              "focus": [
+                0.55,
+                0.25
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "His soaring falsetto powered hits like Sherry and Can't Take My Eyes Off You, and his life story inspired the musical Jersey Boys.",
+          "sub": "Inspired [Jersey Boys]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Sherry · Can't Take My Eyes Off You",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

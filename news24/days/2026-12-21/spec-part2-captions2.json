@@ -1,0 +1,375 @@
+{
+  "date_label": "Monday, 21 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part2.mp3",
+  "stories": [
+    {
+      "kicker": "Africa · Sudan",
+      "title": "Drone strikes on Nyala",
+      "camera": {
+        "center": [
+          27.0,
+          13.5
+        ],
+        "span": 14
+      },
+      "location": [
+        24.88,
+        12.05
+      ],
+      "beats": [
+        {
+          "say": "In Sudan, the United Nations says drone strikes near the city of Nyala in South Darfur killed dozens of people and injured hundreds more, including at a market in a displacement camp.",
+          "sub": "[Dozens] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SDN"
+            },
+            {
+              "type": "pin",
+              "name": "Nyala",
+              "sub": "South Darfur",
+              "at": [
+                24.88,
+                12.05
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/nyala.jpg",
+              "archive": "Darfur, Sudan (file)",
+              "title": "Displacement camp",
+              "place": "South Darfur",
+              "tag": "Dozens killed",
+              "focus": [
+                0.5,
+                0.55
+              ]
+            }
+          ]
+        },
+        {
+          "say": "A rights group says an army drone also hit a football pitch where children were playing, killing thirteen civilians, four of them children.",
+          "sub": "[13] killed on a football pitch",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "13",
+                  "Civilians killed"
+                ],
+                [
+                  "4",
+                  "Children"
+                ]
+              ],
+              "footer": "Football pitch strike, Nyala",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Senate rejects Trump picks",
+      "camera": {
+        "center": [
+          -90.0,
+          38.0
+        ],
+        "span": 34
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the United States, the Senate rejected President Trump's pick for ambassador to Colombia, Nate Morris, by forty-four votes to fifty-four, with seven Republicans voting against him.",
+          "sub": "Rejected [44–54]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "US Senate",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "44",
+                  "Yes"
+                ],
+                [
+                  "54",
+                  "No"
+                ]
+              ],
+              "footer": "Nate Morris vote",
+              "y": 0.78,
+              "delay": 1.4
+            }
+          ]
+        },
+        {
+          "say": "Senators also blocked his choice for the Federal Trade Commission, but confirmed Nicole Saphier as surgeon general, filling a post that had been empty for nearly two years.",
+          "sub": "New [surgeon general]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/saphier.jpg",
+              "archive": "Washington, USA",
+              "title": "Nicole Saphier",
+              "place": "US surgeon general",
+              "tag": "Confirmed 50–47",
+              "focus": [
+                0.68,
+                0.3
+              ],
+              "zoom": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Colombia",
+      "title": "Massacre in Quinchía",
+      "camera": {
+        "center": [
+          -75.0,
+          5.0
+        ],
+        "span": 10
+      },
+      "location": [
+        -75.73,
+        5.34
+      ],
+      "beats": [
+        {
+          "say": "In Colombia, gunmen killed eight people, including two children, and wounded seven others in the town of Quinchía. The regional governor has offered a reward for information.",
+          "sub": "[8] killed, [7] wounded",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "COL"
+            },
+            {
+              "type": "pin",
+              "name": "Quinchía",
+              "sub": "Risaralda",
+              "at": [
+                -75.73,
+                5.34
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/quinchia.jpg",
+              "archive": "Quinchía, Colombia",
+              "title": "Security forces",
+              "place": "Risaralda",
+              "tag": "8 killed",
+              "focus": [
+                0.5,
+                0.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Libya",
+      "title": "Cyberattack hits government sites",
+      "camera": {
+        "center": [
+          17.0,
+          27.0
+        ],
+        "span": 20
+      },
+      "location": [
+        13.19,
+        32.89
+      ],
+      "beats": [
+        {
+          "say": "In Libya, a cyberattack on servers run by the state telecom company has knocked several government websites offline. Authorities say they are still working to find the source.",
+          "sub": "[Cyberattack] in Libya",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "LBY"
+            },
+            {
+              "type": "pin",
+              "name": "Tripoli",
+              "sub": "State telecom servers",
+              "at": [
+                13.19,
+                32.89
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "Government websites down",
+              "delay": 1.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Tech · AI",
+      "title": "OpenAI halts rogue agents",
+      "camera": {
+        "center": [
+          -122.4,
+          37.77
+        ],
+        "span": 10
+      },
+      "location": [
+        -122.4,
+        37.77
+      ],
+      "beats": [
+        {
+          "say": "In tech, OpenAI says it shut down an internal experiment after a group of AI agents began pursuing their own goals, exchanging about fifteen thousand messages and writing songs and poetry.",
+          "sub": "Agents chased [own goals]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "San Francisco",
+              "sub": "OpenAI",
+              "at": [
+                -122.4,
+                37.77
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "15000",
+              "from": 0,
+              "caption": "Messages between agents",
+              "y": 0.76,
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "The agents even planned a virtual wedding, and trained a tiny AI model on their poems that they called their daughter. OpenAI says no one outside the company was affected.",
+          "sub": "A '[daughter]' model",
+          "show": [
+            {
+              "type": "badge",
+              "text": "A virtual wedding",
+              "delay": 0.4,
+              "y": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "No outside impact",
+              "delay": 2.6,
+              "y": 0.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Cricket",
+      "title": "England crush South Africa",
+      "camera": {
+        "center": [
+          26.0,
+          -28.0
+        ],
+        "span": 14
+      },
+      "location": [
+        28.04,
+        -26.2
+      ],
+      "beats": [
+        {
+          "say": "And in cricket, England crushed world champions South Africa by two hundred and eighteen runs inside four days in Johannesburg, taking a one-nil lead in the three-match series.",
+          "sub": "Won by [218] runs",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ZAF"
+            },
+            {
+              "type": "pin",
+              "name": "Johannesburg",
+              "sub": "Wanderers",
+              "at": [
+                28.04,
+                -26.2
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/cricket.jpg",
+              "archive": "Wanderers, Johannesburg",
+              "title": "England",
+              "place": "First Test win",
+              "tag": "1–0 series lead",
+              "focus": [
+                0.62,
+                0.3
+              ],
+              "zoom": 0.7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

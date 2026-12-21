@@ -1,0 +1,408 @@
+{
+  "date_label": "Monday, 21 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part1.mp3",
+  "stories": [
+    {
+      "kicker": "Middle East · Lebanon",
+      "title": "Hezbollah's biggest rally yet",
+      "camera": {
+        "center": [
+          35.8,
+          33.8
+        ],
+        "span": 4
+      },
+      "location": [
+        35.5,
+        33.89
+      ],
+      "beats": [
+        {
+          "say": "In Lebanon, around two hundred thousand Hezbollah supporters packed central Beirut in the group's biggest protest yet against the government's moves to outlaw its military activities.",
+          "sub": "[200,000] on the streets",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "LBN"
+            },
+            {
+              "type": "pin",
+              "name": "Beirut",
+              "sub": "Hezbollah rally",
+              "at": [
+                35.5,
+                33.89
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/beirut.jpg",
+              "archive": "Beirut, Lebanon",
+              "title": "Hezbollah rally",
+              "place": "Central Beirut",
+              "tag": "~200,000 protesters",
+              "focus": [
+                0.5,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "say": "As crowds headed home, a gunman opened fire in the Cola neighbourhood, killing one person and wounding twenty-three. Hezbollah chief Naim Qassem warned the protests have no limits.",
+          "sub": "'[No limits]'",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "1",
+                  "Killed"
+                ],
+                [
+                  "23",
+                  "Wounded"
+                ]
+              ],
+              "footer": "Shooting in Cola, Beirut",
+              "y": 0.78,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Saudi Arabia",
+      "title": "Houthi drone hits Jeddah",
+      "camera": {
+        "center": [
+          41.0,
+          19.0
+        ],
+        "span": 14
+      },
+      "location": [
+        39.17,
+        21.54
+      ],
+      "beats": [
+        {
+          "say": "In Saudi Arabia, a Houthi drone struck a gas facility in Jeddah on Sunday, hours after the Yemeni group threatened Saudi ports. The Saudi-led coalition has vowed a firm response.",
+          "sub": "Drone hits [Jeddah]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "SAU"
+            },
+            {
+              "type": "highlight",
+              "country": "YEM",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Jeddah",
+              "sub": "Gas facility hit",
+              "at": [
+                39.17,
+                21.54
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "arc",
+              "from": [
+                42.6,
+                15.2
+              ],
+              "to": [
+                39.17,
+                21.54
+              ],
+              "delay": 1.6
+            },
+            {
+              "type": "label",
+              "text": "RED SEA",
+              "at": [
+                38.3,
+                19.0
+              ],
+              "delay": 1.0,
+              "size": 18
+            }
+          ]
+        },
+        {
+          "say": "The Houthis also claim they targeted Jeddah's port and an oil pipeline. Brent crude rose to about ninety dollars a barrel.",
+          "sub": "Brent [~$90]",
+          "show": [
+            {
+              "type": "stat",
+              "value": "90",
+              "from": 0,
+              "caption": "Dollars a barrel, Brent crude",
+              "y": 0.76,
+              "delay": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Gulf",
+      "title": "Two more ships hit",
+      "camera": {
+        "center": [
+          55.0,
+          27.5
+        ],
+        "span": 12
+      },
+      "location": [
+        56.4,
+        26.55
+      ],
+      "beats": [
+        {
+          "say": "In the Gulf, two more commercial ships were hit by unidentified projectiles in the Strait of Hormuz, as Iran's foreign minister Abbas Araghchi said Iranians will never kneel to American sanctions.",
+          "sub": "'Iranians will [never kneel]'",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRN"
+            },
+            {
+              "type": "ring",
+              "at": [
+                56.4,
+                26.55
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "label",
+              "text": "STRAIT OF HORMUZ",
+              "at": [
+                56.6,
+                25.0
+              ],
+              "delay": 0.8,
+              "size": 18
+            },
+            {
+              "type": "photo",
+              "path": "img/araghchi.jpg",
+              "archive": "Tehran, Iran",
+              "title": "Abbas Araghchi",
+              "place": "Iran's foreign minister",
+              "tag": "2 ships hit",
+              "focus": [
+                0.48,
+                0.33
+              ],
+              "zoom": 0.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Malaysia",
+      "title": "Coalition quits Anwar government",
+      "camera": {
+        "center": [
+          104.0,
+          4.0
+        ],
+        "span": 14
+      },
+      "location": [
+        101.69,
+        3.14
+      ],
+      "beats": [
+        {
+          "say": "In Malaysia, the Barisan Nasional coalition has pulled its support from Prime Minister Anwar Ibrahim, and all its ministers will resign, raising the chance of an early election.",
+          "sub": "Ministers to [resign]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "MYS"
+            },
+            {
+              "type": "pin",
+              "name": "Kuala Lumpur",
+              "sub": "Anwar Ibrahim",
+              "at": [
+                101.69,
+                3.14
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/anwar.jpg",
+              "archive": "Kuala Lumpur, Malaysia",
+              "title": "Anwar Ibrahim",
+              "place": "Prime Minister",
+              "tag": "Early election?",
+              "focus": [
+                0.55,
+                0.3
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "Anwar keeps a slim majority but loses his two-thirds control of parliament. The ringgit fell to its weakest level in more than a year.",
+          "sub": "Ringgit [1-year low]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Two-thirds majority lost",
+              "delay": 0.5,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Philippines",
+      "title": "Sotto nominated as VP",
+      "camera": {
+        "center": [
+          122.0,
+          12.5
+        ],
+        "span": 14
+      },
+      "location": [
+        120.98,
+        14.6
+      ],
+      "beats": [
+        {
+          "say": "In the Philippines, President Ferdinand Marcos Junior has nominated veteran senator and former comedian Tito Sotto as vice president, four days after Sara Duterte was removed from office.",
+          "sub": "New [vice president] pick",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PHL"
+            },
+            {
+              "type": "pin",
+              "name": "Manila",
+              "sub": "VP nomination",
+              "at": [
+                120.98,
+                14.6
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/sotto.jpg",
+              "archive": "Manila, Philippines",
+              "title": "Tito Sotto",
+              "place": "VP nominee",
+              "tag": "Replaces Sara Duterte",
+              "focus": [
+                0.55,
+                0.25
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "Sotto still needs to be confirmed by both houses of Congress.",
+          "sub": "Needs [Congress] approval",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Both houses must confirm",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Sport · Football",
+      "title": "United bottom at Christmas",
+      "camera": {
+        "center": [
+          -1.5,
+          53.0
+        ],
+        "span": 8
+      },
+      "location": [
+        -0.11,
+        51.55
+      ],
+      "beats": [
+        {
+          "say": "And in football, Manchester United lost three-two at league leaders Arsenal, and will be bottom of the league at Christmas for the first time since nineteen thirty-six.",
+          "sub": "Bottom since [1936]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "London",
+              "sub": "Emirates Stadium",
+              "at": [
+                -0.11,
+                51.55
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/manutd.jpg",
+              "archive": "Emirates Stadium, London",
+              "title": "Arsenal 3–2 Man United",
+              "place": "Premier League",
+              "tag": "Bottom at Christmas",
+              "focus": [
+                0.4,
+                0.45
+              ],
+              "zoom": 0.7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

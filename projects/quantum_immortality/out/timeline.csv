@@ -1,81 +1,81 @@
 scene,start,end,duration,line,image
-1,0.0,0.99,0.99,You've already died,001_1.png
-2,0.99,2.35,1.36,thousands of times.,001_2.png
-3,2.35,3.51,1.16,You just didn't notice.,001_3.png
-4,3.51,3.99,0.48,And according to,002_1.png
-5,3.99,4.73,0.74,"one theory,",012_1.png
-6,4.73,5.99,1.26,you'll never die at all.,001_4.png
-7,5.99,7.61,1.62,"You see, in {1957|nineteen fifty seven},",002_2.png
-8,7.61,8.51,0.9,a physicist named,008_2.png
-9,8.51,9.3,0.79,Hugh Everett,002_4.png
-10,9.3,10.75,1.45,had a crazy idea:,002_3.png
-11,10.75,11.21,0.46,every time a,012_2.png
-12,11.21,12.63,1.42,"quantum coin flips,",006_4.png
-13,12.63,13.73,1.1,the universe doesn't pick,012_4.png
-14,13.73,14.3,0.57,a side.,012_3.png
-15,14.3,15.11,0.81,It splits.,014_2.png
-16,15.11,15.82,0.71,Both outcomes,014_1.png
-17,15.82,16.35,0.53,"happen,",014_3.png
-18,16.35,17.53,1.18,each in its own world.,014_4.png
-19,17.53,18.31,0.78,Then a physicist,008_1.png
-20,18.31,19.01,0.7,named Max,006_3.png
-21,19.01,20.02,1.01,"{Tegmark|teg mark} asked,",006_2.png
-22,20.02,21.12,1.1,"""What if you sit in the box",017_2.png
-23,21.12,22.38,1.26,"instead of {Schrödinger's|shrow dingers} cat?""",017_3.png
-24,22.38,22.7,0.32,One,013_3.png
-25,22.7,23.21,0.51,atom.,011_1.png
-26,23.21,24.02,0.81,"If it decays,",011_3.png
-27,24.02,24.94,0.92,the gun fires.,011_2.png
-28,24.94,25.74,0.8,"If it doesn't,",017_4.png
-29,25.74,26.77,1.03,nothing happens.,011_4.png
-30,26.77,27.69,0.92,{Fifty-fifty|fifty fifty}.,019_1.png
-31,27.69,28.35,0.66,"Click,",019_2.png
-32,28.35,29.33,0.98,you're alive.,019_3.png
-33,29.33,31.13,1.8,"Click, still alive.",019_4.png
-34,31.13,32.07,0.94,"In half the worlds,",013_1.png
-35,32.07,32.32,0.25,you're,009_4.png
-36,32.32,33.03,0.71,"gone,",018_2.png
-37,33.03,33.79,0.76,but there's nobody,016_1.png
-38,33.79,34.18,0.39,left there,018_3.png
-39,34.18,34.88,0.7,to notice.,018_4.png
-40,34.88,35.52,0.64,You only ever,007_4.png
-41,35.52,35.94,0.42,wake up,003_4.png
-42,35.94,36.35,0.41,in the world,007_3.png
-43,36.35,37.09,0.74,where you made it.,020_4.png
-44,37.09,37.46,0.37,Do it a,008_3.png
-45,37.46,38.46,1.0,"thousand times,",013_2.png
-46,38.46,39.14,0.68,and you survive,020_2.png
-47,39.14,39.89,0.75,a thousand,020_3.png
-48,39.89,40.88,0.99,out of a thousand.,015_4.png
-49,40.88,41.61,0.73,That's quantum,007_2.png
-50,41.61,42.47,0.86,immortality.,013_4.png
-51,42.47,42.95,0.48,"For you,",005_1.png
-52,42.95,44.05,1.1,death never comes.,005_2.png
-53,44.05,44.89,0.84,"For everyone else,",005_4.png
-54,44.89,45.51,0.62,it does.,009_3.png
-55,45.51,46.08,0.57,In almost,016_4.png
-56,46.08,46.77,0.69,"every world,",016_3.png
-57,46.77,47.95,1.18,your family is standing,016_2.png
-58,47.95,48.81,0.86,at your funeral.,005_3.png
-59,48.81,49.9,1.09,And here's the catch:,004_1.png
-60,49.9,50.97,1.07,immortality doesn't mean,004_2.png
-61,50.97,51.84,0.87,staying young.,008_4.png
-62,51.84,52.61,0.77,"You'll hit {90|ninety},",004_4.png
-63,52.61,53.75,1.14,then {150|one hundred and fifty}.,007_1.png
-64,53.75,54.68,0.93,"Every heart attack,",010_2.png
-65,54.68,55.25,0.57,"every fall,",010_3.png
-66,55.25,56.2,0.95,"you barely make it,",010_1.png
-67,56.2,57.08,0.88,again and again.,010_4.png
-68,57.08,57.68,0.6,Somewhere out,006_1.png
-69,57.68,58.0,0.32,"there,",009_2.png
-70,58.0,58.84,0.84,there's a version of you,009_1.png
-71,58.84,59.52,0.68,who's {400|four hundred},015_1.png
-72,59.52,59.98,0.46,"years old,",015_2.png
-73,59.98,60.51,0.53,and he's still,004_3.png
-74,60.51,61.23,0.72,in the box.,015_3.png
-75,61.23,61.68,0.45,If you love,017_1.png
-76,61.68,62.28,0.6,"philosophy,",003_1.png
-77,62.28,63.06,0.78,then this page,020_1.png
-78,63.06,63.67,0.61,"is for you,",003_3.png
-79,63.67,64.28,0.61,so follow,018_1.png
-80,64.28,64.8,0.52,along.,003_2.png
+1,0.0,1.01,1.01,You've already died,001_1.png
+2,1.01,2.42,1.41,thousands of times.,001_2.png
+3,2.42,3.63,1.21,You just didn't notice.,001_3.png
+4,3.63,4.11,0.48,And according to,002_1.png
+5,4.11,4.85,0.74,"one theory,",012_1.png
+6,4.85,6.16,1.31,you'll never die at all.,001_4.png
+7,6.16,7.83,1.67,"You see, in {1957|nineteen fifty seven},",002_2.png
+8,7.83,8.73,0.9,a physicist named,008_2.png
+9,8.73,9.52,0.79,Hugh Everett,002_4.png
+10,9.52,11.02,1.5,had a crazy idea:,002_3.png
+11,11.02,11.48,0.46,every time a,012_2.png
+12,11.48,12.95,1.47,"quantum coin flips,",006_4.png
+13,12.95,14.05,1.1,the universe doesn't pick,012_4.png
+14,14.05,14.67,0.62,a side.,012_3.png
+15,14.67,15.53,0.86,It splits.,014_2.png
+16,15.53,16.24,0.71,Both outcomes,014_1.png
+17,16.24,16.82,0.58,"happen,",014_3.png
+18,16.82,18.05,1.23,each in its own world.,014_4.png
+19,18.05,18.83,0.78,Then a physicist,008_1.png
+20,18.83,19.53,0.7,named Max,006_3.png
+21,19.53,20.59,1.06,"{Tegmark|teg mark} asked,",006_2.png
+22,20.59,21.69,1.1,"""What if you sit in the box",017_2.png
+23,21.69,23.0,1.31,"instead of {Schrödinger's|shrow dingers} cat?""",017_3.png
+24,23.0,23.32,0.32,One,013_3.png
+25,23.32,23.88,0.56,atom.,011_1.png
+26,23.88,24.69,0.81,"If it decays,",011_3.png
+27,24.69,25.66,0.97,the gun fires.,011_2.png
+28,25.66,26.46,0.8,"If it doesn't,",017_4.png
+29,26.46,27.54,1.08,nothing happens.,011_4.png
+30,27.54,28.51,0.97,{Fifty-fifty|fifty fifty}.,019_1.png
+31,28.51,29.22,0.71,"Click,",019_2.png
+32,29.22,30.25,1.03,you're alive.,019_3.png
+33,30.25,32.1,1.85,"Click, still alive.",019_4.png
+34,32.1,33.04,0.94,"In half the worlds,",013_1.png
+35,33.04,33.29,0.25,you're,009_4.png
+36,33.29,34.05,0.76,"gone,",018_2.png
+37,34.05,34.81,0.76,but there's nobody,016_1.png
+38,34.81,35.2,0.39,left there,018_3.png
+39,35.2,35.95,0.75,to notice.,018_4.png
+40,35.95,36.59,0.64,You only ever,007_4.png
+41,36.59,37.01,0.42,wake up,003_4.png
+42,37.01,37.42,0.41,in the world,007_3.png
+43,37.42,38.21,0.79,where you made it.,020_4.png
+44,38.21,38.58,0.37,Do it a,008_3.png
+45,38.58,39.58,1.0,"thousand times,",013_2.png
+46,39.58,40.26,0.68,and you survive,020_2.png
+47,40.26,41.05,0.79,a thousand,020_3.png
+48,41.05,42.09,1.04,out of a thousand.,015_4.png
+49,42.09,42.82,0.73,That's quantum,007_2.png
+50,42.82,43.73,0.91,immortality.,013_4.png
+51,43.73,44.21,0.48,"For you,",005_1.png
+52,44.21,45.36,1.15,death never comes.,005_2.png
+53,45.36,46.2,0.84,"For everyone else,",005_4.png
+54,46.2,46.87,0.67,it does.,009_3.png
+55,46.87,47.44,0.57,In almost,016_4.png
+56,47.44,48.13,0.69,"every world,",016_3.png
+57,48.13,49.31,1.18,your family is standing,016_2.png
+58,49.31,50.22,0.91,at your funeral.,005_3.png
+59,50.22,51.36,1.14,And here's the catch:,004_1.png
+60,51.36,52.43,1.07,immortality doesn't mean,004_2.png
+61,52.43,53.35,0.92,staying young.,008_4.png
+62,53.35,54.12,0.77,"You'll hit {90|ninety},",004_4.png
+63,54.12,55.31,1.19,then {150|one hundred and fifty}.,007_1.png
+64,55.31,56.28,0.97,"Every heart attack,",010_2.png
+65,56.28,56.85,0.57,"every fall,",010_3.png
+66,56.85,57.8,0.95,"you barely make it,",010_1.png
+67,57.8,58.73,0.93,again and again.,010_4.png
+68,58.73,59.33,0.6,Somewhere out,006_1.png
+69,59.33,59.65,0.32,"there,",009_2.png
+70,59.65,60.49,0.84,there's a version of you,009_1.png
+71,60.49,61.17,0.68,who's {400|four hundred},015_1.png
+72,61.17,61.63,0.46,"years old,",015_2.png
+73,61.63,62.16,0.53,and he's still,004_3.png
+74,62.16,62.93,0.77,in the box.,015_3.png
+75,62.93,63.38,0.45,If you love,017_1.png
+76,63.38,64.03,0.65,"philosophy,",003_1.png
+77,64.03,64.81,0.78,then this page,020_1.png
+78,64.81,65.47,0.66,"is for you,",003_3.png
+79,65.47,66.08,0.61,so follow,018_1.png
+80,66.08,66.65,0.57,along.,003_2.png

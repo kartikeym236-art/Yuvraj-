@@ -153,5 +153,7 @@ for p in PARTS:
             for it in b["show"]:
                 if it.get("type") == "photo" and it["path"] in CAPTION_ZOOM:
                     it["zoom"] = CAPTION_ZOOM[it["path"]]
+                if it.get("type") == "photo" and it["path"] == "img/eisenkot.jpg":
+                    it["y"] = 0.76  # name label below both faces (default 0.50 covered Eisenkot)
     json.dump(sp, open(f, "w"), indent=2, ensure_ascii=False)
     print(f"part{p}", len(spec["stories"]), "stories")

@@ -34,6 +34,7 @@ FONTS = os.path.join(HERE, "..", "assets", "fonts")
 RED = (254, 2, 0)
 YELLOW = (255, 230, 0)
 _f = {}
+STATES_URL = "https://raw.githubusercontent.com/PublicaMundi/MappingAPI/master/data/geojson/us-states.json"
 
 
 def font(name, size):
@@ -63,7 +64,11 @@ def build_intro():
     geo.add_region(lo0 - 12, la0 - 8, lo1 + 12, la1 + 8, 0.03)
     cam = geo.fit_cam(lo0, la0, lo1, la1, fill_w=0.70, fill_h=0.66, cy=H * 0.52)
     base = Image.fromarray(np.clip(geo.render_base(cam), 0, 255).astype(np.uint8))
-    feats = json.load(open(os.path.join(HERE, "..", "assets", "cache", "us-states.geojson")))["features"]
+    sp = os.path.join(HERE, "..", "assets", "cache", "us-states.geojson")
+    if not os.path.exists(sp):  # cache is gitignored: fetch once
+        import urllib.request
+        urllib.request.urlretrieve(STATES_URL, sp)
+    feats = json.load(open(sp))["features"]
     polys = []
     for f in feats:
         if f["properties"].get("name") in ("Alaska", "Hawaii", "Puerto Rico"):

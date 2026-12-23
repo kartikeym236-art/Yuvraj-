@@ -1,0 +1,306 @@
+{
+ "voiceover": "voiceover.mp3",
+ "date": "DECEMBER 24, 2026",
+ "stories": [
+  {
+   "label": [
+    "Deadly Christmas Storm Slams America:",
+    "Tornado, Blizzards & State of Emergency"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/tornado2.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "type": "photo",
+     "path": "img/snow.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "type": "photo",
+     "path": "img/tornado.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "label": [
+    "Trump Backs Israel's New Prime Minister",
+    "Against Hamas at Mar-a-Lago"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/eisenkot.jpg",
+     "focus": [
+      0.45,
+      0.3
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "US military aid to Israel",
+     "items": [
+      [
+       "$3.8B",
+       "A year, Trump says no longer needed"
+      ]
+     ],
+     "bg": "img/eisenkot.jpg"
+    },
+    {
+     "type": "article",
+     "headline": "Trump says 'no immediate plan' for Iran action after first meeting with Eisenkot",
+     "source": "The Guardian",
+     "date": "DECEMBER 23, 2026"
+    }
+   ]
+  },
+  {
+   "label": [
+    "Judge Blocks Deportation of",
+    "4,400 Somali Refugees"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/somali.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "type": "article",
+     "headline": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+     "source": "The Guardian",
+     "date": "DECEMBER 23, 2026"
+    },
+    {
+     "type": "photo",
+     "path": "img/somali2.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "label": [
+    "Hollywood Legend Clint Eastwood",
+    "Dies at 96"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/eastwood.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "Clint Eastwood \u00b7 1930 \u2013 2026",
+     "items": [
+      [
+       "96",
+       "Years old"
+      ],
+      [
+       "4",
+       "Oscars won"
+      ],
+      [
+       "70+",
+       "Years in film"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": [
+    "Inflation Stays Stubbornly High:",
+    "Core Prices Hit 3-Year Peak"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/shop.jpg",
+     "focus": [
+      0.45,
+      0.45
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "US economy \u00b7 latest figures",
+     "items": [
+      [
+       "3.8%",
+       "PCE inflation, November"
+      ],
+      [
+       "3.4%",
+       "Core inflation, 3-year high"
+      ],
+      [
+       "4.3%",
+       "GDP growth, Q3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": [
+    "CDC Launches Plan to Beat",
+    "Worst Measles Year in 35 Years"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/measles.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "US measles in 2026",
+     "items": [
+      [
+       "9,210",
+       "Cases"
+      ],
+      [
+       "22",
+       "Deaths"
+      ]
+     ],
+     "bg": "img/measles.jpg"
+    }
+   ]
+  },
+  {
+   "label": [
+    "Red Cross Headquarters Sold to",
+    "Trump's Library for $25 Million"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/redcross2.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "type": "stats",
+     "title": "Red Cross HQ, Washington",
+     "items": [
+      [
+       "$25M",
+       "Sale price"
+      ],
+      [
+       "$112M",
+       "Assessed value"
+      ]
+     ],
+     "bg": "img/redcross.jpg"
+    },
+    {
+     "type": "photo",
+     "path": "img/redcross.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "label": [
+    "Bleach Attacks Terrorize",
+    "the New York Subway"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/subway2.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "fill": true
+    },
+    {
+     "type": "snippet",
+     "text": "Woman arrested after two alleged bleach attacks on New York subway.",
+     "highlight": "Davina Baldwin, 24, allegedly threw powder at a pregnant reality TV star and another woman in attacks hours apart.",
+     "ago": "1 day ago"
+    }
+   ]
+  },
+  {
+   "label": [
+    "Lauren Boebert Quits Congress",
+    "13 Days Early"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/boebert.jpg",
+     "focus": [
+      0.6,
+      0.35
+     ]
+    },
+    {
+     "type": "article",
+     "headline": "Lauren Boebert resigns from House 13 days before new Congress",
+     "source": "NewsCord",
+     "date": "DECEMBER 23, 2026"
+    }
+   ]
+  },
+  {
+   "label": [
+    "Missing American Confirmed Dead",
+    "in Afghanistan"
+   ],
+   "visuals": [
+    {
+     "type": "photo",
+     "path": "img/habibi2.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ]
+    },
+    {
+     "type": "snippet",
+     "text": "US confirms death of Mahmood Habibi.",
+     "highlight": "The Afghan American businessman disappeared in Kabul in August 2022. DNA provided by the Taliban matched his genetic material.",
+     "ago": "1 day ago"
+    }
+   ]
+  }
+ ]
+}

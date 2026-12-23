@@ -500,3 +500,5 @@ teg T EH G
 teg mark T EH G M AA R K
 tegmark T EH G M AA R K
 dingers D IH NG ER Z
+bellyfirst B EH L IY F ER S T
+skydiver S K AY D AY V ER

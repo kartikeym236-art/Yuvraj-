@@ -22,7 +22,17 @@
      "focus": [
       0.5,
       0.5
-     ]
+     ],
+     "at": "a massive"
+    },
+    {
+     "type": "photo",
+     "path": "img/travel.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "on one of"
     },
     {
      "type": "photo",
@@ -30,7 +40,36 @@
      "focus": [
       0.5,
       0.45
-     ]
+     ],
+     "at": "a tornado killed"
+    },
+    {
+     "type": "photo",
+     "path": "img/tornado2.jpg",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "at": "and damaged"
+    },
+    {
+     "type": "photo",
+     "path": "img/blizzard.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "while blizzard",
+     "fill": true
+    },
+    {
+     "type": "photo",
+     "path": "img/sherrill.jpg",
+     "focus": [
+      0.5,
+      0.15
+     ],
+     "at": "and new jersey"
     }
    ]
   },
@@ -49,6 +88,24 @@
      ]
     },
     {
+     "type": "photo",
+     "path": "img/maralago.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "president trump held"
+    },
+    {
+     "type": "photo",
+     "path": "img/hamas.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "trump said he"
+    },
+    {
      "type": "stats",
      "title": "US military aid to Israel",
      "items": [
@@ -57,13 +114,15 @@
        "A year, Trump says no longer needed"
       ]
      ],
-     "bg": "img/eisenkot.jpg"
+     "bg": "img/eisenkot.jpg",
+     "at": "and claimed israel"
     },
     {
      "type": "article",
      "headline": "Trump says 'no immediate plan' for Iran action after first meeting with Eisenkot",
      "source": "The Guardian",
-     "date": "DECEMBER 23, 2026"
+     "date": "DECEMBER 23, 2026",
+     "at": "on iran"
     }
    ]
   },
@@ -82,10 +141,29 @@
      ]
     },
     {
+     "type": "photo",
+     "path": "img/courthouse.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "a federal judge"
+    },
+    {
+     "type": "photo",
+     "path": "img/somali3.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "at": "from making"
+    },
+    {
      "type": "article",
      "headline": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
      "source": "The Guardian",
-     "date": "DECEMBER 23, 2026"
+     "date": "DECEMBER 23, 2026",
+     "at": "the administration called"
     },
     {
      "type": "photo",
@@ -93,7 +171,17 @@
      "focus": [
       0.5,
       0.45
-     ]
+     ],
+     "at": "but advocacy"
+    },
+    {
+     "type": "photo",
+     "path": "img/courthouse.jpg",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "at": "the block holds"
     }
    ]
   },
@@ -112,6 +200,33 @@
      ]
     },
     {
+     "type": "photo",
+     "path": "img/carmel.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "hollywood legend"
+    },
+    {
+     "type": "photo",
+     "path": "img/eastwood60.jpg",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "at": "the star of"
+    },
+    {
+     "type": "photo",
+     "path": "img/oscar.jpg",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "at": "won four"
+    },
+    {
      "type": "stats",
      "title": "Clint Eastwood \u00b7 1930 \u2013 2026",
      "items": [
@@ -127,7 +242,8 @@
        "70+",
        "Years in film"
       ]
-     ]
+     ],
+     "at": "across a career"
     }
    ]
   },
@@ -146,6 +262,24 @@
      ]
     },
     {
+     "type": "photo",
+     "path": "img/fed.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "the feds"
+    },
+    {
+     "type": "photo",
+     "path": "img/gas.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "helped by"
+    },
+    {
      "type": "stats",
      "title": "US economy \u00b7 latest figures",
      "items": [
@@ -161,7 +295,17 @@
        "4.3%",
        "GDP growth, Q3"
       ]
-     ]
+     ],
+     "at": "but core"
+    },
+    {
+     "type": "photo",
+     "path": "img/port.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "meanwhile"
     }
    ]
   },
@@ -192,7 +336,35 @@
        "Deaths"
       ]
      ],
-     "bg": "img/measles.jpg"
+     "bg": "img/measles.jpg",
+     "at": "with"
+    },
+    {
+     "type": "photo",
+     "path": "img/cdc.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "the cdc has"
+    },
+    {
+     "type": "photo",
+     "path": "img/vaccine.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "at": "it includes"
+    },
+    {
+     "type": "photo",
+     "path": "img/sewage.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "and sewage"
     }
    ]
   },
@@ -211,6 +383,24 @@
      ]
     },
     {
+     "type": "photo",
+     "path": "img/redcross.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "the american red cross"
+    },
+    {
+     "type": "photo",
+     "path": "img/library.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "presidential library"
+    },
+    {
      "type": "stats",
      "title": "Red Cross HQ, Washington",
      "items": [
@@ -223,15 +413,17 @@
        "Assessed value"
       ]
      ],
-     "bg": "img/redcross.jpg"
+     "bg": "img/redcross.jpg",
+     "at": "the building was"
     },
     {
      "type": "photo",
-     "path": "img/redcross.jpg",
+     "path": "img/dems.jpg",
      "focus": [
       0.5,
-      0.5
-     ]
+      0.35
+     ],
+     "at": "democrats say"
     }
    ]
   },
@@ -254,7 +446,26 @@
      "type": "snippet",
      "text": "Woman arrested after two alleged bleach attacks on New York subway.",
      "highlight": "Davina Baldwin, 24, allegedly threw powder at a pregnant reality TV star and another woman in attacks hours apart.",
-     "ago": "1 day ago"
+     "ago": "1 day ago",
+     "at": "police arrested"
+    },
+    {
+     "type": "photo",
+     "path": "img/subway3.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "at": "one victim"
+    },
+    {
+     "type": "photo",
+     "path": "img/subway.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "the suspect has"
     }
    ]
   },
@@ -273,10 +484,38 @@
      ]
     },
     {
+     "type": "photo",
+     "path": "img/house.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "republican lauren"
+    },
+    {
+     "type": "photo",
+     "path": "img/boebert.jpg",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "at": "after casting"
+    },
+    {
      "type": "article",
      "headline": "Lauren Boebert resigns from House 13 days before new Congress",
      "source": "NewsCord",
-     "date": "DECEMBER 23, 2026"
+     "date": "DECEMBER 23, 2026",
+     "at": "just"
+    },
+    {
+     "type": "photo",
+     "path": "img/boebert3.jpg",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "at": "hours later"
     }
    ]
   },
@@ -295,10 +534,38 @@
      ]
     },
     {
+     "type": "photo",
+     "path": "img/habibi.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "the us government"
+    },
+    {
+     "type": "photo",
+     "path": "img/kabul.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "who disappeared"
+    },
+    {
+     "type": "photo",
+     "path": "img/taliban.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "at": "the taliban provided"
+    },
+    {
      "type": "snippet",
      "text": "US confirms death of Mahmood Habibi.",
      "highlight": "The Afghan American businessman disappeared in Kabul in August 2022. DNA provided by the Taliban matched his genetic material.",
-     "ago": "1 day ago"
+     "ago": "1 day ago",
+     "at": "but his family"
     }
    ]
   }

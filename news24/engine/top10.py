@@ -16,6 +16,7 @@ card with blue highlight), stats (big yellow numbers).
 from __future__ import annotations
 
 import json
+import re
 import os
 import subprocess
 import sys
@@ -34,6 +35,7 @@ FONTS = os.path.join(HERE, "..", "assets", "fonts")
 RED = (254, 2, 0)
 YELLOW = (255, 230, 0)
 _f = {}
+ZOOM = 0.10  # photo zoom range per shot
 STATES_URL = "https://raw.githubusercontent.com/PublicaMundi/MappingAPI/master/data/geojson/us-states.json"
 
 
@@ -304,9 +306,18 @@ def build_timeline(spec, words):
         vis = s["visuals"]
         n = len(vis)
         cuts = [t0]
+        norm = [re.sub(r"[^a-z0-9]", "", t) for t in toks]
         for j in range(1, n):
+            ph = vis[j].get("at")
+            if ph:  # cut exactly where this phrase is spoken
+                ph = [re.sub(r"[^a-z0-9]", "", w) for w in ph.lower().split()]
+                hit = next((i for i in range(head, b) if norm[i:i + len(ph)] == ph), None)
+                assert hit is not None, f"story {k + 1}: phrase {vis[j]['at']!r} not found"
+                cuts.append(starts[hit])
+                continue
             target = t0 + (t1 - t0) * (s.get("split", [None] * n)[j] or j / n)
             cuts.append(min((st for st in starts[head:b]), key=lambda st: abs(st - target)))
+        assert cuts == sorted(cuts), f"story {k + 1}: cuts out of order"
         cuts.append(t1)
         for j, v in enumerate(vis):
             segs.append(("visual", cuts[j], cuts[j + 1], dict(v, label=s["label"] if j == 0 else None)))
@@ -360,10 +371,12 @@ def main(spec_path, out):
             if x["type"] == "photo":
                 u = (t - a) / max(b - a, 0.01)
                 f = x.get("focus") or [0.5, 0.5]
-                img = zoom(pl, 1.0 + 0.07 * u, (W * 0.5 + (f[0] - 0.5) * W * 0.3, H * 0.5 + (f[1] - 0.5) * H * 0.3))
+                # alternate zoom in / zoom out; faster than a slow drift
+                z = 1.0 + ZOOM * (u if si % 2 == 0 else 1.0 - u)
+                img = zoom(pl, z, (W * 0.5 + (f[0] - 0.5) * W * 0.3, H * 0.5 + (f[1] - 0.5) * H * 0.3))
             else:
                 u = (t - a) / max(b - a, 0.01)
-                img = zoom(pl, 1.0 + 0.03 * u, (W / 2, H / 2))
+                img = zoom(pl, 1.0 + ZOOM * 0.5 * u, (W / 2, H / 2))
             if lab is not None:
                 img = img.convert("RGBA")
                 img.alpha_composite(lab)

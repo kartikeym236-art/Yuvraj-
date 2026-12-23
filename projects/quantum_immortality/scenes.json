@@ -1,0 +1,322 @@
+[
+ {
+  "line": "You've already died",
+  "image": "001_1.png"
+ },
+ {
+  "line": "thousands of times.",
+  "image": "001_2.png"
+ },
+ {
+  "line": "You just",
+  "image": "001_3.png"
+ },
+ {
+  "line": "didn't notice.",
+  "image": "003_3.png"
+ },
+ {
+  "line": "And according",
+  "image": "002_1.png"
+ },
+ {
+  "line": "to one theory,",
+  "image": "003_4.png"
+ },
+ {
+  "line": "you'll never",
+  "image": "001_4.png"
+ },
+ {
+  "line": "die at all.",
+  "image": "004_3.png"
+ },
+ {
+  "line": "You see, in {1957|nineteen fifty seven},",
+  "image": "002_2.png"
+ },
+ {
+  "line": "a physicist",
+  "image": "002_4.png"
+ },
+ {
+  "line": "named Hugh Everett",
+  "image": "005_2.png"
+ },
+ {
+  "line": "had a",
+  "image": "002_3.png"
+ },
+ {
+  "line": "crazy idea:",
+  "image": "006_1.png"
+ },
+ {
+  "line": "every time a",
+  "image": "012_2.png"
+ },
+ {
+  "line": "quantum coin flips,",
+  "image": "006_4.png"
+ },
+ {
+  "line": "the universe doesn't",
+  "image": "012_3.png"
+ },
+ {
+  "line": "pick a side.",
+  "image": "007_2.png"
+ },
+ {
+  "line": "It splits.",
+  "image": "014_2.png"
+ },
+ {
+  "line": "Both outcomes happen,",
+  "image": "014_1.png"
+ },
+ {
+  "line": "each in",
+  "image": "014_4.png"
+ },
+ {
+  "line": "its own world.",
+  "image": "008_1.png"
+ },
+ {
+  "line": "Then a",
+  "image": "006_3.png"
+ },
+ {
+  "line": "physicist named Max",
+  "image": "008_2.png"
+ },
+ {
+  "line": "{Tegmark|teg mark} asked,",
+  "image": "006_2.png"
+ },
+ {
+  "line": "\"What if you",
+  "image": "017_2.png"
+ },
+ {
+  "line": "sit in the box",
+  "image": "008_3.png"
+ },
+ {
+  "line": "instead of {Schrödinger's|shrow dingers} cat?\"",
+  "image": "017_3.png"
+ },
+ {
+  "line": "One atom.",
+  "image": "011_1.png"
+ },
+ {
+  "line": "If it decays,",
+  "image": "011_2.png"
+ },
+ {
+  "line": "the gun fires.",
+  "image": "011_3.png"
+ },
+ {
+  "line": "If it",
+  "image": "011_4.png"
+ },
+ {
+  "line": "doesn't, nothing happens.",
+  "image": "009_3.png"
+ },
+ {
+  "line": "{Fifty-fifty|fifty fifty}.",
+  "image": "019_1.png"
+ },
+ {
+  "line": "Click, you're alive.",
+  "image": "019_3.png"
+ },
+ {
+  "line": "Click, still alive.",
+  "image": "019_4.png"
+ },
+ {
+  "line": "In half",
+  "image": "013_1.png"
+ },
+ {
+  "line": "the worlds,",
+  "image": "012_1.png"
+ },
+ {
+  "line": "you're gone,",
+  "image": "009_4.png"
+ },
+ {
+  "line": "but there's",
+  "image": "016_1.png"
+ },
+ {
+  "line": "nobody left there",
+  "image": "012_4.png"
+ },
+ {
+  "line": "to notice.",
+  "image": "018_4.png"
+ },
+ {
+  "line": "You only",
+  "image": "007_4.png"
+ },
+ {
+  "line": "ever wake up",
+  "image": "014_3.png"
+ },
+ {
+  "line": "in the world",
+  "image": "007_3.png"
+ },
+ {
+  "line": "where you made it.",
+  "image": "015_2.png"
+ },
+ {
+  "line": "Do it",
+  "image": "013_2.png"
+ },
+ {
+  "line": "a thousand times,",
+  "image": "015_4.png"
+ },
+ {
+  "line": "and you",
+  "image": "013_3.png"
+ },
+ {
+  "line": "survive a thousand",
+  "image": "016_3.png"
+ },
+ {
+  "line": "out of",
+  "image": "020_4.png"
+ },
+ {
+  "line": "a thousand.",
+  "image": "017_1.png"
+ },
+ {
+  "line": "That's quantum immortality.",
+  "image": "013_4.png"
+ },
+ {
+  "line": "For you,",
+  "image": "005_1.png"
+ },
+ {
+  "line": "death never comes.",
+  "image": "017_4.png"
+ },
+ {
+  "line": "For everyone",
+  "image": "005_4.png"
+ },
+ {
+  "line": "else, it does.",
+  "image": "018_2.png"
+ },
+ {
+  "line": "In almost",
+  "image": "016_4.png"
+ },
+ {
+  "line": "every world,",
+  "image": "018_3.png"
+ },
+ {
+  "line": "your family",
+  "image": "016_2.png"
+ },
+ {
+  "line": "is standing",
+  "image": "019_2.png"
+ },
+ {
+  "line": "at your funeral.",
+  "image": "005_3.png"
+ },
+ {
+  "line": "And here's the catch:",
+  "image": "004_1.png"
+ },
+ {
+  "line": "immortality doesn't mean",
+  "image": "004_2.png"
+ },
+ {
+  "line": "staying young.",
+  "image": "008_4.png"
+ },
+ {
+  "line": "You'll hit {90|ninety},",
+  "image": "004_4.png"
+ },
+ {
+  "line": "then {150|one hundred and fifty}.",
+  "image": "007_1.png"
+ },
+ {
+  "line": "Every heart attack,",
+  "image": "010_1.png"
+ },
+ {
+  "line": "every fall,",
+  "image": "010_2.png"
+ },
+ {
+  "line": "you barely make it,",
+  "image": "010_3.png"
+ },
+ {
+  "line": "again and again.",
+  "image": "010_4.png"
+ },
+ {
+  "line": "Somewhere out there,",
+  "image": "009_1.png"
+ },
+ {
+  "line": "there's a",
+  "image": "009_2.png"
+ },
+ {
+  "line": "version of you",
+  "image": "020_1.png"
+ },
+ {
+  "line": "who's {400|four hundred} years old,",
+  "image": "015_1.png"
+ },
+ {
+  "line": "and he's still",
+  "image": "015_3.png"
+ },
+ {
+  "line": "in the box.",
+  "image": "020_2.png"
+ },
+ {
+  "line": "If you love philosophy,",
+  "image": "018_1.png"
+ },
+ {
+  "line": "then this page",
+  "image": "003_1.png"
+ },
+ {
+  "line": "is for you,",
+  "image": "020_3.png"
+ },
+ {
+  "line": "so follow along.",
+  "image": "003_2.png"
+ }
+]

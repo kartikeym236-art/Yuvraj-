@@ -615,7 +615,7 @@ class Voice:
     """Narration source: built-in TTS (lines laid out back to back) or a human
     voiceover recording aligned to the script (lines at their recorded times)."""
 
-    LEAD = 0.35  # seconds of picture before the recording starts
+    LEAD = 0.0  # voice starts on the first frame (a lead-in loses viewers)
 
     def __init__(self, spec, tl):
         self.tl = tl

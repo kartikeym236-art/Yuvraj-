@@ -1,0 +1,398 @@
+{
+  "date_label": "Thursday, 24 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part2.mp3",
+  "stories": [
+    {
+      "kicker": "Asia · Afghanistan",
+      "title": "Pakistani strike kills 12",
+      "camera": {
+        "center": [
+          69.5,
+          32.5
+        ],
+        "span": 10
+      },
+      "location": [
+        69.53,
+        32.73
+      ],
+      "beats": [
+        {
+          "say": "In Afghanistan, the Taliban government says a Pakistani airstrike killed twelve people, mostly women and children, in the Barmal district of Paktika province.",
+          "sub": "[12] killed in Paktika",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "AFG"
+            },
+            {
+              "type": "highlight",
+              "country": "PAK",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Barmal",
+              "sub": "Paktika province",
+              "at": [
+                69.53,
+                32.73
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/paktika.jpg",
+              "archive": "Barmal, Afghanistan",
+              "title": "Funeral prayers",
+              "place": "Paktika province",
+              "tag": "Mostly women & children",
+              "focus": [
+                0.5,
+                0.55
+              ]
+            }
+          ]
+        },
+        {
+          "say": "About twenty more were wounded. Pakistan says its strikes killed nineteen fighters, as tensions rise after a deadly mine attack.",
+          "sub": "Pakistan claims [19] fighters",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "12",
+                  "Killed"
+                ],
+                [
+                  "20",
+                  "Wounded"
+                ]
+              ],
+              "footer": "Taliban government figures",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Bangladesh",
+      "title": "Hasina to return from exile",
+      "camera": {
+        "center": [
+          84.0,
+          26.0
+        ],
+        "span": 18
+      },
+      "location": [
+        90.41,
+        23.81
+      ],
+      "beats": [
+        {
+          "say": "In Bangladesh, ousted Prime Minister Sheikh Hasina will return home on Saturday, after more than two years in exile in India, an aide told AFP.",
+          "sub": "Home on [Saturday]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BGD"
+            },
+            {
+              "type": "highlight",
+              "country": "IND",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Dhaka",
+              "sub": "Hasina's return",
+              "at": [
+                90.41,
+                23.81
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/hasina.jpg",
+              "archive": "Bangladesh (file)",
+              "title": "Sheikh Hasina",
+              "place": "Ousted prime minister",
+              "tag": "Returns Saturday",
+              "focus": [
+                0.5,
+                0.35
+              ],
+              "zoom": 0.7
+            }
+          ]
+        },
+        {
+          "say": "Dhaka calls her a convicted fugitive and wants India to hand her over. Bangladesh has reinforced its border, and Awami League leaders are booking flights home ahead of her arrival.",
+          "sub": "Dhaka wants [extradition]",
+          "show": [
+            {
+              "type": "arc",
+              "from": [
+                77.21,
+                28.61
+              ],
+              "to": [
+                90.41,
+                23.81
+              ],
+              "delay": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "New Delhi",
+              "sub": "In exile since 2024",
+              "at": [
+                77.21,
+                28.61
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "badge",
+              "text": "Border reinforced",
+              "delay": 2.0,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · South Korea",
+      "title": "Students march on parliament",
+      "camera": {
+        "center": [
+          127.5,
+          37.0
+        ],
+        "span": 8
+      },
+      "location": [
+        126.98,
+        37.57
+      ],
+      "beats": [
+        {
+          "say": "In South Korea, around eight and a half thousand university students marched on parliament in Seoul, against the impeachment of Supreme Court Chief Justice Jo Hee-de.",
+          "sub": "[8,500] students march",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "KOR"
+            },
+            {
+              "type": "pin",
+              "name": "Seoul",
+              "sub": "National Assembly",
+              "at": [
+                126.98,
+                37.57
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/seoul.jpg",
+              "archive": "Seoul, South Korea",
+              "title": "Student march",
+              "place": "Against judge impeachment",
+              "tag": "~8,500 students",
+              "focus": [
+                0.5,
+                0.6
+              ]
+            }
+          ]
+        },
+        {
+          "say": "It is the biggest student protest in years. The students accuse the ruling Democratic Party of attacking the courts. Jo denies wrongdoing, and is suspended while the Constitutional Court reviews his case.",
+          "sub": "Chief justice [suspended]",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Constitutional Court to decide",
+              "delay": 0.6,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · China",
+      "title": "MERS cases in Xinjiang",
+      "camera": {
+        "center": [
+          69.5,
+          44.0
+        ],
+        "span": 50
+      },
+      "location": [
+        87.62,
+        43.82
+      ],
+      "beats": [
+        {
+          "say": "In China, three cases of MERS have been confirmed in Urumqi, in Xinjiang, including one death. They are the country's first cases in more than a decade.",
+          "sub": "First cases in [a decade]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "CHN"
+            },
+            {
+              "type": "pin",
+              "name": "Urumqi",
+              "sub": "3 MERS cases",
+              "at": [
+                87.62,
+                43.82
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "3",
+                  "Cases"
+                ],
+                [
+                  "1",
+                  "Death"
+                ]
+              ],
+              "footer": "MERS in Urumqi, Xinjiang",
+              "y": 0.78,
+              "delay": 1.8
+            }
+          ]
+        },
+        {
+          "say": "None of the patients had travelled or been near camels. The virus is almost identical to one found in camels in neighbouring Kazakhstan, and the World Health Organization is investigating.",
+          "sub": "Linked to [camels]?",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "KAZ",
+              "fill": 0.2
+            },
+            {
+              "type": "arc",
+              "from": [
+                51.5,
+                44.0
+              ],
+              "to": [
+                87.62,
+                43.82
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "99.87% match to Kazakh camel virus",
+              "delay": 2.2,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "More than two hundred and eighty contacts have finished monitoring, with no new infections.",
+          "sub": "[No new] infections",
+          "show": [
+            {
+              "type": "stat",
+              "value": "281",
+              "from": 0,
+              "caption": "Contacts cleared",
+              "y": 0.76,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Asia · Uzbekistan",
+      "title": "Ex-spy chief jailed",
+      "camera": {
+        "center": [
+          66.0,
+          41.5
+        ],
+        "span": 14
+      },
+      "location": [
+        69.24,
+        41.31
+      ],
+      "beats": [
+        {
+          "say": "And in Uzbekistan, a military court has jailed former state security chief Abdusalom Azizov for fifteen years, for extortion, embezzlement and bribery, local media report.",
+          "sub": "[15 years] in prison",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UZB"
+            },
+            {
+              "type": "pin",
+              "name": "Tashkent",
+              "sub": "Military court",
+              "at": [
+                69.24,
+                41.31
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "stat",
+              "value": "15",
+              "from": 0,
+              "caption": "Years for Abdusalom Azizov",
+              "y": 0.76,
+              "delay": 1.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  },
+  "captions": true,
+  "caption_y": 0.265,
+  "caption_style": {
+    "font": "Inter-SemiBold.ttf",
+    "size": 34,
+    "upper": false,
+    "highlight": "#FFFFFF",
+    "stroke": 0,
+    "shadow": 5,
+    "wrap": 1000000,
+    "max_words": 5,
+    "max_chars": 32,
+    "future": "#8C8C8C",
+    "keys": "(\\d[\\d,.]*%?|zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundreds?|thousands?|millions?|billions?|percent|[a-z]+-(one|two|three|four|five|six|seven|eight|nine))|(killed|killing|died|dead|deadliest|resigned|trapped|pardoned|collided|massacre|explosion|earthquake|ceasefire|truce)",
+    "key_color": "#E3262F"
+  },
+  "music": "/home/user/Yuvraj-/news24/assets/music/a_good_man_with_a_broken_heart.mp3"
+}

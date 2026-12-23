@@ -1,0 +1,292 @@
+{
+  "date_label": "Thursday, 24 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part1.mp3",
+  "stories": [
+    {
+      "kicker": "Europe · Ukraine",
+      "title": "Deadly barrage before truce",
+      "camera": {
+        "center": [
+          33.0,
+          49.0
+        ],
+        "span": 10
+      },
+      "location": [
+        30.52,
+        50.45
+      ],
+      "beats": [
+        {
+          "say": "In Ukraine, Russia fired seventy-six missiles and two hundred and forty drones overnight, killing at least nineteen people, just hours before a Christmas ceasefire.",
+          "sub": "At least [19] killed",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "UKR"
+            },
+            {
+              "type": "highlight",
+              "country": "RUS",
+              "fill": 0.3
+            },
+            {
+              "type": "pin",
+              "name": "Kyiv",
+              "sub": "Missile strikes",
+              "at": [
+                30.52,
+                50.45
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "76",
+                  "Missiles"
+                ],
+                [
+                  "240",
+                  "Drones"
+                ]
+              ],
+              "footer": "Overnight attack on Ukraine",
+              "y": 0.78,
+              "delay": 1.6
+            }
+          ]
+        },
+        {
+          "say": "Nine people died in Zaporizhzhia and two in Kyiv, where a school was hit and power and water were cut. Russia says it struck military and energy targets.",
+          "sub": "School hit in [Kyiv]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/kyiv.jpg",
+              "archive": "Kyiv, Ukraine",
+              "title": "Aftermath of strikes",
+              "place": "23 December",
+              "tag": "19 killed nationwide",
+              "focus": [
+                0.5,
+                0.55
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The first of three forty-eight-hour holiday ceasefires begins tonight. President Volodymyr Zelensky called the attacks senseless evil, and said Ukraine has hit a Russian military target with its own ballistic missile for the first time.",
+          "sub": "[48-hour] truce begins",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Zaporizhzhia",
+              "sub": "9 killed",
+              "at": [
+                35.14,
+                47.84
+              ],
+              "delay": 0.3
+            },
+            {
+              "type": "badge",
+              "text": "First of three 48-hour ceasefires",
+              "delay": 1.2,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Trump meets Israel's new PM",
+      "camera": {
+        "center": [
+          -80.5,
+          27.5
+        ],
+        "span": 10
+      },
+      "location": [
+        -80.04,
+        26.68
+      ],
+      "beats": [
+        {
+          "say": "In the United States, President Donald Trump held his first meeting with Israel's new Prime Minister Gadi Eisenkot, at Mar-a-Lago in Florida.",
+          "sub": "First [Trump–Eisenkot] talks",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Palm Beach",
+              "sub": "Mar-a-Lago",
+              "at": [
+                -80.04,
+                26.68
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "photo",
+              "path": "img/eisenkot.jpg",
+              "archive": "Mar-a-Lago, Florida",
+              "title": "Trump & Gadi Eisenkot",
+              "place": "First meeting",
+              "tag": "22 December",
+              "focus": [
+                0.4,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Trump said he would back Israel going in against Hamas if the group refuses to disarm, and said Israel no longer needs the three point eight billion dollars a year in American aid.",
+          "sub": "[$3.8bn] US aid to end",
+          "show": [
+            {
+              "type": "stat",
+              "value": "3.8",
+              "from": 0,
+              "caption": "Billion dollars a year in US aid",
+              "y": 0.76,
+              "delay": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Middle East · Israel",
+      "title": "Land back to Syria?",
+      "camera": {
+        "center": [
+          36.0,
+          32.5
+        ],
+        "span": 6
+      },
+      "location": [
+        35.21,
+        31.77
+      ],
+      "beats": [
+        {
+          "say": "He also said he expects Israel to give land back to Syria. Eisenkot agreed to talks with Syria, but ruled out pulling troops back without security guarantees. On Iran, Trump said there is no immediate plan for military action.",
+          "sub": "Talks with [Syria]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ISR"
+            },
+            {
+              "type": "highlight",
+              "country": "SYR",
+              "fill": 0.3
+            },
+            {
+              "type": "label",
+              "text": "GOLAN HEIGHTS",
+              "at": [
+                35.8,
+                33.0
+              ],
+              "delay": 1.0,
+              "size": 18
+            },
+            {
+              "type": "badge",
+              "text": "No immediate plan on Iran",
+              "delay": 4.0,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "In Gaza, Israeli strikes killed five people, the health ministry says, as the UN warns aid is still being blocked after a twelve-day-old baby died from the cold.",
+          "sub": "[5] killed in Gaza",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Gaza",
+              "sub": "Israeli strikes",
+              "at": [
+                34.45,
+                31.45
+              ],
+              "delay": 0.4
+            },
+            {
+              "type": "stat",
+              "value": "5",
+              "from": 0,
+              "caption": "Killed in Israeli strikes",
+              "y": 0.76,
+              "delay": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Culture · Film",
+      "title": "Clint Eastwood dies at 96",
+      "camera": {
+        "center": [
+          -116.0,
+          37.0
+        ],
+        "span": 22
+      },
+      "location": [
+        -121.92,
+        36.55
+      ],
+      "beats": [
+        {
+          "say": "And in Hollywood, Clint Eastwood has died at the age of ninety-six. The star of Dirty Harry, and director of Oscar winners Unforgiven and Million Dollar Baby, died peacefully at his ranch in Carmel, California, where he was once mayor.",
+          "sub": "Clint Eastwood, [1930–2026]",
+          "show": [
+            {
+              "type": "pin",
+              "name": "Carmel",
+              "sub": "Died at his ranch",
+              "at": [
+                -121.92,
+                36.55
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "photo",
+              "path": "img/eastwood.jpg",
+              "archive": "Carmel, California",
+              "title": "Clint Eastwood",
+              "place": "Actor & director",
+              "tag": "Dies at 96",
+              "focus": [
+                0.45,
+                0.3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  }
+}

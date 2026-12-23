@@ -1,0 +1,346 @@
+{
+  "date_label": "Thursday, 24 December 2026",
+  "brand": "World in 24h",
+  "tagline": "DAILY WORLD BRIEFING",
+  "intro": {
+    "say": "Here's what happened in the world in the last 24 hours."
+  },
+  "voiceover": "voiceover-part3.mp3",
+  "stories": [
+    {
+      "kicker": "Europe · Spain",
+      "title": "The right takes parliament",
+      "camera": {
+        "center": [
+          -3.7,
+          40.0
+        ],
+        "span": 10
+      },
+      "location": [
+        -3.7,
+        40.42
+      ],
+      "beats": [
+        {
+          "say": "In Spain, the conservative People's Party and the far-right Vox have taken control of both houses of the new parliament, after winning an absolute majority in November's election.",
+          "sub": "PP and Vox [majority]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "ESP"
+            },
+            {
+              "type": "pin",
+              "name": "Madrid",
+              "sub": "New parliament",
+              "at": [
+                -3.7,
+                40.42
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "badge",
+              "text": "Both houses: PP + Vox",
+              "delay": 1.8,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "say": "Cayetana Alvarez de Toledo was elected speaker of Congress with one hundred and eighty-six votes. She has vowed to ban translation in the chamber, so that only Spanish is spoken.",
+          "sub": "New speaker: [186 votes]",
+          "show": [
+            {
+              "type": "photo",
+              "path": "img/toledo.jpg",
+              "archive": "Spain (file)",
+              "title": "Cayetana Álvarez de Toledo",
+              "place": "Speaker of Congress",
+              "tag": "186 votes",
+              "focus": [
+                0.55,
+                0.3
+              ]
+            }
+          ]
+        },
+        {
+          "say": "The People's Party hopes to agree a government deal by mid-January, making Alberto Nunez Feijoo prime minister.",
+          "sub": "Deal by [mid-January]?",
+          "show": [
+            {
+              "type": "badge",
+              "text": "Feijóo for prime minister",
+              "delay": 0.4,
+              "y": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · Bolivia",
+      "title": "34 miners trapped",
+      "camera": {
+        "center": [
+          -66.0,
+          -17.0
+        ],
+        "span": 14
+      },
+      "location": [
+        -68.4,
+        -15.4
+      ],
+      "beats": [
+        {
+          "say": "In Bolivia, thirty-four gold miners are trapped underground at the San Lorenzo mine, after heavy rains flooded it and blocked its entrances.",
+          "sub": "[34] trapped underground",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "BOL"
+            },
+            {
+              "type": "pin",
+              "name": "San Lorenzo mine",
+              "sub": "Flooded gold mine",
+              "at": [
+                -68.4,
+                -15.4
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/bolivia.jpg",
+              "archive": "La Paz department, Bolivia",
+              "title": "Gold-mining region",
+              "place": "North of La Paz",
+              "tag": "34 miners trapped",
+              "focus": [
+                0.5,
+                0.5
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Floods have killed at least seven people in the north of La Paz, and neighbouring Paraguay has declared a climate disaster.",
+          "sub": "At least [7] dead in floods",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "PRY",
+              "fill": 0.3
+            },
+            {
+              "type": "stat",
+              "value": "7",
+              "from": 0,
+              "caption": "Killed in floods",
+              "y": 0.76,
+              "delay": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Africa · Nigeria",
+      "title": "Obi accuses Tinubu",
+      "camera": {
+        "center": [
+          6.0,
+          8.5
+        ],
+        "span": 14
+      },
+      "location": [
+        3.38,
+        6.52
+      ],
+      "beats": [
+        {
+          "say": "In Nigeria, opposition candidate Peter Obi accused President Bola Tinubu of tolerating attacks on his supporters, after armed men targeted them in Lagos.",
+          "sub": "Attacks on [supporters]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "NGA"
+            },
+            {
+              "type": "pin",
+              "name": "Lagos",
+              "sub": "Obi supporters attacked",
+              "at": [
+                3.38,
+                6.52
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/obi.jpg",
+              "archive": "Nigeria (file)",
+              "title": "Peter Obi",
+              "place": "Opposition candidate",
+              "tag": "Vote on 16 January",
+              "focus": [
+                0.45,
+                0.4
+              ]
+            }
+          ]
+        },
+        {
+          "say": "Amnesty International has recorded one hundred and thirty-two incidents of election violence this year, with twenty-seven deaths. Nigerians vote on January sixteenth.",
+          "sub": "[27] killed this year",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "132",
+                  "Incidents"
+                ],
+                [
+                  "27",
+                  "Deaths"
+                ]
+              ],
+              "footer": "Election violence (Amnesty)",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Americas · United States",
+      "title": "Red Cross HQ sold to Trump library",
+      "camera": {
+        "center": [
+          -77.5,
+          38.9
+        ],
+        "span": 8
+      },
+      "location": [
+        -77.04,
+        38.9
+      ],
+      "beats": [
+        {
+          "say": "In the United States, President Donald Trump announced the sale of the American Red Cross headquarters in Washington to his presidential library foundation, for twenty-five million dollars.",
+          "sub": "Sold for [$25m]",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "USA"
+            },
+            {
+              "type": "pin",
+              "name": "Washington",
+              "sub": "Red Cross headquarters",
+              "at": [
+                -77.04,
+                38.9
+              ],
+              "delay": 0.8
+            },
+            {
+              "type": "photo",
+              "path": "img/redcross.jpg",
+              "archive": "Washington, USA",
+              "title": "Red Cross headquarters",
+              "place": "Sold to library foundation",
+              "tag": "$25 million",
+              "focus": [
+                0.5,
+                0.45
+              ]
+            }
+          ]
+        },
+        {
+          "say": "That is a fraction of its assessed value of one hundred and twelve million. The Red Cross says it was not consulted, and Democrats plan to investigate.",
+          "sub": "Valued at [$112m]",
+          "show": [
+            {
+              "type": "panel",
+              "stats": [
+                [
+                  "25",
+                  "Sale price ($m)"
+                ],
+                [
+                  "112",
+                  "Assessed value ($m)"
+                ]
+              ],
+              "footer": "Democrats plan to investigate",
+              "y": 0.78,
+              "delay": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Europe · Ireland",
+      "title": "Troop bill goes to court",
+      "camera": {
+        "center": [
+          -7.5,
+          53.3
+        ],
+        "span": 6
+      },
+      "location": [
+        -6.26,
+        53.35
+      ],
+      "beats": [
+        {
+          "say": "And in Ireland, President Catherine Connolly has asked the Supreme Court to rule on a bill that would let Irish troops deploy on peacekeeping missions without a United Nations mandate.",
+          "sub": "No more [UN mandate]?",
+          "show": [
+            {
+              "type": "highlight",
+              "country": "IRL"
+            },
+            {
+              "type": "pin",
+              "name": "Dublin",
+              "sub": "President Connolly",
+              "at": [
+                -6.26,
+                53.35
+              ],
+              "delay": 0.6
+            },
+            {
+              "type": "photo",
+              "path": "img/connolly.jpg",
+              "archive": "Dublin, Ireland",
+              "title": "Catherine Connolly",
+              "place": "President of Ireland",
+              "tag": "Bill sent to Supreme Court",
+              "focus": [
+                0.55,
+                0.35
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "say": "Follow for everyday news."
+  }
+}

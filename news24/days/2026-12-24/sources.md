@@ -19,3 +19,15 @@ Script 3
 - Nigeria: Obi accuses Tinubu over attacks in Lagos; Amnesty 132 incidents, 27 deaths; vote 16 Jan: Reuters
 - Red Cross HQ sold to Trump library foundation for $25m (assessed $111.8m); Red Cross not consulted; Democrats to probe: Reuters
 - Ireland: President Connolly refers "triple lock" troop deployment bill to Supreme Court: Reuters
+
+USA Top 10 (16:9, reference style)
+- Winter storm: Jasper County TX tornado 1 dead, 100+ homes; blizzard Iowa/Minnesota; NJ state of emergency: Guardian · NPR · CBS
+- Trump–Eisenkot: Reuters · Guardian
+- Boston judge blocks deportation of 4,400+ Somali refugees until January: Guardian (Reuters)
+- Clint Eastwood dies at 96: AP · Guardian
+- PCE 3.8% Nov, core 3.4% (3-yr high); Q3 GDP 4.3%: BEA via NAW · US News
+- CDC measles plan: 9,210 cases, 22 deaths, most in 35 years; elimination lost Nov: HealthDay/US News
+- Red Cross HQ $25m vs ~$112m assessed: Reuters
+- NYC subway bleach attacks, Davina Baldwin 24, held without bail: Guardian
+- Lauren Boebert resigns 13 days before new Congress; Cameo: NewsCord (18 outlets) · Guardian
+- Mahmood Habibi death confirmed via Taliban DNA: NewsCord · AP

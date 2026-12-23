@@ -1,6 +1,17 @@
 # Three slider posts (things__explained style)
 
-Style for every slide: creamy stick-figure storybook look, soft creamy background, dark thin outlines, no text except the key number or name in a hand-lettered label. Each image ends with "No text or letters anywhere in the image" except the labels named below.
+## Posting format (applies to all slides)
+
+- **Size:** 1080 x 1350 px (4:5 portrait carousel), creamy background, stick-figure artwork.
+- **Text on the image:** every slide's text is printed on the image as the headline, not in the caption. Put it in the top third, in a bold sans-serif (Inter Black style), dark brown on cream, about 6 words per line, max 3 lines.
+- **Highlight:** one key word or number per slide in the orange accent (#FB6E06), same as the reel titles.
+- **Image area:** leave the top third clear for the text. The stick figure and scene sit in the lower two-thirds.
+- **Labels:** only the key number or name appears as a small hand-lettered label in the scene (e.g. 1955). No other text in the artwork.
+- **Slide 1 (hook)** uses the same text-on-image headline. The CTA slide (last) has the follow line on the image and a follow-button illustration.
+- **Caption:** separate from the slides, as listed under each post.
+
+Style for every slide: creamy stick-figure storybook look, soft creamy background, dark thin outlines.
+
 
 ---
 
@@ -8,7 +19,7 @@ Style for every slide: creamy stick-figure storybook look, soft creamy backgroun
 
 **Caption:** If World War 3 broke out, where would you be safest? Neutrality and geography may matter as much as military strength. #Geopolitics #Neutrality #WorldAffairs #Geography #Facts
 
-| # | Slide text | Image |
+| # | On-image headline (text printed on the slide) | Artwork note |
 |---|---|---|
 | 1 | If World War 3 broke out, where would you be safest? | A stick figure looks at a big globe with a question mark floating above it. |
 | 2 | Austria has been constitutionally neutral since 1955. | A stick figure stands by a stone marker labelled 1955. |
@@ -29,7 +40,7 @@ Fact check before posting: the Switzerland shelter line (slide 5) is a common cl
 
 **Caption:** Colour is not out there in the world. Your eyes and brain make it. #Science #Vision #NatureFacts #Biology #Colour
 
-| # | Slide text | Image |
+| # | On-image headline (text printed on the slide) | Artwork note |
 |---|---|---|
 | 1 | Colour is not out there in the world. Your brain makes it. | A stick figure stares at a plain grey bowl of fruit, a rainbow hovers above. |
 | 2 | The same light reaches every animal. | Many small animals look at the same beam of light from a sun. |
@@ -46,7 +57,7 @@ Fact check before posting: the Switzerland shelter line (slide 5) is a common cl
 
 **Caption:** You're not choosing between brands as often as you think. Same few companies, different names. #Business #Brands #Money #Facts #Economics
 
-| # | Slide text | Image |
+| # | On-image headline (text printed on the slide) | Artwork note |
 |---|---|---|
 | 1 | You're not choosing between brands as often as you think. | A stick figure in a shop aisle, every product label looks the same. |
 | 2 | Coca-Cola also owns Sprite, Fanta, Dasani, Minute Maid, Powerade and BodyArmor. | A stick figure holding a bottle, a row of bottles behind it. |

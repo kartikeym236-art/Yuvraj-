@@ -1,0 +1,546 @@
+[
+ {
+  "line": "Put data centers in Antarctica, right?",
+  "image": "a001.png"
+ },
+ {
+  "line": "Or put them in space,",
+  "image": "a002.png"
+ },
+ {
+  "line": "why are you wasting",
+  "image": "a003.png"
+ },
+ {
+  "line": "so much water cooling them?",
+  "image": "a004.png"
+ },
+ {
+  "line": "You'll get free cooling",
+  "image": "a005.png"
+ },
+ {
+  "line": "and won't need water,",
+  "image": "a006.png"
+ },
+ {
+  "line": "and in space you'll even",
+  "image": "a007.png"
+ },
+ {
+  "line": "get free solar power.",
+  "image": "a008.png"
+ },
+ {
+  "line": "If you think that way too,",
+  "image": "a009.png"
+ },
+ {
+  "line": "watch this entire video,",
+  "image": "a010.png"
+ },
+ {
+  "line": "first we'll talk about",
+  "image": "a011.png"
+ },
+ {
+  "line": "Antarctica, then space.",
+  "image": "a012.png"
+ },
+ {
+  "line": "First, these servers need",
+  "image": "a013.png"
+ },
+ {
+  "line": "a temperature around {18|eighteen} degrees Celsius,",
+  "image": "a014.png"
+ },
+ {
+  "line": "and Antarctica's average temperature",
+  "image": "a015.png"
+ },
+ {
+  "line": "is minus {45|forty five} degrees.",
+  "image": "a016.png"
+ },
+ {
+  "line": "That means forget cooling the servers,",
+  "image": "a017.png"
+ },
+ {
+  "line": "you'd actually have to heat them.",
+  "image": "a018.png"
+ },
+ {
+  "line": "Plus, cold air causes moisture problems,",
+  "image": "a019.png"
+ },
+ {
+  "line": "equipment freezes, and thermal management",
+  "image": "a020.png"
+ },
+ {
+  "line": "gets even more complex.",
+  "image": "a021.png"
+ },
+ {
+  "line": "Second, Antarctica doesn't even have internet.",
+  "image": "a022.png"
+ },
+ {
+  "line": "Antarctica is the only",
+  "image": "a023.png"
+ },
+ {
+  "line": "continent on Earth that undersea",
+  "image": "a024.png"
+ },
+ {
+  "line": "fiber-optic cables don't reach.",
+  "image": "a025.png"
+ },
+ {
+  "line": "Putting up solar panels",
+  "image": "a026.png"
+ },
+ {
+  "line": "there is pointless too",
+  "image": "a027.png"
+ },
+ {
+  "line": "because there's no sunlight, penguins",
+  "image": "a028.png"
+ },
+ {
+  "line": "would just use them like slides.",
+  "image": "a029.png"
+ },
+ {
+  "line": "Now someone in your",
+  "image": "a030.png"
+ },
+ {
+  "line": "head is probably thinking,",
+  "image": "a031.png"
+ },
+ {
+  "line": "\"Why not just use Starlink?\"",
+  "image": "a032.png"
+ },
+ {
+  "line": "Well, there are multiple reasons",
+  "image": "a033.png"
+ },
+ {
+  "line": "with Starlink: there are far fewer",
+  "image": "a034.png"
+ },
+ {
+  "line": "Starlink satellites over the",
+  "image": "a035.png"
+ },
+ {
+  "line": "North and South Poles",
+  "image": "a036.png"
+ },
+ {
+  "line": "compared to the rest",
+  "image": "a037.png"
+ },
+ {
+  "line": "of the world, there are no",
+  "image": "a038.png"
+ },
+ {
+  "line": "ground stations in Antarctica,",
+  "image": "a039.png"
+ },
+ {
+  "line": "and the way Starlink",
+  "image": "a040.png"
+ },
+ {
+  "line": "works there right now",
+  "image": "a041.png"
+ },
+ {
+  "line": "is way too expensive.",
+  "image": "a042.png"
+ },
+ {
+  "line": "And biggest of all,",
+  "image": "a043.png"
+ },
+ {
+  "line": "{58|fifty eight} nations signed the Antarctic Treaty,",
+  "image": "a044.png"
+ },
+ {
+  "line": "and commercial activities are banned there.",
+  "image": "a045.png"
+ },
+ {
+  "line": "Okay, say Antarctica is a bust,",
+  "image": "a046.png"
+ },
+ {
+  "line": "put the data centers in",
+  "image": "a047.png"
+ },
+ {
+  "line": "space then. It's minus {270|two hundred seventy} degrees",
+  "image": "a048.png"
+ },
+ {
+  "line": "and you'll get unlimited solar power.",
+  "image": "a049.png"
+ },
+ {
+  "line": "Now the space topic",
+  "image": "a050.png"
+ },
+ {
+  "line": "is a bit debatable,",
+  "image": "a051.png"
+ },
+ {
+  "line": "so listen closely,",
+  "image": "a052.png"
+ },
+ {
+  "line": "I'll show you both sides.",
+  "image": "a053.png"
+ },
+ {
+  "line": "At this point, I think",
+  "image": "a054.png"
+ },
+ {
+  "line": "everyone knows Elon Musk has",
+  "image": "a055.png"
+ },
+ {
+  "line": "gone all-in with SpaceX to",
+  "image": "a056.png"
+ },
+ {
+  "line": "send satellites into low Earth orbit.",
+  "image": "a057.png"
+ },
+ {
+  "line": "Even Jeff Bezos is saying that",
+  "image": "a058.png"
+ },
+ {
+  "line": "in {10|ten} to {20|twenty} years, gigawatt-scale",
+  "image": "a059.png"
+ },
+ {
+  "line": "data centers will be in orbit.",
+  "image": "a060.png"
+ },
+ {
+  "line": "Starcloud already sent an Nvidia {H100|h one hundred}",
+  "image": "a061.png"
+ },
+ {
+  "line": "to space and showed",
+  "image": "a062.png"
+ },
+ {
+  "line": "Google Gemini running on it.",
+  "image": "a063.png"
+ },
+ {
+  "line": "So at least understand that people",
+  "image": "a064.png"
+ },
+ {
+  "line": "are serious about putting",
+  "image": "a065.png"
+ },
+ {
+  "line": "data centers in space.",
+  "image": "a066.png"
+ },
+ {
+  "line": "But it's not all rosy,",
+  "image": "a067.png"
+ },
+ {
+  "line": "let me show you",
+  "image": "a068.png"
+ },
+ {
+  "line": "the other side of the coin.",
+  "image": "a069.png"
+ },
+ {
+  "line": "Look, space is",
+  "image": "a070.png"
+ },
+ {
+  "line": "minus {270|two hundred seventy} degrees, yes,",
+  "image": "a071.png"
+ },
+ {
+  "line": "but space is also a vacuum.",
+  "image": "a072.png"
+ },
+ {
+  "line": "Now think about how",
+  "image": "a073.png"
+ },
+ {
+  "line": "cooling works on Earth:",
+  "image": "a074.png"
+ },
+ {
+  "line": "run a fan and air carries",
+  "image": "a075.png"
+ },
+ {
+  "line": "the heat away, or pump water",
+  "image": "a076.png"
+ },
+ {
+  "line": "and water carries it away.",
+  "image": "a077.png"
+ },
+ {
+  "line": "In space, there's neither water",
+  "image": "a078.png"
+ },
+ {
+  "line": "nor air to move heat.",
+  "image": "a079.png"
+ },
+ {
+  "line": "Heat can only escape one way,",
+  "image": "a080.png"
+ },
+ {
+  "line": "via radiation, in the form of",
+  "image": "a081.png"
+ },
+ {
+  "line": "infrared radiation, and according to",
+  "image": "a082.png"
+ },
+ {
+  "line": "IEEE spectrum data, that process is",
+  "image": "a083.png"
+ },
+ {
+  "line": "a thousand times slower",
+  "image": "a084.png"
+ },
+ {
+  "line": "than water cooling on Earth.",
+  "image": "a085.png"
+ },
+ {
+  "line": "You'd need radiators one kilometer long.",
+  "image": "a086.png"
+ },
+ {
+  "line": "And the problems don't stop there:",
+  "image": "a087.png"
+ },
+ {
+  "line": "every {90|ninety} minutes a satellite swings",
+  "image": "a088.png"
+ },
+ {
+  "line": "from sun to shade,",
+  "image": "a089.png"
+ },
+ {
+  "line": "and repeated thermal expansion",
+  "image": "a090.png"
+ },
+ {
+  "line": "and contraction destroys equipment reliability,",
+  "image": "a091.png"
+ },
+ {
+  "line": "while cosmic rays",
+  "image": "a092.png"
+ },
+ {
+  "line": "can even fry circuits.",
+  "image": "a093.png"
+ },
+ {
+  "line": "Now understand this: at SpaceX's",
+  "image": "a094.png"
+ },
+ {
+  "line": "two-trillion-dollar valuation, Elon Musk has",
+  "image": "a095.png"
+ },
+ {
+  "line": "sold investors some huge future dreams.",
+  "image": "a096.png"
+ },
+ {
+  "line": "SoftBank founder Masayoshi Son",
+  "image": "a097.png"
+ },
+ {
+  "line": "is telling Elon Musk,",
+  "image": "a098.png"
+ },
+ {
+  "line": "\"Build data centers on Earth,",
+  "image": "a099.png"
+ },
+ {
+  "line": "don't sell such massive dreams.",
+  "image": "a100.png"
+ },
+ {
+  "line": "Think about the next four",
+  "image": "a101.png"
+ },
+ {
+  "line": "or five years, because that's",
+  "image": "a102.png"
+ },
+ {
+  "line": "what matters more.\"",
+  "image": "a103.png"
+ },
+ {
+  "line": "Even Sam Altman",
+  "image": "a104.png"
+ },
+ {
+  "line": "rejects the space idea.",
+  "image": "a105.png"
+ },
+ {
+  "line": "Right now, the cost",
+  "image": "a106.png"
+ },
+ {
+  "line": "to launch hardware into space",
+  "image": "a107.png"
+ },
+ {
+  "line": "is {$7,000|seven thousand dollars} per kilogram,",
+  "image": "a108.png"
+ },
+ {
+  "line": "and you'd have to bring that",
+  "image": "a109.png"
+ },
+ {
+  "line": "down to {$200|two hundred dollars} per kilogram just",
+  "image": "a110.png"
+ },
+ {
+  "line": "to compete with normal data centers.",
+  "image": "a111.png"
+ },
+ {
+  "line": "I haven't even talked about",
+  "image": "a112.png"
+ },
+ {
+  "line": "maintaining those data centers yet,",
+  "image": "a113.png"
+ },
+ {
+  "line": "otherwise the video",
+  "image": "a114.png"
+ },
+ {
+  "line": "would get too long.",
+  "image": "a115.png"
+ },
+ {
+  "line": "Now if you think",
+  "image": "a116.png"
+ },
+ {
+  "line": "there are no protests",
+  "image": "a117.png"
+ },
+ {
+  "line": "against data centers in space, brother,",
+  "image": "a118.png"
+ },
+ {
+  "line": "you're wrong, some scientists",
+  "image": "a119.png"
+ },
+ {
+  "line": "are against it.",
+  "image": "a120.png"
+ },
+ {
+  "line": "ESO has flatly refused, saying",
+  "image": "a121.png"
+ },
+ {
+  "line": "don't put more than",
+  "image": "a122.png"
+ },
+ {
+  "line": "{100,000|one hundred thousand} satellites in orbit",
+  "image": "a123.png"
+ },
+ {
+  "line": "or astronomical research will",
+  "image": "a124.png"
+ },
+ {
+  "line": "take a massive hit,",
+  "image": "a125.png"
+ },
+ {
+  "line": "and Elon Musk is talking",
+  "image": "a126.png"
+ },
+ {
+  "line": "about launching {1,000,000|one million} satellites.",
+  "image": "a127.png"
+ },
+ {
+  "line": "So looking at high hardware costs,",
+  "image": "a128.png"
+ },
+ {
+  "line": "operational latency, and maintenance,",
+  "image": "a129.png"
+ },
+ {
+  "line": "I don't think this",
+  "image": "a130.png"
+ },
+ {
+  "line": "is happening anytime soon.",
+  "image": "a131.png"
+ },
+ {
+  "line": "Still, saying it's completely impossible",
+  "image": "a132.png"
+ },
+ {
+  "line": "would also be wrong.",
+  "image": "a133.png"
+ },
+ {
+  "line": "If you like reels on tech,",
+  "image": "a134.png"
+ },
+ {
+  "line": "then this page is for you,",
+  "image": "a135.png"
+ },
+ {
+  "line": "so follow along",
+  "image": "a136.png"
+ }
+]

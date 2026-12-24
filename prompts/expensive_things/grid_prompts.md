@@ -1,5 +1,7 @@
 # Most expensive things in the world: 2x2 grid prompts (19 grids = 76 scenes)
 
+**Superseded in part:** use replacement_grids.md for grid 1 and the rejected panels. In script order, grid 10 (CTA) plays after grid 11 panel 3.
+
 Each box is self-contained: copy it, paste it, and generate one 1:1 image with four scenes. Reading order: top-left, top-right, bottom-left, bottom-right. No title text in any image.
 
 ## Grid 01 (scenes 1-4)

@@ -19,20 +19,27 @@ Scene numbers, quoted script lines and reading order, then a single prompt block
     Top-right: <scene description>
     Bottom-left: <scene description>
     Bottom-right: <scene description>
-    The only text in the image is <title text, if any>.
+    No text, letters, numbers or labels anywhere in the image.
     ```
 
 ## Base style block (copy exactly)
 
-Square 1:1 hand-drawn storybook stick-figure doodle illustration on warm beige parchment paper texture. Characters are simple black-outline stick figures with round cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. Below the title, a soft painterly muted earthy scene in olive green, dusty blue and sandy brown, with light pencil-sketch shading and gentle paper grain. Calm, respectful, thoughtful mood. No watermark.
+Square 1:1 hand-drawn storybook stick-figure doodle illustration on warm beige parchment paper texture. Characters are simple black-outline stick figures with round cream-colored heads, small dot eyes, tiny minimal faces, thin line limbs, and a small tuft of hair strands on top. Each panel is a soft painterly muted earthy scene in olive green, dusty blue and sandy brown, with light pencil-sketch shading and gentle paper grain. Calm, respectful, thoughtful mood. No watermark.
 
 ## Scene description rules
 
 - One sentence per scene, starting with the setting, then the stick figures and the key object.
 - Name the place and mood ("Respectful solemn scene in a green riverside forest in India: ...").
-- End each scene with the text rule: "The only text in the image is ..." (title, or a hand-lettered label such as "India").
+- End the prompt with: no text, letters, numbers or labels anywhere.
 - No quoted script lines inside any panel.
 
 ## Title rule
 
-Every panel carries the same title, unless the user says otherwise. Ask before changing it.
+No title text and no other text in any panel (user, Dec 2026).
+
+## Quality rules
+
+- 30-50 words per scene, always with a finished background. Short lines gave bare paper and wrong objects.
+- Name real places by how they look (Buckingham Palace: flat roof, columned balcony).
+- Ask for scenes painted to the edges; say that tags, signs and pages are blank.
+- Put the middle CTA between two full sentences, never inside one.

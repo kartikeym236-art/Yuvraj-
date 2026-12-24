@@ -1,8 +1,8 @@
-# Why steering wheels switch sides: 92 single-scene prompts
+# Why steering wheels switch sides: 64 single-scene prompts
 
 Backup file: use a scene number from here to redo one panel that failed in its grid. Each box is self-sufficient. Set the aspect ratio to 1:1.
 
-## 001. Why is the steering
+## 001. Why is the steering wheel
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -23,31 +23,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 002. wheel on cars
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-Recurring props (descriptions only, never write these words in the picture):
-the old car: a small rounded vintage car in muted olive-green with round headlights and no markings.
-
-SCENE: Quiet two-lane grey country road. The old car seen from directly behind through its large rear window, its cabin and front seats clearly visible. No wheel position is emphasised.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 003. in India
+## 002. on cars in India
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -71,7 +47,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 004. on the right side,
+## 003. on the right side,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -95,7 +71,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 005. while in America
+## 004. while in America
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -116,7 +92,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 006. it's on the left?
+## 005. it's on the left?
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -140,7 +116,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 007. Look, there's a
+## 006. Look, there's a really
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -161,7 +137,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 008. really interesting story
+## 007. interesting story behind this—
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -182,49 +158,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 009. behind this—
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man lifts the corner of a huge cloth covering a car-shaped object and peeks beneath it.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 010. and it involves
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man slowly pulls something long out of a brown leather sheath, only its handle visible, eyes wide.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 011. a sword.
+## 008. and it involves a sword.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -245,7 +179,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 012. Not just India;
+## 009. Not just India; more than
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -269,7 +203,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 013. more than 75 countries
+## 010. 75 countries around the world
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -290,28 +224,7 @@ TEXT: The only text in this scene is "75+", spelled exactly like this, in simple
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 014. around the world
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-SCENE: Outer space with a muted charcoal night-sky wash, visible brush bands and small cream stars. The planet Earth, full globe, with a grey ribbon of road wrapped once around it and a few tiny cars driving on the ribbon.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 015. drive on the left,
+## 011. drive on the left,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -335,31 +248,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 016. and their cars have
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-Recurring props (descriptions only, never write these words in the picture):
-the old car: a small rounded vintage car in muted olive-green with round headlights and no markings.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man proudly pats the roof of the old car, seen from the side.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 017. right-hand steering—
+## 012. and their cars have right-hand steering—
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -383,7 +272,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 018. like Pakistan, Bangladesh,
+## 013. like Pakistan, Bangladesh, Nepal,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -395,7 +284,7 @@ COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, wea
 CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
 No characters in this image.
 
-SCENE: Quiet two-lane grey country road beside a wide river. A richly patterned decorated truck in muted colours drives in the foreground; a wooden riverboat with a curved roof floats on the river behind it.
+SCENE: Quiet two-lane grey country road beside a wide river. A richly patterned decorated truck in muted colours drives in the foreground; a wooden riverboat with a curved roof floats on the river behind it; tall snowy mountains with a small tiered pagoda temple rise in the distance.
 
 COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
 
@@ -404,7 +293,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 019. Nepal, Sri Lanka,
+## 014. Sri Lanka, Japan, Australia,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -416,7 +305,7 @@ COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, wea
 CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
 No characters in this image.
 
-SCENE: Tall snowy mountains on the left with a small tiered pagoda temple at their foot; on the right a green hill with tea bushes and one palm tree. One winding road joins them.
+SCENE: Quiet two-lane grey country road winding past three simple landmarks from left to right: a green hill with tea bushes and one palm tree, a wooden shrine gate in front of a snow-topped cone mountain, and one kangaroo standing on dry ochre ground.
 
 COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
 
@@ -425,28 +314,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 020. Japan, Australia,
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-SCENE: A quiet road. On the left stand a wooden shrine gate and a snow-topped cone mountain; on the right one kangaroo stands on dry ochre ground.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 021. England, and many others.
+## 015. England, and many others.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -467,28 +335,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 022. Now let me
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man drags a small wooden stool into the centre of the picture and dusts it off.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 023. tell you
+## 016. Now let me tell you
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -509,7 +356,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 024. the sword story.
+## 017. the sword story.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -530,7 +377,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 025. Back in the old days,
+## 018. Back in the old days,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -551,7 +398,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 026. people rode horses,
+## 019. people rode horses,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -572,28 +419,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 027. and most people were
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: identical copies of the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. A row of eight identical stick men stands facing the viewer, all with their arms down.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 028. right-handed.
+## 020. and most people were right-handed.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -614,7 +440,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 029. So what did
+## 021. So what did they do?
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -635,49 +461,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 030. they do?
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Wide tan dirt track through grassy fields. The stick man pulls the reins of a brown horse, and both the horse and the stick man look curiously at the viewer.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 031. They rode on
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Wide tan dirt track through grassy fields. The stick man on a brown horse, seen from directly behind, has just started riding away from the viewer. Small dust clouds rise.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 032. the left side
+## 022. They rode on the left side
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -698,7 +482,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 033. and held their sword
+## 023. and held their sword
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -719,7 +503,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 034. on the right,
+## 024. on the right, so if an
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -740,29 +524,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 035. so if an enemy
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the enemy rider. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-the enemy rider: the same stick-man design as the main stick man, but wearing a simple grey knight's helmet with the face open, on a dark horse, holding a plain grey sword.
-
-SCENE: Wide tan dirt track through grassy fields on a misty hill. One enemy rider on a dark horse appears small on the crest of the track, facing the viewer.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 036. came from the front,
+## 025. enemy came from the front,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -784,29 +546,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 037. they could use
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man and the enemy rider. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-the enemy rider: the same stick-man design as the main stick man, but wearing a simple grey knight's helmet with the face open, on a dark horse, holding a plain grey sword.
-
-SCENE: Wide tan dirt track through grassy fields, comic low view. The stick man on his horse on the left lifts his sword, and the enemy rider on the right pulls back in alarm.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 038. their sword arm.
+## 026. they could use their sword arm.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -828,7 +568,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 039. England picked up
+## 027. England picked up on this
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -849,7 +589,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 040. on this exact same thing,
+## 028. exact same thing,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -870,7 +610,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 041. and wherever they ruled,
+## 029. and wherever they ruled,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -891,7 +631,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 042. that same system
+## 030. that same system stayed in place—
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -912,49 +652,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 043. stayed in place—
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man in a tall black top hat hammers a thick wooden post firmly into the ground beside a dirt track.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 044. so when they
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Flat sandy coast with dune grass, pebbles and a slate-grey sea on the horizon. An old wooden sailing ship lies at anchor. The stick man in a tall black top hat steps from a small rowing boat onto the beach.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 045. ruled India,
+## 031. so when they ruled India,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -975,28 +673,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 046. right-hand drive
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-SCENE: Inside a very old open car, seen from the back seat looking straight forward. The large thin steering wheel is on the right side of the picture. Palm trees are visible through the windscreen.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 047. stayed here too.
+## 032. right-hand drive stayed here too.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1020,7 +697,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 048. But why do you see
+## 033. But why do you see
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1041,31 +718,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 049. left-hand steering
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-Recurring props (descriptions only, never write these words in the picture):
-the old car: a small rounded vintage car in muted olive-green with round headlights and no markings.
-
-SCENE: Inside the old car, seen from the back seat looking straight forward through the windscreen, with the two front seats and the dashboard filling the view. The black steering wheel is on the left side of the picture. Both front seats are empty, and a thin ink circle marks the wheel.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 050. in America and Europe?
+## 034. left-hand steering in America and Europe?
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1086,28 +739,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 051. Let me explain.
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man stands at a freestanding blackboard with a simple chalk drawing of a wagon and no writing, a pointing stick in his hand.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 052. In America,
+## 035. Let me explain. In America,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1128,31 +760,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 053. they used wagons—
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-Recurring props (descriptions only, never write these words in the picture):
-the covered wagon: a long wooden wagon with four big spoked wheels and a rounded cream canvas cover.
-
-SCENE: Wide tan dirt track through grassy fields across a wide prairie. The covered wagon stands alone, seen from the side, with no horses.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 054. basically ox carts—
+## 036. they used wagons—basically ox carts—
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1173,7 +781,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 055. pulled by several horses,
+## 037. pulled by several horses,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1197,7 +805,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 056. and the driver
+## 038. and the driver sat
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1219,7 +827,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 057. sat on the left side
+## 039. on the left side
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1244,7 +852,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 058. holding a whip
+## 040. holding a whip in their
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1266,7 +874,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 059. in their right hand.
+## 041. right hand. With a whip
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1288,28 +896,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 060. With a whip
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. A long brown leather whip hangs coiled on a wooden fence post.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 061. on the right side,
+## 042. on the right side,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1331,31 +918,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 062. they drove on
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-Recurring props (descriptions only, never write these words in the picture):
-the covered wagon: a long wooden wagon with four big spoked wheels and a rounded cream canvas cover.
-
-SCENE: Wide tan dirt track through grassy fields across a wide prairie. Close view of the big wooden wheels of the covered wagon rolling, dust rising.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 063. the right side
+## 043. they drove on the right side
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1379,7 +942,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 064. of the road
+## 044. of the road so they
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1400,29 +963,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 065. so they could see
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the wagon driver. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-the wagon driver: the same stick-man design as the main stick man, plus one wide-brimmed brown hat; the three hair strands are hidden under it.
-
-SCENE: Wide tan dirt track through grassy fields. The wagon driver on his horse shades his eyes with one hand and looks far ahead.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 066. any oncoming cart.
+## 045. could see any oncoming cart.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1447,28 +988,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 067. Because of that,
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man pushes the first of a long curved row of large wooden dominoes, which start to fall.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 068. people started following
+## 046. Because of that, people started following
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1489,7 +1009,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 069. the right side,
+## 047. the right side, and the pattern
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1513,7 +1033,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 070. and the pattern stuck
+## 048. stuck in America that cars
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1534,52 +1054,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 071. in America
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-SCENE: Quiet two-lane grey country road through dry prairie with flat-topped rock hills, seen from directly behind. One long vintage car with tail fins drives away in the right lane. The left lane is empty.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 072. that cars would have
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-Recurring props (descriptions only, never write these words in the picture):
-the old car: a small rounded vintage car in muted olive-green with round headlights and no markings.
-
-SCENE: Interior of an old brick factory. A row of three identical unfinished old cars without steering wheels stands on an assembly line.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 073. left-hand steering.
+## 049. would have left-hand steering.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1600,7 +1075,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 074. Now let me share
+## 050. Now let me share
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1621,7 +1096,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 075. an interesting fact too:
+## 051. an interesting fact too:
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1642,7 +1117,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 076. there was one country
+## 052. there was one country
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1663,7 +1138,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 077. that followed our pattern
+## 053. that followed our pattern
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1684,7 +1159,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 078. on September 3, 1967,
+## 054. on September 3, 1967,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1705,28 +1180,7 @@ TEXT: The only text in this scene is "3 SEPT 1967", spelled exactly like this, i
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 079. but overnight
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-SCENE: Quiet two-lane grey country road through pine forest at night, under a charcoal sky with a crescent moon and small cream stars. The road is completely empty.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 080. the pattern changed,
+## 055. but overnight the pattern changed,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1747,7 +1201,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 081. and the very next day
+## 056. and the very next day
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1768,28 +1222,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 082. they started driving
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: identical copies of the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Quiet two-lane grey country road through pine forest. Close view through the windscreen of a rounded 1960s car: two identical stick men in the front seats look tense and wide-eyed.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 083. on the right.
+## 057. they started driving on the right.
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1810,7 +1243,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 084. Brother, you tell me
+## 058. Brother, you tell me
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1831,7 +1264,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 085. what country that was—
+## 059. what country that was—
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1852,7 +1285,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 086. and if that happened
+## 060. and if that happened
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1873,31 +1306,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 087. overnight in India,
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: none, objects only. Never write their names in the picture.
-No characters in this image.
-
-Recurring props (descriptions only, never write these words in the picture):
-auto-rickshaw: a small three-wheeled vehicle in muted green and dull yellow with a rounded canvas roof and open sides.
-
-SCENE: Quiet two-lane grey country road lined with palm trees at night under a crescent moon. Auto-rickshaws are parked in a row; a pale domed marble monument with four slim towers stands in the distance. One cow sleeps on the road.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 088. what would happen?
+## 061. overnight in India, what would happen?
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1921,28 +1330,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 089. If you want
-
-```text
-Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
-
-STYLE: Slightly wobbly black ink outlines, thickest on the character and main prop, thinner in the background. Loose diagonal pen hatching for shading and a scribbled hatched shadow patch on the ground under standing objects. Flat, muted watercolour and gouache washes with visible broad horizontal brush bands, soft uneven edges and fine paper grain. Vintage, quiet, slightly melancholic mood with dry humour.
-
-COLOURS: Warm cream and sandy beige sky, dusty olive-green grass, tan earth, weathered brown wood, slate-grey water and grey-green hills, charcoal-black ink. Everything desaturated and warm; no bright colours. Space is a muted charcoal wash, never vivid blue or purple. Snow is warm off-white with pale grey shadows. Flames are dull ochre-orange. Metal is flat, hatched warm grey, never shiny chrome.
-
-CHARACTERS IN THIS SCENE: the main stick man. Never write their names in the picture.
-the main stick man: a simple stick man with an oversized, near-perfect round head in warm peach-tan with a darker tan crescent shadow along its lower-left edge; exactly three thin curved black hair strands sprouting from the crown; two small solid black oval eyes, a tiny dot nose and a very small thin mouth; a faint muted-brown cheek smudge. The body is a pure stick figure: single thin black ink lines for torso, arms and legs, tiny loop hands and tiny loop feet, no filled torso and no clothes. The head is always peach-tan, never white. Torso, arms and legs are always single ink lines, never tubes. Deadpan and understated.
-
-SCENE: Low grassy meadow with a few dark rounded trees on the horizon. The stick man facing the viewer holds out one open hand with a small friendly smile.
-
-COMPOSITION: Left and right are exact and mean the viewer's left and right. Never mirror the picture. One clear idea, readable at a glance on a phone. Uncluttered background; keep all important elements inside the frame unless the scene asks for a close view.
-
-TEXT: No letters, words or numbers.
-
-AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
-```
-
-## 090. your reel filled
+## 062. If you want your reel filled
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1963,7 +1351,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 091. with educational reel,
+## 063. with educational reel,
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.
@@ -1984,7 +1372,7 @@ TEXT: No letters, words or numbers.
 AVOID: borders, captions, subtitles, titles, names or labels written next to people or objects, any text not specified above, watermarks, brand logos, national flags, social-media interface, black bars, photorealism, 3D render, glossy shading, smooth digital gradients, neon or saturated colours, anime style, white heads, thick tube bodies, detailed human anatomy, extra limbs, blood or gore.
 ```
 
-## 092. then follow Things Explained
+## 064. then follow Things Explained
 
 ```text
 Square 1:1 hand-drawn storybook cartoon illustration, a single full-bleed scene. If reference images are attached, match their drawing style and character design exactly, but do not copy their scene, captions or interface.

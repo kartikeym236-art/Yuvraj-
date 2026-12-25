@@ -334,3 +334,8 @@ The user scrolls prompts on a phone and wants each copy box ONE LINE tall (same 
 remove_marks.py leaves a faint 1-2 px sparkle outline on plain backgrounds. After it, ALWAYS run
 `python pipeline/finish_images.py <cleaned_dir> projects/<name>/images` (erases the outline, crops the cream
 margins; pass {"stem":[x,y,side]} for images with a drawn frame). For old 2x2 grids: --outline-only, then split.
+
+## Big Three style, 2x2 on request (user, Dec 25 2026)
+
+For the Doomsday reel the user asked for the projects/bigthree cartoon style in 2x2 grids:
+prompts/build_doomsday_bigthree.py (one-line boxes, 18 grids). Single images stay the default unless they ask for grids.

@@ -328,3 +328,9 @@ copy box under `### N. "line"`, no title text. `single()` in prompts/build_renai
 The user's script wording is never changed; only the middle CTA is added, between two full sentences.
 The user scrolls prompts on a phone and wants each copy box ONE LINE tall (same wording): also run
 `python prompts/one_line_page.py prompts/<name>/<name>_image_prompts.md` and send the .html page.
+
+## Sparkle outline + margin crop (Dec 25 2026)
+
+remove_marks.py leaves a faint 1-2 px sparkle outline on plain backgrounds. After it, ALWAYS run
+`python pipeline/finish_images.py <cleaned_dir> projects/<name>/images` (erases the outline, crops the cream
+margins; pass {"stem":[x,y,side]} for images with a drawn frame). For old 2x2 grids: --outline-only, then split.

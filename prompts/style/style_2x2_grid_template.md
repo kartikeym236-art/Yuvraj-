@@ -1,3 +1,5 @@
+**Retired Dec 25 2026: the user wants single-image prompts, no grids. See CLAUDE.md.**
+
 # Style template: 2x2 grid prompts (copied from the Religion & Geography prompt file)
 
 Use one box per grid. Each box is self-contained: paste it, generate one 1:1 image with four scenes.

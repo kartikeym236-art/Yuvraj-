@@ -1,4 +1,4 @@
-"""2x2 grid prompts for the New Renaissance reel; style and checks come from build_dec25.py."""
+"""Single-image prompts for the New Renaissance reel; base style comes from build_dec25.py."""
 src=open("prompts/build_dec25.py").read(); exec(src[:src.index("\nOX=")])
 R='''The 2030s will be the start|2030s|A stick figure stands on a grassy hill at early morning looking toward a pale rising sun over calm hills, a wooden signpost beside it reading "2030s", a winding path leading ahead.
 of a new renaissance.||A stick figure paints on a large canvas in a quiet meadow, pale stone columns and an old domed city on the hills behind it, a small simple robot sitting in the grass watching.
@@ -49,4 +49,15 @@ people actually care about.||A happy group of stick figures gathers around a sma
 So, if this is the next renaissance,||A wide calm valley with an old domed city on one side and a quiet modern city on the other, a stone bridge joining them, stick figures carrying paintbrushes, books and cameras across it.
 what part will you play?||A friendly stick figure on a grassy hill holds out a paintbrush toward the viewer with one hand, a large plain blank canvas waiting on an easel beside it, a calm lake behind.'''
 OR="""The 2030s will be the start of a new renaissance. Let's start with an image plain. We all know AI is changing everything. News stations say we live in unprecedented times. What they don't realize is all of this has happened before. Do you plan to take over the world? The year is 1440 and this guy invents the printing press. A machine that brought knowledge, stories, and scientific advancements to a scale the world had never seen before. Within a hundred years, 30,000 books turned into 200 million printed and spread across Europe. But that actually became a huge problem, because once everyone was given the power to say anything, finding information wasn't difficult, finding something meaningful was. Until eventually, this guy decided it was time for the rebirth of a lost human spirit, or as the French say, a renaissance, where real art and knowledge became more important than endless tabloids. But now our ways of communication are changing again. Most companies believe the next rebirth of media belongs to those who pump out the most content the fastest. We believe they're making the same mistake people made 500 years ago, because the reason you treasure that handmade gift or cry at your favorite movie isn't because a machine pumped it out in a second. It's because they're made by real people putting in hours of effort, making things in scrappy and heartfelt ways, telling stories that come from an honest human voice. We believe the next generation of brands won't win by just making more. They'll win by making things people actually care about. So, if this is the next renaissance, what part will you play?"""
-build("new_renaissance","The Next Renaissance",R,OR,"AI")
+def single(folder,title,raw,orig,topic):
+    S=[l.split("|",2) for l in raw.split("\n")]; w=lambda t:re.findall(r"[a-z0-9%']+",t.lower()); s=" ".join(x[0] for x in S)
+    c=f"By the way, if you want more reels on {topic}, then this page is for you, so follow along. "
+    assert s.count(c)==1 and w(s.replace(c,""))==w(orig)
+    o=[f"# {title}: image prompts, no heading, muted creamy theme ({len(S)} scenes)","","One box = one image. Each prompt is complete on its own.",""]
+    for i,(line,label,desc) in enumerate(S,1):
+        assert label in desc
+        end=f'The only text in the image is the small hand-lettered label "{label}", and no title or heading.' if label else "No text or letters anywhere in the image."
+        o+=[f'### {i}. "{line}"',"","```text",f"{BASE} {desc} {end}","```",""]
+    d=pathlib.Path("prompts")/folder; d.mkdir(exist_ok=True)
+    (d/f"{folder}_image_prompts.md").write_text("\n".join(o)); (d/f"{folder}_script.txt").write_text(s+"\n"); print(folder,len(S))
+if __name__=="__main__": single("new_renaissance","The Next Renaissance",R,OR,"AI")

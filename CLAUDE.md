@@ -319,3 +319,10 @@ between the last "along" of one reel and the first word of the next. Each reel g
 - projects/<name>_adam: Adam, same images and scenes.json, {"caption_color": "white"},
   music/experience.mp3 with {"music": 103} (its first big spike is at ~111 s, so it hits about 8 s in).
 Both: watermark false after remove_marks.py, grade null, speech_check false. Example: projects/geo301(+_adam).
+
+## No more 2x2 grids: single-image prompts (user, Dec 25 2026)
+
+Image prompts are one image per prompt again, never 2x2 grids. Style: the "52 Factorial" muted creamy base
+(BASE in prompts/build_dec25.py), full base in every prompt, one scene per ~6-word line, each prompt in its own
+copy box under `### N. "line"`, no title text. `single()` in prompts/build_renaissance.py writes this format.
+The user's script wording is never changed; only the middle CTA is added, between two full sentences.

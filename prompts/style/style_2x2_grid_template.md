@@ -43,3 +43,9 @@ No title text and no other text in any panel (user, Dec 2026).
 - Name real places by how they look (Buckingham Palace: flat roof, columned balcony).
 - Ask for scenes painted to the edges; say that tags, signs and pages are blank.
 - Put the middle CTA between two full sentences, never inside one.
+
+## Second approved base: muted creamy theme (user, Dec 25 2026; "52 Factorial" file)
+
+Used for christmas_date and rich_indians. The verbatim base and the 2x2 wording are BASE and GRID in
+prompts/build_dec25.py. Thin lines, plain cream background, calm outdoor scenes, no glow or strong colour,
+about 6 words per scene line and 30-37 words per scene description.

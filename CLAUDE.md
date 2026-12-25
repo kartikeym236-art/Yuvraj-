@@ -326,3 +326,5 @@ Image prompts are one image per prompt again, never 2x2 grids. Style: the "52 Fa
 (BASE in prompts/build_dec25.py), full base in every prompt, one scene per ~6-word line, each prompt in its own
 copy box under `### N. "line"`, no title text. `single()` in prompts/build_renaissance.py writes this format.
 The user's script wording is never changed; only the middle CTA is added, between two full sentences.
+The user scrolls prompts on a phone and wants each copy box ONE LINE tall (same wording): also run
+`python prompts/one_line_page.py prompts/<name>/<name>_image_prompts.md` and send the .html page.

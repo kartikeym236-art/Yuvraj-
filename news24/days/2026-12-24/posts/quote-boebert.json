@@ -1,0 +1,6 @@
+{"lines": ["Washington May Be Losing", "A Congresswoman, But America", "Is Not Losing A Fighter"],
+ "speaker": "Lauren Boebert",
+ "photo": "../usa/img/boebert.jpg", "photo_focus": [0.75, 0.25],
+ "inset": "../usa/img/house.jpg", "inset_focus": [0.5, 0.5],
+ "brand": ["WORLD IN 24H", "DAILY NEWS"],
+ "out": "quote-boebert.jpg"}

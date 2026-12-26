@@ -1,0 +1,78 @@
+scene,start,end,duration,line,image
+1,0.0,2.215,2.215,If you save {1|one} crore rupees every day,g01_1_draft.png
+2,2.215,5.385,3.17,"and keep doing it {non-stop|nonstop} for {1.6|one point six} million years,",g01_2_draft.png
+3,5.385,8.595,3.21,only then will you be able to buy the most expensive thing in the world.,g01_3_draft.png
+4,8.595,11.075,2.48,"And even then, just {1|one} gram of it.",g01_4_draft.png
+5,11.075,12.115,1.04,But what is that thing?,g02_1.png
+6,12.115,15.105,2.99,"To find out, we have to go on a journey that starts with you.",g02_2.png
+7,15.105,18.145,3.04,"Because if someone sold every part of your body at medical rates,",g02_3.png
+8,18.145,20.725,2.58,your value would be about {400|four hundred} crore rupees.,g02_4.png
+9,20.725,23.345,2.62,So you aren't as cheap as your relatives think.,g03_1.png
+10,23.345,26.025,2.68,"Twenty times more expensive than you is this painting,",g03_2.png
+11,26.025,28.845,2.82,for which in {1503|fifteen oh three} a wealthy merchant in Italy,g03_3.png
+12,28.845,32.405,3.56,"told Leonardo da Vinci, ""Brother, paint a portrait of my wife.""",g03_4.png
+13,32.405,35.465,3.06,"Leonardo agreed, though he never delivered it before he died.",g04_1.png
+14,35.465,38.905,3.44,"Then in {1911,|nineteen eleven} that very Mona Lisa was stolen,",g04_2a.png
+15,38.905,40.355,1.45,and the theft made it so famous,g04_2b.png
+16,40.355,43.285,2.93,"that today it's valued at {9,000|nine thousand} crore rupees.",g04_3.png
+17,43.285,45.795,2.51,"But even more expensive than that is this stone,",g04_4.png
+18,45.795,50.025,4.23,"which in {1905|nineteen oh five} a mine manager in South Africa saw glinting in a wall,",g05_1.png
+19,50.025,52.655,2.63,and it turned out to be the biggest diamond in the world.,g05_2.png
+20,52.655,54.975,2.32,"When sending it to England, to fool thieves,",g05_3.png
+21,54.975,56.885,1.91,a fake diamond was sent with police,g05_4.png
+22,56.885,58.925,2.04,while the real one went by normal post.,g06_1.png
+23,58.925,62.075,3.15,"Some people say it's worth {18,000|eighteen thousand} crore rupees.",g06_2.png
+24,62.075,64.765,2.69,But land can be even more expensive than a diamond.,g06_3.png
+25,64.765,66.625,1.86,It just has to be in the right place.,g06_4.png
+26,66.625,69.395,2.77,"In {1803,|eighteen oh three} Napoleon sold land to America",g07_1.png
+27,69.395,70.815,1.42,equal to {two-thirds|two thirds} of India,g07_2.png
+28,70.815,72.695,1.88,"for just {3|three} cents an acre,",g07_3.png
+29,72.695,74.715,2.02,when it was mostly forest and plains.,g07_4.png
+30,74.715,76.435,1.72,"Yet this parking lot in Hong Kong,",g08_1.png
+31,76.435,78.185,1.75,"smaller than half a football field,",g08_2.png
+32,78.185,80.455,2.27,"sold for {27,000|twenty seven thousand} crore rupees",g08_3.png
+33,80.455,83.265,2.81,because it's in the city's most expensive business district.,g08_4.png
+34,83.265,85.405,2.14,Now imagine the house built on land like that.,g09_1.png
+35,85.405,88.255,2.85,"Mumbai's Antilia, maintained by {600|six hundred} people,",g09_2.png
+36,88.255,91.125,2.87,"is worth about {42,000|forty two thousand} crore rupees.",g09_3.png
+37,91.125,93.035,1.91,"And above even that is Buckingham Palace,",g09_4.png
+38,93.035,96.015,2.98,which King George bought in {1761|seventeen sixty one} for his wife,g11_1.png
+39,96.015,97.505,1.49,"for {21,000|twenty one thousand} pounds,",g11_2.png
+40,97.505,100.295,2.79,"and today is worth about {45,000|forty five thousand} crore rupees.",g11_3.png
+41,100.295,100.945,0.65,"By the way,",g10_1.png
+42,100.945,102.355,1.41,"if you want more reels on money,",g10_2.png
+43,102.355,103.545,1.19,"then this page is for you,",g10_3.png
+44,103.545,104.755,1.21,so follow along.,g10_4.png
+45,104.755,108.175,3.42,"Still, even if you combined both of those, they'd be pocket change",g11_4.png
+46,108.175,109.375,1.2,"compared to the next thing,",g12_1.png
+47,109.375,113.775,4.4,because Saudi Arabia started a {170-kilometer-long|one hundred seventy kilometer long} glass city in the desert,g12_2.png
+48,113.775,117.075,3.3,"with a total project budget of {40|forty} lakh crore rupees,",g12_3.png
+49,117.075,121.085,4.01,though an audit report put the cost at {800|eight hundred} lakh crore rupees.,g12_4.png
+50,121.085,123.085,2.0,And you know how much of it is built so far?,g13_1.png
+51,123.085,125.605,2.52,Just a {2.5-kilometer|two point five kilometer} foundation.,g13_2.png
+52,125.605,130.455,4.85,"Meanwhile, something that actually exists is orbiting {400|four hundred} kilometers above your head:",g13_3.png
+53,130.455,132.285,1.83,"the International Space Station,",g13_4.png
+54,132.285,136.535,4.25,"which {15|fifteen} countries built together for about {14|fourteen} lakh crore rupees,",g14_1.png
+55,136.535,139.025,2.49,the most expensive machine humans have ever made.,g14_2.png
+56,139.025,140.965,1.94,That's what happens when the world comes together.,g14_3.png
+57,140.965,142.775,1.81,"But when that same world fights itself,",g14_4.png
+58,142.775,144.065,1.29,"you get World War {II,|two}",g15_1.png
+59,144.065,147.585,3.52,"which cost roughly {2,300|two thousand three hundred} lakh crore rupees,",g15_2.png
+60,147.585,150.695,3.11,and no price tag can be put on the {7|seven} crore lives lost.,g15_3.png
+61,150.695,154.975,4.28,"And now, the thing whose single gram is more expensive than this entire war:",g15_4.png
+62,154.975,155.855,0.88,antimatter.,g16_1.png
+63,155.855,157.885,2.03,"Every particle has an opposite twin,",g16_2.png
+64,157.885,159.935,2.05,"and as soon as they collide, both vanish,",g16_3.png
+65,159.935,161.525,1.59,leaving only pure energy.,g16_4.png
+66,161.525,164.755,3.23,So much that {1|one} gram would equal three Hiroshima bombs.,g17_1.png
+67,164.755,167.175,2.42,And the weird part is it's even made in your banana:,g17_2.png
+68,167.175,170.475,3.3,"every {75|seventy five} minutes a banana emits one particle of it,",g17_3.png
+69,170.475,172.805,2.33,which disappears the instant it forms.,g17_4.png
+70,172.805,174.355,1.55,And collecting it is so hard,g18_1.png
+71,174.355,176.785,2.43,that all the antimatter CERN has ever made,g18_2.png
+72,176.785,178.905,2.12,wouldn't power a lightbulb for four hours.,g18_3.png
+73,178.905,183.935,5.03,"That's why, by NASA's estimate, {1|one} gram of it is worth {62|sixty two} trillion dollars,",g18_4.png
+74,183.935,187.055,3.12,"about {5,700|five thousand seven hundred} lakh crore rupees,",g19_1.png
+75,187.055,189.305,2.25,equal to {15|fifteen} years of India's earnings.,g19_2.png
+76,189.305,191.925,2.62,"Still, the most expensive thing is your life.",g19_3.png
+77,191.925,194.415011,2.49,"And if these three minutes were worth it, hit follow.",g19_4.png

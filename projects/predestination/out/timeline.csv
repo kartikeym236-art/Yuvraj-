@@ -1,0 +1,49 @@
+scene,start,end,duration,line,image
+1,0.0,1.695,1.695,"There was a girl named Meher,",g01_1.png
+2,1.695,3.045,1.35,and a stranger used to appear,g01_2.png
+3,3.045,5.295,2.25,in every important photo of her life.,g01_3.png
+4,5.295,7.515,2.22,"In the photo from the hospital where she was born,",g01_4.png
+5,7.515,9.985,2.47,an old man stood in the corridor watching her.,g02_1.png
+6,9.985,11.195,1.21,"At her first birthday,",g02_2.png
+7,11.195,13.365,2.17,the same man stood in the back of the crowd.,g02_3.png
+8,13.365,14.555,1.19,"When she started school,",g02_4.png
+9,14.555,17.095,2.54,he was in the back row of her annual-function photo.,g03_1.png
+10,17.095,20.095,3.0,"Nobody, not relatives or neighbors, knew him;",g03_2.png
+11,20.095,22.575,2.48,"he just showed up, watched her, and left.",g03_3.png
+12,22.575,25.555,2.98,"When Meher turned {15|fifteen} and lined up all her photos,",g03_4.png
+13,25.555,26.805,1.25,she got goosebumps:,g04_1.png
+14,26.805,30.505,3.7,"he was getting younger in every picture, around {80|eighty} at her birth,",g04_2.png
+15,30.505,32.245,1.74,"{70|seventy} at her first birthday,",g04_3.png
+16,32.245,34.365,2.12,almost {60|sixty} at the annual function.,g04_4.png
+17,34.365,36.445,2.08,"After that, she never saw him again.",g05_1.png
+18,36.445,38.315,1.87,"She grew up, went to college,",g05_2.png
+19,38.315,40.005,1.69,"fell in love, got married,",g05_3.png
+20,40.005,41.735,1.73,"and spent {30|thirty} years together,",g05_4.png
+21,41.735,43.385,1.65,yet she could never forget him.,g06_1.png
+22,43.385,45.285,1.9,"Later, she fell terminally ill",g06_2.png
+23,45.285,46.905,1.62,"and asked her husband, Arjun,",g06_3.png
+24,46.905,48.815,1.91,to find out who that man was.,g06_4.png
+25,48.815,51.005,2.19,"The next morning, Meher didn't wake up.",g07_1.png
+26,51.005,52.475,1.47,"Arjun, a physicist,",g07_2.png
+27,52.475,55.185,2.71,built a time machine to fulfill her last wish,g07_3.png
+28,55.185,57.275,2.09,and went back to the spots from the photos.,g07_4.png
+29,57.275,59.985,2.71,"At the annual function, he waited in the back row,",g08_1.png
+30,59.985,61.035,1.05,but no one came.,g08_2.png
+31,61.035,63.475,2.44,"Ten years later, he tried her first birthday",g08_3.png
+32,63.475,65.565,2.09,"and waited in the crowd, still nothing.",g08_4.png
+33,65.565,66.725,1.16,"Ten years after that,",g09_1.png
+34,66.725,68.775,2.05,he went to the hospital where she was born.,g09_2.png
+35,68.775,71.325,2.55,"Standing behind the glass looking at baby Meher,",g09_3.png
+36,71.325,72.535,1.21,"someone took a photo,",g09_4.png
+37,72.535,74.545,2.01,and in the glass reflection Arjun saw,g10_1.png
+38,74.545,77.765,3.22,"an old man standing in the corridor, just like the picture.",g10_2.png
+39,77.765,80.655,2.89,He realized he hadn't gone back to catch the stranger;,g10_3.png
+40,80.655,82.415,1.76,he had become the stranger.,g10_4.png
+41,82.415,84.565,2.15,That's the predestination paradox.,g11_1.png
+42,84.565,87.845,3.28,"Meher chose Arjun because she'd seen him since childhood,",g11_2.png
+43,87.845,89.915,2.07,and Arjun could only reach her childhood,g11_3.png
+44,89.915,92.715,2.8,"because she chose him, so who came first?",g11_4.png
+45,92.715,94.345,1.63,If you want to make AI animations,g12_1.png
+46,94.345,95.635,1.29,"like this on your phone,",g12_2.png
+47,95.635,96.735,1.1,"{DM|d m} us ""COURSE""",g12_3.png
+48,96.735,97.754989,1.02,to join our course.,g12_4.png

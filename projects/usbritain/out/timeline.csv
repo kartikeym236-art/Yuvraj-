@@ -1,0 +1,49 @@
+scene,start,end,duration,line,image
+1,0.0,1.81,1.81,Britain won two world wars,001_1.png
+2,1.81,2.89,1.08,and lost its crown,001_2.png
+3,2.89,4.03,1.14,to its own ally.,001_3.png
+4,4.03,5.06,1.03,"In {1870|eighteen seventy},",001_4.png
+5,5.06,6.08,1.02,this small island,002_1.png
+6,6.08,7.69,1.61,was the workshop of the world.,002_2.png
+7,7.69,8.75,1.06,Its empire would cover,002_3.png
+8,8.75,10.03,1.28,a quarter of the planet.,002_4.png
+9,10.03,11.46,1.43,"But across the Atlantic,",003_1.png
+10,11.46,12.73,1.27,a rival was growing.,003_2.png
+11,12.73,14.39,1.66,Britain could fit inside America,003_3.png
+12,14.39,16.34,1.95,more than {35|thirty five} times.,003_4.png
+13,16.34,17.6,1.26,"It had its own coal,",004_1.png
+14,17.6,18.63,1.03,iron and oil.,004_2.png
+15,18.63,19.74,1.11,And millions of people,004_3.png
+16,19.74,20.86,1.12,sailed in to work.,004_4.png
+17,20.86,21.95,1.09,"By {1900|nineteen hundred},",005_1.png
+18,21.95,23.97,2.02,America made twice as much steel.,005_2.png
+19,23.97,25.15,1.18,"In {1913|nineteen thirteen},",005_3.png
+20,25.15,25.78,0.63,Henry Ford,005_4.png
+21,25.78,27.72,1.94,started the moving assembly line.,006_1.png
+22,27.72,29.27,1.55,A car went from {12|twelve} hours,006_2.png
+23,29.27,30.88,1.61,to {93|ninety three} minutes.,006_3.png
+24,30.88,32.14,1.26,America made a third,006_4.png
+25,32.14,33.55,1.41,"of the world's factory goods,",007_1.png
+26,33.55,35.65,2.1,more than Britain and Germany combined.,007_2.png
+27,35.65,37.33,1.68,The factories had moved.,007_3.png
+28,37.33,39.18,1.85,Then two wars moved the money.,007_4.png
+29,39.18,40.27,1.09,"In World War One,",008_1.png
+30,40.27,42.96,2.69,Britain borrowed over {4|four} billion dollars.,008_2.png
+31,42.96,44.93,1.97,That debt was never repaid.,008_3.png
+32,44.93,46.06,1.13,"In World War Two,",008_4.png
+33,46.06,47.57,1.51,Britain ran out of cash.,009_1.png
+34,47.57,49.84,2.27,America sent {$31 billion|thirty one billion dollars},009_2.png
+35,49.84,51.81,1.97,"of weapons, food and fuel.",009_3.png
+36,51.81,53.12,1.31,"In {1944|nineteen forty four},",009_4.png
+37,53.12,54.52,1.4,{44|forty four} nations met,010_1.png
+38,54.52,56.17,1.65,"in {Bretton|bret ton} Woods, New Hampshire,",010_2.png
+39,56.17,57.78,1.61,and tied their money to the dollar.,010_3.png
+40,57.78,58.95,1.17,Britain won the war,010_4.png
+41,58.95,60.64,1.69,but sank deep into debt.,011_1.png
+42,60.64,61.93,1.29,Its last American loan,011_2.png
+43,61.93,63.94,2.01,was paid off in {2006|two thousand six}.,011_3.png
+44,63.94,65.26,1.32,And that's how the dollar,011_4.png
+45,65.26,66.34,1.08,replaced the pound.,012_1.png
+46,66.34,68.33,1.99,"If you want to understand geopolitics,",012_2.png
+47,68.33,69.82,1.49,"then this page is for you,",012_3.png
+48,69.82,70.93,1.11,so follow along.,012_4.png

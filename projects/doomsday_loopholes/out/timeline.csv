@@ -1,0 +1,73 @@
+scene,start,end,duration,line,image
+1,0.0,3.115,3.115,"So, guys, Doom ended the multiverse,",g01_1.png
+2,3.115,5.535,2.42,"and the writers of Doomsday ended its logic,",g01_2.png
+3,5.535,7.125,1.59,"because after watching the movie,",g01_3.png
+4,7.125,9.875,2.75,"fans are grabbing every single scene and asking,",g01_4.png
+5,9.875,12.035,2.16,"""Bro, how did you even do that?""",g02_1.png
+6,12.035,14.115,2.08,Where the very first question comes up:,g02_2.png
+7,14.115,17.495,3.38,"after living in the Fantastic Four universe for {12|twelve} years,",g02_3.png
+8,17.495,19.425,1.93,why couldn't Steve Rogers recognize,g02_4.png
+9,19.425,21.145,1.72,the face of Victor Von Doom,g03_1.png
+10,21.145,22.605,1.46,—who is a Nobel Prize winner,g03_2.png
+11,22.605,24.095,1.49,in a very old setting—,g03_3.png
+12,24.095,26.195,2.1,that he looks just like Tony Stark?,g03_4.png
+13,26.195,28.155,1.96,"I mean, back then scientists and all",g04_1.png
+14,28.155,29.595,1.44,"were promoted quite a lot,",g04_2.png
+15,29.595,31.925,2.33,especially in a world like the Fantastic Four.,g04_3.png
+16,31.925,34.465,2.54,Did he never read TV or a newspaper?,g04_4.png
+17,34.465,37.175,2.71,"And even after that, Steve never found out.",g05_1.png
+18,37.175,39.385,2.21,"After that, the second loophole comes up:",g05_2.png
+19,39.385,42.405,3.02,how does Doom's infamous black smoke solve things?,g05_3.png
+20,42.405,45.115,2.71,"In the movie, it takes out several heroes in seconds",g05_4.png
+21,45.115,46.255,1.14,"and gets them captured,",g06_1.png
+22,46.255,47.905,1.65,"and on that, fans are asking:",g06_2.png
+23,47.905,50.235,2.33,"if the job could be done with this smoke alone,",g06_3.png
+24,50.235,53.065,2.83,why was Doom throwing punches for the entire movie?,g06_4.png
+25,53.065,55.005,1.94,"Meaning, someone who has a cheat code,",g07_1.png
+26,55.005,56.685,1.68,"who has hacking-like abilities,",g07_2.png
+27,56.685,59.115,2.43,why is he fighting the boss fight manually?,g07_3.png
+28,59.115,61.265,2.15,"After that, the third loophole comes up:",g07_4.png
+29,61.265,63.925,2.66,"the world is ending, two Earths are colliding,",g08_1.png
+30,63.925,66.915,2.99,and not a single common person is visible on screen.,g08_2.png
+31,66.915,69.435,2.52,"Nobody is seen running away, nor hiding.",g08_3.png
+32,69.435,72.005,2.57,"I mean, in a desolate universe it makes sense,",g08_4.png
+33,72.005,73.085,1.08,but everywhere?,g09_1.png
+34,73.085,74.595,1.51,"Whereas in the first Avengers,",g09_2.png
+35,74.595,77.055,2.46,"half the final fight goes into saving people,",g09_3.png
+36,77.055,78.855,1.8,and incursions are a huge event,g09_4.png
+37,78.855,81.335,2.48,where common humans themselves will be affected,g10_1.png
+38,81.335,83.605,2.27,—those very people would be in chaos.,g10_2.png
+39,83.605,85.435,1.83,Then the fourth loophole comes up:,g10_3.png
+40,85.435,87.435,2.0,"an entire planet is blowing up,",g10_4.png
+41,87.435,90.045,2.61,and Magneto survives right in the middle of it.,g11_1.png
+42,90.045,91.095,1.05,And if he's powerful enough,g11_2.png
+43,91.095,93.335,2.24,to survive a whole planet's explosion,g11_3.png
+44,93.335,96.185,2.85,"and, bro, destroy an entire planet,",g11_4.png
+45,96.185,98.295,2.11,why did he send the other fellow mutants,g12_1.png
+46,98.295,99.425,1.13,—Wolverine and Deadpool—,g12_2.png
+47,99.425,100.095,0.67,to die?,g12_3.png
+48,100.095,101.265,1.17,"I mean, up to that time",g12_4.png
+49,101.265,103.235,1.97,"there were already fewer mutants left,",g13_1.png
+50,103.235,105.415,2.18,so why did he send two more to die?,g13_2.png
+51,105.415,106.865,1.45,"Then amid all this,",g13_3.png
+52,106.865,109.735,2.87,where is the multiversal traveler America Chavez?,g13_4.png
+53,109.735,111.055,1.32,In Multiverse of Madness,g14_1.png
+54,111.055,113.095,2.04,she was pretty important for the multiverse.,g14_2.png
+55,113.095,115.925,2.83,"Then after that, how did Ant-Man talk to his daughter",g14_3.png
+56,115.925,117.215,1.29,—did he go to the quantum realm,g14_4.png
+57,117.215,118.275,1.06,or somewhere else?,g15_1.png
+58,118.275,120.355,2.08,Where was Doom during the Galactus event?,g15_2.png
+59,120.355,122.235,1.88,"And after that, the biggest thing:",g15_3.png
+60,122.235,124.175,1.94,"Thor is getting visions of his brother,",g15_4.png
+61,124.175,126.385,2.21,so why isn't he going to investigate them?,g16_1.png
+62,126.385,129.275,2.89,"Because remember, in Avengers {1|one} when he gets visions,",g16_2.png
+63,129.275,130.965,1.69,he leaves right in the middle of the battle,g16_3.png
+64,130.965,132.355,1.39,to go find his visions.,g16_4.png
+65,132.355,133.895,1.54,So why didn't he go here?,g17_1.png
+66,133.895,135.885,1.99,"His brother was giving him a vision saying,",g17_2.png
+67,135.885,137.125,1.24,"""Brother, find me""",g17_3.png
+68,137.125,138.365,1.24,—was he saying it out loud?,g17_4.png
+69,138.365,139.805,1.44,And still he didn't go.,g18_1.png
+70,139.805,142.685,2.88,"So what do you think is the biggest loophole among these,",g18_2.png
+71,142.685,144.155,1.47,and which loophole did you notice,g18_3.png
+72,144.155,145.454989,1.3,that should have an answer?,g18_4.png

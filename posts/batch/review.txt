@@ -1,0 +1,384 @@
+100
+## 12 Cognitive Biases That Run Your Life
+ - Confirmation bias | We tend to notice and favor evidence that supports what we already believe.
+ - Anchoring | The first number or idea we hear can shape later judgments, even if irrelevant.
+ - Availability heuristic | Events can seem more common when examples come easily to mind.
+ - Loss aversion | Losses often feel more painful than equal-sized gains feel good.
+ - Status quo bias | We often prefer the current option, even when alternatives may be better.
+ - Hindsight bias | After an outcome, we may see it as more predictable than it really was.
+ - Framing effect | How choices are worded can change how people evaluate the same options.
+ - Sunk cost fallacy | We may continue because of past costs that we cannot get back.
+ - Halo effect | One positive trait can shape our overall impression of a person.
+ - In-group bias | We tend to favor people we see as members of our own group.
+ - Negativity bias | Negative information often gets more attention than positive information.
+ - Optimism bias | We may underestimate our chances of experiencing bad outcomes.
+## Geopolitics Cheat Sheet
+ - BORDERS | Sovereignty: A state's authority over its territory and laws.; Territorial sea: Coastal waters extending up to 12 nautical miles.; EEZ: Offshore resource zone, up to 200 nautical miles.
+ - INFLUENCE | Soft power: Influence through culture, values, or diplomacy.; Hard power: Influence using military force or economic pressure.; Deterrence: Discouraging attack by threatening a costly response.
+ - ALLIANCES | NATO: A defense alliance founded in 1949 by 12 states.; Collective defense: Members treat an attack on one as a concern for all.; Nonalignment: Policy of avoiding formal alignment with power blocs.
+ - DIPLOMACY | Embassy: Official mission of one country in another's capital.; Treaty: Formal agreement between states under global law.; Summit: Meeting of national leaders to discuss shared issues.
+ - TRADE | Tariff: Tax on imported goods, sometimes used to protect industries.; Sanctions: Measures restricting trade or finance to exert pressure.; Chokepoint: Narrow route vital to shipping, such as a strait.
+ - CONFLICT | Ceasefire: An agreed pause in fighting, not necessarily peace.; Proxy war: Conflict where outside powers support local sides.; Front line: Area where opposing forces are in direct contact.
+## 12 Paradoxes Explained
+ - Liar Paradox | If this sentence is false, is it true or false?
+ - Ship of Theseus | If every plank is replaced, is it still the same ship?
+ - Zeno's Dichotomy | To reach a goal, must you cross infinitely many halfway points first?
+ - Sorites Paradox | If one grain cannot make a heap, when do added grains make one?
+ - Barber Paradox | Who shaves a barber who shaves everyone who does not shave himself?
+ - Russell's Paradox | Does the set of all sets that do not contain themselves contain itself?
+ - Euthyphro Dilemma | Is an act pious because gods love it, or do they love it because it is pious?
+ - Omnipotence Paradox | Can an all-powerful being make a stone too heavy for itself to lift?
+ - Meno's Paradox | How can you search for something if you do not know what it is?
+ - Prisoner's Dilemma | Why can two self-interested prisoners do worse by refusing to cooperate?
+ - Newcomb's Paradox | Should you take one box or two when a predictor has forecast your choice?
+ - Crocodile Dilemma | A crocodile's promise can make either answer seem to break its terms.
+## Personal Finance Cheat Sheet
+ - BUDGETING | Budget: A plan for how you earn, spend, and save.; Needs vs. wants: Needs are essentials; wants are optional.; Track spending: Compare what you spend with your plan.
+ - SAVING | Emergency fund: Cash set aside for unexpected expenses.; High-yield savings: A savings account that earns a higher rate.; Compare accounts: Check rates, fees, and access before choosing.
+ - CREDIT | Credit score: A number lenders may use to assess credit risk.; Credit report: A record of credit accounts and payment history.; Credit utilization: The share of available revolving credit in use.
+ - DEBT | APR: Yearly borrowing cost shown as a percentage.; Minimum payment: The smallest amount due by the payment deadline.; Pay extra: Paying more can reduce interest and payoff time.
+ - INVESTING | Diversification: Spreading investments across different assets.; Index fund: A fund designed to track a market index.; Risk tolerance: How much investment ups and downs you can handle.
+ - TAXES | Withholding: Income tax taken from paychecks during the year.; Tax deduction: An amount that can reduce taxable income.; Tax credit: A reduction in the tax you owe.
+## 12 Business Laws Every Founder Should Know
+ - FTC Act | Bars unfair or deceptive business practices, including many false ads.
+ - Sherman Act | Prohibits agreements that unreasonably restrain trade, such as price-fixing.
+ - Clayton Act | Restricts mergers and certain practices that may substantially lessen competition.
+ - FLSA | Sets federal minimum-wage, overtime, and child-labor rules for covered workers.
+ - Title VII | Bars covered employers from discrimination based on race, religion, sex, and other traits.
+ - ADA | Bars disability discrimination and requires covered employers to consider reasonable accommodations.
+ - FMLA | Eligible workers at covered employers may take unpaid, job-protected leave for certain reasons.
+ - OSHA Act | Requires employers to follow safety rules and address recognized serious workplace hazards.
+ - FCRA | Regulates consumer reports; employers generally need disclosure and written permission to get one.
+ - CAN-SPAM Act | Sets rules for commercial email, including truthful headers and a way to opt out.
+ - TCPA | Restricts certain telemarketing calls and texts; consent rules depend on the call type.
+ - State Sales Tax | Sales-tax duties depend on state rules, business activity, and the products sold.
+## AI Terms Explained
+ - CORE TERMS | Artificial intelligence: Machines doing tasks associated with human thinking.; Machine learning: AI methods that learn patterns from data.; Algorithm: A defined set of steps for solving a problem.
+ - HOW IT LEARNS | Training: The process of adjusting a model using examples.; Inference: Using a trained model to produce an output.; Neural network: A computing system made of connected processing units.
+ - AI MODELS | AI model: A trained system that makes predictions or content.; Large language model: A text-trained model that can generate language.; Token: A chunk of text a language model processes.
+ - GENERATIVE AI | Generative AI: AI that creates new text, images, audio, or code.; Prompt: Input or instructions given to an AI system.; Output: The result produced by an AI system.
+ - DATA & RESULTS | Dataset: A collection of data used for analysis or training.; Training data: Examples a model learns from during training.; Prediction: An estimate a model produces from its learned patterns.
+ - USE RESPONSIBLY | Bias: A systematic skew that can affect AI outputs.; Hallucination: An AI output that sounds sure but is false.; Human review: A person checks an AI output before use.
+## 12 Space Facts That Sound Fake
+ - Venus Spins Slowly | Venus takes 243 Earth days to rotate once, longer than its year.
+ - A Giant Storm | Jupiter’s Great Red Spot is a giant storm observed for centuries.
+ - Saturn’s Lightness | Saturn’s average density is lower than water’s, but it has no ocean.
+ - The Moon Drifts Away | The Moon moves about 3.8 centimeters farther from Earth each year.
+ - The Sun’s Mass | The Sun contains about 99.8% of all the mass in our solar system.
+ - Uranus Rolls | Uranus is tilted nearly 98 degrees, so it rotates almost on its side.
+ - Sunlight’s Long Trip | Sunlight takes about 8 minutes and 20 seconds to reach Earth.
+ - Blue Mars Sunsets | Mars can have blue sunsets because its dusty air scatters light differently.
+ - Mercury’s Extremes | Mercury has scorching days and freezing nights due to its thin atmosphere.
+ - Moon Footprints | Moon footprints can last millions of years because there is no rain or wind.
+ - Saturn’s Icy Rings | Saturn’s rings are made mostly of water ice, with some rocky material.
+ - A Black Moon Sky | The Moon has no substantial atmosphere, so its sky looks black even in daylight.
+## Economics Cheat Sheet
+ - SUPPLY & DEMAND | Demand: How much buyers are willing and able to buy.; Supply: How much sellers are willing and able to sell.; Equilibrium: Where quantity supplied equals quantity demanded.
+ - MARKETS | Scarcity: Limited resources mean choices must be made.; Opportunity cost: The value of the next-best choice you give up.; Incentive: A reward or cost that can change someone's choices.
+ - PRICES & INFLATION | Inflation: A broad, sustained rise in prices over time.; CPI: Tracks price changes for a typical consumer basket.; Real wage: Pay adjusted for changes in prices.
+ - GDP & GROWTH | GDP: Value of final output produced within a country.; Real GDP: GDP adjusted to remove effects of price changes.; Productivity: Output produced per unit of input, such as labor.
+ - POLICY | Fiscal policy: Government choices on taxes and spending.; Monetary policy: Central bank actions that influence money and credit.; Federal Reserve: The U.S. central bank, which guides monetary policy.
+ - TRADE | Comparative advantage: Producing at a lower opportunity cost than others.; Tariff: A tax charged on imported goods.; Exchange rate: Price of one currency in terms of another.
+## 12 Stoic Ideas Explained
+ - Virtue | Stoics treat wisdom, justice, courage, and moderation as the only true goods.
+ - What You Control | Focus on your judgments and choices; outcomes are not fully yours to command.
+ - Impressions | Pause before agreeing with an impression; it may not reflect the facts.
+ - Preferred Indifferents | Health and wealth can be preferred, but they do not make a person virtuous.
+ - Logos | Stoics believed the cosmos was ordered by reason, which they called logos.
+ - Cosmopolitanism | All humans belong to one community, so moral concern should cross borders.
+ - Premeditatio Malorum | Imagine possible setbacks in advance to meet them with steadier judgment.
+ - Memento Mori | Remembering that life is finite can help you use the present wisely.
+ - Reserve Clause | Pursue a goal while accepting that events may prevent your intended result.
+ - Roles and Duties | Act well in the roles you hold, such as friend, parent, or citizen.
+ - Examine Judgments | Examine the judgments behind distress; changing them can soften harmful passions.
+ - Daily Reflection | Review your actions each day to learn where you acted well or fell short.
+## Investing Cheat Sheet
+ - BASICS | Stock: A share represents ownership in a company.; Bond: A loan to a company or government.; ETF: A fund that trades on an exchange like a stock.
+ - RETURNS | Dividend: Cash or shares paid by some companies to owners.; Capital gain: Profit when an asset sells for more than its cost.; Compound growth: Returns can earn returns over time.
+ - RISK | Volatility: How much an investment's price moves.; Diversification: Spreading investments across different holdings.; Risk tolerance: How much loss you can handle financially.
+ - FUNDS | Index fund: A fund designed to track a market index.; Expense ratio: Annual fund fee shown as a percent of assets.; Mutual fund: A pooled investment priced once each trading day.
+ - ACCOUNTS | 401(k): An employer plan for retirement savings.; Roth IRA: Retirement account funded with after-tax dollars.; Taxable account: Brokerage account without special tax benefits.
+ - STRATEGY | Asset allocation: How investments are split among asset types.; Rebalancing: Adjusting holdings to restore target mix.; Dollar-cost averaging: Investing set amounts at regular intervals.
+## 12 Famous Brand Name Origins
+ - Nike | Named for Nike, the Greek goddess of victory.
+ - Adidas | Founder Adolf “Adi” Dassler combined his nickname and surname.
+ - IKEA | Its letters come from founder Ingvar Kamprad, his farm, and village.
+ - LEGO | From Danish “leg godt,” meaning “play well.”
+ - Pepsi | Named for pepsin and kola nuts, linking the drink to digestion.
+ - Starbucks | Named for Starbuck, the first mate in Herman Melville’s Moby-Dick.
+ - Google | “Google” is a play on “googol,” the number 1 followed by 100 zeros.
+ - Amazon | Jeff Bezos chose the river’s name to suggest scale and vastness.
+ - Reebok | Named after the rhebok, an African antelope; the name uses a variant spelling.
+ - Sony | “Sony” blends Latin sonus, meaning sound, with the slang “sonny.”
+ - Häagen-Dazs | Häagen-Dazs is an invented name, chosen to sound Danish; it has no meaning.
+ - Coca-Cola | Named for coca leaves and kola nuts, two ingredients in its original formula.
+## Psychology Cheat Sheet
+ - LEARNING | Classical conditioning: Learning an association between two stimuli.; Operant conditioning: Behavior changes through its consequences.; Reinforcement: A consequence that makes a behavior more likely.
+ - MEMORY | Working memory: Briefly holds and uses small amounts of information.; Encoding: Turning information into a form memory can store.; Retrieval: Bringing stored information back to mind.
+ - BIASES | Confirmation bias: Favoring evidence that supports existing beliefs.; Availability heuristic: Estimating likelihood from easy-to-recall examples.; Anchoring: First information can sway later judgments.
+ - EMOTIONS | Emotion regulation: Ways people shape emotional experience or expression.; Stress response: The body's reaction to demands or threats.; Mood: A feeling state that can last longer than an emotion.
+ - SOCIAL | Conformity: Adjusting behavior or views to fit a group.; Bystander effect: Help may be less likely when others are present.; Social norm: Shared expectations for behavior in a group.
+ - THERAPY | CBT: Therapy that links thoughts, feelings, and behaviors.; Exposure therapy: Gradual, planned contact with feared cues.; Therapeutic alliance: Collaborative bond between client and therapist.
+## 12 Military Strategies From History
+ - Cannae Envelopment | At Cannae in 216 BCE, Hannibal enclosed Rome's army from both sides.
+ - Fabian Strategy | From 217 BCE, Fabius avoided major battles to wear down Hannibal.
+ - Salamis Strait | At Salamis in 480 BCE, Greeks drew Persian ships into narrow waters.
+ - Feigned Retreat | Mongol armies used feigned retreats to lure foes into ambushes.
+ - Longbow at Agincourt | At Agincourt in 1415, English longbowmen disrupted French attacks.
+ - Tannenberg Encirclement | At Tannenberg in 1914, German forces encircled two Russian armies.
+ - Stormtrooper Tactics | German troops used infiltration tactics on the Western Front in 1917.
+ - Operation Fortitude | In 1944, Allied deception misled Germany about the invasion site.
+ - Island Hopping | From 1943 to 1945, US forces bypassed many Japanese strongholds.
+ - Scorched Earth | In 1812, Russian forces withdrew and destroyed supplies during Napoleon's invasion.
+ - Roman Testudo | Roman soldiers formed a testudo with shields to block incoming missiles.
+ - Fireships at Calais | In 1588, English fireships disrupted the Spanish Armada near Calais.
+## Crypto Terms Explained
+ - CRYPTO BASICS | Bitcoin: Peer-to-peer digital currency introduced in 2009.; Blockchain: Shared transaction record stored in linked blocks.; Altcoin: Any cryptocurrency other than Bitcoin.
+ - WALLET KEYS | Private key: Secret code that proves control of crypto funds.; Public key: Key used to receive crypto or verify signatures.; Seed phrase: Words that can restore access to a crypto wallet.
+ - MARKET TERMS | Market cap: Price multiplied by circulating supply; not cash held.; Volatility: How sharply an asset's price can rise or fall.; Liquidity: How easily an asset trades without big price shifts.
+ - NETWORKS | Gas fee: Fee paid to process transactions on some networks.; Consensus: How network participants agree on valid transactions.; Mining: Process of adding blocks in proof-of-work networks.
+ - ON-CHAIN TOOLS | Smart contract: Code that runs when preset conditions are met.; DEX: A platform for peer-to-peer crypto trading.; Staking: Committing tokens to help secure some networks.
+ - RISKS & SAFETY | Stablecoin: Token designed to track another asset's value.; Rug pull: Scam where insiders take funds and leave a project.; Cold storage: Keeping keys offline to reduce online theft risk.
+## 12 Laws of Power Explained
+ - Protect Your Reputation | Greene presents reputation as an asset shaped by repeated public behavior.
+ - Know Others' Interests | He advises considering what others want when making a persuasive case.
+ - Speak With Purpose | Greene argues that concise speech can make your words seem deliberate.
+ - Earn Attention | His advice is to become visible through memorable, consistent actions.
+ - Choose Allies Carefully | He warns that trust should be based on behavior, not just familiarity.
+ - Avoid Isolation | Greene says staying connected helps you gain information and perspective.
+ - Adapt to Change | His final law favors flexibility when situations and people change.
+ - Plan Ahead | He recommends considering likely outcomes before choosing your next move.
+ - Know Your Limits | Greene cautions against letting ambition override sound judgment.
+ - Use Timing Well | He suggests waiting for a suitable moment before taking action.
+ - Stay Calm Under Pressure | His advice is to manage emotional reactions rather than act impulsively.
+ - Question Appearances | Greene urges readers to look beyond first impressions and easy assumptions.
+## Philosophy Branches Cheat Sheet
+ - METAPHYSICS | Reality: Asks what is real and what exists.; Being: Studies existence, identity, time, and change.; Causation: Asks how events bring about other events.
+ - EPISTEMOLOGY | Knowledge: Studies knowledge and how we gain it.; Evidence: Supports or weakens a claim or belief.; Skepticism: Questions what can truly be known.
+ - ETHICS | Right and Wrong: Examines what makes actions right or wrong.; Virtue: Studies traits that help people live well.; Consequences: Considers outcomes when judging actions.
+ - LOGIC | Argument: A set of reasons offered for a conclusion.; Inference: Drawing a conclusion from given information.; Validity: A valid form guarantees its conclusion from premises.
+ - AESTHETICS | Art: Explores what art is and what it can mean.; Beauty: Asks what makes something beautiful.; Interpretation: Studies how people understand works of art.
+ - POLITICAL PHILOSOPHY | Justice: Asks what people owe one another.; Authority: Examines when power to govern is justified.; Liberty: Explores what it means to be free.
+## 12 Chokepoints That Control World Trade
+ - Strait of Malacca | This busy passage links the Indian Ocean with the South China Sea.
+ - Strait of Hormuz | Most seaborne oil exports from the Persian Gulf pass through here.
+ - Suez Canal | This canal shortens the sea route between Europe and Asia.
+ - Bab el-Mandeb | Ships use this narrow gateway to reach the Red Sea from the Gulf of Aden.
+ - Panama Canal | The canal links Atlantic and Pacific routes across Central America.
+ - Turkish Straits | The Bosporus and Dardanelles connect the Black Sea to the Aegean.
+ - Strait of Gibraltar | This strait connects the Mediterranean Sea with the Atlantic Ocean.
+ - Danish Straits | These straits link the Baltic Sea with the North Sea and Atlantic.
+ - English Channel | A major shipping lane separates southern Britain from northern France.
+ - Taiwan Strait | Ships crossing this strait travel between Taiwan and mainland China.
+ - Lombok Strait | This Indonesian route offers deep-draft ships an alternative to Malacca.
+ - Korea Strait | This passage connects the East China Sea with the Sea of Japan.
+## Startup Terms Cheat Sheet
+ - PRODUCT | MVP: A basic product used to test key assumptions.; Product-market fit: When a product meets strong customer demand.; Value proposition: The main benefit a product offers customers.
+ - FUNDING | Bootstrapping: Building a company using founders' own funds.; Angel investor: An individual who invests personal money early.; Venture capital: Funding from firms in exchange for company equity.
+ - OWNERSHIP | Equity: An ownership stake in a company.; Dilution: A reduction in an owner's percentage of equity.; Cap table: A record of company share ownership.
+ - FINANCES | Runway: How long cash can cover expenses at the current pace.; Burn rate: Rate a company spends cash beyond its income.; Gross margin: Revenue left after the cost of goods sold.
+ - METRICS | CAC: Average cost to acquire one customer.; LTV: Estimated revenue from a customer over time.; Churn: Rate at which customers stop using a product.
+ - LEGAL | SAFE: Contract to invest now for equity later.; Incorporation: Creating a legal entity for a business.; Term sheet: Document summarizing proposed investment terms.
+## 12 Unsolved Mysteries of the Universe
+ - Dark Matter | Galaxies and clusters show gravity from matter we cannot see.
+ - Dark Energy | The universe's expansion speeds up, but what drives it is unknown.
+ - Matter Imbalance | The early universe left more matter than antimatter, but scientists don't know why.
+ - Hubble Tension | Different methods give different expansion rates for the present-day universe.
+ - Fast Radio Bursts | Brief, powerful radio flashes cross space, but many of their sources remain unknown.
+ - Cosmic Inflation | A burst of rapid early expansion is proposed, but its cause and details remain unclear.
+ - Black Hole Info | How information survives when matter falls into a black hole remains debated.
+ - Quantum Gravity | No tested theory yet explains gravity on the tiny scales inside black holes.
+ - Neutrino Masses | Neutrinos have mass, but their exact masses and mass ordering are unknown.
+ - Cosmic Rays | The sources of the most energetic cosmic rays detected on Earth remain uncertain.
+ - Life Beyond Earth | No life beyond Earth has been confirmed, and whether it exists remains unknown.
+ - Universe's Topology | The universe's overall shape and connectedness beyond what we can observe remain uncertain.
+## Persuasion Techniques Cheat Sheet
+ - SOCIAL CUES | Social proof: We look to others when unsure what to do.; Authority: Expertise can make a message more persuasive.; Consensus: Showing broad agreement can influence choices.
+ - GIVE & TAKE | Reciprocity: People often return favors or concessions.; Concession: Giving ground can invite a reciprocal concession.; Free sample: A trial lets people assess a product firsthand.
+ - CHOICE DESIGN | Scarcity: Limited availability can raise perceived value.; Default: People often stick with a preselected option.; Framing: Wording can shape how people view a choice.
+ - COMMITMENT | Foot-in-the-door: A small request may make a later ask easier.; Public commitment: Publicly stating a choice can support follow-through.; Consistency: People often try to align actions with past choices.
+ - MESSAGE CRAFT | Repetition: Repeating a message can improve familiarity.; Vivid examples: Concrete examples can make ideas easier to picture.; Two-sided case: Mentioning limits can make a case seem balanced.
+ - TRUST & BOND | Liking: We are more open to people we like.; Shared identity: A shared group identity can build rapport.; Credibility: Reliable evidence can strengthen a message.
+## 12 Mental Models Smart People Use
+ - First Principles | Break a problem into basic truths, then reason up from them.
+ - Inversion | Ask what would cause failure, then avoid those conditions.
+ - Opportunity Cost | Every choice uses time or money you cannot spend elsewhere.
+ - Second-Order Thinking | Look beyond immediate effects to what happens next.
+ - Map vs. Territory | A model represents reality; it is never reality itself.
+ - Circle of Competence | Know what you understand well, and where your knowledge ends.
+ - Feedback Loops | An output can affect the next input, amplifying or damping change.
+ - Base Rates | Start with how common an outcome is before weighing specifics.
+ - Confirmation Bias | We tend to favor evidence that supports what we already believe.
+ - Hanlon's Razor | Consider error or misunderstanding before assuming malice.
+ - Loss Aversion | Losses often feel more significant than equal-sized gains.
+ - Compounding | Small gains can build on earlier gains when repeated over time.
+## Stock Market Terms Explained
+ - BASICS | Stock: A share representing ownership in a company.; Market cap: Share price multiplied by shares outstanding.; Dividend: A payment a company may make to shareholders.
+ - MARKET TRENDS | Bull market: A period when prices are broadly rising.; Bear market: A period when prices are broadly falling.; Volatility: How much prices fluctuate over time.
+ - TRADING | Market order: A request to buy or sell at the best available price.; Limit order: A request to trade at a set price or better.; Trading volume: The number of shares traded in a given period.
+ - FUNDS | ETF: A fund that trades on an exchange like a stock.; Index fund: A fund designed to track a market index.; Expense ratio: A fund's annual operating costs as a percentage of assets.
+ - RETURNS | Capital gain: Profit from selling an investment for more than its cost.; Yield: Income from an investment, shown as a percentage of its value.; Total return: An investment's change in value plus income received.
+ - RISK & PRICING | Bid-ask spread: The gap between the highest bid and lowest ask.; Liquidity: How easily an asset can be traded without much price impact.; Diversification: Spreading investments to reduce concentration in one asset.
+## 12 Inventions That Changed Everything
+ - Wheel | By about 3500 BCE, wheels helped move goods and power new tools.
+ - Writing | By about 3200 BCE, people in Mesopotamia used writing to track goods.
+ - Paper | In 105 CE, Cai Lun presented a paper-making process in Han China.
+ - Printing Press | Around 1440, Gutenberg's press made books faster and cheaper to produce.
+ - Magnetic Compass | By the 11th century, Chinese navigators used compasses to find direction.
+ - Telescope | Patented in 1608, the telescope transformed astronomy and navigation.
+ - Steam Engine | In 1712, Newcomen's steam engine helped pump water from deep mines.
+ - Vaccination | In 1796, Edward Jenner tested vaccination against smallpox.
+ - Telegraph | In 1844, Morse sent a famous telegraph message from Washington to Baltimore.
+ - Telephone | In 1876, Alexander Graham Bell received a US patent for the telephone.
+ - Light Bulb | In 1879, Edison demonstrated a practical incandescent lighting system.
+ - Airplane | In 1903, the Wright brothers made the first controlled, powered airplane flight.
+## Machine Learning Cheat Sheet
+ - ML BASICS | Machine learning: Methods that help computers learn patterns from data.; Training data: Examples used to teach a model.; Model: A system that maps inputs to useful outputs.
+ - LEARNING TYPES | Supervised: Learns from examples with known answers.; Unsupervised: Finds structure in data without answer labels.; Reinforcement: Learns actions through rewards and penalties.
+ - WORKFLOW | Feature: An input detail used by a model.; Training: Adjusting a model using training examples.; Inference: Using a trained model to make a prediction.
+ - METRICS | Accuracy: Share of classification guesses that are correct.; Precision: Share of positive predictions that are correct.; Recall: Share of actual positives the model finds.
+ - MODEL TYPES | Decision tree: A model that uses choices in a branching structure.; Linear regression: Predicts a number using a linear relationship.; Neural network: A model built from layers of connected units.
+ - WATCH OUT | Overfitting: Fits training examples too closely, hurting new data.; Bias: A systematic error that skews model predictions.; Data leakage: Training uses information unavailable when the model is used.
+## 12 Economic Collapses in History
+ - Tulip Mania | Prices for rare tulip bulbs soared, then plunged sharply in 1637.
+ - South Sea Bubble | South Sea Company shares crashed in 1720, ruining many investors.
+ - Mississippi Bubble | John Law’s paper-money scheme collapsed in France in 1720.
+ - Panic of 1873 | A financial panic began in 1873, followed by years of hardship.
+ - Great Depression | The 1929 market crash helped trigger a deep global downturn.
+ - Weimar Hyperinflation | Germany’s mark lost value rapidly during hyperinflation in 1921–23.
+ - Soviet Economic Crisis | The Soviet economy weakened in the late 1980s before the union dissolved in 1991.
+ - Latin Debt Crisis | Mexico’s 1982 debt crisis helped spark a region-wide debt emergency.
+ - Asian Financial Crisis | Currency and banking crises spread across East Asia in 1997–98.
+ - Argentina Crisis | Argentina defaulted in 2001 amid a severe recession and banking crisis.
+ - Global Financial Crisis | A housing and banking crisis sparked a deep global recession in 2007–09.
+ - Venezuela’s Crisis | Venezuela’s economy contracted sharply after 2013 amid crisis and hyperinflation.
+## Body Language Cheat Sheet
+ - EYE CONTACT | Eye contact: Eye-contact comfort varies by person and culture.; Looking away: Looking away alone does not prove dishonesty.; Blinking: Blinking varies with attention, stress, and lighting.
+ - FACIAL CUES | Expressions: Expressions are clues, not proof of feelings.; Smiling: A smile can signal many things, not just happiness.; Furrowed brow: A furrowed brow may reflect focus or strain.
+ - POSTURE | Open posture: An uncrossed stance does not guarantee openness.; Leaning: Leaning in may show interest, but context matters.; Raised shoulders: Raised shoulders can accompany tension or cold.
+ - GESTURES | Hand movements: Gestures can support speech, but meanings vary.; Self-touch: Touching one's face can have many ordinary causes.; Illustrators: Hand gestures often emphasize spoken ideas.
+ - PERSONAL SPACE | Preferred distance: Preferred distance varies by culture and situation.; Body direction: Body direction may reflect attention, not intent.; Adjusting space: People adjust distance for comfort and setting.
+ - READ THE CONTEXT | Baseline: Compare behavior with that person's usual pattern.; Cue clusters: Read several cues together, not one in isolation.; Cultural norms: Norms differ; avoid treating one style as universal.
+## 12 Ethical Dilemmas Explained
+ - Trolley Problem | Should you divert a runaway trolley to save five people, killing one?
+ - Footbridge Dilemma | Should you push one person onto the track to stop a trolley?
+ - Lifeboat Dilemma | Who should be saved when a sinking boat has too few places?
+ - Heinz Dilemma | Is it right to steal a drug to save your dying spouse?
+ - Veil of Ignorance | Would rules seem fair if you did not know your place in society?
+ - Ring of Gyges | Would you still act morally if no one could see or punish you?
+ - Lying to a Killer | Should you lie to a killer who asks where their intended victim is?
+ - Prisoner's Dilemma | Should each suspect betray the other, or cooperate despite the risk?
+ - Organ Transplant | May a doctor kill one healthy patient to save five people needing organs?
+ - Whistleblowing | Should an employee expose wrongdoing despite risking their job?
+ - Animal Testing | Is animal suffering justified when research may help people?
+ - Future Generations | How much should we sacrifice now to protect people in the future?
+## Global Alliances Cheat Sheet
+ - NATO | Founded: Created by the North Atlantic Treaty in 1949.; Article 5: An attack on one ally is treated as one on all.; Purpose: A treaty alliance spanning Europe and North America.
+ - EU | Founded: The Maastricht Treaty took effect in 1993.; Single market: Enables movement of goods, services, people and capital.; Euro: A shared currency used by many, not all, EU members.
+ - G7 | Members: Canada, France, Germany, Italy, Japan, UK and US.; Founded: The group began meeting in 1975.; Secretariat: An informal forum with no permanent secretariat.
+ - ASEAN | Founded: Established in 1967 by the Bangkok Declaration.; Purpose: Promotes regional cooperation in Southeast Asia.; Secretariat: Its headquarters are in Jakarta, Indonesia.
+ - BRICS | Name: The name began with Brazil, Russia, India and China.; South Africa: Joined in 2010, adding the S to the group name.; Purpose: A forum for cooperation among emerging economies.
+ - QUAD | Members: Australia, India, Japan and the United States.; Purpose: A diplomatic partnership, not a treaty alliance.; Focus: Cooperation includes maritime security and health.
+## 12 Marketing Tricks Brands Use On You
+ - Scarcity Cues | Limited-time labels can prompt faster choices by making delay feel costly.
+ - Social Proof | Ratings and reviews help shoppers judge products when details are hard to assess.
+ - Price Anchoring | A higher reference price can make a lower price seem like a better deal.
+ - Decoy Pricing | A third option can steer shoppers toward a target choice by comparison.
+ - Product Bundles | Selling items together can raise perceived value and encourage larger purchases.
+ - Free-Ship Thresholds | A minimum spend for free shipping can lead shoppers to add more items.
+ - Default Options | Preselected options can sway decisions because people often leave them unchanged.
+ - Loyalty Programs | Points and rewards can encourage customers to return and buy again.
+ - Product Placement | Placing products in prominent spots can increase the chance shoppers notice them.
+ - Loss Aversion | People may work harder to avoid losing a benefit than to gain an equal one.
+ - Personalized Offers | Using past activity to tailor offers can make promotions feel more relevant.
+ - Retargeting Ads | Ads shown after a site visit can remind shoppers about products they viewed.
+## Universe Scale Cheat Sheet
+ - PLANETS | Earth: Mean diameter: about 12,742 km.; Moon: Diameter: about 3,474 km.; Jupiter: Mean diameter: about 139,820 km.
+ - THE SUN | Sun's diameter: About 1.39 million km across.; Sun's age: About 4.6 billion years old.; Sun's light: Takes about 8 minutes 20 seconds to reach Earth.
+ - SOLAR SYSTEM | 1 AU: Earth's average distance from the Sun: about 150 million km.; Neptune: Orbits about 30 AU from the Sun.; Kuiper Belt: A region beyond Neptune with many icy bodies.
+ - LIGHT TRAVEL | Moonlight: Takes about 1.3 seconds to reach Earth.; Proxima Centauri: Our nearest stellar neighbor, about 4.24 light-years away.; Light-year: The distance light travels in one year.
+ - GALAXIES | Milky Way: About 100,000 light-years across.; Andromeda: About 2.5 million light-years from the Milky Way.; Local Group: Our galaxy group includes the Milky Way and Andromeda.
+ - THE UNIVERSE | Observable universe: About 93 billion light-years across.; Universe's age: About 13.8 billion years.; Cosmic microwave background: Light from about 380,000 years after the Big Bang.
+## 12 Money Habits of the Rich
+ - Track Spending | Know where money goes by checking spending and setting a budget.
+ - Save Automatically | Move part of each paycheck to savings before spending the rest.
+ - Diversify Investments | Spread investments across different assets; returns are never guaranteed.
+ - Think Long Term | Give investments time to grow instead of chasing quick wins.
+ - Build a Cash Buffer | Keep cash for unexpected costs so one bill is less likely to derail plans.
+ - Manage High-Rate Debt | Pay high-interest debt promptly while keeping required payments current.
+ - Grow Your Skills | Build skills that can improve your options at work over time.
+ - Plan for Taxes | Get reliable tax guidance, since rules depend on your situation.
+ - Protect What Matters | Use suitable insurance to help protect against costly setbacks.
+ - Set Money Goals | Set clear money goals and check your progress on a regular schedule.
+ - Keep Costs Manageable | Keep recurring costs manageable as income rises, not just one-time splurges.
+ - Review Your Plan | Review accounts and plans periodically, and adjust when life changes.
+## Logical Fallacies Cheat Sheet
+ - PERSONAL ATTACKS | Ad hominem: Attacks a person instead of their argument.; Tu quoque: Uses hypocrisy to dismiss someone's argument.; Appeal to authority: Treats an authority's opinion as conclusive proof.
+ - DISTORTED ARGUMENTS | Straw man: Misrepresents a claim to make it easier to attack.; False dilemma: Presents two choices as the only possible options.; Slippery slope: Predicts extreme results without enough support.
+ - THIN EVIDENCE | Hasty generalization: Draws a broad conclusion from too few examples.; Anecdotal evidence: Uses one story as proof of a general rule.; Cherry-picking: Uses supporting evidence and ignores contrary facts.
+ - CAUSAL CLAIMS | Post hoc: Assumes that because B followed A, A caused B.; Correlation ≠ causation: Assumes linked trends mean one caused the other.; Single cause: Blames one factor for an outcome with many causes.
+ - FAULTY REASONING | Circular reasoning: Uses the conclusion as its own supporting reason.; Appeal to ignorance: Treats no disproof as proof a claim is true.; Equivocation: Uses a word in different senses to mislead.
+ - DISTRACTIONS | Bandwagon: Says a claim is right because many people believe it.; Appeal to emotion: Uses feelings in place of relevant evidence.; Red herring: Changes the subject to distract from the main claim.
+## 12 Famous Philosophers in One Line
+ - Socrates | He asked questions to test ideas and help people think clearly.
+ - Plato | He wrote dialogues and founded the Academy in ancient Athens.
+ - Aristotle | He studied logic, nature, ethics, politics, and many other fields.
+ - Confucius | He taught that respect, family duty, and virtue build social harmony.
+ - Laozi | He is linked to the Tao Te Ching and the idea of living with the Tao.
+ - Epicurus | He taught that a good life comes from modest pleasure and freedom from fear.
+ - Zeno of Citium | He founded Stoicism, a school focused on virtue and self-control.
+ - Augustine | He explored faith, human nature, and time in works such as Confessions.
+ - Thomas Aquinas | He used reason and Aristotle's ideas to explain Christian theology.
+ - René Descartes | He made doubt a starting point for inquiry: “I think, therefore I am.”
+ - John Locke | He argued that experience shapes the mind and defended natural rights.
+ - Immanuel Kant | He argued that moral duties should guide actions, not just their results.
+## Banking System Explained
+ - BANK BASICS | Bank: A business that holds deposits and makes loans.; Depositor: A person or business that puts money in a bank.; Borrower: A person or business that receives a loan.
+ - DEPOSITS | Checking account: Used for everyday spending and bill payments.; Savings account: Holds money and may earn interest.; Certificate of deposit: A deposit held for a set term, often earning interest.
+ - LOANS | Principal: The amount borrowed, before interest or fees.; Interest: The cost of borrowing money or reward on savings.; Collateral: Property pledged to secure some types of loans.
+ - THE FED | Federal Reserve: The US central bank, established in 1913.; Monetary policy: Fed actions that influence credit and the economy.; Discount rate: Rate charged on certain Fed loans to banks.
+ - PAYMENTS | ACH: A network for electronic bank-to-bank payments.; Wire transfer: Moves money electronically between banks.; Debit card: Pays using funds in a linked deposit account.
+ - DEPOSIT SAFETY | FDIC: Insures eligible deposits at member banks, within limits.; NCUA: Insures eligible deposits at insured credit unions.; Bank run: When many customers withdraw funds at once.
+## 12 Psychological Effects Explained
+ - Confirmation Bias | We notice and favor evidence that supports what we already believe.
+ - Dunning-Kruger Effect | People with less skill may have trouble judging their own performance.
+ - Placebo Effect | Expectations can influence symptoms, even when a treatment has no active medicine.
+ - Bystander Effect | In a group, people may be less likely to help when others are present.
+ - Anchoring | First information can sway later judgments, even when it is not very relevant.
+ - Mere Exposure Effect | Repeated exposure can increase liking, if the experience is not negative.
+ - Halo Effect | One positive trait can shape how we judge someone's other traits.
+ - Negativity Bias | Negative events often draw more attention than equally strong positive ones.
+ - Loss Aversion | People often feel losses more strongly than comparable gains.
+ - Spotlight Effect | We often overestimate how much other people notice our appearance or mistakes.
+ - Zeigarnik Effect | Unfinished tasks can stay more memorable than completed ones.
+ - Social Facilitation | Being watched can improve simple tasks but hinder difficult or unfamiliar ones.
+## Cybersecurity Cheat Sheet
+ - PASSWORDS | Password manager: Stores unique passwords in an encrypted vault.; MFA: Adds another proof beyond your password.; Passphrase: Uses several words to make a long password.
+ - PHISHING | Phishing: Fake messages try to steal data or login details.; Suspicious links: Check the real domain before you sign in.; Urgency: Pressure to act fast is a common warning sign.
+ - NETWORKS | Public Wi-Fi: Avoid sensitive tasks on untrusted networks.; HTTPS: Encrypts data sent between browser and website.; Router: Change default login and update its firmware.
+ - DEVICES | Screen lock: Use a PIN, password, or biometrics to lock it.; Updates: Install updates to fix known security flaws.; App permissions: Allow apps only the access they actually need.
+ - DATA | Backups: Keep copies separate from your everyday device.; Encryption: Makes data unreadable without the right key.; Data minimization: Collect or share only necessary information.
+ - RESPONSE | Report incidents: Tell your IT team about suspicious activity.; Recovery codes: Store backup sign-in codes somewhere safe.; Lost device: Use its official tools to lock or erase it.
+## 12 Empires and Why They Fell
+ - Western Roman Empire | Western rule ended in 476 after invasions and political division.
+ - Byzantine Empire | Constantinople fell to Ottoman forces in 1453 after a long decline.
+ - Aztec Empire | Spanish forces and Indigenous allies took Tenochtitlan in 1521.
+ - Inca Empire | After civil war, Spanish forces captured Inca ruler Atahualpa in 1532.
+ - Mongol Empire | The Mongol realm split among rival khanates after succession struggles.
+ - Ottoman Empire | Defeat in World War I and Turkish nationalism ended it in 1922.
+ - Mughal Empire | The British formally ended Mughal rule in 1858 after the 1857 revolt.
+ - Mali Empire | Trade shifts and internal power struggles weakened Mali over time.
+ - Songhai Empire | Moroccan forces defeated Songhai at Tondibi in 1591, triggering collapse.
+ - Khmer Empire | Angkor's decline reflected regional wars and shifting trade routes.
+ - Achaemenid Empire | Alexander's invasion toppled the Achaemenid Empire by 330 BCE.
+ - British Empire | After World War II, independence movements rapidly shrank British rule.
+## Inflation Explained Cheat Sheet
+ - THE BASICS | Inflation: A sustained rise in the overall price level.; Price level: The average level of prices across an economy.; Deflation: A sustained fall in the overall price level.
+ - MEASURES | CPI: Tracks average price changes for a consumer basket.; PCE price index: Measures prices paid for goods and services.; Core inflation: Inflation excluding food and energy prices.
+ - YOUR MONEY | Purchasing power: How much goods and services money can buy.; Nominal income: Income measured in current dollars.; Real income: Income adjusted for price changes.
+ - WHY PRICES RISE | Demand-pull: Prices rise when demand outpaces supply.; Cost-push: Prices rise as production costs increase.; Supply shock: A sudden disruption limits available goods.
+ - INFLATION TYPES | Headline inflation: Inflation including all measured categories.; Disinflation: Inflation slows, but prices still rise.; Hyperinflation: Extremely rapid, often accelerating price rises.
+ - POLICY TOOLS | Fed's 2% goal: The Fed's longer-run inflation goal is 2%.; Interest rates: Higher rates can cool borrowing and spending.; Policy lag: Rate changes can affect prices with a delay.
+## 12 Planets and Moons Worth Knowing
+ - Mercury | Mercury is the smallest planet and orbits the Sun in 88 Earth days.
+ - Venus | Venus has the hottest surface of any planet in our solar system.

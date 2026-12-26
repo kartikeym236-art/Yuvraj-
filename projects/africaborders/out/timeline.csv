@@ -1,0 +1,33 @@
+scene,start,end,duration,line,image
+1,0.0,1.27,1.27,Look at a map of Africa.,001_1.png
+2,1.27,2.5,1.23,Some countries have borders,001_2.png
+3,2.5,5.43,2.93,that look almost as if someone drew them using a ruler.,001_3.png
+4,5.43,6.11,0.68,But why?,001_4.png
+5,6.11,7.7,1.59,You don't see mountains or rivers,002_1.png
+6,7.7,9.46,1.76,following every one of those lines.,002_2.png
+7,9.46,11.05,1.59,And there's a historical reason.,002_3.png
+8,11.05,13.62,2.57,"During the European colonial expansion of Africa,",002_4.png
+9,13.62,16.42,2.8,"European powers competed to control territory,",003_1.png
+10,16.42,17.12,0.7,resources,003_2.png
+11,17.12,18.04,0.92,and trade routes.,003_3.png
+12,18.04,20.8,2.76,The {Berlin|bur lin} Conference of {1884–85|eighteen eighty four to eighty five},003_4.png
+13,20.8,23.66,2.86,helped establish rules for European claims in Africa.,004_1.png
+14,23.66,25.15,1.49,But here's something important.,004_2.png
+15,25.15,29.2,4.05,The conference did not simply draw every modern African border in one meeting.,004_3.png
+16,29.2,30.87,1.67,"Many borders were negotiated,",004_4.png
+17,30.87,31.6,0.73,established,005_1.png
+18,31.6,33.98,2.38,and revised over the decades that followed.,005_2.png
+19,33.98,37.32,3.34,"And some of these boundaries divided existing political communities,",005_3.png
+20,37.32,38.09,0.77,territories,005_4.png
+21,38.09,39.36,1.27,and cultural groups.,006_1.png
+22,39.36,40.37,1.01,"After independence,",006_2.png
+23,40.37,43.83,3.46,many African states inherited these colonial-era boundaries.,006_3.png
+24,43.83,46.25,2.42,Changing them could create even more conflict.,006_4.png
+25,46.25,49.06,2.81,So many countries retained the borders they inherited.,007_1.png
+26,49.06,51.88,2.82,And that's how decisions made during colonial expansion,007_2.png
+27,51.88,55.84,3.96,continue to influence the political geography of an entire continent.,007_3.png
+28,55.84,57.56,1.72,A line on a map can look simple.,007_4.png
+29,57.56,59.91,2.35,But the history behind it is anything but.,008_1.png
+30,59.91,61.91,2.0,"And if you want to understand geopolitics,",008_2.png
+31,61.91,63.53,1.62,then this page is for you.,008_3.png
+32,63.53,64.66,1.13,So follow along.,008_4.png

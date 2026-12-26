@@ -1,0 +1,35 @@
+scene,start,end,duration,line,image
+1,0.0,1.7,1.7,Imagine waking up in a country,001_1.png
+2,1.7,4.01,2.31,"that once had access to the Pacific Ocean,",001_2.png
+3,4.01,5.48,1.47,but no longer does.,001_3.png
+4,5.48,6.52,1.04,That's {Bolivia|bo liv ee a}.,001_4.png
+5,6.52,8.62,2.1,"Today, {Bolivia|bo liv ee a} is landlocked.",002_1.png
+6,8.62,10.3,1.68,It has no coastline of its own.,002_2.png
+7,10.3,11.97,1.67,But that wasn't always the case.,002_3.png
+8,11.97,13.29,1.32,"In the nineteenth century,",002_4.png
+9,13.29,16.02,2.73,"{Bolivia|bo liv ee a} had territory along the Pacific coast,",003_1.png
+10,16.02,19.04,3.02,including areas rich in valuable natural resources,003_2.png
+11,19.04,20.57,1.53,such as {nitrate|nye trate} deposits.,003_3.png
+12,20.57,22.63,2.06,Then came the War of the Pacific.,003_4.png
+13,22.63,25.38,2.75,"Between {1879|eighteen seventy nine} and {1884|eighteen eighty four},",004_1.png
+14,25.38,27.49,2.11,{Chile|chi lee} fought against {Bolivia|bo liv ee a} and Peru.,004_2.png
+15,27.49,29.85,2.36,The conflict ended with {Chile|chi lee} gaining control,004_3.png
+16,29.85,31.6,1.75,of {Bolivia|bo liv ee a}'s coastal territory.,004_4.png
+17,31.6,34.48,2.88,And {Bolivia|bo liv ee a} lost its direct access to the sea.,005_1.png
+18,34.48,36.5,2.02,But why does this matter even today?,005_2.png
+19,36.5,38.0,1.5,Because countries with coastlines,005_3.png
+20,38.0,40.42,2.42,"can directly access maritime shipping routes,",005_4.png
+21,40.42,41.01,0.59,ports,006_1.png
+22,41.01,42.37,1.36,and international trade.,006_2.png
+23,42.37,45.09,2.72,Landlocked countries must depend on neighbouring countries,006_3.png
+24,45.09,46.3,1.21,for transit to the sea.,006_4.png
+25,46.3,48.1,1.8,"{Bolivia|bo liv ee a} still maintains a navy,",007_1.png
+26,48.1,49.73,1.63,"despite having no coastline,",007_2.png
+27,49.73,51.54,1.81,and its loss of the Pacific coast,007_3.png
+28,51.54,54.0,2.46,remains an important part of its national identity,007_4.png
+29,54.0,55.45,1.45,and relations with {Chile|chi lee}.,008_1.png
+30,55.45,57.21,1.76,One war changed the map.,008_2.png
+31,57.21,60.89,3.68,And that map still influences politics more than a century later.,008_3.png
+32,60.89,62.88,1.99,"And if you want to understand geopolitics,",008_4.png
+33,62.88,64.43,1.55,then this page is for you.,009_1.png
+34,64.43,65.55,1.12,So follow along.,009_2.png

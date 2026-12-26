@@ -17,7 +17,15 @@ def main(spec):
     img = Image.new("RGB", (W, H), "white")
     # speaker photo: lower 66%, fading into white at the top
     ph_top = int(H * 0.34)
-    ph = cover(Image.open(c["photo"]), W, H - ph_top, *c.get("photo_focus", [0.5, 0.3]))
+    src = Image.open(c["photo"]).convert("RGB")
+    if c.get("photo_fit") == "width":  # tight close-up: fit width, anchor bottom
+        sw = int(W * c.get("photo_scale", 1.0)); sh_ = round(src.height * sw / src.width)
+        src = src.resize((sw, sh_), Image.LANCZOS)
+        x0 = int((sw - W) * c.get("photo_focus", [0.5, 0.3])[0])
+        ph_top = H - min(sh_, H - ph_top)
+        ph = src.crop((x0, sh_ - (H - ph_top), x0 + W, sh_))
+    else:
+        ph = cover(src, W, H - ph_top, *c.get("photo_focus", [0.5, 0.3]))
     mask = Image.new("L", ph.size, 255); md = ImageDraw.Draw(mask)
     fade = int(ph.height * 0.30)
     for y in range(fade):

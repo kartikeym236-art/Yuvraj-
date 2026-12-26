@@ -30,6 +30,12 @@ YELLOW = "&H0016C8FF"            # ASS BGR for #FFC816
 AUDIO_EXT = (".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac")
 
 
+def music_level():
+    """Music level filter: loudnorm by default, or a fixed gain ({"music_gain": -4}) that keeps the build-up."""
+    g = os.environ.get("MUSIC_GAIN", "")
+    return f"volume={g}dB" if g else f"loudnorm=I={os.environ.get('MUSIC_LUFS', '-33')}:TP=-9"
+
+
 def find(proj, stem):
     for p in sorted(proj.iterdir()):
         if p.stem.lower().startswith(stem) and p.suffix.lower() in AUDIO_EXT:
@@ -545,7 +551,7 @@ def render(rows, clean_dir, voice, music, ass, speed, dur, out, name, music_from
             m0, fade_out = mdur - dur, 0.5
         else:
             m0, fade_out = 0.0, 2.5
-        fc += (f"[2:a]atrim={m0:.2f}:{m0 + dur:.2f},asetpts=PTS-STARTPTS,loudnorm=I={os.environ.get('MUSIC_LUFS', '-33')}:TP=-9,"
+        fc += (f"[2:a]atrim={m0:.2f}:{m0 + dur:.2f},asetpts=PTS-STARTPTS,{music_level()},"
                f"afade=t=in:d=1,afade=t=out:st={max(dur-fade_out, 0):.2f}:d={fade_out},"
                # duration=longest: with "first", amix stops when the voice signals EOF and drops the
                # ~3 s loudnorm still has buffered (the narration's last words). Music is trimmed to dur anyway.
@@ -633,6 +639,7 @@ def main():
     else: os.environ.pop("TITLE_HL", None)
     if settings.get("caption_case") == "lower": os.environ["CAP_LOWER"] = "1"   # yellow captions in lowercase (Dec 2026 reel look)
     else: os.environ.pop("CAP_LOWER", None)
+    os.environ["MUSIC_GAIN"] = str(settings.get("music_gain", ""))  # fixed dB change instead of loudnorm: keeps a track's build-up
     os.environ["MUSIC_LUFS"] = str(settings.get("music_lufs", -33))  # per-video music loudness (default -33 LUFS)
     os.environ["CAP_COLOR"] = "&H00FFFFFF" if settings.get("caption_color") == "white" else "&H001BE0FF"
     os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.55))  # outline width multiplier

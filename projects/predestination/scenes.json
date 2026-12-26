@@ -36,7 +36,7 @@
   "image": "g03_1.png"
  },
  {
-  "line": "Nobody—not relatives or neighbors—knew him;",
+  "line": "Nobody, not relatives or neighbors, knew him;",
   "image": "g03_2.png"
  },
  {
@@ -44,7 +44,7 @@
   "image": "g03_3.png"
  },
  {
-  "line": "When Meher turned 15 and lined up all her photos,",
+  "line": "When Meher turned {15|fifteen} and lined up all her photos,",
   "image": "g03_4.png"
  },
  {
@@ -52,15 +52,15 @@
   "image": "g04_1.png"
  },
  {
-  "line": "he was getting younger in every picture—around 80 at her birth,",
+  "line": "he was getting younger in every picture, around {80|eighty} at her birth,",
   "image": "g04_2.png"
  },
  {
-  "line": "70 at her first birthday,",
+  "line": "{70|seventy} at her first birthday,",
   "image": "g04_3.png"
  },
  {
-  "line": "almost 60 at the annual function.",
+  "line": "almost {60|sixty} at the annual function.",
   "image": "g04_4.png"
  },
  {
@@ -76,7 +76,7 @@
   "image": "g05_3.png"
  },
  {
-  "line": "and spent 30 years together,",
+  "line": "and spent {30|thirty} years together,",
   "image": "g05_4.png"
  },
  {
@@ -148,7 +148,7 @@
   "image": "g10_1.png"
  },
  {
-  "line": "an old man standing in the corridor—just like the picture.",
+  "line": "an old man standing in the corridor, just like the picture.",
   "image": "g10_2.png"
  },
  {
@@ -172,7 +172,7 @@
   "image": "g11_3.png"
  },
  {
-  "line": "because she chose him—so who came first?",
+  "line": "because she chose him, so who came first?",
   "image": "g11_4.png"
  },
  {
@@ -184,7 +184,7 @@
   "image": "g12_2.png"
  },
  {
-  "line": "DM us \"COURSE\"",
+  "line": "{DM|d m} us \"COURSE\"",
   "image": "g12_3.png"
  },
  {

@@ -4,7 +4,7 @@
   "image": "g01_1.png"
  },
  {
-  "line": "with just two employees—a horse and a donkey—who handled sales",
+  "line": "with just two employees, a horse and a donkey, who handled sales",
   "image": "g01_2.png"
  },
  {
@@ -140,7 +140,7 @@
   "image": "g09_3.png"
  },
  {
-  "line": "DM us \"COURSE\" to join our course.",
+  "line": "{DM|d m} us \"COURSE\" to join our course.",
   "image": "g09_4.png"
  }
 ]

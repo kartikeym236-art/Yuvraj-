@@ -65,8 +65,9 @@ def main(spec):
     d.text((W - 36, 70), c["brand"][1], font=sf, fill=BLUE, anchor="rt")
     bx, by, br = 120, H - 135, 78
     d.ellipse((bx - br, by - br, bx + br, by + br), fill=(10, 30, 70), outline="white", width=5)
-    d.text((bx, by - 14), c["brand"][0], font=F("Poppins-ExtraBold.ttf", 19), fill="white", anchor="mm")
-    d.text((bx, by + 18), c["brand"][1], font=F("Poppins-Bold.ttf", 13), fill=(255, 210, 0), anchor="mm")
+    bd = c.get("badge", c["brand"])
+    d.text((bx, by - 14), bd[0], font=F("Poppins-ExtraBold.ttf", c.get("badge_size", 19)), fill="white", anchor="mm")
+    d.text((bx, by + 18), bd[1], font=F("Poppins-Bold.ttf", c.get("badge_size2", 13)), fill=(255, 210, 0), anchor="mm")
     out = c["out"]; img.save(out, quality=94); print("wrote", out)
 
 if __name__ == "__main__":

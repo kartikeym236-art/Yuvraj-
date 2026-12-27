@@ -1,0 +1,179 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "img/rio_roc.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "SAME CITY",
+   "size": 80,
+   "title": "Same city. [Two different worlds]",
+   "body": "On one side, luxury towers. On the other, a favela. Some of the biggest borders on Earth are inside cities."
+  },
+  {
+   "photo": "img/sp_morumbi.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "SÃO PAULO",
+   "title": "Towers, pools and [private security]",
+   "body": "Morumbi is one of São Paulo's wealthiest areas, full of high-rise apartments with balconies, pools and tennis courts."
+  },
+  {
+   "photo": "img/sp_poor.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "SÃO PAULO",
+   "title": "The other São Paulo",
+   "body": "Next to Morumbi sits Paraisópolis, one of the city's largest favelas: around 100,000 people in homes built one on top of another."
+  },
+  {
+   "photo": "img/mum_rich.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "MUMBAI",
+   "title": "India's [richest] city",
+   "body": "Mumbai has some of the most expensive property in Asia and is home to many of India's billionaires."
+  },
+  {
+   "photo": "img/mum_poor.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "MUMBAI",
+   "title": "Under the blue tarps: [Dharavi]",
+   "body": "Roughly a million people are estimated to live packed into about 2 km², one of the densest places on Earth."
+  },
+  {
+   "photo": "img/rio_rich.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "RIO DE JANEIRO",
+   "title": "The postcard [Rio]",
+   "body": "Beaches, mountains and seafront apartments that are some of the priciest in Brazil."
+  },
+  {
+   "photo": "img/rio_fav.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "RIO DE JANEIRO",
+   "title": "Favelas climb the [hills above]",
+   "body": "Rocinha, Brazil's largest favela, rises right above the luxury towers of São Conrado. Same view of the sea, very different lives."
+  },
+  {
+   "photo": "img/nai_rich.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "NAIROBI",
+   "title": "Glass towers in [East Africa's] hub",
+   "body": "Nairobi is a major centre for business, tech and international organisations."
+  },
+  {
+   "photo": "img/nai_poor2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "NAIROBI",
+   "title": "A short ride away: [Kibera]",
+   "body": "Often called Africa's largest urban slum: a sea of tin roofs, where many homes lack running water and toilets."
+  },
+  {
+   "photo": "img/man_poor.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "tag": "MANILA",
+   "title": "Skyscrapers on the [horizon]",
+   "body": "In Metro Manila, informal settlements sit in sight of the business districts' towers, and millions live without secure housing."
+  },
+  {
+   "photo": "img/lag_rich.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "LAGOS",
+   "title": "Lagos [Victoria Island]",
+   "body": "Banks, luxury hotels and waterfront homes in Nigeria's business capital."
+  },
+  {
+   "photo": "img/lag_poor.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "tag": "LAGOS",
+   "title": "A town on stilts: [Makoko]",
+   "body": "Across the lagoon, under the Third Mainland Bridge, tens of thousands of people live in wooden homes built over the water."
+  },
+  {
+   "photo": "img/lag_poor2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "LAGOS",
+   "title": "Canoes are the [streets]",
+   "body": "Children paddle to school and traders sell from boats. The skyline is visible from their doorsteps."
+  },
+  {
+   "photo": "img/ct_rich2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "CAPE TOWN",
+   "title": "One of the world's most [beautiful] cities",
+   "body": "Table Mountain, the Atlantic coast and some of Africa's most expensive homes."
+  },
+  {
+   "photo": "img/ct_poor.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "CAPE TOWN",
+   "title": "The [townships] built by apartheid",
+   "body": "Apartheid laws pushed Black residents to the city's edge. Decades later, places like Langa still live with that divide."
+  },
+  {
+   "photo": "img/mum_rich2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "THE GAP",
+   "title": "Same roads. Same weather. [Same city name]",
+   "body": "New towers keep rising right beside the homes they tower over."
+  },
+  {
+   "photo": "img/mum_poor2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "THE GAP",
+   "title": "And the gap is getting [harder to ignore]",
+   "body": "As cities grow richer and faster than ever, the distance between their two worlds can be just one street."
+  }
+ ],
+ "cta": {
+  "photo": "img/rio_roc.jpg"
+ }
+}

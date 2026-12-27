@@ -46,6 +46,13 @@ Write `days/<date>/posts.json` (see the 14 Dec one; `focus` moves the crop up/do
 and run `python3 engine/post.py days/<date>/posts.json` → `days/<date>/posts/*.jpg`. Check them on a contact sheet.
 Never use another outlet's logo.
 
+## Carousels / slider posts (Things Explained, from 27 Dec 2026)
+- Renderer: `python3 news24/engine/carousel.py <dir>/spec.json`, 1080x1350 slides, last slide is the follow CTA.
+- **Slide 1 is the hook: show the people the story is about.** If the story is about famous people,
+  their faces go on the cover (e.g. RDJ + Chris Evans together, not just the car). Objects and details
+  come on later slides. A cover without the recognisable faces gives people no reason to swipe.
+- Recreate topics with own wording and free or sourced photos; never reuse another creator's slides.
+
 ## 1. Setup (fresh container)
 ```bash
 pip install -q edge-tts

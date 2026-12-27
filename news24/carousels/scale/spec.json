@@ -1,0 +1,190 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "img/crabbridge.jpg",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "tag": "AT THE RIGHT SCALE",
+   "size": 78,
+   "title": "Things that only make sense when you [see them up close]",
+   "body": "Like a bridge built just for crabs. Swipe for more."
+  },
+  {
+   "photo": "img/raynaud_b.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "01",
+   "title": "Fingers that turn [white]",
+   "body": "This is Raynaud's phenomenon. In the cold or under stress, blood vessels in the fingers suddenly narrow and the blood drains out."
+  },
+  {
+   "photo": "img/raynaud_a.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "01",
+   "title": "Then [red] as the blood rushes back",
+   "body": "Fingers can go white, then blue, then red, and tingle or throb. It affects roughly 1 in 20 people."
+  },
+  {
+   "photo": "img/lobster.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "02",
+   "title": "A [5-pound] lobster claw",
+   "body": "Next to a human hand, it looks unreal. Lobsters keep growing their whole lives, so old ones get huge."
+  },
+  {
+   "photo": "img/lobster2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "02",
+   "title": "Bigger than [the hand] holding it",
+   "body": "The biggest lobster on record weighed about 20 kg (44 lb). It was caught off Nova Scotia, Canada."
+  },
+  {
+   "photo": "img/crabs.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "03",
+   "title": "Around [50 million] red crabs on the move",
+   "body": "Every year, Christmas Island's red crabs leave the forest and march to the sea to breed."
+  },
+  {
+   "photo": "img/crabbridge2.jpg",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "tag": "03",
+   "title": "So the island built them [a bridge]",
+   "body": "A crab overpass lets them cross the road safely, and rangers close roads during the migration."
+  },
+  {
+   "photo": "img/sand.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "04",
+   "title": "This is [sand]",
+   "body": "Under a microscope, grains turn out to be tiny shells, coral, crystals and volcanic glass."
+  },
+  {
+   "photo": "img/sand3.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "04",
+   "title": "Every beach is [different]",
+   "body": "To the eye it is just sand. Up close, each beach is a mix of colours and shapes from its own rocks and sea life."
+  },
+  {
+   "photo": "img/net.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "05",
+   "title": "The net is [bigger than the boat]",
+   "body": "Purse seine nets circle entire schools of fish. Some stretch up to 2 km long."
+  },
+  {
+   "photo": "img/net2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "05",
+   "title": "From above, the scale [finally shows]",
+   "body": "From a deck it looks like a rope in the water. From the sky you see how much ocean one net can cover."
+  },
+  {
+   "photo": "img/tree.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "tag": "06",
+   "title": "In Japan, a tree can be [moved, not cut]",
+   "body": "Crews dig around the roots, wrap the whole root ball and carry a mature tree to a new home instead of cutting it down."
+  },
+  {
+   "photo": "img/sign.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "07",
+   "title": "Australia warns you how [empty] the road is",
+   "body": "Signs in the outback list the rules for survival: carry water, fuel and spare parts, and tell someone your route."
+  },
+  {
+   "photo": "img/sign2.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "tag": "07",
+   "title": "[500 km] with no water or services",
+   "body": "Some roads go hundreds of kilometres between fuel stops. Run out there and help is a long way off."
+  },
+  {
+   "photo": "img/wasp.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "08",
+   "title": "A wasp [pressed into a rail]",
+   "body": "It landed on the track and a passing train flattened it into the steel, almost perfectly intact."
+  },
+  {
+   "photo": "img/wasp.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": 2.2,
+   "tag": "08",
+   "title": "Now it's [part of the track]",
+   "body": "Tons of steel rolled over it, leaving a perfect wasp-shaped print in the metal."
+  },
+  {
+   "photo": "img/vw2.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "tag": "09",
+   "title": "Thousands of cars [parked in a desert]",
+   "body": "After the 2015 diesel emissions scandal, Volkswagen bought back hundreds of thousands of cars in the US."
+  },
+  {
+   "photo": "img/vw.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "09",
+   "title": "The [Mojave] became a car park",
+   "body": "Many sat in huge lots in the California desert until they were fixed and resold, or scrapped. The world is stranger than it looks."
+  }
+ ],
+ "cta": {
+  "photo": "img/crabs.jpg"
+ }
+}

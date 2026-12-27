@@ -67,7 +67,12 @@ def brand(d, i, n):
 
 
 def slide(s, i, n, first):
-    img = cover(Image.open(s["photo"]), W, H, *s.get("focus", [0.5, 0.5]))
+    src = Image.open(s["photo"])
+    if s.get("zoom", 1) > 1:  # crop around focus point before filling the frame
+        z = s["zoom"]; fx, fy = s.get("focus", [0.5, 0.5]); cw, ch = src.width / z, src.height / z
+        x0 = min(max(0, fx * src.width - cw / 2), src.width - cw); y0 = min(max(0, fy * src.height - ch / 2), src.height - ch)
+        src = src.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch)))
+    img = cover(src, W, H, *([0.5, 0.5] if s.get("zoom", 1) > 1 else s.get("focus", [0.5, 0.5])))
     title_size = s.get("size", 84 if first else 66)
     d = ImageDraw.Draw(img)
     ft = F("Poppins-ExtraBold.ttf", title_size); fb = F("Poppins-Medium.ttf", 36)

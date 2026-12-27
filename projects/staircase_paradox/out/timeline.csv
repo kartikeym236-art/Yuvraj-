@@ -1,0 +1,49 @@
+scene,start,end,duration,line,image
+1,0.0,2.165,2.165,This is the staircase paradox.,g01_1.png
+2,2.165,4.735,2.57,Imagine you're standing at the corner of a square park.,g01_2.png
+3,4.735,7.995,3.26,"The park is {100|one hundred} meters long and {100|one hundred} meters wide,",g01_3.png
+4,7.995,10.335,2.34,and you need to reach the exact opposite corner,g01_4.png
+5,10.335,11.625,1.29,taking the shortest route.,g02_1.png
+6,11.625,12.545,0.92,"Simple, right?",g02_2.png
+7,12.545,15.935,3.39,Except there's a rule: you can only go up or right,g02_3.png
+8,15.935,17.815,1.88,walking diagonally isn't allowed.,g02_4.png
+9,17.815,20.205,2.39,"So you go straight up {100|one hundred} meters,",g03_1.png
+10,20.205,22.185,1.98,then right another {100|one hundred} meters,g03_2.png
+11,22.185,23.515,1.33,{200|two hundred} meters total.,g03_3.png
+12,23.515,25.515,2.0,"Then you look across the park and think,",g03_4.png
+13,25.515,27.405,1.89,"""Hey, by the Pythagorean theorem,",g04_1.png
+14,27.405,30.555,3.15,the straight-line distance is only {141|one hundred forty one} meters.,g04_2.png
+15,30.555,32.785,2.23,"Why am I walking {60|sixty} meters extra?""",g04_3.png
+16,32.785,34.405,1.62,Then an idea hits you:,g04_4.png
+17,34.405,38.205,3.8,"instead of taking one big turn, you go through the middle like stairs",g05_1.png
+18,38.205,39.785,1.58,"a little up, a little right,",g05_2.png
+19,39.785,41.445,1.66,"then a little up, a little right.",g05_3.png
+20,41.445,43.525,2.08,"Since you're much closer to the diagonal now,",g05_4.png
+21,43.525,45.545,2.02,"the distance must be shorter, right?",g06_1.png
+22,45.545,47.415,1.87,You measure it: {200|two hundred} meters.,g06_2.png
+23,47.415,48.065,0.65,Again?,g06_3.png
+24,48.065,50.415,2.35,Weird. Maybe the steps need to be smaller.,g06_4.png
+25,50.415,52.045,1.63,"So you make {100|one hundred} steps,",g07_1.png
+26,52.045,53.155,1.11,"then {1,000|one thousand},",g07_2.png
+27,53.155,54.425,1.27,then {1|one} million.,g07_3.png
+28,54.425,57.315,2.89,"Now the steps are so tiny you can't even see them,",g07_4.png
+29,57.315,60.115,2.8,and your path is practically overlapping the diagonal.,g08_1.png
+30,60.115,62.575,2.46,"Now it has to be {141|one hundred forty one}, right?",g08_2.png
+31,62.575,64.275,1.7,"No, still {200|two hundred}.",g08_3.png
+32,64.275,65.605,1.33,Why? Zoom in.,g08_4.png
+33,65.605,69.115,3.51,"On every step, you're still going either up or right.",g09_1.png
+34,69.115,71.975,2.86,"Add up all the upward steps: {100|one hundred} meters,",g09_2.png
+35,71.975,74.255,2.28,because the park is {100|one hundred} meters long.,g09_3.png
+36,74.255,76.835,2.58,"Add up all the rightward steps: {100|one hundred},",g09_4.png
+37,76.835,79.175,2.34,because the park is {100|one hundred} meters wide.,g10_1.png
+38,79.175,81.835,2.66,"Whether there are {2|two} steps or {1|one} million,",g10_2.png
+39,81.835,83.995,2.16,the answer will always be {200|two hundred}.,g10_3.png
+40,83.995,85.905,1.91,So was Pythagoras wrong?,g10_4.png
+41,85.905,89.195,3.29,"No, the straight line is still {141|one hundred forty one} meters.",g11_1.png
+42,89.195,91.375,2.18,"You got close to the diagonal, sure,",g11_2.png
+43,91.375,93.385,2.01,but you never actually walked on it.,g11_3.png
+44,93.385,96.005,2.62,"And honestly, in life we do something similar:",g11_4.png
+45,96.005,99.305,3.3,"we take small steps, big steps, or more steps,",g12_1.png
+46,99.305,102.685,3.38,"yet the direction stays the same, so the distance stays the same.",g12_2.png
+47,102.685,105.175,2.49,"A million steps won't change a thing, man",g12_3.png
+48,105.175,108.394989,3.22,the distance only drops the day you choose the right direction.,g12_4.png

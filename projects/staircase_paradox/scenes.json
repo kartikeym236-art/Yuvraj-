@@ -1,0 +1,194 @@
+[
+ {
+  "line": "This is the staircase paradox.",
+  "image": "g01_1.png"
+ },
+ {
+  "line": "Imagine you're standing at the corner of a square park.",
+  "image": "g01_2.png"
+ },
+ {
+  "line": "The park is {100|one hundred} meters long and {100|one hundred} meters wide,",
+  "image": "g01_3.png"
+ },
+ {
+  "line": "and you need to reach the exact opposite corner",
+  "image": "g01_4.png"
+ },
+ {
+  "line": "taking the shortest route.",
+  "image": "g02_1.png"
+ },
+ {
+  "line": "Simple, right?",
+  "image": "g02_2.png"
+ },
+ {
+  "line": "Except there's a rule: you can only go up or right",
+  "image": "g02_3.png"
+ },
+ {
+  "line": "walking diagonally isn't allowed.",
+  "image": "g02_4.png"
+ },
+ {
+  "line": "So you go straight up {100|one hundred} meters,",
+  "image": "g03_1.png"
+ },
+ {
+  "line": "then right another {100|one hundred} meters",
+  "image": "g03_2.png"
+ },
+ {
+  "line": "{200|two hundred} meters total.",
+  "image": "g03_3.png"
+ },
+ {
+  "line": "Then you look across the park and think,",
+  "image": "g03_4.png"
+ },
+ {
+  "line": "\"Hey, by the Pythagorean theorem,",
+  "image": "g04_1.png"
+ },
+ {
+  "line": "the straight-line distance is only {141|one hundred forty one} meters.",
+  "image": "g04_2.png"
+ },
+ {
+  "line": "Why am I walking {60|sixty} meters extra?\"",
+  "image": "g04_3.png"
+ },
+ {
+  "line": "Then an idea hits you:",
+  "image": "g04_4.png"
+ },
+ {
+  "line": "instead of taking one big turn, you go through the middle like stairs",
+  "image": "g05_1.png"
+ },
+ {
+  "line": "a little up, a little right,",
+  "image": "g05_2.png"
+ },
+ {
+  "line": "then a little up, a little right.",
+  "image": "g05_3.png"
+ },
+ {
+  "line": "Since you're much closer to the diagonal now,",
+  "image": "g05_4.png"
+ },
+ {
+  "line": "the distance must be shorter, right?",
+  "image": "g06_1.png"
+ },
+ {
+  "line": "You measure it: {200|two hundred} meters.",
+  "image": "g06_2.png"
+ },
+ {
+  "line": "Again?",
+  "image": "g06_3.png"
+ },
+ {
+  "line": "Weird. Maybe the steps need to be smaller.",
+  "image": "g06_4.png"
+ },
+ {
+  "line": "So you make {100|one hundred} steps,",
+  "image": "g07_1.png"
+ },
+ {
+  "line": "then {1,000|one thousand},",
+  "image": "g07_2.png"
+ },
+ {
+  "line": "then {1|one} million.",
+  "image": "g07_3.png"
+ },
+ {
+  "line": "Now the steps are so tiny you can't even see them,",
+  "image": "g07_4.png"
+ },
+ {
+  "line": "and your path is practically overlapping the diagonal.",
+  "image": "g08_1.png"
+ },
+ {
+  "line": "Now it has to be {141|one hundred forty one}, right?",
+  "image": "g08_2.png"
+ },
+ {
+  "line": "No, still {200|two hundred}.",
+  "image": "g08_3.png"
+ },
+ {
+  "line": "Why? Zoom in.",
+  "image": "g08_4.png"
+ },
+ {
+  "line": "On every step, you're still going either up or right.",
+  "image": "g09_1.png"
+ },
+ {
+  "line": "Add up all the upward steps: {100|one hundred} meters,",
+  "image": "g09_2.png"
+ },
+ {
+  "line": "because the park is {100|one hundred} meters long.",
+  "image": "g09_3.png"
+ },
+ {
+  "line": "Add up all the rightward steps: {100|one hundred},",
+  "image": "g09_4.png"
+ },
+ {
+  "line": "because the park is {100|one hundred} meters wide.",
+  "image": "g10_1.png"
+ },
+ {
+  "line": "Whether there are {2|two} steps or {1|one} million,",
+  "image": "g10_2.png"
+ },
+ {
+  "line": "the answer will always be {200|two hundred}.",
+  "image": "g10_3.png"
+ },
+ {
+  "line": "So was Pythagoras wrong?",
+  "image": "g10_4.png"
+ },
+ {
+  "line": "No, the straight line is still {141|one hundred forty one} meters.",
+  "image": "g11_1.png"
+ },
+ {
+  "line": "You got close to the diagonal, sure,",
+  "image": "g11_2.png"
+ },
+ {
+  "line": "but you never actually walked on it.",
+  "image": "g11_3.png"
+ },
+ {
+  "line": "And honestly, in life we do something similar:",
+  "image": "g11_4.png"
+ },
+ {
+  "line": "we take small steps, big steps, or more steps,",
+  "image": "g12_1.png"
+ },
+ {
+  "line": "yet the direction stays the same, so the distance stays the same.",
+  "image": "g12_2.png"
+ },
+ {
+  "line": "A million steps won't change a thing, man",
+  "image": "g12_3.png"
+ },
+ {
+  "line": "the distance only drops the day you choose the right direction.",
+  "image": "g12_4.png"
+ }
+]

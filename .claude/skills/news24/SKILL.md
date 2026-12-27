@@ -51,7 +51,7 @@ Never use another outlet's logo.
 - **Slide 1 is the hook: show the people the story is about.** If the story is about famous people,
   their faces go on the cover (e.g. RDJ + Chris Evans together, not just the car). Objects and details
   come on later slides. A cover without the recognisable faces gives people no reason to swipe.
-- Recreate topics with own wording and free or sourced photos; never reuse another creator's slides.
+- **User rule (27 Dec 2026): slide wording must match the reference post exactly, and the slide styling (layout, fonts, colours, text placement) must be as close to the reference as possible.** Images: the closest matching photos we can source (don't reuse the reference's own slide images). Firecrawl/Instagram scrapes only return the caption, so ask the user for screenshots of every slide before building; don't guess the wording.
 
 ## 1. Setup (fresh container)
 ```bash

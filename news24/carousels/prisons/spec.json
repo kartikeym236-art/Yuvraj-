@@ -1,0 +1,129 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "photo": "img/cover.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "PRISON AROUND THE WORLD",
+   "size": 76,
+   "title": "Same punishment. [Very different] prisons",
+   "body": "From private rooms to sleeping on the floor in shifts. Swipe."
+  },
+  {
+   "photo": "img/halden.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "NORWAY",
+   "title": "Halden: often called the world's most [humane] prison",
+   "body": "Inmates get their own room with a private bathroom, a desk, a TV and a fridge. Guards eat and play sport with them."
+  },
+  {
+   "photo": "img/bastoy.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "NORWAY",
+   "title": "Bastøy: a prison [island]",
+   "body": "Around 100 inmates live in wooden houses, farm, fish and cook for themselves. Norway focuses on getting people ready to return to society."
+  },
+  {
+   "photo": "img/breda.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "NETHERLANDS",
+   "title": "So few prisoners, prisons [closed down]",
+   "body": "Crime and prison numbers fell so much that the Netherlands shut dozens of prisons. This old dome prison in Breda closed in 2016."
+  },
+  {
+   "photo": "img/wands.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": "UNITED KINGDOM",
+   "title": "Victorian cells, [still in use]",
+   "body": "HMP Wandsworth opened in 1851 and is one of the UK's largest prisons. Many small cells built for one are shared by two."
+  },
+  {
+   "photo": "img/calif.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "UNITED STATES",
+   "title": "Gyms turned into [dormitories]",
+   "body": "The US holds close to 2 million people, more than any other country. When California's prisons overflowed, bunks filled gyms and halls."
+  },
+  {
+   "photo": "img/alcatraz.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "UNITED STATES",
+   "title": "Alcatraz: a cell about [5 by 9 feet]",
+   "body": "A bed, a sink, a toilet and bars. The island prison closed in 1963, but many US cells today are not much bigger."
+  },
+  {
+   "photo": "img/cecot.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "EL SALVADOR",
+   "title": "CECOT: built for [40,000] inmates",
+   "body": "El Salvador opened this mega-prison in 2023 for gang members. It is one of the largest prisons in the world."
+  },
+  {
+   "photo": "img/cecot_noem.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "tag": "EL SALVADOR",
+   "title": "Metal bunks, [no mattresses]",
+   "body": "Inmates share crowded cells, reportedly with lights on around the clock and very little time outside."
+  },
+  {
+   "photo": "img/phil2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "PHILIPPINES",
+   "title": "Built for 800. Held almost [4,000]",
+   "body": "Quezon City Jail in Manila has been one of the most overcrowded jails in the world."
+  },
+  {
+   "photo": "img/phil.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "PHILIPPINES",
+   "title": "Sleeping on the floor in [shifts]",
+   "body": "With no room for beds, inmates sleep on courts, stairs and floors, taking turns to lie down."
+  },
+  {
+   "photo": "img/alcatraz2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "tag": "THE BIG QUESTION",
+   "title": "Punishment or [rehabilitation?]",
+   "body": "Funding, overcrowding and what a country wants prison to do decide what it looks like. Which system do you think works best?"
+  }
+ ],
+ "cta": {
+  "photo": "img/halden.jpg"
+ }
+}

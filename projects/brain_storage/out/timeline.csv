@@ -1,0 +1,40 @@
+scene,start,end,duration,line,image
+1,0.0,2.775,2.775,"After all, how much storage does your brain have,",g01_1.png
+2,2.775,4.625,1.85,and can it get full like a phone?,g01_2.png
+3,4.625,7.685,3.06,"First, understand how memories are saved in your brain.",g01_3.png
+4,7.685,10.445,2.76,"In a phone, a photo is saved in one place,",g01_4.png
+5,10.445,12.575,2.13,"but in the brain, one memory is divided",g02_1.png
+6,12.575,14.745,2.17,across many cells called neurons.,g02_2.png
+7,14.745,17.235,2.49,And a single neuron helps with many memories.,g02_3.png
+8,17.235,19.925,2.69,That's why so much fits in such a small brain.,g02_4.png
+9,19.925,20.995,1.07,Now listen to the math.,g03_1.png
+10,20.995,24.105,3.11,"Your brain has roughly {86|eighty six} billion neurons,",g03_2.png
+11,24.105,25.595,1.49,and every neuron is connected,g03_3.png
+12,25.595,27.475,1.88,to thousands of other neurons.,g03_4.png
+13,27.475,29.505,2.03,Information lives in these connections.,g04_1.png
+14,29.505,32.435,2.93,"One connection holds only {0.6|zero point six} bytes,",g04_2.png
+15,32.435,33.905,1.47,but there are so many of them,g04_3.png
+16,33.905,36.035,2.13,that scientists estimate all of them together,g04_4.png
+17,36.035,38.435,2.4,come to at least {1|one} million gigabytes,g05_1.png
+18,38.435,42.445,4.01,"that's roughly {8,000|eight thousand} phones with {128|one hundred twenty eight} {GB|gigabytes} each.",g05_2.png
+19,42.445,43.505,1.06,Think of it like this:,g05_3.png
+20,43.505,46.805,3.3,"if you watched {3|three} crore, {30|thirty} million videos",g05_4.png
+21,46.805,49.785,2.98,"and remembered one single detail from every video,",g06_1.png
+22,49.785,51.355,1.57,only then would it fill up.,g06_2.png
+23,51.355,52.485,1.13,"But that's not possible,",g06_3.png
+24,52.485,53.635,1.15,"because when you sleep,",g06_4.png
+25,53.635,55.695,2.06,"your brain replays the day's events,",g07_1.png
+26,55.695,57.065,1.37,"locks in the important ones,",g07_2.png
+27,57.065,58.645,1.58,and lets go of useless ones,g07_3.png
+28,58.645,59.995,1.35,like what you ate for lunch today.,g07_4.png
+29,59.995,61.625,1.63,Scientists saw in mice brains,g08_1.png
+30,61.625,63.725,2.1,"that after just a few hours of sleep,",g08_2.png
+31,63.725,66.125,2.4,"connections got about {18%|eighteen percent} weaker,",g08_3.png
+32,66.125,68.565,2.44,while the strongest connections stayed just as they were.,g08_4.png
+33,68.565,71.405,2.84,"Maybe that's why you still remember your first day of school,",g09_1.png
+34,71.405,72.625,1.22,but not that lunch.,g09_2.png
+35,72.625,74.285,1.66,And that's why it won't fill up,g09_3.png
+36,74.285,75.775,1.49,in your entire lifetime.,g09_4.png
+37,75.775,78.415,2.64,"Now tell me, what is one thing you want to forget,",g10_1.png
+38,78.415,80.245,1.83,yet your brain just won't let you?,g10_2.png
+39,80.245,81.284989,1.04,Tell me in the comments.,g10_4.png

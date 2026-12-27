@@ -9,7 +9,8 @@ def build(name,title,rows,chars,script,banned):
         a,d=l.split("|"); a,*lab=a.split("~"); S.append((a,lab,d))
         assert all(f'"{x}"' in d for x in lab) and d.count('"')==2*len(lab),a
         assert not re.search(banned,d),d
-    assert " ".join(x[0] for x in S).split()==script.split(),"script words changed"
+    N=lambda t: re.sub(r"\s*—\s*","—",t).split()  # a line may break at an em dash
+    assert N(" ".join(x[0] for x in S))==N(script),"script words changed"
     assert len(S)%4==0,len(S)
     o=[f"# {title}: 2x2 grid prompts ({len(S)//4} grids, {len(S)} scenes)","","One box = one square image with four scenes. Order: top-left, top-right, bottom-left, bottom-right.",""]
     for g in range(0,len(S),4):

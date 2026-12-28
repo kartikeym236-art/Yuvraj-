@@ -52,6 +52,7 @@ Never use another outlet's logo.
   their faces go on the cover (e.g. RDJ + Chris Evans together, not just the car). Objects and details
   come on later slides. A cover without the recognisable faces gives people no reason to swipe.
 - **User rule (27 Dec 2026): slide wording must match the reference post exactly, and the slide styling (layout, fonts, colours, text placement) must be as close to the reference as possible.** Images: the closest matching photos we can source (don't reuse the reference's own slide images). Firecrawl/Instagram scrapes only return the caption, so ask the user for screenshots of every slide before building; don't guess the wording.
+- **Reposting user-supplied slides (27 Dec 2026):** only add our watermark: the TE badge + THINGS EXPLAINED + @things__explained, top-left, in empty image space. Never place the TE logo (or anything of ours) on or touching the slide's text, headline, divider line or text panel. If another creator's logo sits there, erase it cleanly by filling with the surrounding background colour (rebuild the divider line if needed) rather than covering it with our badge. Check the cover at full size for this before posting.
 
 ## 1. Setup (fresh container)
 ```bash

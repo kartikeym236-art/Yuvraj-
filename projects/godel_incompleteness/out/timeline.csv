@@ -1,34 +1,34 @@
 scene,start,end,duration,line,image
-1,0.0,2.575,2.575,{Gödel's|girdles} Incompleteness Theorem Explained.,g01_1.png
-2,2.575,5.645,3.07,Imagine creating a mathematical system with enough rules,g01_1z.png
-3,5.645,7.645,2.0,"to prove thousands, millions,",g01_2.png
-4,7.645,9.575,1.93,or even billions of statements.,g01_3.png
-5,9.575,13.705,4.13,"Now imagine discovering that no matter how powerful your system becomes,",g01_4.png
-6,13.705,16.325,2.62,there will always be certain mathematical truths,g02_1.png
-7,16.325,18.605,2.28,it cannot prove using its own rules.,g02_2.png
-8,18.605,19.915,1.31,"Sounds impossible, right?",g02_3.png
-9,19.915,23.645,3.73,"But in {1931|nineteen thirty one}, a mathematician named Kurt {Gödel|girdle}",g02_4.png
-10,23.645,26.225,2.58,demonstrated something remarkably close to this.,g03_1.png
-11,26.225,29.565,3.34,He showed that any consistent formal mathematical system,g03_2.png
-12,29.565,32.225,2.66,powerful enough to express basic arithmetic,g03_3.png
-13,32.225,35.435,3.21,contains statements that cannot be proven within that system.,g03_4.png
-14,35.435,38.895,3.46,"In simpler terms, there can be mathematical statements that are true,",g04_1.png
-15,38.895,40.785,1.89,but whose truth cannot be established,g04_2.png
-16,40.785,43.435,2.65,using the rules of the very system you're working in.,g04_3.png
-17,43.435,44.975,1.54,And he didn't stop there.,g04_4.png
-18,44.975,46.955,1.98,His second incompleteness theorem showed,g05_1.png
-19,46.955,50.925,3.97,that such a system generally cannot establish its own consistency,g05_2.png
-20,50.925,52.895,1.97,using only its own resources.,g05_3.png
-21,52.895,55.635,2.74,This was a massive problem for mathematicians,g05_4.png
-22,55.635,59.475,3.84,who hoped to build mathematics on a completely self-contained foundation.,g06_1.png
-23,59.475,61.165,1.69,But here's what makes it fascinating.,g06_2.png
-24,61.165,64.165,3.0,{Gödel|girdle} wasn't proving that mathematics is unreliable,g06_3.png
-25,64.165,67.345,3.18,or that every mathematical question is impossible to solve.,g06_4.png
-26,67.345,69.505,2.16,He was revealing something much deeper:,g07_1.png
-27,69.505,71.005,1.5,There are fundamental limits,g07_2.png
-28,71.005,72.935,1.93,to what formal systems can prove.,g07_3.png
-29,72.935,74.615,1.68,Even logic has boundaries.,g07_4.png
-30,74.615,76.525,1.91,"This page explains Everything,",g08_1.png
-31,76.525,78.895,2.37,so if you want to become dangerously educated,g08_2.png
-32,78.895,79.745,0.85,"while scrolling,",g08_3.png
-33,79.745,81.394989,1.65,then follow Things Explained.,g08_4.png
+1,0.0,2.485,2.485,{Gödel's|girdles} Incompleteness Theorem Explained.,g01_1.png
+2,2.485,5.555,3.07,Imagine creating a mathematical system with enough rules,g01_1z.png
+3,5.555,7.555,2.0,"to prove thousands, millions,",g01_2.png
+4,7.555,9.425,1.87,or even billions of statements.,g01_3.png
+5,9.425,13.495,4.07,"Now imagine discovering that no matter how powerful your system becomes,",g01_4.png
+6,13.495,16.095,2.6,there will always be certain mathematical truths,g02_1.png
+7,16.095,18.315,2.22,it cannot prove using its own rules.,g02_2.png
+8,18.315,19.565,1.25,"Sounds impossible, right?",g02_3.png
+9,19.565,23.235,3.67,"But in {1931|nineteen thirty one}, a mathematician named Kurt {Gödel|girdle}",g02_4.png
+10,23.235,25.755,2.52,demonstrated something remarkably close to this.,g03_1.png
+11,25.755,29.095,3.34,He showed that any consistent formal mathematical system,g03_2.png
+12,29.095,31.695,2.6,powerful enough to express basic arithmetic,g03_3.png
+13,31.695,34.845,3.15,contains statements that cannot be proven within that system.,g03_4.png
+14,34.845,38.185,3.34,"In simpler terms, there can be mathematical statements that are true,",g04_1.png
+15,38.185,40.075,1.89,but whose truth cannot be established,g04_2.png
+16,40.075,42.665,2.59,using the rules of the very system you're working in.,g04_3.png
+17,42.665,44.145,1.48,And he didn't stop there.,g04_4.png
+18,44.145,46.125,1.98,His second incompleteness theorem showed,g05_1.png
+19,46.125,50.035,3.91,that such a system generally cannot establish its own consistency,g05_2.png
+20,50.035,51.905,1.87,using only its own resources.,g05_3.png
+21,51.905,54.585,2.68,This was a massive problem for mathematicians,g05_4.png
+22,54.585,58.365,3.78,who hoped to build mathematics on a completely self-contained foundation.,g06_1.png
+23,58.365,59.995,1.63,But here's what makes it fascinating.,g06_2.png
+24,59.995,62.995,3.0,{Gödel|girdle} wasn't proving that mathematics is unreliable,g06_3.png
+25,62.995,66.115,3.12,or that every mathematical question is impossible to solve.,g06_4.png
+26,66.115,68.215,2.1,He was revealing something much deeper:,g07_1.png
+27,68.215,69.715,1.5,There are fundamental limits,g07_2.png
+28,69.715,71.585,1.87,to what formal systems can prove.,g07_3.png
+29,71.585,73.205,1.62,Even logic has boundaries.,g07_4.png
+30,73.205,75.055,1.85,"This page explains Everything,",g08_1.png
+31,75.055,77.425,2.37,so if you want to become dangerously educated,g08_2.png
+32,77.425,78.215,0.79,"while scrolling,",g08_3.png
+33,78.215,79.804989,1.59,then follow Things Explained.,g08_4.png

@@ -1,34 +1,34 @@
 scene,start,end,duration,line,image
-1,0.0,2.125,2.125,Dead Internet Theory Explained.,g01_1.png
-2,2.125,4.985,2.86,What if the person arguing with you in a comment section,g01_1z.png
-3,4.985,5.955,0.97,isn't a person?,g01_2.png
-4,5.955,8.595,2.64,"What if the thousands of likes on a viral post,",g01_3.png
-5,8.595,10.115,1.52,"the comments under a video,",g01_4.png
-6,10.115,13.255,3.14,and even some of the accounts you're interacting with are automated?,g02_1.png
-7,13.255,16.935,3.68,This is the unsettling idea behind the Dead Internet Theory.,g02_2.png
-8,16.935,21.165,4.23,"The theory suggests that the internet has gradually become dominated by bots,",g02_3.png
-9,21.165,24.255,3.09,"artificial engagement, and machine-generated content",g02_4.png
-10,24.255,26.225,1.97,rather than genuine human activity.,g03_1.png
-11,26.225,29.525,3.3,"And when you think about it, some things do feel strange.",g03_2.png
-12,29.525,33.735,4.21,You can find hundreds of nearly identical comments under popular videos.,g03_3.png
-13,33.735,35.945,2.21,Entire accounts post continuously,g03_4.png
-14,35.945,38.285,2.34,without showing any genuine personality.,g04_1.png
-15,38.285,40.575,2.29,Artificial engagement can make certain opinions,g04_2.png
-16,40.575,42.995,2.42,appear far more popular than they really are.,g04_3.png
-17,42.995,46.185,3.19,"And now, artificial intelligence makes it easier than ever",g04_4.png
-18,46.185,49.155,2.97,"to generate realistic conversations, images,",g05_1.png
-19,49.155,51.515,2.36,"articles, and online personalities.",g05_2.png
-20,51.515,53.415,1.9,But there's an important distinction.,g05_3.png
-21,53.415,57.985,4.57,There's no reliable evidence that most of the internet is secretly controlled by bots,g05_4.png
-22,57.985,60.525,2.54,or that human activity has largely disappeared.,g06_1.png
-23,60.525,62.425,1.9,"However, automated accounts,",g06_2.png
-24,62.425,63.845,1.42,"engagement manipulation,",g06_3.png
-25,63.845,66.905,3.06,and AI-generated content are real problems.,g06_4.png
-26,66.905,69.235,2.33,And that raises an uncomfortable question.,g07_1.png
-27,69.235,71.185,1.95,"When you're interacting with someone online,",g07_2.png
-28,71.185,72.165,0.98,how certain are you,g07_3.png
-29,72.165,74.425,2.26,that there's actually a human on the other side?,g07_4.png
-30,74.425,76.145,1.72,"This page explains Everything,",g08_1.png
-31,76.145,78.475,2.33,so if you want to become dangerously educated,g08_2.png
-32,78.475,79.375,0.9,"while scrolling,",g08_3.png
-33,79.375,81.074989,1.7,then follow Things Explained.,g08_4.png
+1,0.0,2.035,2.035,Dead Internet Theory Explained.,g01_1.png
+2,2.035,4.835,2.8,What if the person arguing with you in a comment section,g01_1z.png
+3,4.835,5.745,0.91,isn't a person?,g01_2.png
+4,5.745,8.335,2.59,"What if the thousands of likes on a viral post,",g01_3.png
+5,8.335,9.795,1.46,"the comments under a video,",g01_4.png
+6,9.795,12.815,3.02,and even some of the accounts you're interacting with are automated?,g02_1.png
+7,12.815,16.435,3.62,This is the unsettling idea behind the Dead Internet Theory.,g02_2.png
+8,16.435,20.605,4.17,"The theory suggests that the internet has gradually become dominated by bots,",g02_3.png
+9,20.605,23.585,2.98,"artificial engagement, and machine-generated content",g02_4.png
+10,23.585,25.495,1.91,rather than genuine human activity.,g03_1.png
+11,25.495,28.675,3.18,"And when you think about it, some things do feel strange.",g03_2.png
+12,28.675,32.825,4.15,You can find hundreds of nearly identical comments under popular videos.,g03_3.png
+13,32.825,35.035,2.21,Entire accounts post continuously,g03_4.png
+14,35.035,37.305,2.27,without showing any genuine personality.,g04_1.png
+15,37.305,39.595,2.29,Artificial engagement can make certain opinions,g04_2.png
+16,39.595,41.955,2.36,appear far more popular than they really are.,g04_3.png
+17,41.955,45.045,3.09,"And now, artificial intelligence makes it easier than ever",g04_4.png
+18,45.045,47.975,2.93,"to generate realistic conversations, images,",g05_1.png
+19,47.975,50.275,2.3,"articles, and online personalities.",g05_2.png
+20,50.275,52.115,1.84,But there's an important distinction.,g05_3.png
+21,52.115,56.625,4.51,There's no reliable evidence that most of the internet is secretly controlled by bots,g05_4.png
+22,56.625,59.105,2.48,or that human activity has largely disappeared.,g06_1.png
+23,59.105,60.935,1.83,"However, automated accounts,",g06_2.png
+24,60.935,62.355,1.42,"engagement manipulation,",g06_3.png
+25,62.355,65.355,3.0,and AI-generated content are real problems.,g06_4.png
+26,65.355,67.615,2.26,And that raises an uncomfortable question.,g07_1.png
+27,67.615,69.505,1.89,"When you're interacting with someone online,",g07_2.png
+28,69.505,70.485,0.98,how certain are you,g07_3.png
+29,70.485,72.685,2.2,that there's actually a human on the other side?,g07_4.png
+30,72.685,74.345,1.66,"This page explains Everything,",g08_1.png
+31,74.345,76.675,2.33,so if you want to become dangerously educated,g08_2.png
+32,76.675,77.515,0.84,"while scrolling,",g08_3.png
+33,77.515,79.154989,1.64,then follow Things Explained.,g08_4.png

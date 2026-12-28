@@ -1,0 +1,134 @@
+[
+ {
+  "line": "{Gödel's|girdles} Incompleteness Theorem Explained.",
+  "image": "g01_1.png"
+ },
+ {
+  "line": "Imagine creating a mathematical system with enough rules",
+  "image": "g01_1z.png"
+ },
+ {
+  "line": "to prove thousands, millions,",
+  "image": "g01_2.png"
+ },
+ {
+  "line": "or even billions of statements.",
+  "image": "g01_3.png"
+ },
+ {
+  "line": "Now imagine discovering that no matter how powerful your system becomes,",
+  "image": "g01_4.png"
+ },
+ {
+  "line": "there will always be certain mathematical truths",
+  "image": "g02_1.png"
+ },
+ {
+  "line": "it cannot prove using its own rules.",
+  "image": "g02_2.png"
+ },
+ {
+  "line": "Sounds impossible, right?",
+  "image": "g02_3.png"
+ },
+ {
+  "line": "But in {1931|nineteen thirty one}, a mathematician named Kurt {Gödel|girdle}",
+  "image": "g02_4.png"
+ },
+ {
+  "line": "demonstrated something remarkably close to this.",
+  "image": "g03_1.png"
+ },
+ {
+  "line": "He showed that any consistent formal mathematical system",
+  "image": "g03_2.png"
+ },
+ {
+  "line": "powerful enough to express basic arithmetic",
+  "image": "g03_3.png"
+ },
+ {
+  "line": "contains statements that cannot be proven within that system.",
+  "image": "g03_4.png"
+ },
+ {
+  "line": "In simpler terms, there can be mathematical statements that are true,",
+  "image": "g04_1.png"
+ },
+ {
+  "line": "but whose truth cannot be established",
+  "image": "g04_2.png"
+ },
+ {
+  "line": "using the rules of the very system you're working in.",
+  "image": "g04_3.png"
+ },
+ {
+  "line": "And he didn't stop there.",
+  "image": "g04_4.png"
+ },
+ {
+  "line": "His second incompleteness theorem showed",
+  "image": "g05_1.png"
+ },
+ {
+  "line": "that such a system generally cannot establish its own consistency",
+  "image": "g05_2.png"
+ },
+ {
+  "line": "using only its own resources.",
+  "image": "g05_3.png"
+ },
+ {
+  "line": "This was a massive problem for mathematicians",
+  "image": "g05_4.png"
+ },
+ {
+  "line": "who hoped to build mathematics on a completely self-contained foundation.",
+  "image": "g06_1.png"
+ },
+ {
+  "line": "But here's what makes it fascinating.",
+  "image": "g06_2.png"
+ },
+ {
+  "line": "{Gödel|girdle} wasn't proving that mathematics is unreliable",
+  "image": "g06_3.png"
+ },
+ {
+  "line": "or that every mathematical question is impossible to solve.",
+  "image": "g06_4.png"
+ },
+ {
+  "line": "He was revealing something much deeper:",
+  "image": "g07_1.png"
+ },
+ {
+  "line": "There are fundamental limits",
+  "image": "g07_2.png"
+ },
+ {
+  "line": "to what formal systems can prove.",
+  "image": "g07_3.png"
+ },
+ {
+  "line": "Even logic has boundaries.",
+  "image": "g07_4.png"
+ },
+ {
+  "line": "This page explains Everything,",
+  "image": "g08_1.png"
+ },
+ {
+  "line": "so if you want to become dangerously educated",
+  "image": "g08_2.png"
+ },
+ {
+  "line": "while scrolling,",
+  "image": "g08_3.png"
+ },
+ {
+  "line": "then follow Things Explained.",
+  "image": "g08_4.png"
+ }
+]

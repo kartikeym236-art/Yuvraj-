@@ -1,0 +1,17 @@
+scene,start,end,duration,line,image
+1,0.0,1.97,1.97,"{6|six} {+|plus} {6|six} {=|equals} {12,|twelve}",g01_1.png
+2,1.97,5.5,3.53,"so two {6-inch|six inch} pizzas should equal one {12-inch|twelve inch} pizza, right?",g01_2.png
+3,5.5,8.54,3.04,"Now imagine the {12-inch|twelve inch} pizza you ordered is sold out,",g01_3.png
+4,8.54,10.95,2.41,so they offer you two {6-inch|six inch} pizzas instead.,g01_4.png
+5,10.95,12.38,1.43,"And to make up for it,",g02_1.png
+6,12.38,14.28,1.9,they throw in a third one for free!,g02_2.png
+7,14.28,15.75,1.47,Sounds like a great deal.,g02_3.png
+8,15.75,16.08,0.33,Wait.,g02_4.png
+9,16.08,18.47,2.39,What if we rearrange these three {6-inch|six inch} pizzas,g03_1.png
+10,18.47,19.47,1.0,into a rectangle,g03_2.png
+11,19.47,21.17,1.7,and the {12-inch|twelve inch} pizza into another?,g03_3.png
+12,21.17,21.68,0.51,It turns out,g03_4.png
+13,21.68,25.58,3.9,one {12-inch|twelve inch} pizza is actually equal to four {6-inch|six inch} pizzas.,g04_1.png
+14,25.58,27.11,1.53,"So even with that free pizza,",g04_2.png
+15,27.11,27.77,0.66,you're still getting,g04_3.png
+16,27.77,29.49,1.72,{25%|twenty five percent} less pizza.,g04_4.png

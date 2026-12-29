@@ -1,0 +1,33 @@
+scene,start,end,duration,line,image
+1,0.0,2.735,2.735,The United States just launched strikes on Cuba.,g01_1.png
+2,2.735,4.645,1.91,So why does this island matter so much,g01_2.png
+3,4.645,6.615,1.97,to the most powerful country on Earth?,g01_3.png
+4,6.615,7.385,0.77,Look at the map.,g01_4.png
+5,7.385,9.405,2.02,Cuba sits only about {90|ninety} miles,g02_1.png
+6,9.405,10.435,1.03,from the Florida Keys.,g02_2.png
+7,10.435,11.385,0.95,But zoom out.,g02_3.png
+8,11.385,12.885,1.5,"This is the Gulf of Mexico,",g02_4.png
+9,12.885,15.415,2.53,and ships have only two main ways in and out of it:,g03_1.png
+10,15.415,16.605,1.19,the Straits of Florida,g03_2.png
+11,16.605,17.805,1.2,and the {Yucatán|yucatan} Channel.,g03_3.png
+12,17.805,20.065,2.26,And guess who sits right between both of them?,g03_4.png
+13,20.065,20.655,0.59,Cuba.,g04_1.png
+14,20.655,22.465,1.81,Now follow the Mississippi River.,g04_2.png
+15,22.465,25.235,2.77,About half of all US grain exports float down it,g04_3.png
+16,25.235,26.545,1.31,and ship out through the Gulf.,g04_4.png
+17,26.545,28.175,1.63,So whoever controls Cuba,g05_1.png
+18,28.175,30.205,2.03,sits right next to America's back door.,g05_2.png
+19,30.205,32.305,2.1,"That's why, in {1962,|nineteen sixty two}",g05_3.png
+20,32.305,34.035,1.73,Soviet nuclear missiles in Cuba,g05_4.png
+21,34.035,36.265,2.23,pushed the world to the edge of nuclear war.,g06_1.png
+22,36.265,37.735,1.47,"And now, President Trump says",g06_2.png
+23,37.735,39.885,2.15,"Cuba was building attack drones in Havana,",g06_3.png
+24,39.885,41.485,1.6,though he hasn't shown evidence.,g06_4.png
+25,41.485,42.835,1.35,But here's the strangest part:,g07_1.png
+26,42.835,46.065,3.23,"the US already has a base on Cuba, Guantanamo Bay,",g07_2.png
+27,46.065,48.135,2.07,leased since {1903|nineteen oh three}.,g07_3.png
+28,48.135,51.775,3.64,"America still sends Cuba a rent check every year about {$4,000|four thousand dollars}",g07_4.png
+29,51.775,54.265,2.49,"and for decades, Cuba has refused to cash them.",g08_1.png
+30,54.265,56.575,2.31,If you want regular updates on world politics.,g08_2.png
+31,56.575,57.605,1.03,"Then this page is for you,",g08_3.png
+32,57.605,58.544989,0.94,so follow along,g08_4.png

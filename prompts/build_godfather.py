@@ -1,4 +1,4 @@
-"""The Godfather Movie Explained: 2x2 grids in the Big Three style. The title is a spoken line with its own scene. No CTA in the script."""
+"""The Godfather Movie Explained: 2x2 grids in the Big Three style. The title is a spoken line with its own scene. The user's follow line is the last grid."""
 import sys; sys.path.insert(0,"prompts")
 from bigthree_grids import build
 T=" ".join("""The Godfather Movie Explained.
@@ -21,7 +21,8 @@ Finally, Connie accuses Michael of murdering her husband. Kay asks him directly 
 In the final scene, Michael's associates approach him, kiss his hand and address him as Don Corleone.
 As Kay watches, the office door slowly closes in her face.
 The man who once wanted nothing to do with his family's criminal empire has become its most ruthless leader.
-And that is how Michael Corleone becomes the Godfather.""".split())
+And that is how Michael Corleone becomes the Godfather.
+If you want the explanation of godfather Movie part 2, then follow and I'll make it""".split())
 C={"THE OLD BOSS":"heavy-set old man with slicked-back grey hair and a thin grey moustache, black tuxedo, black bow tie, one red rose on the lapel",
 "THE YOUNG SOLDIER":"slim young man with short neat black side-parted hair, clean-shaven, plain olive-brown 1940s army uniform",
 "THE YOUNGEST SON":"slim young man with short neat black side-parted hair, clean-shaven, black three-piece suit, white shirt, dark tie",
@@ -33,7 +34,8 @@ C={"THE OLD BOSS":"heavy-set old man with slicked-back grey hair and a thin grey
 "THE BRIDE":"young woman with long dark brown wavy hair and big dark eyes, simple white village dress",
 "THE HUSBAND":"slim man with slicked-back light brown hair, cream suit, loud orange shirt",
 "THE RIVAL BOSS":"elderly man with silver hair and a thin silver moustache, grey suit, long black overcoat, black hat",
-"THE OLD FRIEND":"tall thin older man with a long face, thin dark hair, brown suit and brown hat"}
+"THE OLD FRIEND":"tall thin older man with a long face, thin dark hair, brown suit and brown hat",
+"THE GUY":"young man with big curly black hair, teal-grey button-up shirt with rolled sleeves, black jeans"}
 R='''The Godfather Movie Explained.|HOOK: THE OLD BOSS sitting in a big leather chair in a very dark office, half of his face in shadow, one hand raised and a grey cat on his lap, thin light coming through the window blinds.
 The movie begins in 1945,~1945|A 1940s New York street with rounded black cars and men in hats, a paper wall calendar hanging in a barber shop window that reads "1945".
 at the wedding of Don Vito Corleone's daughter, Connie.|THE SISTER in a big white wedding dress and veil dancing in the middle of a sunny garden party, strings of paper lanterns, long tables of food and a small band playing.
@@ -97,5 +99,9 @@ the office door slowly closes in her face.|Seen from the dark office, a heavy wo
 The man who once wanted nothing to do with his family's criminal empire|THE YOUNG SOLDIER standing on a sunny path at a fork in the road, turning his back on a gigantic dark mansion with thunderclouds above it.
 has become its most ruthless leader.|THE YOUNGEST SON sitting on a high dark throne made of leather chairs and black cars, rows of men in hats standing below him in the mist.
 And that is how Michael Corleone|THE YOUNGEST SON in a black tuxedo in front of a tall mirror, fixing one red rose to his lapel, an old portrait of THE OLD BOSS on the wall beside him.
-becomes the Godfather.|THE YOUNGEST SON sitting in a big leather chair in a very dark office, half of his face in shadow, one hand raised and a red rose on his lapel, a long line of people waiting at the door.'''
+becomes the Godfather.|THE YOUNGEST SON sitting in a big leather chair in a very dark office, half of his face in shadow, one hand raised and a red rose on his lapel, a long line of people waiting at the door.
+If you want the explanation|THE GUY sitting in an old empty cinema with a bucket of popcorn, turning around in his seat towards the viewer with a friendly curious smile, the light of the projector behind him.
+of godfather Movie part 2,~PART 2|THE GUY proudly holding up a big round metal film reel can with a paper label that reads "PART 2", a red rose lying on top of it, a dark office with window blinds behind him.
+then follow~FOLLOW|THE GUY pointing with both hands at one giant rounded red button on a wall that reads "FOLLOW", a big smile on his face, warm light around the button.
+and I'll make it|THE GUY working happily at a wooden desk at night, drawing film scenes on many sheets of paper, a warm desk lamp, a film projector and a cup of coffee beside him.'''
 build("godfather_explained","The Godfather Movie Explained",R,C,T,r"Godfather|Vito|Corleone|Michael|Sonny|Connie|\bKay\b|Carlo|Barzini|Tessio|Sollozzo|Apollonia|stick")

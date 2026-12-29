@@ -106,4 +106,4 @@ Dialogue: 1,0:00:25.94,0:00:26.20,Cap,,0,0,0,,{\pos(540,960)}getting
 Dialogue: 1,0:00:26.20,0:00:27.05,Cap,,0,0,0,,{\pos(540,960)}25%
 Dialogue: 1,0:00:27.05,0:00:27.34,Cap,,0,0,0,,{\pos(540,960)}less
 Dialogue: 1,0:00:27.34,0:00:27.82,Cap,,0,0,0,,{\pos(540,960)}pizza
-Dialogue: 0,0:00:00.00,0:00:28.82,Title,,0,0,0,,{\pos(540,392)\fs66}THE {\c&H00066EFB}PIZZA{\c&H00FFFFFF} TRICK
+Dialogue: 0,0:00:00.00,0:00:28.82,Title,,0,0,0,,{\pos(540,392)\fs66}6 + 6 {\c&H00066EFB}≠{\c&H00FFFFFF} 12

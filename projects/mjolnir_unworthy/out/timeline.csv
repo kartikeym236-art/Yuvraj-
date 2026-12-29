@@ -1,0 +1,37 @@
+scene,start,end,duration,line,image
+1,0.0,1.235,1.235,"At the end of Doomsday,",g01_1.png
+2,1.235,4.315,3.08,"when Steve Rogers calls Mjolnir, it doesn't respond.",g01_2.png
+3,4.315,7.055,2.74,So does that mean Steve has become unworthy?,g01_3.png
+4,7.055,8.555,1.5,"Well, it's complicated.",g01_4.png
+5,8.555,9.625,1.07,When Doom tells Steve,g02_1.png
+6,9.625,11.845,2.22,that he had already gotten his last dance,g02_2.png
+7,11.845,13.595,1.75,"and that because of his selfish act,",g02_3.png
+8,13.595,14.885,1.29,"Doom's world ended,",g02_4.png
+9,14.885,16.765,1.88,Steve initially doesn't accept it.,g03_1.png
+10,16.765,18.905,2.14,"But by the end, somewhere or other,",g03_2.png
+11,18.905,21.945,3.04,he starts believing that maybe Doom is telling the truth.,g03_3.png
+12,21.945,23.785,1.84,Is there any proof of this? No.,g03_4.png
+13,23.785,25.705,1.92,"But Steve still feels guilty,",g04_1.png
+14,25.705,28.405,2.7,"and because of that, he accepts that he's unworthy.",g04_2.png
+15,28.405,29.825,1.42,Mjolnir's biggest catch is,g04_3.png
+16,29.825,31.025,1.2,that it judges worthiness,g04_4.png
+17,31.025,33.975,2.95,on the basis of how big a sacrifice a person can make,g05_1.png
+18,33.975,35.045,1.07,"and how good they are,",g05_2.png
+19,35.045,38.405,3.36,whereas judging unworthiness has a very different criterion.,g05_3.png
+20,38.405,41.165,2.76,If a worthy person realizes that they made a mistake,g05_4.png
+21,41.165,42.845,1.68,"and starts believing they're unworthy,",g06_1.png
+22,42.845,44.565,1.72,Mjolnir will stop responding.,g06_2.png
+23,44.565,46.815,2.25,"And yes, if you're thinking this could also happen",g06_3.png
+24,46.815,48.415,1.6,"because Thor died, no.",g06_4.png
+25,48.415,51.095,2.68,Mjolnir was created long before Thor was born;,g07_1.png
+26,51.095,53.185,2.09,"in Thor: Ragnarok, Hela wields it.",g07_2.png
+27,53.185,55.925,2.74,"And if you're thinking that if Mjolnir isn't connected to Thor,",g07_3.png
+28,55.925,57.435,1.51,then how did Steve Rogers,g07_4.png
+29,57.435,59.735,2.3,or Jane Foster get Thor's lightning powers—,g08_1.png
+30,59.735,61.715,1.98,that's because of Mjolnir's enchantment:,g08_2.png
+31,61.715,64.535,2.82,"""Whosoever holds this hammer, if he be worthy,",g08_3.png
+32,64.535,66.525,1.99,"shall possess the power of Thor.""",g08_4.png
+33,66.525,68.925,2.4,"So if any worthy person lifts Mjolnir,",g09_1.png
+34,68.925,70.915,1.99,they automatically get Thor's power.,g09_2.png
+35,70.915,72.505,1.59,"That's Mjolnir's own power,",g09_3.png
+36,72.505,74.384989,1.88,not something it's borrowing from Thor.,g09_4.png

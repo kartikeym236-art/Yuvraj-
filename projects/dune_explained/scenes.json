@@ -384,15 +384,19 @@
   "image": "g24_4.png"
  },
  {
-  "line": "If you want the explanation of Dune part 2,",
+  "line": "If you want the explanation",
   "image": "g25_1.png"
  },
  {
-  "line": "then like and follow Things Explained",
+  "line": "of Dune part {2|two},",
   "image": "g25_2.png"
  },
  {
-  "line": "And I'll make it.",
+  "line": "then like and follow Things Explained",
   "image": "g25_3.png"
+ },
+ {
+  "line": "And I'll make it.",
+  "image": "g25_4.png"
  }
 ]

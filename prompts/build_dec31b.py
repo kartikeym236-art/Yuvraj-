@@ -125,5 +125,12 @@ So if the man who killed Thor|THE MASKED KING standing over a short square hamme
 says "I am Iron Man" tomorrow,|THE GREY ARMOUR standing at a podium full of microphones in front of a crowd of reporters, camera flashes everywhere, one hand on the light on his chest.
 are you going to clap|THE GUY standing in a cheering cinema crowd and clapping with both hands high above his head, a huge smile, confetti in the air.
 —or curse him out?|THE GUY standing on his cinema seat and throwing his popcorn at the screen with an angry red face, one arm raised, kernels flying everywhere.'''
+CTA=" If you want the explanation of your favourite movie, just follow Things Explained and comment the movie and I'll make it."
+RC='''
+If you want the explanation|THE GUY sitting in a dark cinema seat with popcorn on his lap and leaning towards the viewer with a friendly smile, the bright beam of the projector behind him.
+of your favourite movie,|THE GUY standing in front of a huge wall of blank colourful film posters in a cinema lobby, spreading both arms wide, a film reel under one arm.
+just follow Things Explained~FOLLOW|THE GUY pointing with both hands at a giant shiny red button on a wall that reads "FOLLOW", small bright lines bursting out around it.
+and comment the movie and I'll make it.|THE GUY at a wooden desk at night drawing a film scene with a pencil, his phone beside him with many empty speech bubbles floating up out of it, a warm lamp shining.'''
+T1+=CTA; T2+=CTA; R1+=RC; R2+=RC
 build("spiderman_alive","Is Spider-Man alive?",R1,C,T1,BAN)
 build("infamous_ironman","Infamous Iron Man",R2,C,T2,BAN)

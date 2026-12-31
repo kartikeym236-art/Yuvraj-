@@ -1,0 +1,61 @@
+scene,start,end,duration,line,image
+1,0.0,1.475,1.475,Who actually runs India?,g01_1.png
+2,1.475,3.295,1.82,And what do these people actually do?,g01_2.png
+3,3.295,4.995,1.7,Let's look at each seat one by one.,g01_3.png
+4,4.995,7.815,2.82,"At the very top sits the President, Droupadi Murmu.",g01_4.png
+5,7.815,10.905,3.09,She is the supreme commander of all three armed forces.,g02_1.png
+6,10.905,12.685,1.78,"No matter what law Parliament passes,",g02_2.png
+7,12.685,15.245,2.56,it doesn't become a law until the President signs it.,g02_3.png
+8,15.245,18.625,3.38,"After her comes the Vice President, C. P. Radhakrishnan.",g02_4.png
+9,18.625,19.995,1.37,"He runs the Rajya Sabha,",g03_1.png
+10,19.995,23.365,3.37,"and if the presidential seat is vacant, he takes on that role too.",g03_2.png
+11,23.365,25.575,2.21,"And then the Prime Minister, Narendra Modi.",g03_3.png
+12,25.575,26.945,1.37,"The President is the head of state,",g03_4.png
+13,26.945,29.665,2.72,but the government is actually run by the Prime Minister.,g04_1.png
+14,29.665,32.425,2.76,The biggest decisions of the country are made in his cabinet.,g04_2.png
+15,32.425,34.715,2.29,"Lok Sabha Speaker, Om Birla.",g04_3.png
+16,34.715,37.655,2.94,"Among more than {500|five hundred} MPs, who speaks when",g04_4.png
+17,37.655,40.675,3.02,and who gets removed from the House is decided by the Speaker.,g05_1.png
+18,40.675,43.015,2.34,"And Chief Justice, Surya Kant.",g05_2.png
+19,43.015,44.805,1.79,The head of the country's highest court.,g05_3.png
+20,44.805,47.975,3.17,Even a law made by Parliament can be struck down by the Supreme Court,g05_4.png
+21,47.975,49.775,1.8,if it goes against the Constitution.,g06_1.png
+22,49.775,51.285,1.51,Now for the major ministries.,g06_2.png
+23,51.285,53.745,2.46,"Defense Minister, Rajnath Singh.",g06_3.png
+24,53.745,56.495,2.75,He oversees the military budget and arms purchases.,g06_4.png
+25,56.495,58.175,1.68,"Home Minister, Amit Shah.",g07_1.png
+26,58.175,61.275,3.1,Internal security of the country is his responsibility.,g07_2.png
+27,61.275,63.625,2.35,"Finance Minister, Nirmala Sitharaman.",g07_3.png
+28,63.625,65.995,2.37,She decides the country's budget and taxes.,g07_4.png
+29,65.995,68.625,2.63,"External Affairs Minister, S. Jaishankar.",g08_1.png
+30,68.625,71.105,2.48,He manages India's relations with other countries.,g08_2.png
+31,71.105,74.025,2.92,"Agriculture Minister, Shivraj Singh Chouhan.",g08_3.png
+32,74.025,75.505,1.48,He runs schemes for farmers.,g08_4.png
+33,75.505,78.145,2.64,"Road Transport Minister, Nitin Gadkari.",g09_1.png
+34,78.145,80.315,2.17,He gets the country's national highways built.,g09_2.png
+35,80.315,82.555,2.24,"Education Minister, Pralhad Joshi.",g09_3.png
+36,82.555,86.875,4.32,Rules for schooling and exams like NEET and JEE fall under his ministry.,g09_4.png
+37,86.875,88.565,1.69,"Now, the shield of the country.",g10_1.png
+38,88.565,91.755,3.19,"CDS, General N. S. Raja Subramani.",g10_2.png
+39,91.755,94.105,2.35,He keeps all three armed forces tied together.,g10_3.png
+40,94.105,96.155,2.05,"Army Chief, General Dheeraj Seth.",g10_4.png
+41,96.155,97.705,1.55,He protects the country on land.,g11_1.png
+42,97.705,100.115,2.41,"Navy Chief, Admiral Krishna Swaminathan.",g11_2.png
+43,100.115,101.665,1.55,He protects the country at sea.,g11_3.png
+44,101.665,104.505,2.84,"Air Force Chief, Air Chief Marshal Ashutosh Dixit.",g11_4.png
+45,104.505,106.175,1.67,He protects the country in the skies.,g12_1.png
+46,106.175,108.775,2.6,"National Security Advisor, Ajit Doval.",g12_2.png
+47,108.775,112.095,3.32,He gives every major security recommendation to the Prime Minister.,g12_3.png
+48,112.095,114.895,2.8,And now the people on whom the entire system rests.,g12_4.png
+49,114.895,117.485,2.59,"Chief Election Commissioner, Gyanesh Kumar.",g13_1.png
+50,117.485,120.505,3.02,The country's major elections are conducted under his supervision.,g13_2.png
+51,120.505,122.875,2.37,"CAG, K. Sanjay Murthy.",g13_3.png
+52,122.875,124.675,1.8,He audits accounts of government spending.,g13_4.png
+53,124.675,127.105,2.43,"RBI Governor, Sanjay Malhotra.",g14_1.png
+54,127.105,128.995,1.89,"He heads the committee that sets the repo rate,",g14_2.png
+55,128.995,131.585,2.59,which causes your EMI to rise or fall.,g14_3.png
+56,131.585,134.695,3.11,"UPSC Chairman, Dr. Ajay Kumar.",g14_4.png
+57,134.695,138.485,3.79,Officers like IAS and IPS are selected through exams under him.,g15_1.png
+58,138.485,140.515,2.03,"ISRO Chief, V. Narayanan.",g15_2.png
+59,140.515,143.635,3.12,Missions like Chandrayaan and Gaganyaan are his team's work.,g15_3.png
+60,143.635,147.154989,3.52,"If you want to become dangerously educated while scrolling, the follow things explained",g15_4.png

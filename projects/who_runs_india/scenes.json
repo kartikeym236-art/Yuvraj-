@@ -60,7 +60,7 @@
   "image": "g04_3.png"
  },
  {
-  "line": "Among more than 500 MPs, who speaks when",
+  "line": "Among more than {500|five hundred} MPs, who speaks when",
   "image": "g04_4.png"
  },
  {

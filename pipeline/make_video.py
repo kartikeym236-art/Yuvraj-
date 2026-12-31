@@ -552,7 +552,7 @@ def render(rows, clean_dir, voice, music, ass, speed, dur, out, name, music_from
         else:
             m0, fade_out = 0.0, 2.5
         fc += (f"[2:a]atrim={m0:.2f}:{m0 + dur:.2f},asetpts=PTS-STARTPTS,{music_level()},"
-               f"afade=t=in:d=1,afade=t=out:st={max(dur-fade_out, 0):.2f}:d={fade_out},"
+               f"afade=t=in:d={os.environ.get('MUSIC_FADE_IN', '1')},afade=t=out:st={max(dur-fade_out, 0):.2f}:d={fade_out},"
                # duration=longest: with "first", amix stops when the voice signals EOF and drops the
                # ~3 s loudnorm still has buffered (the narration's last words). Music is trimmed to dur anyway.
                f"aresample=48000[bg];[vo][bg]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.89[a]")
@@ -641,6 +641,7 @@ def main():
     else: os.environ.pop("CAP_LOWER", None)
     os.environ["MUSIC_GAIN"] = str(settings.get("music_gain", ""))  # fixed dB change instead of loudnorm: keeps a track's build-up
     os.environ["MUSIC_LUFS"] = str(settings.get("music_lufs", -33))  # per-video music loudness (default -33 LUFS)
+    os.environ["MUSIC_FADE_IN"] = str(settings.get("music_fade_in", 1))  # seconds; small value for a track that starts on its beat
     os.environ["CAP_COLOR"] = "&H00FFFFFF" if settings.get("caption_color") == "white" else "&H001BE0FF"
     os.environ["CAP_STROKE"] = str(settings.get("caption_stroke", 1 if LONGFORM or settings.get("captions") != "yellow" else 0.55))  # outline width multiplier
     ass = build_ass(title, script, al, speed, dur, out, settings.get("captions", "classic"), settings.get("font"), settings.get("caption_position"))

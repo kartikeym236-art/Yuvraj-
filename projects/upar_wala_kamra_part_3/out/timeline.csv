@@ -1,0 +1,65 @@
+scene,start,end,duration,line,image
+1,0.0,3.86,3.86,{राहुल|hxraahul} {के|hxke} {फोन|hxfon} {पर|hxpar} {आई|hxaaii} {तस्वीर|hxtasviir} {देखकर|hxdekakar} {पूरा|hxpuuraa} {परिवार|hxparivaar} {डर|hxdar} {गया|hxgayaa}।,01.png
+2,3.86,7.93,4.07,{अब|hxab} {राहुल|hxraahul} {को|hxko} {समझ|hxsamaj} {आ|hxaa} {गया|hxgayaa} {था|hxtaa} {कि|hxki} {इस|hxis} {घर|hxgar} {में|hxmen} {कुछ|hxkuch} {बहुत|hxbahut} {गलत|hxgalat} {हो|hxho} {रहा|hxrahaa} {है|hxhai}।,02.png
+3,7.93,10.08,2.15,{लेकिन|hxlekin} {उसने|hxusane} {डरकर|hxdarakar} {भागने|hxbaagane} {के|hxke} {बजाय|hxbajaay},03.png
+4,10.08,12.37,2.29,{सच्चाई|hxsachchaaii} {सामने|hxsaamane} {लाने|hxlaane} {का|hxkaa} {फैसला|hxfaisalaa} {किया|hxkiyaa}।,04.png
+5,12.37,14.58,2.21,{उसने|hxusane} {अपनी|hxapanii} {पत्नी|hxpatnii} {नेहा|hxnehaa} {को|hxko} {सब|hxsab} {बताया|hxbataayaa},05.png
+6,14.58,17.19,2.61,"{और|hxaur} {कहा|hxkahaa}, {""अब|hxab} {हम|hxham} {इस|hxis} {डर|hxdar} {का|hxkaa} {सामना|hxsaamanaa} {करेंगे|hxkarenge}।",06.png
+7,17.19,20.61,3.42,"{लेकिन|hxlekin} {कोई|hxkoii} {भी|hxbii} {कदम|hxkadam} {बिना|hxbinaa} {सोचे-समझे|hxsoche hxsamaje} {नहीं|hxnahiin} {उठाएँगे|hxutaaenge}।""",07.png
+8,20.61,24.78,4.17,{राहुल|hxraahul} {ने|hxne} {उस|hxus} {अनजान|hxanajaan} {नंबर|hxnambar} {से|hxse} {आए|hxaae} {मैसेज|hxmaisej} {की|hxkii} {जानकारी|hxjaanakaarii} {पुलिस|hxpulis} {को|hxko} {दी|hxdii}।,08.png
+9,24.78,29.18,4.4,{पुलिस|hxpulis} {ने|hxne} {भी|hxbii} {घर|hxgar} {के|hxke} {पुराने|hxpuraane} {रिकॉर्ड|hxrikaurd} {और|hxaur} {दस्तावेज|hxdastaavej} {देखने|hxdekane} {का|hxkaa} {फैसला|hxfaisalaa} {किया|hxkiyaa}।,09.png
+10,29.18,30.62,1.44,{जाँच|hxjaanch} {के|hxke} {दौरान|hxdauraan} {पता|hxpataa} {चला|hxchalaa},10.png
+11,30.62,35.91,5.29,{कि|hxki} {इस|hxis} {मकान|hxmakaan} {का|hxkaa} {मालिक|hxmaalik} {कई|hxkaii} {सालों|hxsaalon} {से|hxse} {किराएदारों|hxkiraaedaaron} {के|hxke} {साथ|hxsaat} {धोखाधड़ी|hxdokaadarii} {कर|hxkar} {रहा|hxrahaa} {था|hxtaa}।,11.png
+12,35.91,39.13,3.22,{वह|hxvah} {मकान|hxmakaan} {की|hxkii} {मरम्मत|hxmarammat} {के|hxke} {नाम|hxnaam} {पर|hxpar} {लोगों|hxlogon} {से|hxse} {पैसे|hxpaise} {लेता|hxletaa},12.png
+13,39.13,43.0,3.87,{और|hxaur} {फिर|hxfir} {उन्हें|hxunhen} {डराकर|hxdaraakar} {घर|hxgar} {खाली|hxkaalii} {करने|hxkarane} {पर|hxpar} {मजबूर|hxmajabuur} {कर|hxkar} {देता|hxdetaa} {था|hxtaa}।,13.png
+14,43.0,46.55,3.55,{लेकिन|hxlekin} {सवाल|hxsavaal} {यह|hxyah} {था|hxtaa} {कि|hxki} {पुराने|hxpuraane} {परिवार|hxparivaar} {का|hxkaa} {क्या|hxkyaa} {हुआ|hxhuaa} {था|hxtaa}?,14.png
+15,46.55,49.3,2.75,{पुलिस|hxpulis} {को|hxko} {राहुल|hxraahul} {की|hxkii} {मिली|hxmilii} {डायरी|hxdaayarii} {और|hxaur} {रिकॉर्डर|hxrikaurdar} {से|hxse},15.png
+16,49.3,50.72,1.42,{कुछ|hxkuch} {अहम|hxaham} {सुराग|hxsuraag} {मिले|hxmile}।,16.png
+17,50.72,53.59,2.87,{जाँच|hxjaanch} {में|hxmen} {पता|hxpataa} {चला|hxchalaa} {कि|hxki} {मोहन|hxmohan} {नाम|hxnaam} {का|hxkaa} {व्यक्ति|hxvyakti},17.png
+18,53.59,57.56,3.97,{इस|hxis} {मकान|hxmakaan} {के|hxke} {असली|hxasalii} {मालिकाना|hxmaalikaanaa} {हक|hxhak} {को|hxko} {लेकर|hxlekar} {सवाल|hxsavaal} {उठा|hxutaa} {रहा|hxrahaa} {था|hxtaa}।,18.png
+19,57.56,60.27,2.71,{उसने|hxusane} {कुछ|hxkuch} {ऐसे|hxaise} {दस्तावेज|hxdastaavej} {इकट्ठा|hxikattaa} {किए|hxkie} {थे|hxte},19.png
+20,60.27,63.23,2.96,{जिनसे|hxjinase} {मकान|hxmakaan} {मालिक|hxmaalik} {की|hxkii} {धोखाधड़ी|hxdokaadarii} {सामने|hxsaamane} {आ|hxaa} {सकती|hxsakatii} {थी|hxtii}।,20.png
+21,63.23,67.22,3.99,{इसी|hxisii} {वजह|hxvajah} {से|hxse} {उसे|hxuse} {और|hxaur} {उसके|hxusake} {परिवार|hxparivaar} {को|hxko} {परेशान|hxpareshaan} {किया|hxkiyaa} {गया|hxgayaa} {था|hxtaa}।,21.png
+22,67.22,70.1,2.88,{पुलिस|hxpulis} {ने|hxne} {मकान|hxmakaan} {मालिक|hxmaalik} {को|hxko} {पूछताछ|hxpuuchataach} {के|hxke} {लिए|hxlie} {बुलाया|hxbulaayaa}।,22.png
+23,70.1,72.52,2.42,"{शुरुआत|hxshuruaat} {में|hxmen} {उसने|hxusane} {सब|hxsab} {कुछ|hxkuch} {झूठ|hxjuut} {बताया|hxbataayaa},",23.png
+24,72.52,76.48,3.96,"{लेकिन|hxlekin} {जब|hxjab} {उसके|hxusake} {सामने|hxsaamane} {पुराने|hxpuraane} {दस्तावेज|hxdastaavej} {और|hxaur} {रिकॉर्डिंग|hxrikaurding} {रखी|hxrakii} {गई|hxgaii},",24.png
+25,76.48,77.65,1.17,{तो|hxto} {वह|hxvah} {घबरा|hxgabaraa} {गया|hxgayaa}।,25.png
+26,77.65,80.47,2.82,{आखिरकार|hxaakirakaar} {उसने|hxusane} {अपना|hxapanaa} {जुर्म|hxjurm} {स्वीकार|hxsviikaar} {कर|hxkar} {लिया|hxliyaa}।,26.png
+27,80.47,84.0,3.53,{उसने|hxusane} {बताया|hxbataayaa} {कि|hxki} {घर|hxgar} {में|hxmen} {रात|hxraat} {के|hxke} {समय|hxsamay} {आवाजें|hxaavaajen} {निकालने|hxnikaalane},27.png
+28,84.0,88.42,4.42,"{और|hxaur} {डरावने|hxdaraavane} {संदेश|hxsandesh} {भेजने|hxbejane} {के|hxke} {लिए|hxlie} {उसने|hxusane} {कुछ|hxkuch} {लोगों|hxlogon} {की|hxkii} {मदद|hxmadad} {ली|hxlii} {थी|hxtii},",28.png
+29,88.42,91.05,2.63,{ताकि|hxtaaki} {किराएदार|hxkiraaedaar} {डरकर|hxdarakar} {घर|hxgar} {छोड़|hxchor} {दें|hxden}।,29.png
+30,91.05,93.01,1.96,{लेकिन|hxlekin} {उस|hxus} {छोटी|hxchotii} {बच्ची|hxbachchii} {का|hxkaa} {क्या|hxkyaa}?,30.png
+31,93.01,95.21,2.2,{जिसे|hxjise} {परी|hxparii} {बार-बार|hxbaar hxbaar} {देख|hxdek} {रही|hxrahii} {थी|hxtii}?,31.png
+32,95.21,98.51,3.3,{कुछ|hxkuch} {दिनों|hxdinon} {बाद|hxbaad} {पुलिस|hxpulis} {को|hxko} {पुराने|hxpuraane} {परिवार|hxparivaar} {का|hxkaa} {पता|hxpataa} {मिला|hxmilaa}।,32.png
+33,98.51,99.78,1.27,{वे|hxve} {लोग|hxlog} {सुरक्षित|hxsurakshit} {थे|hxte},33.png
+34,99.78,101.76,1.98,{और|hxaur} {दूसरे|hxduusare} {शहर|hxshahar} {में|hxmen} {रह|hxrah} {रहे|hxrahe} {थे|hxte}।,34.png
+35,101.76,104.35,2.59,{परी|hxparii} {को|hxko} {उस|hxus} {छोटी|hxchotii} {बच्ची|hxbachchii} {से|hxse} {मिलवाया|hxmilavaayaa} {गया|hxgayaa}।,35.png
+36,104.35,107.66,3.31,"{बच्ची|hxbachchii} {ने|hxne} {परी|hxparii} {से|hxse} {कहा|hxkahaa}, {""मैं|hxmain} {तुम्हें|hxtumhen} {डराना|hxdaraanaa} {नहीं|hxnahiin} {चाहती|hxchaahatii} {थी|hxtii}।",36.png
+37,107.66,110.94,3.28,{मैं|hxmain} {बस|hxbas} {चाहती|hxchaahatii} {थी|hxtii} {कि|hxki} {कोई|hxkoii} {मेरी|hxmerii} {पुरानी|hxpuraanii} {चीजें|hxchiijen} {ढूँढे|hxduunde},37.png
+38,110.94,112.8,1.86,{और|hxaur} {मेरे|hxmere} {पापा|hxpaapaa} {की|hxkii} {डायरी|hxdaayarii} {पढ़े|hxpare}।,38.png
+39,112.8,114.05,1.25,"{उसमें|hxusamen} {सबूत|hxsabuut} {थे|hxte}।""",39.png
+40,114.05,115.74,1.69,"{परी|hxparii} {मुस्कुराई|hxmuskuraaii} {और|hxaur} {बोली|hxbolii},",40.png
+41,115.74,117.65,1.91,"{""तुम्हें|hxtumhen} {अब|hxab} {डरने|hxdarane} {की|hxkii} {जरूरत|hxjaruurat} {नहीं|hxnahiin} {है|hxhai}।",41.png
+42,117.65,118.72,1.07,"{सब|hxsab} {ठीक|hxtiik} {हो|hxho} {गया|hxgayaa}।""",42.png
+43,118.72,122.32,3.6,{कुछ|hxkuch} {दिनों|hxdinon} {बाद|hxbaad} {राहुल|hxraahul} {और|hxaur} {नेहा|hxnehaa} {ने|hxne} {वह|hxvah} {घर|hxgar} {छोड़|hxchor} {दिया|hxdiyaa}।,43.png
+44,122.32,125.09,2.77,{जाते|hxjaate} {समय|hxsamay} {परी|hxparii} {ने|hxne} {एक|hxek} {बार|hxbaar} {पीछे|hxpiiche} {मुड़कर|hxmurakar},44.png
+45,125.09,127.07,1.98,{उस|hxus} {घर|hxgar} {की|hxkii} {खिड़की|hxkirakii} {की|hxkii} {तरफ|hxtaraf} {देखा|hxdekaa}।,45.png
+46,127.07,129.53,2.46,{उसे|hxuse} {लगा|hxlagaa} {जैसे|hxjaise} {वही|hxvahii} {छोटी|hxchotii} {लड़की|hxlarakii},46.png
+47,129.53,132.79,3.26,{खिड़की|hxkirakii} {से|hxse} {हाथ|hxhaat} {हिलाकर|hxhilaakar} {उसे|hxuse} {अलविदा|hxalavidaa} {कह|hxkah} {रही|hxrahii} {हो|hxho}।,47.png
+48,132.79,134.23,1.44,{परी|hxparii} {ने|hxne} {भी|hxbii} {हाथ|hxhaat} {हिलाया|hxhilaayaa},48.png
+49,134.23,135.62,1.39,{और|hxaur} {कार|hxkaar} {में|hxmen} {बैठ|hxbait} {गई|hxgaii}।,49.png
+50,135.62,137.41,1.79,"{राहुल|hxraahul} {ने|hxne} {मुस्कुराते|hxmuskuraate} {हुए|hxhue} {कहा|hxkahaa},",50.png
+51,137.41,140.82,3.41,"{""बेटा|hxbetaa}, {जिंदगी|hxjindagii} {में|hxmen} {हर|hxhar} {अजीब|hxajiib} {चीज|hxchiij} {भूत|hxbuut} {नहीं|hxnahiin} {होती|hxhotii}।",51.png
+52,140.82,145.28,4.46,"{कभी-कभी|hxkabii hxkabii} {उसके|hxusake} {पीछे|hxpiiche} {किसी|hxkisii} {इंसान|hxinsaan} {की|hxkii} {बुरी|hxburii} {नीयत|hxniiyat} {छिपी|hxchipii} {होती|hxhotii} {है|hxhai}।""",52.png
+53,145.28,146.15,0.87,"{नेहा|hxnehaa} {ने|hxne} {कहा|hxkahaa},",53.png
+54,146.15,148.21,2.06,"{""और|hxaur} {सबसे|hxsabase} {जरूरी|hxjaruurii} {बात|hxbaat} {यह|hxyah} {है|hxhai}",54.png
+55,148.21,152.06,3.85,"{कि|hxki} {डर|hxdar} {के|hxke} {कारण|hxkaaran} {हमें|hxhamen} {सच्चाई|hxsachchaaii} {से|hxse} {मुँह|hxmunh} {नहीं|hxnahiin} {मोड़ना|hxmoranaa} {चाहिए|hxchaahie}।""",55.png
+56,152.06,156.08,4.02,{कहानी|hxkahaanii} {से|hxse} {सीख|hxsiik}: {किसी|hxkisii} {भी|hxbii} {अनजान|hxanajaan} {जगह|hxjagah} {पर|hxpar} {रहने|hxrahane} {से|hxse} {पहले|hxpahale},56.png
+57,156.08,158.81,2.73,{उसकी|hxusakii} {पूरी|hxpuurii} {जानकारी|hxjaanakaarii} {जरूर|hxjaruur} {लेनी|hxlenii} {चाहिए|hxchaahie}।,57.png
+58,158.81,162.37,3.56,{किसी|hxkisii} {के|hxke} {डराने|hxdaraane} {या|hxyaa} {धमकाने|hxdamakaane} {पर|hxpar} {चुप|hxchup} {नहीं|hxnahiin} {रहना|hxrahanaa} {चाहिए|hxchaahie}।,58.png
+59,162.37,167.69,5.32,{सही|hxsahii} {समय|hxsamay} {पर|hxpar} {परिवार|hxparivaar} {का|hxkaa} {साथ|hxsaat} {और|hxaur} {समझदारी|hxsamajadaarii} {सबसे|hxsabase} {बड़ी|hxbarii} {ताकत|hxtaakat} {होती|hxhotii} {है|hxhai}।,59.png
+60,167.69,168.63,0.94,{लेकिन|hxlekin} {दोस्तों|hxdoston}...,60.png
+61,168.63,173.18,4.55,"{क्या|hxkyaa} {आपने|hxaapane} {कभी|hxkabii} {किसी|hxkisii} {ऐसे|hxaise} {घर|hxgar} {के|hxke} {बारे|hxbaare} {में|hxmen} {सुना|hxsunaa} {है|hxhai}, {जहाँ|hxjahaan} {लोग|hxlog} {रहने|hxrahane} {तो|hxto} {जाते|hxjaate} {हैं|hxhain},",61.png
+62,173.18,176.37,3.19,{लेकिन|hxlekin} {कुछ|hxkuch} {दिनों|hxdinon} {बाद|hxbaad} {बिना|hxbinaa} {बताए|hxbataae} {घर|hxgar} {छोड़|hxchor} {देते|hxdete} {हैं|hxhain}?,62.png
+63,176.37,177.66,1.29,{अपनी|hxapanii} {राय|hxraay} {कमेंट|hxkament} {में|hxmen},63.png
+64,177.66,178.700023,1.04,{जरूर|hxjaruur} {बताइए|hxbataaie}।,64.png

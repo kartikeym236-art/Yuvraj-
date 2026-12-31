@@ -4,7 +4,7 @@
   "image": "g01_1.png"
  },
  {
-  "line": "that scientists thought could never be broken\u2014",
+  "line": "that scientists thought could never be broken,",
   "image": "g01_2.png"
  },
  {
@@ -20,7 +20,7 @@
   "image": "g02_1.png"
  },
  {
-  "line": "It's called EAST\u2014",
+  "line": "It's called EAST,",
   "image": "g02_2.png"
  },
  {
@@ -28,15 +28,15 @@
   "image": "g02_3.png"
  },
  {
-  "line": "It heats plasma to over 100 million degrees,",
+  "line": "It heats plasma to over {100|one hundred} million degrees,",
   "image": "g02_4.png"
  },
  {
-  "line": "which is 10 times hotter than the core of our actual Sun.",
+  "line": "which is {10|ten} times hotter than the core of our actual Sun.",
   "image": "g03_1.png"
  },
  {
-  "line": "For decades, there has been a rule in fusion physics",
+  "line": "For decades, there's been a rule in fusion physics",
   "image": "g03_2.png"
  },
  {
@@ -64,7 +64,7 @@
   "image": "g04_4.png"
  },
  {
-  "line": "They claim they've pushed past this limit by 1.3 to 1.65 times.",
+  "line": "They claim they've pushed past this limit by {1.3|one point three} to {1.65|one point six five} times.",
   "image": "g05_1.png"
  },
  {
@@ -80,7 +80,7 @@
   "image": "g05_4.png"
  },
  {
-  "line": "Doubling the fuel in fusion means energy increases fourfold\u2014quadrupling.",
+  "line": "Doubling the fuel in fusion means energy increases fourfold, quadrupling.",
   "image": "g06_1.png"
  },
  {
@@ -104,7 +104,7 @@
   "image": "g07_2.png"
  },
  {
-  "line": "As for what happens next, I'll be the first to tell you as soon as any update comes out\u2014",
+  "line": "As for what happens next, I'll be the first to tell you as soon as any update comes out,",
   "image": "g07_3.png"
  },
  {

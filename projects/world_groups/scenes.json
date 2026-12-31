@@ -4,7 +4,7 @@
   "image": "g01_1.png"
  },
  {
-  "line": "Sometimes the G20, sometimes BRICS\u2014",
+  "line": "Sometimes the {G20|g twenty}, sometimes BRICS,",
   "image": "g01_2.png"
  },
  {
@@ -16,7 +16,7 @@
   "image": "g01_4.png"
  },
  {
-  "line": "Look, after World War II,",
+  "line": "Look, after World War {II|two},",
   "image": "g02_1.png"
  },
  {
@@ -48,7 +48,7 @@
   "image": "g03_4.png"
  },
  {
-  "line": "After the war, Russia\u2014then the Soviet Union\u2014",
+  "line": "After the war, Russia, then the Soviet Union,",
   "image": "g04_1.png"
  },
  {
@@ -68,7 +68,7 @@
   "image": "g05_1.png"
  },
  {
-  "line": "Then in the 1970s, oil prices suddenly quadrupled,",
+  "line": "Then in the {1970s|nineteen seventies}, oil prices suddenly quadrupled,",
   "image": "g05_2.png"
  },
  {
@@ -76,11 +76,11 @@
   "image": "g05_3.png"
  },
  {
-  "line": "So seven wealthy nations\u2014America, Britain, Germany, Japan, and others\u2014",
+  "line": "So seven wealthy nations, America, Britain, Germany, Japan, and others,",
   "image": "g05_4.png"
  },
  {
-  "line": "came together to form the G7",
+  "line": "came together to form the {G7|g seven}",
   "image": "g06_1.png"
  },
  {
@@ -96,7 +96,7 @@
   "image": "g06_4.png"
  },
  {
-  "line": "So they were brought in too, forming the G20.",
+  "line": "So they were brought in too, forming the {G20|g twenty}.",
   "image": "g07_1.png"
  },
  {
@@ -144,7 +144,7 @@
   "image": "g09_4.png"
  },
  {
-  "line": "What do you think\u2014going forward,",
+  "line": "What do you think, going forward,",
   "image": "g10_1.png"
  },
  {

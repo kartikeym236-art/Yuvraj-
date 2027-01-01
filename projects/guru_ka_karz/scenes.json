@@ -1,0 +1,578 @@
+[
+ {
+  "line": "{गुरु|hxguru} {का|hxkaa} {कर्ज|hxkarj}",
+  "image": "001.png"
+ },
+ {
+  "line": "{एक|hxek} {शिक्षक|hxshikshak} {और|hxaur} {उसके|hxusake} {गरीब|hxgariib} {विद्यार्थी|hxvidyaartii} {की|hxkii} {भावुक|hxbaavuk} {कहानी|hxkahaanii}",
+  "image": "002.png"
+ },
+ {
+  "line": "{एक|hxek} {छोटे|hxchote} {से|hxse} {गाँव|hxgaanv} {में|hxmen} {मोहन|hxmohan} {नाम|hxnaam} {का|hxkaa} {एक|hxek} {गरीब|hxgariib} {बच्चा|hxbachchaa} {रहता|hxrahataa} {था|hxtaa}।",
+  "image": "003.png"
+ },
+ {
+  "line": "{उसके|hxusake} {पिता|hxpitaa} {मजदूरी|hxmajaduurii} {करते|hxkarate} {थे|hxte}",
+  "image": "004.png"
+ },
+ {
+  "line": "{और|hxaur} {माँ|hxmaan} {लोगों|hxlogon} {के|hxke} {घरों|hxgaron} {में|hxmen} {काम|hxkaam} {करती|hxkaratii} {थी|hxtii}।",
+  "image": "005.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {पढ़ने|hxparane} {में|hxmen} {बहुत|hxbahut} {होशियार|hxhoshiyaar} {था|hxtaa}।",
+  "image": "006.png"
+ },
+ {
+  "line": "{उसे|hxuse} {किताबों|hxkitaabon} {से|hxse} {इतना|hxitanaa} {प्यार|hxpyaar} {था|hxtaa}",
+  "image": "007.png"
+ },
+ {
+  "line": "{कि|hxki} {वह|hxvah} {रास्ते|hxraaste} {में|hxmen} {पड़े|hxpare} {पुराने|hxpuraane} {अखबार|hxakabaar} {तक|hxtak} {उठा|hxutaa} {लाता|hxlaataa}",
+  "image": "008.png"
+ },
+ {
+  "line": "{और|hxaur} {उन्हें|hxunhen} {पढ़ने|hxparane} {लगता|hxlagataa}।",
+  "image": "009.png"
+ },
+ {
+  "line": "{लेकिन|hxlekin} {गरीबी|hxgariibii} {इतनी|hxitanii} {थी|hxtii}",
+  "image": "010.png"
+ },
+ {
+  "line": "{कि|hxki} {उसके|hxusake} {माता-पिता|hxmaataa hxpitaa} {के|hxke} {पास|hxpaas} {स्कूल|hxskuul} {की|hxkii} {फीस|hxfiis} {भरने|hxbarane} {तक|hxtak} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {थे|hxte}।",
+  "image": "011.png"
+ },
+ {
+  "line": "{एक|hxek} {दिन|hxdin} {मोहन|hxmohan} {स्कूल|hxskuul} {के|hxke} {बाहर|hxbaahar} {खड़ा|hxkaraa} {होकर|hxhokar} {बच्चों|hxbachchon} {को|hxko} {पढ़ते|hxparate} {हुए|hxhue} {देख|hxdek} {रहा|hxrahaa} {था|hxtaa}।",
+  "image": "012.png"
+ },
+ {
+  "line": "{तभी|hxtabii} {स्कूल|hxskuul} {की|hxkii} {एक|hxek} {अध्यापिका|hxadyaapikaa}, {जिसका|hxjisakaa} {नाम|hxnaam} {मीरा|hxmiiraa} {था|hxtaa}, {ने|hxne} {उसे|hxuse} {देखा|hxdekaa}।",
+  "image": "013.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {पूछा|hxpuuchaa}, {\"बेटा|hxbetaa}, {तुम|hxtum} {रोज|hxroj} {स्कूल|hxskuul} {के|hxke} {बाहर|hxbaahar} {क्यों|hxkyon} {खड़े|hxkare} {रहते|hxrahate} {हो|hxho}?\"",
+  "image": "014.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"मैडम|hxmaidam}, {मुझे|hxmuje} {भी|hxbii} {पढ़ना|hxparanaa} {है|hxhai}।",
+  "image": "015.png"
+ },
+ {
+  "line": "{लेकिन|hxlekin} {मेरे|hxmere} {पास|hxpaas} {फीस|hxfiis} {भरने|hxbarane} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {हैं|hxhain}।\"",
+  "image": "016.png"
+ },
+ {
+  "line": "{मैडम|hxmaidam} {ने|hxne} {पूछा|hxpuuchaa}, {\"तो|hxto} {तुम|hxtum} {स्कूल|hxskuul} {क्यों|hxkyon} {नहीं|hxnahiin} {आते|hxaate}?\"",
+  "image": "017.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"माँ|hxmaan} {कहती|hxkahatii} {है|hxhai} {कि|hxki} {पहले|hxpahale} {घर|hxgar} {का|hxkaa} {पेट|hxpet} {भरना|hxbaranaa} {जरूरी|hxjaruurii} {है|hxhai},",
+  "image": "018.png"
+ },
+ {
+  "line": "{पढ़ाई|hxparaaii} {बाद|hxbaad} {में|hxmen} {होगी|hxhogii}।\"",
+  "image": "019.png"
+ },
+ {
+  "line": "{यह|hxyah} {सुनकर|hxsunakar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {आँखें|hxaanken} {भर|hxbar} {आईं|hxaaiin}।",
+  "image": "020.png"
+ },
+ {
+  "line": "{उन्होंने|hxunhonne} {मोहन|hxmohan} {से|hxse} {कुछ|hxkuch} {सवाल|hxsavaal} {पूछे|hxpuuche}।",
+  "image": "021.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {ने|hxne} {सभी|hxsabii} {सवालों|hxsavaalon} {के|hxke} {जवाब|hxjavaab} {इतनी|hxitanii} {आसानी|hxaasaanii} {से|hxse} {दे|hxde} {दिए|hxdie}",
+  "image": "022.png"
+ },
+ {
+  "line": "{कि|hxki} {मैडम|hxmaidam} {हैरान|hxhairaan} {रह|hxrah} {गईं|hxgaiin}।",
+  "image": "023.png"
+ },
+ {
+  "line": "{उन्हें|hxunhen} {समझ|hxsamaj} {आ|hxaa} {गया|hxgayaa} {कि|hxki} {इस|hxis} {बच्चे|hxbachche} {में|hxmen} {कुछ|hxkuch} {कर|hxkar} {दिखाने|hxdikaane} {का|hxkaa} {हुनर|hxhunar} {है|hxhai}।",
+  "image": "024.png"
+ },
+ {
+  "line": "{अगले|hxagale} {ही|hxhii} {दिन|hxdin} {मीरा|hxmiiraa} {मैडम|hxmaidam} {मोहन|hxmohan} {के|hxke} {घर|hxgar} {पहुँचीं|hxpahunchiin}।",
+  "image": "025.png"
+ },
+ {
+  "line": "{उन्होंने|hxunhonne} {उसके|hxusake} {माता-पिता|hxmaataa hxpitaa} {से|hxse} {कहा|hxkahaa}",
+  "image": "026.png"
+ },
+ {
+  "line": "{कि|hxki} {मोहन|hxmohan} {की|hxkii} {पढ़ाई|hxparaaii} {का|hxkaa} {पूरा|hxpuuraa} {खर्च|hxkarch} {वह|hxvah} {खुद|hxkud} {उठाएँगी|hxutaaengii}।",
+  "image": "027.png"
+ },
+ {
+  "line": "{धीरे-धीरे|hxdiire hxdiire} {मोहन|hxmohan} {स्कूल|hxskuul} {जाने|hxjaane} {लगा|hxlagaa}।",
+  "image": "028.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {उसे|hxuse} {अपने|hxapane} {बेटे|hxbete} {की|hxkii} {तरह|hxtarah} {मानती|hxmaanatii} {थीं|hxtiin}।",
+  "image": "029.png"
+ },
+ {
+  "line": "{उसकी|hxusakii} {किताबें|hxkitaaben}, {फीस|hxfiis} {और|hxaur} {पढ़ाई|hxparaaii} {का|hxkaa} {हर|hxhar} {खर्च|hxkarch} {उठाती|hxutaatii} {थीं|hxtiin}।",
+  "image": "030.png"
+ },
+ {
+  "line": "{कुछ|hxkuch} {साल|hxsaal} {बाद|hxbaad} {मोहन|hxmohan} {ने|hxne} {दसवीं|hxdasaviin} {की|hxkii} {परीक्षा|hxpariikshaa} {में|hxmen}",
+  "image": "031.png"
+ },
+ {
+  "line": "{पूरे|hxpuure} {जिले|hxjile} {में|hxmen} {पहला|hxpahalaa} {स्थान|hxstaan} {हासिल|hxhaasil} {किया|hxkiyaa}।",
+  "image": "032.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {खुशी|hxkushii} {का|hxkaa} {ठिकाना|hxtikaanaa} {नहीं|hxnahiin} {था|hxtaa}।",
+  "image": "033.png"
+ },
+ {
+  "line": "{एक|hxek} {दिन|hxdin} {उन्होंने|hxunhonne} {मोहन|hxmohan} {से|hxse} {कहा|hxkahaa}, {\"बेटा|hxbetaa}, {तुम्हें|hxtumhen} {सिर्फ|hxsirf} {अपने|hxapane} {गाँव|hxgaanv} {तक|hxtak} {सीमित|hxsiimit} {नहीं|hxnahiin} {रहना|hxrahanaa} {है|hxhai}।",
+  "image": "034.png"
+ },
+ {
+  "line": "{तुम्हें|hxtumhen} {दिल्ली|hxdillii} {जाकर|hxjaakar} {पढ़ना|hxparanaa} {होगा|hxhogaa}।\"",
+  "image": "035.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"लेकिन|hxlekin} {मैडम|hxmaidam}, {मैं|hxmain} {आपको|hxaapako} {छोड़कर|hxchorakar} {कैसे|hxkaise} {जाऊँगा|hxjaauungaa}?\"",
+  "image": "036.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {कहा|hxkahaa}, {\"जो|hxjo} {गुरु|hxguru} {अपने|hxapane} {शिष्य|hxshishy} {को|hxko} {आगे|hxaage} {बढ़ते|hxbarate} {हुए|hxhue} {नहीं|hxnahiin} {देख|hxdek} {सकता|hxsakataa}, {वह|hxvah} {गुरु|hxguru} {कैसा|hxkaisaa}?",
+  "image": "037.png"
+ },
+ {
+  "line": "{तुम्हारा|hxtumhaaraa} {सपना|hxsapanaa} {ही|hxhii} {मेरी|hxmerii} {सबसे|hxsabase} {बड़ी|hxbarii} {खुशी|hxkushii} {है|hxhai}।\"",
+  "image": "038.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {उसे|hxuse} {दिल्ली|hxdillii} {भेजने|hxbejane} {का|hxkaa} {इंतजाम|hxintajaam} {किया|hxkiyaa}।",
+  "image": "039.png"
+ },
+ {
+  "line": "{जाते|hxjaate} {समय|hxsamay} {मोहन|hxmohan} {ने|hxne} {उनके|hxunake} {पैर|hxpair} {छुए|hxchue}",
+  "image": "040.png"
+ },
+ {
+  "line": "{और|hxaur} {कहा|hxkahaa}, {\"मैडम|hxmaidam}, {एक|hxek} {दिन|hxdin} {मैं|hxmain} {इतना|hxitanaa} {बड़ा|hxbaraa} {इंसान|hxinsaan} {बनूँगा|hxbanuungaa}",
+  "image": "041.png"
+ },
+ {
+  "line": "{कि|hxki} {आपको|hxaapako} {मुझ|hxmuj} {पर|hxpar} {गर्व|hxgarv} {होगा|hxhogaa}।\"",
+  "image": "042.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {उसके|hxusake} {सिर|hxsir} {पर|hxpar} {हाथ|hxhaat} {रखकर|hxrakakar} {कहा|hxkahaa}, {\"मुझे|hxmuje} {तुम|hxtum} {पर|hxpar} {आज|hxaaj} {भी|hxbii} {गर्व|hxgarv} {है|hxhai} {बेटा|hxbetaa}।\"",
+  "image": "043.png"
+ },
+ {
+  "line": "{और|hxaur} {मोहन|hxmohan} {दिल्ली|hxdillii} {चला|hxchalaa} {गया|hxgayaa}।",
+  "image": "044.png"
+ },
+ {
+  "line": "{समय|hxsamay} {बीतता|hxbiitataa} {गया|hxgayaa}।",
+  "image": "045.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {ने|hxne} {दिन-रात|hxdin hxraat} {मेहनत|hxmehanat} {की|hxkii}",
+  "image": "046.png"
+ },
+ {
+  "line": "{और|hxaur} {अपनी|hxapanii} {पढ़ाई|hxparaaii} {पूरी|hxpuurii} {की|hxkii}।",
+  "image": "047.png"
+ },
+ {
+  "line": "{कई|hxkaii} {सालों|hxsaalon} {के|hxke} {संघर्ष|hxsangarsh} {के|hxke} {बाद|hxbaad}",
+  "image": "048.png"
+ },
+ {
+  "line": "{उसका|hxusakaa} {चयन|hxchayan} {पुलिस|hxpulis} {विभाग|hxvibaag} {में|hxmen} {हो|hxho} {गया|hxgayaa}",
+  "image": "049.png"
+ },
+ {
+  "line": "{और|hxaur} {वह|hxvah} {एक|hxek} {ईमानदार|hxiimaanadaar} {पुलिस|hxpulis} {इंस्पेक्टर|hxinspektar} {बन|hxban} {गया|hxgayaa}।",
+  "image": "050.png"
+ },
+ {
+  "line": "{लेकिन|hxlekin} {उसने|hxusane} {कभी|hxkabii} {अपनी|hxapanii} {पुरानी|hxpuraanii} {जिंदगी|hxjindagii}",
+  "image": "051.png"
+ },
+ {
+  "line": "{और|hxaur} {अपनी|hxapanii} {गुरु|hxguru} {मीरा|hxmiiraa} {मैडम|hxmaidam} {को|hxko} {नहीं|hxnahiin} {भुलाया|hxbulaayaa}।",
+  "image": "052.png"
+ },
+ {
+  "line": "{उधर|hxudar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {भी|hxbii} {अब|hxab} {बूढ़ी|hxbuurii} {हो|hxho} {चुकी|hxchukii} {थीं|hxtiin}।",
+  "image": "053.png"
+ },
+ {
+  "line": "{उन्होंने|hxunhonne} {अपनी|hxapanii} {पूरी|hxpuurii} {जिंदगी|hxjindagii} {बच्चों|hxbachchon} {को|hxko} {पढ़ाने|hxparaane} {में|hxmen} {लगा|hxlagaa} {दी|hxdii} {थी|hxtii}।",
+  "image": "054.png"
+ },
+ {
+  "line": "{एक|hxek} {दिन|hxdin} {उनके|hxunake} {स्कूल|hxskuul} {में|hxmen} {एक|hxek} {बड़ी|hxbarii} {समस्या|hxsamasyaa} {आ|hxaa} {गई|hxgaii}।",
+  "image": "055.png"
+ },
+ {
+  "line": "{गाँव|hxgaanv} {के|hxke} {कुछ|hxkuch} {दबंग|hxdabang} {लोग|hxlog} {स्कूल|hxskuul} {की|hxkii} {जमीन|hxjamiin} {पर|hxpar} {कब्जा|hxkabjaa} {करना|hxkaranaa} {चाहते|hxchaahate} {थे|hxte}।",
+  "image": "056.png"
+ },
+ {
+  "line": "{उन्होंने|hxunhonne} {स्कूल|hxskuul} {के|hxke} {कागजात|hxkaagajaat} {भी|hxbii} {बदलवा|hxbadalavaa} {दिए|hxdie} {थे|hxte}।",
+  "image": "057.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {कई|hxkaii} {जगह|hxjagah} {शिकायत|hxshikaayat} {की|hxkii},",
+  "image": "058.png"
+ },
+ {
+  "line": "{लेकिन|hxlekin} {कोई|hxkoii} {उनकी|hxunakii} {सुनने|hxsunane} {को|hxko} {तैयार|hxtaiyaar} {नहीं|hxnahiin} {था|hxtaa}।",
+  "image": "059.png"
+ },
+ {
+  "line": "{एक|hxek} {दिन|hxdin} {उन|hxun} {लोगों|hxlogon} {ने|hxne} {स्कूल|hxskuul} {आकर|hxaakar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {को|hxko} {धमकी|hxdamakii} {दी|hxdii}।",
+  "image": "060.png"
+ },
+ {
+  "line": "{दबंग|hxdabang} {बोला|hxbolaa}, {\"मैडम|hxmaidam} {जी|hxjii}, {बहुत|hxbahut} {हो|hxho} {गई|hxgaii} {आपकी|hxaapakii} {जिद|hxjid}।",
+  "image": "061.png"
+ },
+ {
+  "line": "{यह|hxyah} {स्कूल|hxskuul} {अब|hxab} {बंद|hxband} {होगा|hxhogaa}।",
+  "image": "062.png"
+ },
+ {
+  "line": "{आप|hxaap} {अपना|hxapanaa} {सामान|hxsaamaan} {समेट|hxsamet} {लीजिए|hxliijie}।\"",
+  "image": "063.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {कहा|hxkahaa}, {\"यह|hxyah} {सिर्फ|hxsirf} {जमीन|hxjamiin} {नहीं|hxnahiin} {है|hxhai}।",
+  "image": "064.png"
+ },
+ {
+  "line": "{यह|hxyah} {उन|hxun} {गरीब|hxgariib} {बच्चों|hxbachchon} {का|hxkaa} {भविष्य|hxbavishy} {है|hxhai},",
+  "image": "065.png"
+ },
+ {
+  "line": "{जिनके|hxjinake} {पास|hxpaas} {पढ़ने|hxparane} {के|hxke} {लिए|hxlie} {कोई|hxkoii} {दूसरा|hxduusaraa} {सहारा|hxsahaaraa} {नहीं|hxnahiin} {है|hxhai}।\"",
+  "image": "066.png"
+ },
+ {
+  "line": "{लेकिन|hxlekin} {दबंगों|hxdabangon} {ने|hxne} {उनकी|hxunakii} {एक|hxek} {न|hxna} {सुनी|hxsunii}।",
+  "image": "067.png"
+ },
+ {
+  "line": "{आखिरकार|hxaakirakaar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {पुलिस|hxpulis} {स्टेशन|hxsteshan} {पहुँचीं|hxpahunchiin}।",
+  "image": "068.png"
+ },
+ {
+  "line": "{वहाँ|hxvahaan} {एक|hxek} {नए|hxnae} {इंस्पेक्टर|hxinspektar} {की|hxkii} {पोस्टिंग|hxposting} {हुई|hxhuii} {थी|hxtii}।",
+  "image": "069.png"
+ },
+ {
+  "line": "{उन्होंने|hxunhonne} {अपनी|hxapanii} {शिकायत|hxshikaayat} {दर्ज|hxdarj} {करवाई|hxkaravaaii}।",
+  "image": "070.png"
+ },
+ {
+  "line": "{इंस्पेक्टर|hxinspektar} {ने|hxne} {बड़े|hxbare} {सम्मान|hxsammaan} {से|hxse} {कहा|hxkahaa}, {\"आप|hxaap} {चिंता|hxchintaa} {मत|hxmat} {कीजिए|hxkiijie} {मैडम|hxmaidam}।",
+  "image": "071.png"
+ },
+ {
+  "line": "{आपकी|hxaapakii} {शिकायत|hxshikaayat} {पर|hxpar} {पूरी|hxpuurii} {कार्रवाई|hxkaarravaaii} {होगी|hxhogii}।\"",
+  "image": "072.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {धन्यवाद|hxdanyavaad} {कहा|hxkahaa} {और|hxaur} {वापस|hxvaapas} {जाने|hxjaane} {लगीं|hxlagiin}।",
+  "image": "073.png"
+ },
+ {
+  "line": "{लेकिन|hxlekin} {इंस्पेक्टर|hxinspektar} {कुछ|hxkuch} {देर|hxder} {तक|hxtak} {उन्हें|hxunhen} {देखता|hxdekataa} {रहा|hxrahaa}।",
+  "image": "074.png"
+ },
+ {
+  "line": "{उसे|hxuse} {लगा|hxlagaa} {जैसे|hxjaise} {वह|hxvah} {इस|hxis} {चेहरे|hxchehare} {को|hxko} {कहीं|hxkahiin} {पहले|hxpahale} {देख|hxdek} {चुका|hxchukaa} {है|hxhai}।",
+  "image": "075.png"
+ },
+ {
+  "line": "{अगले|hxagale} {दिन|hxdin} {इंस्पेक्टर|hxinspektar} {खुद|hxkud} {स्कूल|hxskuul} {पहुँचा|hxpahunchaa}।",
+  "image": "076.png"
+ },
+ {
+  "line": "{उसने|hxusane} {देखा|hxdekaa} {कि|hxki} {मीरा|hxmiiraa} {मैडम|hxmaidam} {बच्चों|hxbachchon} {को|hxko} {पढ़ा|hxparaa} {रही|hxrahii} {थीं|hxtiin}।",
+  "image": "077.png"
+ },
+ {
+  "line": "{वह|hxvah} {चुपचाप|hxchupachaap} {क्लास|hxklaas} {के|hxke} {बाहर|hxbaahar} {खड़ा|hxkaraa} {होकर|hxhokar} {उन्हें|hxunhen} {देखने|hxdekane} {लगा|hxlagaa}।",
+  "image": "078.png"
+ },
+ {
+  "line": "{क्लास|hxklaas} {खत्म|hxkatm} {होने|hxhone} {के|hxke} {बाद|hxbaad} {उसने|hxusane} {मैडम|hxmaidam} {से|hxse} {कहा|hxkahaa}, {\"मैडम|hxmaidam}, {आप|hxaap} {मुझे|hxmuje} {पहचानती|hxpahachaanatii} {हैं|hxhain}?\"",
+  "image": "079.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {\"बेटा|hxbetaa}, {माफ|hxmaaf} {करना|hxkaranaa}। {अब|hxab} {उम्र|hxumr} {हो|hxho} {गई|hxgaii} {है|hxhai}।",
+  "image": "080.png"
+ },
+ {
+  "line": "{बहुत|hxbahut} {सारे|hxsaare} {बच्चों|hxbachchon} {को|hxko} {पढ़ाया|hxparaayaa} {है|hxhai}।",
+  "image": "081.png"
+ },
+ {
+  "line": "{तुम्हें|hxtumhen} {पहचान|hxpahachaan} {नहीं|hxnahiin} {पा|hxpaa} {रही|hxrahii}।\"",
+  "image": "082.png"
+ },
+ {
+  "line": "{इंस्पेक्टर|hxinspektar} {हल्का|hxhalkaa} {सा|hxsaa} {मुस्कुराया|hxmuskuraayaa}।",
+  "image": "083.png"
+ },
+ {
+  "line": "{उसने|hxusane} {अपनी|hxapanii} {वर्दी|hxvardii} {की|hxkii} {बाँह|hxbaanh} {ऊपर|hxuupar} {की|hxkii}।",
+  "image": "084.png"
+ },
+ {
+  "line": "{उसके|hxusake} {हाथ|hxhaat} {पर|hxpar} {एक|hxek} {पुराना|hxpuraanaa} {निशान|hxnishaan} {था|hxtaa}।",
+  "image": "085.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {नजर|hxnajar} {जैसे|hxjaise} {ही|hxhii} {उस|hxus} {निशान|hxnishaan} {पर|hxpar} {पड़ी|hxparii}, {वह|hxvah} {कुछ|hxkuch} {पल|hxpal} {के|hxke} {लिए|hxlie} {चुप|hxchup} {हो|hxho} {गईं|hxgaiin}।",
+  "image": "086.png"
+ },
+ {
+  "line": "{उनकी|hxunakii} {आँखों|hxaankon} {में|hxmen} {आँसू|hxaansuu} {आ|hxaa} {गए|hxgae}।",
+  "image": "087.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {\"यह|hxyah} {निशान|hxnishaan}...!\"",
+  "image": "088.png"
+ },
+ {
+  "line": "{इंस्पेक्टर|hxinspektar} {ने|hxne} {कहा|hxkahaa}, {\"जी|hxjii} {मैडम|hxmaidam}। {याद|hxyaad} {आया|hxaayaa} {आपको|hxaapako}?\"",
+  "image": "089.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {\"तुम|hxtum}... {तुम|hxtum} {मोहन|hxmohan} {हो|hxho}?\"",
+  "image": "090.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {ने|hxne} {उनके|hxunake} {पैर|hxpair} {छू|hxchuu} {लिए|hxlie}।",
+  "image": "091.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"जी|hxjii} {मैडम|hxmaidam}। {आपका|hxaapakaa} {वही|hxvahii} {मोहन|hxmohan},",
+  "image": "092.png"
+ },
+ {
+  "line": "{जिसे|hxjise} {कभी|hxkabii} {स्कूल|hxskuul} {की|hxkii} {फीस|hxfiis} {भरने|hxbarane} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {थे|hxte}।\"",
+  "image": "093.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {आँखों|hxaankon} {से|hxse} {आँसू|hxaansuu} {बहने|hxbahane} {लगे|hxlage}।",
+  "image": "094.png"
+ },
+ {
+  "line": "{उन्होंने|hxunhonne} {मोहन|hxmohan} {को|hxko} {गले|hxgale} {लगा|hxlagaa} {लिया|hxliyaa}।",
+  "image": "095.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {\"बेटा|hxbetaa}, {तुमने|hxtumane} {मुझे|hxmuje} {पहले|hxpahale} {क्यों|hxkyon} {नहीं|hxnahiin} {बताया|hxbataayaa} {कि|hxki} {तुम|hxtum} {वही|hxvahii} {मोहन|hxmohan} {हो|hxho}?",
+  "image": "096.png"
+ },
+ {
+  "line": "{मैं|hxmain} {तो|hxto} {तुम्हें|hxtumhen} {पहचान|hxpahachaan} {भी|hxbii} {नहीं|hxnahiin} {पाई|hxpaaii}।\"",
+  "image": "097.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"मैडम|hxmaidam}, {मैं|hxmain} {चाहता|hxchaahataa} {था|hxtaa} {कि|hxki} {आप|hxaap} {मुझे|hxmuje} {मेरी|hxmerii} {वर्दी|hxvardii} {से|hxse} {नहीं|hxnahiin},",
+  "image": "098.png"
+ },
+ {
+  "line": "{बल्कि|hxbalki} {मेरे|hxmere} {काम|hxkaam} {से|hxse} {पहचानें|hxpahachaanen}।\"",
+  "image": "099.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {\"लेकिन|hxlekin} {बेटा|hxbetaa}, {आज|hxaaj} {तुम|hxtum} {यहाँ|hxyahaan} {तक|hxtak} {पहुँचे|hxpahunche} {कैसे|hxkaise}?",
+  "image": "100.png"
+ },
+ {
+  "line": "{तुम्हें|hxtumhen} {याद|hxyaad} {है|hxhai} {न|hxna}, {तुम्हारी|hxtumhaarii} {पढ़ाई|hxparaaii} {के|hxke} {लिए|hxlie} {मैंने|hxmainne} {कितने|hxkitane} {सपने|hxsapane} {देखे|hxdeke} {थे|hxte}?\"",
+  "image": "101.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"मैडम|hxmaidam}, {मुझे|hxmuje} {सब|hxsab} {याद|hxyaad} {है|hxhai}। {दिल्ली|hxdillii} {की|hxkii} {वो|hxvo} {ट्रेन|hxtren},",
+  "image": "102.png"
+ },
+ {
+  "line": "{आपके|hxaapake} {दिए|hxdie} {हुए|hxhue} {पैसे|hxpaise}, {वो|hxvo} {किताबें|hxkitaaben}",
+  "image": "103.png"
+ },
+ {
+  "line": "{और|hxaur} {जाते|hxjaate} {वक्त|hxvakt} {आपके|hxaapake} {कहे|hxkahe} {हुए|hxhue} {शब्द|hxshabd}... {मैं|hxmain} {कुछ|hxkuch} {नहीं|hxnahiin} {भूला|hxbuulaa}।\"",
+  "image": "104.png"
+ },
+ {
+  "line": "{फिर|hxfir} {मोहन|hxmohan} {ने|hxne} {स्कूल|hxskuul} {के|hxke} {कागजात|hxkaagajaat} {निकलवाए|hxnikalavaae}",
+  "image": "105.png"
+ },
+ {
+  "line": "{और|hxaur} {पूरी|hxpuurii} {जाँच|hxjaanch} {करवाई|hxkaravaaii}।",
+  "image": "106.png"
+ },
+ {
+  "line": "{दबंगों|hxdabangon} {द्वारा|hxdvaaraa} {किए|hxkie} {गए|hxgae} {फर्जीवाड़े|hxfarjiivaare} {का|hxkaa} {पर्दाफाश|hxpardaafaash} {हुआ|hxhuaa}",
+  "image": "107.png"
+ },
+ {
+  "line": "{और|hxaur} {स्कूल|hxskuul} {की|hxkii} {जमीन|hxjamiin} {वापस|hxvaapas} {दिलवा|hxdilavaa} {दी|hxdii} {गई|hxgaii}।",
+  "image": "108.png"
+ },
+ {
+  "line": "{लेकिन|hxlekin} {कहानी|hxkahaanii} {यहीं|hxyahiin} {खत्म|hxkatm} {नहीं|hxnahiin} {हुई|hxhuii}।",
+  "image": "109.png"
+ },
+ {
+  "line": "{कुछ|hxkuch} {दिनों|hxdinon} {बाद|hxbaad} {मोहन|hxmohan} {फिर|hxfir} {स्कूल|hxskuul} {आया|hxaayaa}।",
+  "image": "110.png"
+ },
+ {
+  "line": "{इस|hxis} {बार|hxbaar} {उसके|hxusake} {हाथ|hxhaat} {में|hxmen} {एक|hxek} {बड़ा|hxbaraa} {सा|hxsaa} {बैग|hxbaig} {था|hxtaa}।",
+  "image": "111.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {पूछा|hxpuuchaa}, {\"बेटा|hxbetaa}, {आज|hxaaj} {फिर|hxfir} {क्या|hxkyaa} {लेकर|hxlekar} {आए|hxaae} {हो|hxho}?\"",
+  "image": "112.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {ने|hxne} {बैग|hxbaig} {खोला|hxkolaa}।",
+  "image": "113.png"
+ },
+ {
+  "line": "{उसमें|hxusamen} {नई|hxnaii} {किताबें|hxkitaaben}, {कॉपियाँ|hxkaupiyaan} {और|hxaur} {स्कूल|hxskuul} {के|hxke} {लिए|hxlie} {जरूरी|hxjaruurii} {सामान|hxsaamaan} {था|hxtaa}।",
+  "image": "114.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"मैडम|hxmaidam}, {आपने|hxaapane} {कभी|hxkabii} {मेरी|hxmerii} {फीस|hxfiis} {भरी|hxbarii} {थी|hxtii} {ताकि|hxtaaki} {मैं|hxmain} {पढ़|hxpar} {सकूँ|hxsakuun}।",
+  "image": "115.png"
+ },
+ {
+  "line": "{आज|hxaaj} {मैं|hxmain} {चाहता|hxchaahataa} {हूँ|hxhuun} {कि|hxki} {इस|hxis} {स्कूल|hxskuul} {में|hxmen} {कोई|hxkoii} {भी|hxbii} {बच्चा|hxbachchaa} {सिर्फ|hxsirf} {गरीबी|hxgariibii} {की|hxkii} {वजह|hxvajah} {से|hxse} {पढ़ाई|hxparaaii} {न|hxna} {छोड़े|hxchore}।\"",
+  "image": "116.png"
+ },
+ {
+  "line": "{फिर|hxfir} {उसने|hxusane} {एक|hxek} {और|hxaur} {बात|hxbaat} {कही|hxkahii}।",
+  "image": "117.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {बोला|hxbolaa}, {\"मैडम|hxmaidam}, {मैंने|hxmainne} {फैसला|hxfaisalaa} {किया|hxkiyaa} {है|hxhai} {कि|hxki} {अपनी|hxapanii} {पहली|hxpahalii} {कमाई|hxkamaaii} {का|hxkaa} {एक|hxek} {हिस्सा|hxhissaa}",
+  "image": "118.png"
+ },
+ {
+  "line": "{इस|hxis} {स्कूल|hxskuul} {के|hxke} {उन|hxun} {बच्चों|hxbachchon} {की|hxkii} {पढ़ाई|hxparaaii} {के|hxke} {लिए|hxlie} {दूँगा|hxduungaa},",
+  "image": "119.png"
+ },
+ {
+  "line": "{जिनके|hxjinake} {पास|hxpaas} {फीस|hxfiis} {भरने|hxbarane} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {हैं|hxhain}।\"",
+  "image": "120.png"
+ },
+ {
+  "line": "{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {भावुक|hxbaavuk} {होकर|hxhokar} {पूछा|hxpuuchaa}, {\"बेटा|hxbetaa}, {आखिर|hxaakir} {तुम|hxtum} {मेरे|hxmere} {लिए|hxlie} {इतना|hxitanaa} {सब|hxsab} {क्यों|hxkyon} {कर|hxkar} {रहे|hxrahe} {हो|hxho}?\"",
+  "image": "121.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {ने|hxne} {उनके|hxunake} {हाथ|hxhaat} {पकड़कर|hxpakarakar} {कहा|hxkahaa}, {\"मैडम|hxmaidam}, {आपने|hxaapane} {मुझे|hxmuje} {सिर्फ|hxsirf} {पढ़ाया|hxparaayaa} {नहीं|hxnahiin} {था|hxtaa}।",
+  "image": "122.png"
+ },
+ {
+  "line": "{आपने|hxaapane} {मुझे|hxmuje} {उस|hxus} {समय|hxsamay} {सपने|hxsapane} {देखना|hxdekanaa} {सिखाया|hxsikaayaa} {था|hxtaa},",
+  "image": "123.png"
+ },
+ {
+  "line": "{जब|hxjab} {मेरी|hxmerii} {अपनी|hxapanii} {आँखों|hxaankon} {में|hxmen} {सपने|hxsapane} {देखने|hxdekane} {की|hxkii} {हिम्मत|hxhimmat} {भी|hxbii} {नहीं|hxnahiin} {थी|hxtii}।",
+  "image": "124.png"
+ },
+ {
+  "line": "{आज|hxaaj} {मैं|hxmain} {जो|hxjo} {कुछ|hxkuch} {भी|hxbii} {हूँ|hxhuun}, {आपकी|hxaapakii} {वजह|hxvajah} {से|hxse} {हूँ|hxhuun}।\"",
+  "image": "125.png"
+ },
+ {
+  "line": "{फिर|hxfir} {मोहन|hxmohan} {ने|hxne} {स्कूल|hxskuul} {के|hxke} {बाहर|hxbaahar} {एक|hxek} {बोर्ड|hxbord} {लगवाया|hxlagavaayaa}, {जिस|hxjis} {पर|hxpar} {लिखा|hxlikaa} {था|hxtaa}—",
+  "image": "126.png"
+ },
+ {
+  "line": "{\"मीरा|hxmiiraa} {शिक्षा|hxshikshaa} {केंद्र|hxkendr}",
+  "image": "127.png"
+ },
+ {
+  "line": "{यहाँ|hxyahaan} {कोई|hxkoii} {भी|hxbii} {बच्चा|hxbachchaa} {गरीबी|hxgariibii} {की|hxkii} {वजह|hxvajah} {से|hxse} {अपने|hxapane} {सपनों|hxsapanon} {से|hxse} {दूर|hxduur} {नहीं|hxnahiin} {रहेगा|hxrahegaa}।\"",
+  "image": "128.png"
+ },
+ {
+  "line": "{बोर्ड|hxbord} {देखकर|hxdekakar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {आँखें|hxaanken} {भर|hxbar} {आईं|hxaaiin}।",
+  "image": "129.png"
+ },
+ {
+  "line": "{उन्होंने|hxunhonne} {मोहन|hxmohan} {के|hxke} {सिर|hxsir} {पर|hxpar} {हाथ|hxhaat} {रखा|hxrakaa} {और|hxaur} {कहा|hxkahaa}, {\"आज|hxaaj} {तुमने|hxtumane} {मेरा|hxmeraa} {कर्ज|hxkarj} {उतार|hxutaar} {दिया|hxdiyaa} {बेटा|hxbetaa}।\"",
+  "image": "130.png"
+ },
+ {
+  "line": "{मोहन|hxmohan} {ने|hxne} {तुरंत|hxturant} {जवाब|hxjavaab} {दिया|hxdiyaa}, {\"नहीं|hxnahiin} {मैडम|hxmaidam}, {गुरु|hxguru} {का|hxkaa} {कर्ज|hxkarj} {कभी|hxkabii} {उतारा|hxutaaraa} {नहीं|hxnahiin} {जाता|hxjaataa}।",
+  "image": "131.png"
+ },
+ {
+  "line": "{बस|hxbas} {उसे|hxuse} {आगे|hxaage} {बढ़ाया|hxbaraayaa} {जाता|hxjaataa} {है|hxhai}।\"",
+  "image": "132.png"
+ },
+ {
+  "line": "{और|hxaur} {उस|hxus} {दिन|hxdin} {मीरा|hxmiiraa} {मैडम|hxmaidam} {को|hxko} {समझ|hxsamaj} {आ|hxaa} {गया|hxgayaa}",
+  "image": "133.png"
+ },
+ {
+  "line": "{कि|hxki} {उनकी|hxunakii} {जिंदगी|hxjindagii} {की|hxkii} {सबसे|hxsabase} {बड़ी|hxbarii} {कमाई|hxkamaaii} {पैसा|hxpaisaa} {नहीं|hxnahiin},",
+  "image": "134.png"
+ },
+ {
+  "line": "{बल्कि|hxbalki} {उनका|hxunakaa} {एक|hxek} {ऐसा|hxaisaa} {विद्यार्थी|hxvidyaartii} {था|hxtaa},",
+  "image": "135.png"
+ },
+ {
+  "line": "{जिसने|hxjisane} {बड़ा|hxbaraa} {होकर|hxhokar} {भी|hxbii} {अपने|hxapane} {गुरु|hxguru} {को|hxko} {नहीं|hxnahiin} {भुलाया|hxbulaayaa}।",
+  "image": "136.png"
+ },
+ {
+  "line": "{कहानी|hxkahaanii} {की|hxkii} {सीख|hxsiik}",
+  "image": "137.png"
+ },
+ {
+  "line": "{एक|hxek} {सच्चा|hxsachchaa} {शिक्षक|hxshikshak} {सिर्फ|hxsirf} {किताबों|hxkitaabon} {का|hxkaa} {ज्ञान|hxjnaan} {नहीं|hxnahiin} {देता|hxdetaa},",
+  "image": "138.png"
+ },
+ {
+  "line": "{बल्कि|hxbalki} {किसी|hxkisii} {गरीब|hxgariib} {बच्चे|hxbachche} {के|hxke} {भीतर|hxbiitar} {छिपे|hxchipe} {सपनों|hxsapanon} {को|hxko} {उड़ान|hxuraan} {देता|hxdetaa} {है|hxhai}।",
+  "image": "139.png"
+ },
+ {
+  "line": "{और|hxaur} {जिस|hxjis} {इंसान|hxinsaan} {को|hxko} {अपने|hxapane} {गुरु|hxguru} {का|hxkaa} {दिया|hxdiyaa} {हुआ|hxhuaa} {साथ|hxsaat} {याद|hxyaad} {रहता|hxrahataa} {है|hxhai},",
+  "image": "140.png"
+ },
+ {
+  "line": "{वह|hxvah} {जिंदगी|hxjindagii} {में|hxmen} {कभी|hxkabii} {सच|hxsach} {में|hxmen} {गरीब|hxgariib} {नहीं|hxnahiin} {होता|hxhotaa}।",
+  "image": "141.png"
+ },
+ {
+  "line": "{अगर|hxagar} {आपकी|hxaapakii} {जिंदगी|hxjindagii} {में|hxmen} {भी|hxbii} {कोई|hxkoii} {ऐसा|hxaisaa} {शिक्षक|hxshikshak} {है|hxhai},",
+  "image": "142.png"
+ },
+ {
+  "line": "{जिसने|hxjisane} {आपको|hxaapako} {आगे|hxaage} {बढ़ने|hxbarane} {का|hxkaa} {रास्ता|hxraastaa} {दिखाया|hxdikaayaa} {है|hxhai},",
+  "image": "143.png"
+ },
+ {
+  "line": "{तो|hxto} {आज|hxaaj} {उन्हें|hxunhen} {दिल|hxdil} {से|hxse} {धन्यवाद|hxdanyavaad} {जरूर|hxjaruur} {कहिए|hxkahie}।",
+  "image": "144.png"
+ }
+]

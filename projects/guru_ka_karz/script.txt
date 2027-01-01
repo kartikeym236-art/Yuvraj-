@@ -1,0 +1,144 @@
+{गुरु|hxguru} {का|hxkaa} {कर्ज|hxkarj}
+{एक|hxek} {शिक्षक|hxshikshak} {और|hxaur} {उसके|hxusake} {गरीब|hxgariib} {विद्यार्थी|hxvidyaartii} {की|hxkii} {भावुक|hxbaavuk} {कहानी|hxkahaanii}
+{एक|hxek} {छोटे|hxchote} {से|hxse} {गाँव|hxgaanv} {में|hxmen} {मोहन|hxmohan} {नाम|hxnaam} {का|hxkaa} {एक|hxek} {गरीब|hxgariib} {बच्चा|hxbachchaa} {रहता|hxrahataa} {था|hxtaa}।
+{उसके|hxusake} {पिता|hxpitaa} {मजदूरी|hxmajaduurii} {करते|hxkarate} {थे|hxte}
+{और|hxaur} {माँ|hxmaan} {लोगों|hxlogon} {के|hxke} {घरों|hxgaron} {में|hxmen} {काम|hxkaam} {करती|hxkaratii} {थी|hxtii}।
+{मोहन|hxmohan} {पढ़ने|hxparane} {में|hxmen} {बहुत|hxbahut} {होशियार|hxhoshiyaar} {था|hxtaa}।
+{उसे|hxuse} {किताबों|hxkitaabon} {से|hxse} {इतना|hxitanaa} {प्यार|hxpyaar} {था|hxtaa}
+{कि|hxki} {वह|hxvah} {रास्ते|hxraaste} {में|hxmen} {पड़े|hxpare} {पुराने|hxpuraane} {अखबार|hxakabaar} {तक|hxtak} {उठा|hxutaa} {लाता|hxlaataa}
+{और|hxaur} {उन्हें|hxunhen} {पढ़ने|hxparane} {लगता|hxlagataa}।
+{लेकिन|hxlekin} {गरीबी|hxgariibii} {इतनी|hxitanii} {थी|hxtii}
+{कि|hxki} {उसके|hxusake} {माता-पिता|hxmaataa hxpitaa} {के|hxke} {पास|hxpaas} {स्कूल|hxskuul} {की|hxkii} {फीस|hxfiis} {भरने|hxbarane} {तक|hxtak} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {थे|hxte}।
+{एक|hxek} {दिन|hxdin} {मोहन|hxmohan} {स्कूल|hxskuul} {के|hxke} {बाहर|hxbaahar} {खड़ा|hxkaraa} {होकर|hxhokar} {बच्चों|hxbachchon} {को|hxko} {पढ़ते|hxparate} {हुए|hxhue} {देख|hxdek} {रहा|hxrahaa} {था|hxtaa}।
+{तभी|hxtabii} {स्कूल|hxskuul} {की|hxkii} {एक|hxek} {अध्यापिका|hxadyaapikaa}, {जिसका|hxjisakaa} {नाम|hxnaam} {मीरा|hxmiiraa} {था|hxtaa}, {ने|hxne} {उसे|hxuse} {देखा|hxdekaa}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {पूछा|hxpuuchaa}, {"बेटा|hxbetaa}, {तुम|hxtum} {रोज|hxroj} {स्कूल|hxskuul} {के|hxke} {बाहर|hxbaahar} {क्यों|hxkyon} {खड़े|hxkare} {रहते|hxrahate} {हो|hxho}?"
+{मोहन|hxmohan} {बोला|hxbolaa}, {"मैडम|hxmaidam}, {मुझे|hxmuje} {भी|hxbii} {पढ़ना|hxparanaa} {है|hxhai}।
+{लेकिन|hxlekin} {मेरे|hxmere} {पास|hxpaas} {फीस|hxfiis} {भरने|hxbarane} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {हैं|hxhain}।"
+{मैडम|hxmaidam} {ने|hxne} {पूछा|hxpuuchaa}, {"तो|hxto} {तुम|hxtum} {स्कूल|hxskuul} {क्यों|hxkyon} {नहीं|hxnahiin} {आते|hxaate}?"
+{मोहन|hxmohan} {बोला|hxbolaa}, {"माँ|hxmaan} {कहती|hxkahatii} {है|hxhai} {कि|hxki} {पहले|hxpahale} {घर|hxgar} {का|hxkaa} {पेट|hxpet} {भरना|hxbaranaa} {जरूरी|hxjaruurii} {है|hxhai},
+{पढ़ाई|hxparaaii} {बाद|hxbaad} {में|hxmen} {होगी|hxhogii}।"
+{यह|hxyah} {सुनकर|hxsunakar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {आँखें|hxaanken} {भर|hxbar} {आईं|hxaaiin}।
+{उन्होंने|hxunhonne} {मोहन|hxmohan} {से|hxse} {कुछ|hxkuch} {सवाल|hxsavaal} {पूछे|hxpuuche}।
+{मोहन|hxmohan} {ने|hxne} {सभी|hxsabii} {सवालों|hxsavaalon} {के|hxke} {जवाब|hxjavaab} {इतनी|hxitanii} {आसानी|hxaasaanii} {से|hxse} {दे|hxde} {दिए|hxdie}
+{कि|hxki} {मैडम|hxmaidam} {हैरान|hxhairaan} {रह|hxrah} {गईं|hxgaiin}।
+{उन्हें|hxunhen} {समझ|hxsamaj} {आ|hxaa} {गया|hxgayaa} {कि|hxki} {इस|hxis} {बच्चे|hxbachche} {में|hxmen} {कुछ|hxkuch} {कर|hxkar} {दिखाने|hxdikaane} {का|hxkaa} {हुनर|hxhunar} {है|hxhai}।
+{अगले|hxagale} {ही|hxhii} {दिन|hxdin} {मीरा|hxmiiraa} {मैडम|hxmaidam} {मोहन|hxmohan} {के|hxke} {घर|hxgar} {पहुँचीं|hxpahunchiin}।
+{उन्होंने|hxunhonne} {उसके|hxusake} {माता-पिता|hxmaataa hxpitaa} {से|hxse} {कहा|hxkahaa}
+{कि|hxki} {मोहन|hxmohan} {की|hxkii} {पढ़ाई|hxparaaii} {का|hxkaa} {पूरा|hxpuuraa} {खर्च|hxkarch} {वह|hxvah} {खुद|hxkud} {उठाएँगी|hxutaaengii}।
+{धीरे-धीरे|hxdiire hxdiire} {मोहन|hxmohan} {स्कूल|hxskuul} {जाने|hxjaane} {लगा|hxlagaa}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {उसे|hxuse} {अपने|hxapane} {बेटे|hxbete} {की|hxkii} {तरह|hxtarah} {मानती|hxmaanatii} {थीं|hxtiin}।
+{उसकी|hxusakii} {किताबें|hxkitaaben}, {फीस|hxfiis} {और|hxaur} {पढ़ाई|hxparaaii} {का|hxkaa} {हर|hxhar} {खर्च|hxkarch} {उठाती|hxutaatii} {थीं|hxtiin}।
+{कुछ|hxkuch} {साल|hxsaal} {बाद|hxbaad} {मोहन|hxmohan} {ने|hxne} {दसवीं|hxdasaviin} {की|hxkii} {परीक्षा|hxpariikshaa} {में|hxmen}
+{पूरे|hxpuure} {जिले|hxjile} {में|hxmen} {पहला|hxpahalaa} {स्थान|hxstaan} {हासिल|hxhaasil} {किया|hxkiyaa}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {खुशी|hxkushii} {का|hxkaa} {ठिकाना|hxtikaanaa} {नहीं|hxnahiin} {था|hxtaa}।
+{एक|hxek} {दिन|hxdin} {उन्होंने|hxunhonne} {मोहन|hxmohan} {से|hxse} {कहा|hxkahaa}, {"बेटा|hxbetaa}, {तुम्हें|hxtumhen} {सिर्फ|hxsirf} {अपने|hxapane} {गाँव|hxgaanv} {तक|hxtak} {सीमित|hxsiimit} {नहीं|hxnahiin} {रहना|hxrahanaa} {है|hxhai}।
+{तुम्हें|hxtumhen} {दिल्ली|hxdillii} {जाकर|hxjaakar} {पढ़ना|hxparanaa} {होगा|hxhogaa}।"
+{मोहन|hxmohan} {बोला|hxbolaa}, {"लेकिन|hxlekin} {मैडम|hxmaidam}, {मैं|hxmain} {आपको|hxaapako} {छोड़कर|hxchorakar} {कैसे|hxkaise} {जाऊँगा|hxjaauungaa}?"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {कहा|hxkahaa}, {"जो|hxjo} {गुरु|hxguru} {अपने|hxapane} {शिष्य|hxshishy} {को|hxko} {आगे|hxaage} {बढ़ते|hxbarate} {हुए|hxhue} {नहीं|hxnahiin} {देख|hxdek} {सकता|hxsakataa}, {वह|hxvah} {गुरु|hxguru} {कैसा|hxkaisaa}?
+{तुम्हारा|hxtumhaaraa} {सपना|hxsapanaa} {ही|hxhii} {मेरी|hxmerii} {सबसे|hxsabase} {बड़ी|hxbarii} {खुशी|hxkushii} {है|hxhai}।"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {उसे|hxuse} {दिल्ली|hxdillii} {भेजने|hxbejane} {का|hxkaa} {इंतजाम|hxintajaam} {किया|hxkiyaa}।
+{जाते|hxjaate} {समय|hxsamay} {मोहन|hxmohan} {ने|hxne} {उनके|hxunake} {पैर|hxpair} {छुए|hxchue}
+{और|hxaur} {कहा|hxkahaa}, {"मैडम|hxmaidam}, {एक|hxek} {दिन|hxdin} {मैं|hxmain} {इतना|hxitanaa} {बड़ा|hxbaraa} {इंसान|hxinsaan} {बनूँगा|hxbanuungaa}
+{कि|hxki} {आपको|hxaapako} {मुझ|hxmuj} {पर|hxpar} {गर्व|hxgarv} {होगा|hxhogaa}।"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {उसके|hxusake} {सिर|hxsir} {पर|hxpar} {हाथ|hxhaat} {रखकर|hxrakakar} {कहा|hxkahaa}, {"मुझे|hxmuje} {तुम|hxtum} {पर|hxpar} {आज|hxaaj} {भी|hxbii} {गर्व|hxgarv} {है|hxhai} {बेटा|hxbetaa}।"
+{और|hxaur} {मोहन|hxmohan} {दिल्ली|hxdillii} {चला|hxchalaa} {गया|hxgayaa}।
+{समय|hxsamay} {बीतता|hxbiitataa} {गया|hxgayaa}।
+{मोहन|hxmohan} {ने|hxne} {दिन-रात|hxdin hxraat} {मेहनत|hxmehanat} {की|hxkii}
+{और|hxaur} {अपनी|hxapanii} {पढ़ाई|hxparaaii} {पूरी|hxpuurii} {की|hxkii}।
+{कई|hxkaii} {सालों|hxsaalon} {के|hxke} {संघर्ष|hxsangarsh} {के|hxke} {बाद|hxbaad}
+{उसका|hxusakaa} {चयन|hxchayan} {पुलिस|hxpulis} {विभाग|hxvibaag} {में|hxmen} {हो|hxho} {गया|hxgayaa}
+{और|hxaur} {वह|hxvah} {एक|hxek} {ईमानदार|hxiimaanadaar} {पुलिस|hxpulis} {इंस्पेक्टर|hxinspektar} {बन|hxban} {गया|hxgayaa}।
+{लेकिन|hxlekin} {उसने|hxusane} {कभी|hxkabii} {अपनी|hxapanii} {पुरानी|hxpuraanii} {जिंदगी|hxjindagii}
+{और|hxaur} {अपनी|hxapanii} {गुरु|hxguru} {मीरा|hxmiiraa} {मैडम|hxmaidam} {को|hxko} {नहीं|hxnahiin} {भुलाया|hxbulaayaa}।
+{उधर|hxudar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {भी|hxbii} {अब|hxab} {बूढ़ी|hxbuurii} {हो|hxho} {चुकी|hxchukii} {थीं|hxtiin}।
+{उन्होंने|hxunhonne} {अपनी|hxapanii} {पूरी|hxpuurii} {जिंदगी|hxjindagii} {बच्चों|hxbachchon} {को|hxko} {पढ़ाने|hxparaane} {में|hxmen} {लगा|hxlagaa} {दी|hxdii} {थी|hxtii}।
+{एक|hxek} {दिन|hxdin} {उनके|hxunake} {स्कूल|hxskuul} {में|hxmen} {एक|hxek} {बड़ी|hxbarii} {समस्या|hxsamasyaa} {आ|hxaa} {गई|hxgaii}।
+{गाँव|hxgaanv} {के|hxke} {कुछ|hxkuch} {दबंग|hxdabang} {लोग|hxlog} {स्कूल|hxskuul} {की|hxkii} {जमीन|hxjamiin} {पर|hxpar} {कब्जा|hxkabjaa} {करना|hxkaranaa} {चाहते|hxchaahate} {थे|hxte}।
+{उन्होंने|hxunhonne} {स्कूल|hxskuul} {के|hxke} {कागजात|hxkaagajaat} {भी|hxbii} {बदलवा|hxbadalavaa} {दिए|hxdie} {थे|hxte}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {कई|hxkaii} {जगह|hxjagah} {शिकायत|hxshikaayat} {की|hxkii},
+{लेकिन|hxlekin} {कोई|hxkoii} {उनकी|hxunakii} {सुनने|hxsunane} {को|hxko} {तैयार|hxtaiyaar} {नहीं|hxnahiin} {था|hxtaa}।
+{एक|hxek} {दिन|hxdin} {उन|hxun} {लोगों|hxlogon} {ने|hxne} {स्कूल|hxskuul} {आकर|hxaakar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {को|hxko} {धमकी|hxdamakii} {दी|hxdii}।
+{दबंग|hxdabang} {बोला|hxbolaa}, {"मैडम|hxmaidam} {जी|hxjii}, {बहुत|hxbahut} {हो|hxho} {गई|hxgaii} {आपकी|hxaapakii} {जिद|hxjid}।
+{यह|hxyah} {स्कूल|hxskuul} {अब|hxab} {बंद|hxband} {होगा|hxhogaa}।
+{आप|hxaap} {अपना|hxapanaa} {सामान|hxsaamaan} {समेट|hxsamet} {लीजिए|hxliijie}।"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {कहा|hxkahaa}, {"यह|hxyah} {सिर्फ|hxsirf} {जमीन|hxjamiin} {नहीं|hxnahiin} {है|hxhai}।
+{यह|hxyah} {उन|hxun} {गरीब|hxgariib} {बच्चों|hxbachchon} {का|hxkaa} {भविष्य|hxbavishy} {है|hxhai},
+{जिनके|hxjinake} {पास|hxpaas} {पढ़ने|hxparane} {के|hxke} {लिए|hxlie} {कोई|hxkoii} {दूसरा|hxduusaraa} {सहारा|hxsahaaraa} {नहीं|hxnahiin} {है|hxhai}।"
+{लेकिन|hxlekin} {दबंगों|hxdabangon} {ने|hxne} {उनकी|hxunakii} {एक|hxek} {न|hxna} {सुनी|hxsunii}।
+{आखिरकार|hxaakirakaar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {पुलिस|hxpulis} {स्टेशन|hxsteshan} {पहुँचीं|hxpahunchiin}।
+{वहाँ|hxvahaan} {एक|hxek} {नए|hxnae} {इंस्पेक्टर|hxinspektar} {की|hxkii} {पोस्टिंग|hxposting} {हुई|hxhuii} {थी|hxtii}।
+{उन्होंने|hxunhonne} {अपनी|hxapanii} {शिकायत|hxshikaayat} {दर्ज|hxdarj} {करवाई|hxkaravaaii}।
+{इंस्पेक्टर|hxinspektar} {ने|hxne} {बड़े|hxbare} {सम्मान|hxsammaan} {से|hxse} {कहा|hxkahaa}, {"आप|hxaap} {चिंता|hxchintaa} {मत|hxmat} {कीजिए|hxkiijie} {मैडम|hxmaidam}।
+{आपकी|hxaapakii} {शिकायत|hxshikaayat} {पर|hxpar} {पूरी|hxpuurii} {कार्रवाई|hxkaarravaaii} {होगी|hxhogii}।"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {धन्यवाद|hxdanyavaad} {कहा|hxkahaa} {और|hxaur} {वापस|hxvaapas} {जाने|hxjaane} {लगीं|hxlagiin}।
+{लेकिन|hxlekin} {इंस्पेक्टर|hxinspektar} {कुछ|hxkuch} {देर|hxder} {तक|hxtak} {उन्हें|hxunhen} {देखता|hxdekataa} {रहा|hxrahaa}।
+{उसे|hxuse} {लगा|hxlagaa} {जैसे|hxjaise} {वह|hxvah} {इस|hxis} {चेहरे|hxchehare} {को|hxko} {कहीं|hxkahiin} {पहले|hxpahale} {देख|hxdek} {चुका|hxchukaa} {है|hxhai}।
+{अगले|hxagale} {दिन|hxdin} {इंस्पेक्टर|hxinspektar} {खुद|hxkud} {स्कूल|hxskuul} {पहुँचा|hxpahunchaa}।
+{उसने|hxusane} {देखा|hxdekaa} {कि|hxki} {मीरा|hxmiiraa} {मैडम|hxmaidam} {बच्चों|hxbachchon} {को|hxko} {पढ़ा|hxparaa} {रही|hxrahii} {थीं|hxtiin}।
+{वह|hxvah} {चुपचाप|hxchupachaap} {क्लास|hxklaas} {के|hxke} {बाहर|hxbaahar} {खड़ा|hxkaraa} {होकर|hxhokar} {उन्हें|hxunhen} {देखने|hxdekane} {लगा|hxlagaa}।
+{क्लास|hxklaas} {खत्म|hxkatm} {होने|hxhone} {के|hxke} {बाद|hxbaad} {उसने|hxusane} {मैडम|hxmaidam} {से|hxse} {कहा|hxkahaa}, {"मैडम|hxmaidam}, {आप|hxaap} {मुझे|hxmuje} {पहचानती|hxpahachaanatii} {हैं|hxhain}?"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {"बेटा|hxbetaa}, {माफ|hxmaaf} {करना|hxkaranaa}। {अब|hxab} {उम्र|hxumr} {हो|hxho} {गई|hxgaii} {है|hxhai}।
+{बहुत|hxbahut} {सारे|hxsaare} {बच्चों|hxbachchon} {को|hxko} {पढ़ाया|hxparaayaa} {है|hxhai}।
+{तुम्हें|hxtumhen} {पहचान|hxpahachaan} {नहीं|hxnahiin} {पा|hxpaa} {रही|hxrahii}।"
+{इंस्पेक्टर|hxinspektar} {हल्का|hxhalkaa} {सा|hxsaa} {मुस्कुराया|hxmuskuraayaa}।
+{उसने|hxusane} {अपनी|hxapanii} {वर्दी|hxvardii} {की|hxkii} {बाँह|hxbaanh} {ऊपर|hxuupar} {की|hxkii}।
+{उसके|hxusake} {हाथ|hxhaat} {पर|hxpar} {एक|hxek} {पुराना|hxpuraanaa} {निशान|hxnishaan} {था|hxtaa}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {नजर|hxnajar} {जैसे|hxjaise} {ही|hxhii} {उस|hxus} {निशान|hxnishaan} {पर|hxpar} {पड़ी|hxparii}, {वह|hxvah} {कुछ|hxkuch} {पल|hxpal} {के|hxke} {लिए|hxlie} {चुप|hxchup} {हो|hxho} {गईं|hxgaiin}।
+{उनकी|hxunakii} {आँखों|hxaankon} {में|hxmen} {आँसू|hxaansuu} {आ|hxaa} {गए|hxgae}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {"यह|hxyah} {निशान|hxnishaan}...!"
+{इंस्पेक्टर|hxinspektar} {ने|hxne} {कहा|hxkahaa}, {"जी|hxjii} {मैडम|hxmaidam}। {याद|hxyaad} {आया|hxaayaa} {आपको|hxaapako}?"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {"तुम|hxtum}... {तुम|hxtum} {मोहन|hxmohan} {हो|hxho}?"
+{मोहन|hxmohan} {ने|hxne} {उनके|hxunake} {पैर|hxpair} {छू|hxchuu} {लिए|hxlie}।
+{मोहन|hxmohan} {बोला|hxbolaa}, {"जी|hxjii} {मैडम|hxmaidam}। {आपका|hxaapakaa} {वही|hxvahii} {मोहन|hxmohan},
+{जिसे|hxjise} {कभी|hxkabii} {स्कूल|hxskuul} {की|hxkii} {फीस|hxfiis} {भरने|hxbarane} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {थे|hxte}।"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {आँखों|hxaankon} {से|hxse} {आँसू|hxaansuu} {बहने|hxbahane} {लगे|hxlage}।
+{उन्होंने|hxunhonne} {मोहन|hxmohan} {को|hxko} {गले|hxgale} {लगा|hxlagaa} {लिया|hxliyaa}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {"बेटा|hxbetaa}, {तुमने|hxtumane} {मुझे|hxmuje} {पहले|hxpahale} {क्यों|hxkyon} {नहीं|hxnahiin} {बताया|hxbataayaa} {कि|hxki} {तुम|hxtum} {वही|hxvahii} {मोहन|hxmohan} {हो|hxho}?
+{मैं|hxmain} {तो|hxto} {तुम्हें|hxtumhen} {पहचान|hxpahachaan} {भी|hxbii} {नहीं|hxnahiin} {पाई|hxpaaii}।"
+{मोहन|hxmohan} {बोला|hxbolaa}, {"मैडम|hxmaidam}, {मैं|hxmain} {चाहता|hxchaahataa} {था|hxtaa} {कि|hxki} {आप|hxaap} {मुझे|hxmuje} {मेरी|hxmerii} {वर्दी|hxvardii} {से|hxse} {नहीं|hxnahiin},
+{बल्कि|hxbalki} {मेरे|hxmere} {काम|hxkaam} {से|hxse} {पहचानें|hxpahachaanen}।"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {बोलीं|hxboliin}, {"लेकिन|hxlekin} {बेटा|hxbetaa}, {आज|hxaaj} {तुम|hxtum} {यहाँ|hxyahaan} {तक|hxtak} {पहुँचे|hxpahunche} {कैसे|hxkaise}?
+{तुम्हें|hxtumhen} {याद|hxyaad} {है|hxhai} {न|hxna}, {तुम्हारी|hxtumhaarii} {पढ़ाई|hxparaaii} {के|hxke} {लिए|hxlie} {मैंने|hxmainne} {कितने|hxkitane} {सपने|hxsapane} {देखे|hxdeke} {थे|hxte}?"
+{मोहन|hxmohan} {बोला|hxbolaa}, {"मैडम|hxmaidam}, {मुझे|hxmuje} {सब|hxsab} {याद|hxyaad} {है|hxhai}। {दिल्ली|hxdillii} {की|hxkii} {वो|hxvo} {ट्रेन|hxtren},
+{आपके|hxaapake} {दिए|hxdie} {हुए|hxhue} {पैसे|hxpaise}, {वो|hxvo} {किताबें|hxkitaaben}
+{और|hxaur} {जाते|hxjaate} {वक्त|hxvakt} {आपके|hxaapake} {कहे|hxkahe} {हुए|hxhue} {शब्द|hxshabd}... {मैं|hxmain} {कुछ|hxkuch} {नहीं|hxnahiin} {भूला|hxbuulaa}।"
+{फिर|hxfir} {मोहन|hxmohan} {ने|hxne} {स्कूल|hxskuul} {के|hxke} {कागजात|hxkaagajaat} {निकलवाए|hxnikalavaae}
+{और|hxaur} {पूरी|hxpuurii} {जाँच|hxjaanch} {करवाई|hxkaravaaii}।
+{दबंगों|hxdabangon} {द्वारा|hxdvaaraa} {किए|hxkie} {गए|hxgae} {फर्जीवाड़े|hxfarjiivaare} {का|hxkaa} {पर्दाफाश|hxpardaafaash} {हुआ|hxhuaa}
+{और|hxaur} {स्कूल|hxskuul} {की|hxkii} {जमीन|hxjamiin} {वापस|hxvaapas} {दिलवा|hxdilavaa} {दी|hxdii} {गई|hxgaii}।
+{लेकिन|hxlekin} {कहानी|hxkahaanii} {यहीं|hxyahiin} {खत्म|hxkatm} {नहीं|hxnahiin} {हुई|hxhuii}।
+{कुछ|hxkuch} {दिनों|hxdinon} {बाद|hxbaad} {मोहन|hxmohan} {फिर|hxfir} {स्कूल|hxskuul} {आया|hxaayaa}।
+{इस|hxis} {बार|hxbaar} {उसके|hxusake} {हाथ|hxhaat} {में|hxmen} {एक|hxek} {बड़ा|hxbaraa} {सा|hxsaa} {बैग|hxbaig} {था|hxtaa}।
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {पूछा|hxpuuchaa}, {"बेटा|hxbetaa}, {आज|hxaaj} {फिर|hxfir} {क्या|hxkyaa} {लेकर|hxlekar} {आए|hxaae} {हो|hxho}?"
+{मोहन|hxmohan} {ने|hxne} {बैग|hxbaig} {खोला|hxkolaa}।
+{उसमें|hxusamen} {नई|hxnaii} {किताबें|hxkitaaben}, {कॉपियाँ|hxkaupiyaan} {और|hxaur} {स्कूल|hxskuul} {के|hxke} {लिए|hxlie} {जरूरी|hxjaruurii} {सामान|hxsaamaan} {था|hxtaa}।
+{मोहन|hxmohan} {बोला|hxbolaa}, {"मैडम|hxmaidam}, {आपने|hxaapane} {कभी|hxkabii} {मेरी|hxmerii} {फीस|hxfiis} {भरी|hxbarii} {थी|hxtii} {ताकि|hxtaaki} {मैं|hxmain} {पढ़|hxpar} {सकूँ|hxsakuun}।
+{आज|hxaaj} {मैं|hxmain} {चाहता|hxchaahataa} {हूँ|hxhuun} {कि|hxki} {इस|hxis} {स्कूल|hxskuul} {में|hxmen} {कोई|hxkoii} {भी|hxbii} {बच्चा|hxbachchaa} {सिर्फ|hxsirf} {गरीबी|hxgariibii} {की|hxkii} {वजह|hxvajah} {से|hxse} {पढ़ाई|hxparaaii} {न|hxna} {छोड़े|hxchore}।"
+{फिर|hxfir} {उसने|hxusane} {एक|hxek} {और|hxaur} {बात|hxbaat} {कही|hxkahii}।
+{मोहन|hxmohan} {बोला|hxbolaa}, {"मैडम|hxmaidam}, {मैंने|hxmainne} {फैसला|hxfaisalaa} {किया|hxkiyaa} {है|hxhai} {कि|hxki} {अपनी|hxapanii} {पहली|hxpahalii} {कमाई|hxkamaaii} {का|hxkaa} {एक|hxek} {हिस्सा|hxhissaa}
+{इस|hxis} {स्कूल|hxskuul} {के|hxke} {उन|hxun} {बच्चों|hxbachchon} {की|hxkii} {पढ़ाई|hxparaaii} {के|hxke} {लिए|hxlie} {दूँगा|hxduungaa},
+{जिनके|hxjinake} {पास|hxpaas} {फीस|hxfiis} {भरने|hxbarane} {के|hxke} {पैसे|hxpaise} {नहीं|hxnahiin} {हैं|hxhain}।"
+{मीरा|hxmiiraa} {मैडम|hxmaidam} {ने|hxne} {भावुक|hxbaavuk} {होकर|hxhokar} {पूछा|hxpuuchaa}, {"बेटा|hxbetaa}, {आखिर|hxaakir} {तुम|hxtum} {मेरे|hxmere} {लिए|hxlie} {इतना|hxitanaa} {सब|hxsab} {क्यों|hxkyon} {कर|hxkar} {रहे|hxrahe} {हो|hxho}?"
+{मोहन|hxmohan} {ने|hxne} {उनके|hxunake} {हाथ|hxhaat} {पकड़कर|hxpakarakar} {कहा|hxkahaa}, {"मैडम|hxmaidam}, {आपने|hxaapane} {मुझे|hxmuje} {सिर्फ|hxsirf} {पढ़ाया|hxparaayaa} {नहीं|hxnahiin} {था|hxtaa}।
+{आपने|hxaapane} {मुझे|hxmuje} {उस|hxus} {समय|hxsamay} {सपने|hxsapane} {देखना|hxdekanaa} {सिखाया|hxsikaayaa} {था|hxtaa},
+{जब|hxjab} {मेरी|hxmerii} {अपनी|hxapanii} {आँखों|hxaankon} {में|hxmen} {सपने|hxsapane} {देखने|hxdekane} {की|hxkii} {हिम्मत|hxhimmat} {भी|hxbii} {नहीं|hxnahiin} {थी|hxtii}।
+{आज|hxaaj} {मैं|hxmain} {जो|hxjo} {कुछ|hxkuch} {भी|hxbii} {हूँ|hxhuun}, {आपकी|hxaapakii} {वजह|hxvajah} {से|hxse} {हूँ|hxhuun}।"
+{फिर|hxfir} {मोहन|hxmohan} {ने|hxne} {स्कूल|hxskuul} {के|hxke} {बाहर|hxbaahar} {एक|hxek} {बोर्ड|hxbord} {लगवाया|hxlagavaayaa}, {जिस|hxjis} {पर|hxpar} {लिखा|hxlikaa} {था|hxtaa}—
+{"मीरा|hxmiiraa} {शिक्षा|hxshikshaa} {केंद्र|hxkendr}
+{यहाँ|hxyahaan} {कोई|hxkoii} {भी|hxbii} {बच्चा|hxbachchaa} {गरीबी|hxgariibii} {की|hxkii} {वजह|hxvajah} {से|hxse} {अपने|hxapane} {सपनों|hxsapanon} {से|hxse} {दूर|hxduur} {नहीं|hxnahiin} {रहेगा|hxrahegaa}।"
+{बोर्ड|hxbord} {देखकर|hxdekakar} {मीरा|hxmiiraa} {मैडम|hxmaidam} {की|hxkii} {आँखें|hxaanken} {भर|hxbar} {आईं|hxaaiin}।
+{उन्होंने|hxunhonne} {मोहन|hxmohan} {के|hxke} {सिर|hxsir} {पर|hxpar} {हाथ|hxhaat} {रखा|hxrakaa} {और|hxaur} {कहा|hxkahaa}, {"आज|hxaaj} {तुमने|hxtumane} {मेरा|hxmeraa} {कर्ज|hxkarj} {उतार|hxutaar} {दिया|hxdiyaa} {बेटा|hxbetaa}।"
+{मोहन|hxmohan} {ने|hxne} {तुरंत|hxturant} {जवाब|hxjavaab} {दिया|hxdiyaa}, {"नहीं|hxnahiin} {मैडम|hxmaidam}, {गुरु|hxguru} {का|hxkaa} {कर्ज|hxkarj} {कभी|hxkabii} {उतारा|hxutaaraa} {नहीं|hxnahiin} {जाता|hxjaataa}।
+{बस|hxbas} {उसे|hxuse} {आगे|hxaage} {बढ़ाया|hxbaraayaa} {जाता|hxjaataa} {है|hxhai}।"
+{और|hxaur} {उस|hxus} {दिन|hxdin} {मीरा|hxmiiraa} {मैडम|hxmaidam} {को|hxko} {समझ|hxsamaj} {आ|hxaa} {गया|hxgayaa}
+{कि|hxki} {उनकी|hxunakii} {जिंदगी|hxjindagii} {की|hxkii} {सबसे|hxsabase} {बड़ी|hxbarii} {कमाई|hxkamaaii} {पैसा|hxpaisaa} {नहीं|hxnahiin},
+{बल्कि|hxbalki} {उनका|hxunakaa} {एक|hxek} {ऐसा|hxaisaa} {विद्यार्थी|hxvidyaartii} {था|hxtaa},
+{जिसने|hxjisane} {बड़ा|hxbaraa} {होकर|hxhokar} {भी|hxbii} {अपने|hxapane} {गुरु|hxguru} {को|hxko} {नहीं|hxnahiin} {भुलाया|hxbulaayaa}।
+{कहानी|hxkahaanii} {की|hxkii} {सीख|hxsiik}
+{एक|hxek} {सच्चा|hxsachchaa} {शिक्षक|hxshikshak} {सिर्फ|hxsirf} {किताबों|hxkitaabon} {का|hxkaa} {ज्ञान|hxjnaan} {नहीं|hxnahiin} {देता|hxdetaa},
+{बल्कि|hxbalki} {किसी|hxkisii} {गरीब|hxgariib} {बच्चे|hxbachche} {के|hxke} {भीतर|hxbiitar} {छिपे|hxchipe} {सपनों|hxsapanon} {को|hxko} {उड़ान|hxuraan} {देता|hxdetaa} {है|hxhai}।
+{और|hxaur} {जिस|hxjis} {इंसान|hxinsaan} {को|hxko} {अपने|hxapane} {गुरु|hxguru} {का|hxkaa} {दिया|hxdiyaa} {हुआ|hxhuaa} {साथ|hxsaat} {याद|hxyaad} {रहता|hxrahataa} {है|hxhai},
+{वह|hxvah} {जिंदगी|hxjindagii} {में|hxmen} {कभी|hxkabii} {सच|hxsach} {में|hxmen} {गरीब|hxgariib} {नहीं|hxnahiin} {होता|hxhotaa}।
+{अगर|hxagar} {आपकी|hxaapakii} {जिंदगी|hxjindagii} {में|hxmen} {भी|hxbii} {कोई|hxkoii} {ऐसा|hxaisaa} {शिक्षक|hxshikshak} {है|hxhai},
+{जिसने|hxjisane} {आपको|hxaapako} {आगे|hxaage} {बढ़ने|hxbarane} {का|hxkaa} {रास्ता|hxraastaa} {दिखाया|hxdikaayaa} {है|hxhai},
+{तो|hxto} {आज|hxaaj} {उन्हें|hxunhen} {दिल|hxdil} {से|hxse} {धन्यवाद|hxdanyavaad} {जरूर|hxjaruur} {कहिए|hxkahie}।

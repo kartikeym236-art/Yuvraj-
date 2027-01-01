@@ -1,0 +1,17 @@
+scene,start,end,duration,line,image
+1,0.0,0.595,0.595,A girl won,g01_1.png
+2,0.595,2.775,2.18,"a prize of {5|five} crore rupees,",g01_2.png
+3,2.775,4.105,1.33,so the company people thought,g01_3.png
+4,4.105,5.855,1.75,"that if they told her all at once,",g01_4.png
+5,5.855,7.555,1.7,she might die of happiness.,g02_1.png
+6,7.555,8.445,0.89,They called a baba,g02_2.png
+7,8.445,10.305,1.86,and asked him to break the news gently,g02_3.png
+8,10.305,11.825,1.52,so nothing would happen to her.,g02_4.png
+9,11.825,12.775,0.95,The baba agreed,g03_1.png
+10,12.775,13.605,0.83,"and asked her,",g03_2.png
+11,13.605,16.865,3.26,"""Suppose you win a {5|five} crore prize, what would you do?""",g03_3.png
+12,16.865,19.265,2.4,"She replied, ""Baba, I'll marry you,",g03_4.png
+13,19.265,21.055,1.79,"love you for the rest of my life,",g04_1.png
+14,21.055,23.065,2.01,"and even give you half the prize money.""",g04_2.png
+15,23.065,23.595,0.53,The baba,g04_3.png
+16,23.595,24.984989,1.39,died of happiness.,g04_4.png

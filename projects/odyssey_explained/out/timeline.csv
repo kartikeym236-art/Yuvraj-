@@ -1,0 +1,69 @@
+scene,start,end,duration,line,image
+1,0.0,1.385,1.385,Odyssey Movie Explained.,g06_2.png
+2,1.385,3.365,1.98,It begins twenty years after the Trojan War.,g01_1.png
+3,3.365,6.165,2.8,"Odysseus, the king of Ithaca, has still not returned home.",g01_2.png
+4,6.165,9.645,3.48,"His wife, Penelope, is surrounded by powerful men who want to marry her",g01_3.png
+5,9.645,10.875,1.23,and take over the kingdom.,g01_4.png
+6,10.875,14.955,4.08,"Meanwhile, their son Telemachus refuses to believe his father is dead.",g02_1.png
+7,14.955,16.065,1.11,"He travels to Sparta,",g02_2.png
+8,16.065,17.765,1.7,hoping to discover what happened to him.,g02_3.png
+9,17.765,20.065,2.3,The story then takes us back to the fall of Troy.,g02_4.png
+10,20.065,24.185,4.12,Odysseus and his Greek soldiers finally conquer the city using a clever trick:,g03_1.png
+11,24.185,25.955,1.77,the famous Trojan Horse.,g03_2.png
+12,25.955,28.645,2.69,"They hide soldiers inside the enormous wooden structure,",g03_3.png
+13,28.645,31.275,2.63,allowing them to enter Troy and destroy it from within.,g03_4.png
+14,31.275,32.575,1.3,"But after winning the war,",g04_1.png
+15,32.575,34.905,2.33,Odysseus and his men begin their journey home.,g04_2.png
+16,34.905,39.175,4.27,"Their first major encounter is with a terrifying Cyclops named Polyphemus,",g04_3.png
+17,39.175,40.575,1.4,who traps them inside his cave,g04_4.png
+18,40.575,42.045,1.47,and starts eating the soldiers.,g05_1.png
+19,42.045,43.915,1.87,Odysseus manages to blind the giant,g05_2.png
+20,43.915,45.835,1.92,and escape by hiding beneath his sheep.,g05_3.png
+21,45.835,48.045,2.21,"But before leaving, he reveals his real name,",g05_4.png
+22,48.045,50.405,2.36,"unaware that the Cyclops is the son of Poseidon,",g06_1.png
+23,50.405,51.445,1.04,the god of the sea.,g06_2.png
+24,51.445,53.565,2.12,"Furious, Poseidon curses Odysseus,",g06_3.png
+25,53.565,55.775,2.21,making his journey home almost impossible.,g06_4.png
+26,55.775,59.425,3.65,"Soon, the crew encounters man eating giants called the Laestrygonians,",g07_1.png
+27,59.425,60.815,1.39,who destroy most of their ships,g07_2.png
+28,60.815,62.525,1.71,and kill nearly everyone aboard.,g07_3.png
+29,62.525,65.425,2.9,"The remaining survivors eventually reach the island of Circe,",g07_4.png
+30,65.425,66.715,1.29,a powerful enchantress,g08_1.png
+31,66.715,69.545,2.83,who transforms Odysseus's men into pigs.,g08_2.png
+32,69.545,70.635,1.09,"After confronting her,",g08_3.png
+33,70.635,73.735,3.1,Odysseus manages to convince Circe to restore his crew.,g08_4.png
+34,73.735,75.765,2.03,"But their troubles continue. Storms,",g09_1.png
+35,75.765,77.015,1.25,dangerous sea monsters,g09_2.png
+36,77.015,78.195,1.18,and the wrath of the gods,g09_3.png
+37,78.195,80.005,1.81,gradually destroy the remaining crew,g09_4.png
+38,80.005,82.195,2.19,until Odysseus is the only survivor.,g10_1.png
+39,82.195,85.335,3.14,"He eventually washes ashore on an island ruled by Calypso,",g10_2.png
+40,85.335,86.425,1.09,who falls in love with him,g10_3.png
+41,86.425,88.435,2.01,and keeps him there for seven years.,g10_4.png
+42,88.435,90.505,2.07,"Meanwhile, the goddess Athena intervenes",g11_1.png
+43,90.505,93.305,2.8,and convinces Zeus to allow Odysseus to return home.,g11_2.png
+44,93.305,94.485,1.18,"After escaping Calypso,",g11_3.png
+45,94.485,96.365,1.88,Odysseus finally reaches Ithaca.,g11_4.png
+46,96.365,98.555,2.19,"However, his kingdom has changed completely.",g12_1.png
+47,98.555,100.325,1.77,"His wife is being pressured to remarry,",g12_2.png
+48,100.325,103.675,3.35,and a powerful suitor named Antinous is plotting against his family.,g12_3.png
+49,103.675,106.925,3.25,"Disguised as a beggar, Odysseus secretly returns to his palace",g12_4.png
+50,106.925,108.285,1.36,and reunites with his son.,g13_1.png
+51,108.285,110.105,1.82,Penelope then announces a challenge:,g13_2.png
+52,110.105,113.285,3.18,she will marry whoever can string her husband's legendary bow,g13_3.png
+53,113.285,115.555,2.27,and shoot an arrow through a row of axe heads.,g13_4.png
+54,115.555,116.685,1.13,Every suitor fails.,g14_1.png
+55,116.685,119.865,3.18,"But the disguised Odysseus completes the challenge effortlessly,",g14_2.png
+56,119.865,121.495,1.63,revealing his true identity.,g14_3.png
+57,121.495,125.195,3.7,"Together with Telemachus, he defeats the suitors and reclaims his home.",g14_4.png
+58,125.195,128.915,3.72,"However, Odysseus finally reveals the truth about the Trojan War",g15_1.png
+59,128.915,131.895,2.98,and the terrible things his soldiers did in his name.,g04_1.png
+60,131.895,134.645,2.75,"Consumed by guilt, he decides to give up his throne",g01_2.png
+61,134.645,136.495,1.85,and allow Telemachus to become king.,g02_1.png
+62,136.495,138.205,1.71,"Then, Odysseus and Penelope",g15_4.png
+63,138.205,139.415,1.21,"sail away together,",g16_3.png
+64,139.415,140.475,1.06,hoping to find peace,g16_2.png
+65,140.475,142.615,2.14,and honour the soldiers who never made it home.,g07_3.png
+66,142.615,144.805,2.19,"If you want the explanation of your favorite movie,",f1.png
+67,144.805,146.645,1.84,"then follow us and comment the movie name,",f3.png
+68,146.645,147.364989,0.72,and I'll make it.,f4.png

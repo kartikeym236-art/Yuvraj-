@@ -1,0 +1,58 @@
+scene,start,end,duration,line,image
+1,0.0,1.88,1.88,"Alaska is part of America,",001_1.png
+2,1.88,3.6,1.72,but nobody told Alaska.,001_2.png
+3,3.6,4.79,1.19,"It's a different world,",001_3.png
+4,4.79,6.03,1.24,with different rules.,001_4.png
+5,6.03,7.21,1.18,"It's the biggest state,",002_1.png
+6,7.21,8.25,1.04,by a lot.,002_2.png
+7,8.25,9.31,1.06,"Bigger than Texas,",002_3.png
+8,9.31,10.06,0.75,California,002_4.png
+9,10.06,11.73,1.67,and Montana combined.,003_1.png
+10,11.73,13.33,1.6,"Laid over the lower {48|forty eight},",003_2.png
+11,13.33,14.02,0.69,it stretches,003_3.png
+12,14.02,15.07,1.05,coast to coast.,003_4.png
+13,15.07,17.85,2.78,"But only about {740,000|seven hundred forty thousand} people",004_1.png
+14,17.85,18.45,0.6,live there.,004_2.png
+15,18.45,19.62,1.17,Fewer than Seattle.,004_3.png
+16,19.62,20.38,0.76,"Mountains,",004_4.png
+17,20.38,21.28,0.9,"glaciers,",005_1.png
+18,21.28,22.0,0.72,"tundra,",005_2.png
+19,22.0,22.82,0.82,"rainforest,",005_3.png
+20,22.82,23.76,0.94,volcanoes.,005_4.png
+21,23.76,24.78,1.02,"Every landscape,",006_1.png
+22,24.78,25.77,0.99,all extreme.,006_2.png
+23,25.77,26.99,1.22,And most of Alaska,006_3.png
+24,26.99,28.22,1.23,has no roads.,006_4.png
+25,28.22,29.35,1.13,Not bad roads.,007_1.png
+26,29.35,30.35,1.0,No roads.,007_2.png
+27,30.35,31.35,1.0,About {80%|eighty percent},007_3.png
+28,31.35,32.0,0.65,of communities,007_4.png
+29,32.0,33.42,1.42,can't be reached by car.,008_1.png
+30,33.42,34.29,0.87,Only by plane,008_2.png
+31,34.29,34.98,0.69,or boat.,008_3.png
+32,34.98,35.69,0.71,Some villages,008_4.png
+33,35.69,37.32,1.63,get groceries by plane.,009_1.png
+34,37.32,38.28,0.96,A gallon of milk,009_2.png
+35,38.28,40.14,1.86,can cost over {10|ten} dollars.,009_3.png
+36,40.14,40.68,0.54,Anchorage,009_4.png
+37,40.68,41.72,1.04,"is the biggest city,",010_1.png
+38,41.72,42.89,1.17,with about {40%|forty percent},010_2.png
+39,42.89,43.81,0.92,of the whole state.,010_3.png
+40,43.81,45.52,1.71,But it's no normal city.,010_4.png
+41,45.52,47.09,1.57,"Bears raid trash cans,",011_1.png
+42,47.09,47.86,0.77,and glaciers,011_2.png
+43,47.86,49.36,1.5,loom over parking lots.,011_3.png
+44,49.36,50.24,0.88,And Alaska,011_4.png
+45,50.24,51.54,1.3,has its own rules.,012_1.png
+46,51.54,52.94,1.4,"No state income tax,",012_2.png
+47,52.94,54.3,1.36,"no state sales tax,",012_3.png
+48,54.3,55.28,0.98,and every resident,012_4.png
+49,55.28,56.27,0.99,gets a yearly check,013_1.png
+50,56.27,57.17,0.9,from oil money.,013_2.png
+51,57.17,58.28,1.11,"To most Americans,",013_3.png
+52,58.28,60.26,1.98,Alaska is a frozen corner.,013_4.png
+53,60.26,61.26,1.0,"To Alaskans,",014_1.png
+54,61.26,61.84,0.58,it's home.,014_2.png
+55,61.84,63.87,2.03,"If you want to understand geopolitics,",014_3.png
+56,63.87,65.48,1.61,"then this page is for you,",014_4.png
+57,65.48,66.65,1.17,so follow along.,015_1.png

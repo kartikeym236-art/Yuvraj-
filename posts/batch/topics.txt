@@ -1,0 +1,100 @@
+grid|12 Cognitive Biases That Run Your Life|psychology
+band|Geopolitics Cheat Sheet|geopolitics
+grid|12 Paradoxes Explained|philosophy
+band|Personal Finance Cheat Sheet|finance
+grid|12 Business Laws Every Founder Should Know|business
+band|AI Terms Explained|tech
+grid|12 Space Facts That Sound Fake|space
+band|Economics Cheat Sheet|economics
+grid|12 Stoic Ideas Explained|philosophy
+band|Investing Cheat Sheet|finance
+grid|12 Famous Brand Name Origins|business
+band|Psychology Cheat Sheet|psychology
+grid|12 Military Strategies From History|history
+band|Crypto Terms Explained|finance
+grid|12 Laws of Power Explained|psychology
+band|Philosophy Branches Cheat Sheet|philosophy
+grid|12 Chokepoints That Control World Trade|geopolitics
+band|Startup Terms Cheat Sheet|business
+grid|12 Unsolved Mysteries of the Universe|space
+band|Persuasion Techniques Cheat Sheet|psychology
+grid|12 Mental Models Smart People Use|thinking
+band|Stock Market Terms Explained|finance
+grid|12 Inventions That Changed Everything|history
+band|Machine Learning Cheat Sheet|tech
+grid|12 Economic Collapses in History|history
+band|Body Language Cheat Sheet|psychology
+grid|12 Ethical Dilemmas Explained|philosophy
+band|Global Alliances Cheat Sheet|geopolitics
+grid|12 Marketing Tricks Brands Use On You|business
+band|Universe Scale Cheat Sheet|space
+grid|12 Money Habits of the Rich|finance
+band|Logical Fallacies Cheat Sheet|thinking
+grid|12 Famous Philosophers in One Line|philosophy
+band|Banking System Explained|finance
+grid|12 Psychological Effects Explained|psychology
+band|Cybersecurity Cheat Sheet|tech
+grid|12 Empires and Why They Fell|history
+band|Inflation Explained Cheat Sheet|economics
+grid|12 Planets and Moons Worth Knowing|space
+band|Negotiation Cheat Sheet|business
+grid|12 Dark Psychology Tactics to Recognize|psychology
+band|Political Systems Cheat Sheet|geopolitics
+grid|12 Companies That Missed the Future|business
+band|Tax Terms Explained|finance
+grid|12 Theories of Consciousness|philosophy
+band|Internet Infrastructure Explained|tech
+grid|12 Cold War Moments Explained|history
+band|Habits Science Cheat Sheet|psychology
+grid|12 Financial Bubbles in History|finance
+band|Space Exploration Cheat Sheet|space
+grid|12 Conspiracy Theories Debunked|thinking
+band|Supply and Demand Cheat Sheet|economics
+grid|12 Habits That Kill Productivity|psychology
+band|Diplomacy Terms Explained|geopolitics
+grid|12 Tech Giants and How They Make Money|tech
+band|Existentialism Cheat Sheet|philosophy
+grid|12 Revolutions That Shaped the World|history
+band|Credit Score Cheat Sheet|finance
+grid|12 Black Hole Facts|space
+band|Emotional Intelligence Cheat Sheet|psychology
+grid|12 Pricing Psychology Tricks|business
+band|Semiconductor Industry Explained|tech
+grid|12 Countries and Their Superpowers|geopolitics
+band|Ethics Theories Cheat Sheet|philosophy
+grid|12 Biggest Heists in History|history
+band|Compound Interest Cheat Sheet|finance
+grid|12 Sleep Science Facts|psychology
+band|Energy and Oil Geopolitics|geopolitics
+grid|12 AI Milestones Explained|tech
+band|Business Models Cheat Sheet|business
+grid|12 Weird Laws Around the World|geopolitics
+band|Stars and Galaxies Cheat Sheet|space
+grid|12 Memory Tricks That Actually Work|psychology
+band|Recession Explained Cheat Sheet|economics
+grid|12 Famous Thought Experiments|philosophy
+band|Real Estate Terms Explained|finance
+grid|12 Spies and Espionage Stories|history
+band|Social Media Algorithm Cheat Sheet|tech
+grid|12 Things Money Can't Buy (Science Says)|psychology
+band|Trade Wars Explained|geopolitics
+grid|12 Billion-Dollar Mistakes|business
+band|Game Theory Cheat Sheet|thinking
+grid|12 Ancient Inventions Ahead of Their Time|history
+band|Retirement Planning Cheat Sheet|finance
+grid|12 Signs of a Manipulator|psychology
+band|Quantum Physics Cheat Sheet|space
+grid|12 Eastern Philosophy Ideas|philosophy
+band|Central Banks Explained|economics
+grid|12 Countries With Strange Borders|geopolitics
+band|Programming Concepts Cheat Sheet|tech
+grid|12 Productivity Laws Explained|thinking
+band|Debt Explained Cheat Sheet|finance
+grid|12 Turning Points of World War II|history
+band|Motivation Science Cheat Sheet|psychology
+grid|12 Brands That Started as Something Else|business
+band|Solar System Cheat Sheet|space
+grid|12 Quotes That Explain Life|philosophy
+band|Future Tech Cheat Sheet|tech
+grid|12 Money Myths Debunked|finance
+band|Critical Thinking Cheat Sheet|thinking

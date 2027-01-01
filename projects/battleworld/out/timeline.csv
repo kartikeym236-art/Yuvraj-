@@ -1,0 +1,37 @@
+scene,start,end,duration,line,image
+1,0.0,1.45,1.45,What is Battleworld?,g01_1.png
+2,1.45,2.23,0.78,"In the comics,",g01_2.png
+3,2.23,4.87,2.64,it's what's left after every universe dies.,g01_3.png
+4,4.87,8.32,3.45,"The Beyonders, god-like beings from outside the multiverse,",g01_4.png
+5,8.32,9.39,1.07,"are wiping it out,",g02_1.png
+6,9.39,11.44,2.05,so Doctor Doom steals their power.,g02_2.png
+7,11.44,12.73,1.29,"He can't save everything,",g02_3.png
+8,12.73,14.36,1.63,so he grabs the pieces he can,g02_4.png
+9,14.36,16.27,1.91,"and stitches them into one planet,",g03_1.png
+10,16.27,17.46,1.19,like a patchwork quilt.,g03_2.png
+11,17.46,19.37,1.91,Every patch is its own kingdom.,g03_3.png
+12,19.37,22.1,2.73,"One is the Deadlands, overrun by zombies.",g03_4.png
+13,22.1,23.48,1.38,"Another is Technopolis,",g04_1.png
+14,23.48,27.13,3.65,where a disease forces everyone to live in Iron Man-style armor.,g04_2.png
+15,27.13,28.53,1.4,There's also a Wild West town,g04_3.png
+16,28.53,30.24,1.71,where Steve Rogers is the sheriff.,g04_4.png
+17,30.24,31.73,1.49,"Each kingdom has a baron,",g05_1.png
+18,31.73,35.43,3.7,"and the police are an army of Thors, all from different universes.",g05_2.png
+19,35.43,37.98,2.55,"Everyone living there believes Doom made the world,",g05_3.png
+20,37.98,39.66,1.68,so they worship him as a god.,g05_4.png
+21,39.66,41.01,1.35,"And with all that power,",g06_1.png
+22,41.01,43.71,2.7,what he really wants is Reed Richards' life.,g06_2.png
+23,43.71,45.09,1.38,"Sue is now his wife,",g06_3.png
+24,45.09,46.56,1.47,and her kids call him dad.,g06_4.png
+25,46.56,48.64,2.08,"Her brother Johnny speaks out against Doom,",g07_1.png
+26,48.64,50.51,1.87,and he gets turned into the sun.,g07_2.png
+27,50.51,52.09,1.58,But Doom missed someone.,g07_3.png
+28,52.09,55.95,3.86,Reed survived in a ship built to outlast the end of everything.,g07_4.png
+29,55.95,57.47,1.52,"And when the two finally fight,",g08_1.png
+30,57.47,60.28,2.81,"Molecule Man, the real source of Doom's power,",g08_2.png
+31,60.28,61.33,1.05,hands it to Reed.,g08_3.png
+32,61.33,63.8,2.47,Reed uses it to bring the universes back.,g08_4.png
+33,63.8,65.83,2.03,So Battleworld was a whole planet,g09_1.png
+34,65.83,67.66,1.83,built on one man's grudge.,g09_2.png
+35,67.66,70.93,3.27,This page is all about explaining stuffs that you find confusing.,g09_3.png
+36,70.93,72.09,1.16,So follow along,g09_4.png

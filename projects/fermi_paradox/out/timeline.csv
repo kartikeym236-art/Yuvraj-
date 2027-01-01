@@ -1,0 +1,34 @@
+scene,start,end,duration,line,image
+1,0.0,1.79,1.79,Fermi Paradox Explained.,g01_1.png
+2,1.79,4.9,3.11,"There are billions of galaxies in the observable universe,",g01_1z.png
+3,4.9,7.15,2.25,and each contains billions of stars.,g01_2.png
+4,7.15,10.28,3.13,Some of those stars are billions of years older than our Sun.,g01_3.png
+5,10.28,13.17,2.89,So shouldn't someone out there have discovered us by now?,g01_4.png
+6,13.17,16.47,3.3,"Think about it. Even if intelligent life is incredibly rare,",g02_1.png
+7,16.47,18.44,1.97,the universe has had billions of years,g02_2.png
+8,18.44,20.09,1.65,"for civilizations to emerge,",g02_3.png
+9,20.09,21.65,1.56,"develop advanced technology,",g02_4.png
+10,21.65,23.93,2.28,and potentially explore other star systems.,g03_1.png
+11,23.93,26.19,2.26,"Yet, we've never found convincing evidence",g03_2.png
+12,26.19,28.13,1.94,of extraterrestrial civilizations.,g03_3.png
+13,28.13,29.49,1.36,No confirmed signals.,g03_4.png
+14,29.49,30.92,1.43,No verified contact.,g04_1.png
+15,30.92,31.57,0.65,Nothing.,g04_2.png
+16,31.57,34.53,2.96,And this creates one of the strangest questions in science:,g04_3.png
+17,34.53,38.39,3.86,"If intelligent life should be possible across such an enormous universe,",g04_4.png
+18,38.39,39.83,1.44,why haven't we found anyone?,g05_1.png
+19,39.83,42.98,3.15,"Physicist Enrico Fermi famously raised this question,",g05_2.png
+20,42.98,45.59,2.61,which eventually became known as the Fermi Paradox.,g05_3.png
+21,45.59,47.61,2.02,There are several possible explanations.,g05_4.png
+22,47.61,50.4,2.79,Perhaps intelligent life is extremely rare.,g06_1.png
+23,50.4,52.35,1.95,Maybe civilizations destroy themselves,g06_2.png
+24,52.35,54.8,2.45,before becoming advanced enough to explore space.,g06_3.png
+25,54.8,59.08,4.28,Or perhaps we're simply among the first technological civilizations to emerge.,g06_4.png
+26,59.08,61.16,2.08,But here's an unsettling possibility:,g07_1.png
+27,61.16,63.44,2.28,"What if intelligent civilizations exist,",g07_2.png
+28,63.44,67.22,3.78,but something prevents them from surviving long enough to contact others?,g07_3.png
+29,67.22,68.22,1.0,We still don't know.,g07_4.png
+30,68.22,70.01,1.79,"This page explains Everything,",g08_1.png
+31,70.01,72.22,2.21,so if you want to become dangerously educated,g08_2.png
+32,72.22,73.02,0.8,"while scrolling,",g08_3.png
+33,73.02,74.55,1.53,then follow Things Explained.,g08_4.png

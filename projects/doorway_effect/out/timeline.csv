@@ -1,0 +1,30 @@
+scene,start,end,duration,line,image
+1,0.0,1.615,1.615,Doorway Effect Explained.,g01_1.png
+2,1.615,3.515,1.9,You walk into your kitchen to get something.,g01_1z.png
+3,3.515,7.505,3.99,"You stand there for a few seconds, looking around, completely confused.",g01_2.png
+4,7.505,8.595,1.09,Why did you come here?,g01_3.png
+5,8.595,11.075,2.48,"You try remembering, but nothing comes to mind.",g01_4.png
+6,11.075,13.045,1.97,"Then you walk back into your bedroom,",g02_1.png
+7,13.045,15.895,2.85,"and suddenly, you remember exactly what you wanted.",g02_2.png
+8,15.895,17.375,1.48,How is that even possible?,g02_3.png
+9,17.375,20.875,3.5,Your brain might be experiencing something called the Doorway Effect.,g02_4.png
+10,20.875,23.985,3.11,Researchers have found that moving between different environments,g03_1.png
+11,23.985,27.695,3.71,can sometimes make recently active memories harder to retrieve.,g03_2.png
+12,27.695,29.465,1.77,Here's one possible explanation.,g03_3.png
+13,29.465,32.725,3.26,Your brain organizes experiences into separate events.,g03_4.png
+14,32.725,35.835,3.11,"For example, sitting at your desk and walking into the kitchen",g04_1.png
+15,35.835,38.585,2.75,might be processed as two different situations.,g04_2.png
+16,38.585,39.945,1.36,"When you cross a doorway,",g04_3.png
+17,39.945,43.525,3.58,"your brain may update its mental representation of the current environment,",g04_4.png
+18,43.525,47.495,3.97,making information associated with the previous situation less accessible.,g05_1.png
+19,47.495,51.855,4.36,"Interestingly, experiments have found similar effects even in virtual environments.",g05_2.png
+20,51.855,55.745,3.89,So it's not necessarily the physical doorway itself that's responsible.,g05_3.png
+21,55.745,57.935,2.19,It's the transition between events.,g05_4.png
+22,57.935,61.615,3.68,And this explains why something as ordinary as walking into another room,g06_1.png
+23,61.615,64.225,2.61,can occasionally make you forget what you were thinking about.,g06_2.png
+24,64.225,67.355,3.13,"The next time this happens, don't immediately blame your memory.",g06_3.png
+25,67.355,71.035,3.68,Your brain might simply have switched contexts at the worst possible moment.,g06_4.png
+26,71.035,72.955,1.92,"This page explains Everything,",g07_1.png
+27,72.955,75.215,2.26,so if you want to become dangerously educated,g07_2.png
+28,75.215,75.935,0.72,"while scrolling,",g07_3.png
+29,75.935,77.714989,1.78,then follow Things Explained.,g07_4.png

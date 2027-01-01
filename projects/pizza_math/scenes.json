@@ -1,0 +1,66 @@
+[
+ {
+  "line": "{6|six} {+|plus} {6|six} {=|equals} {12,|twelve}",
+  "image": "g01_1.png"
+ },
+ {
+  "line": "so two {6-inch|six inch} pizzas should equal one {12-inch|twelve inch} pizza, right?",
+  "image": "g01_2.png"
+ },
+ {
+  "line": "Now imagine the {12-inch|twelve inch} pizza you ordered is sold out,",
+  "image": "g01_3.png"
+ },
+ {
+  "line": "so they offer you two {6-inch|six inch} pizzas instead.",
+  "image": "g01_4.png"
+ },
+ {
+  "line": "And to make up for it,",
+  "image": "g02_1.png"
+ },
+ {
+  "line": "they throw in a third one for free!",
+  "image": "g02_2.png"
+ },
+ {
+  "line": "Sounds like a great deal.",
+  "image": "g02_3.png"
+ },
+ {
+  "line": "Wait.",
+  "image": "g02_4.png"
+ },
+ {
+  "line": "What if we rearrange these three {6-inch|six inch} pizzas",
+  "image": "g03_1.png"
+ },
+ {
+  "line": "into a rectangle",
+  "image": "g03_2.png"
+ },
+ {
+  "line": "and the {12-inch|twelve inch} pizza into another?",
+  "image": "g03_3.png"
+ },
+ {
+  "line": "It turns out",
+  "image": "g03_4.png"
+ },
+ {
+  "line": "one {12-inch|twelve inch} pizza is actually equal to four {6-inch|six inch} pizzas.",
+  "image": "g04_1.png"
+ },
+ {
+  "line": "So even with that free pizza,",
+  "image": "g04_2.png"
+ },
+ {
+  "line": "you're still getting",
+  "image": "g04_3.png"
+ },
+ {
+  "line": "{25%|twenty five percent} less pizza.",
+  "image": "g04_4.png"
+ }
+]

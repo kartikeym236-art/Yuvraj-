@@ -1,0 +1,241 @@
+# 1. How do you build a 1 km tower on sand?
+How do you build|A tiny worker staring up at a giant tower vanishing into the clouds, standing on a sandy beach.|1
+a tower 1 kilometer tall|A super-tall needle-like skyscraper towering over a desert coastline, a big hand-lettered label "1 KM".|0
+on sand?|A close-up of a skyscraper's base sitting on soft sand grains.|0
+The Burj Khalifa|A very tall stepped silver skyscraper in a desert city at dusk.|0
+stands on concrete piles|A cut-away view of a skyscraper with long grey concrete columns going down into the ground.|0
+about 165 feet long.|A long concrete pile lying on a construction site beside a tiny truck for scale.|0
+Now picture a tower|An empty construction site by a blue sea with a crane, waiting.|0
+almost twice as heavy|A balance scale with one tall tower outweighing a smaller tower.|0
+on the Red Sea coast.|A turquoise sea next to a desert coastline with palm trees.|0
+That's Jeddah Tower|A half-built super-tall tower with cranes on top beside the Red Sea.|0
+in Saudi Arabia,|A desert city skyline with green flags and palm trees.|0
+already over 1,500 feet tall.|A half-built tower already taller than the clouds, cranes on top.|0
+One of its engineers|An engineer with neat hair and a white hard hat looking at blueprints.|1
+called the foundation|A huge excavation pit full of rebar and workers far below.|1
+the trickiest of his career.|The engineer scratching his head over a messy table of blueprints.|1
+Dig down here,|A drill boring into the ground, cut-away view of layers below.|0
+and there's no hard bedrock.|An underground cut-away with a red question mark where bedrock should be.|0
+Just an old coral reef,|An underground cut-away showing pale crumbly coral full of holes.|0
+full of channels|A close-up of porous coral rock with tunnels running through it.|0
+and soaked with seawater|Seawater seeping through holes in underground coral rock.|0
+that rises and falls with the tide.|A shoreline with tide arrows going up and down beside the coral ground.|0
+It's at least ten times softer|A soft sponge next to a hard grey rock, the sponge squishing.|0
+than the rock under Manhattan.|The New York skyline standing on a thick layer of hard grey bedrock.|0
+And the soft layers|An underground cut-away with soft layers stacked deep.|0
+go down a very long way.|A deep cut-away of soft ground layers going down into darkness.|0
+So engineers stopped looking for solid ground|Engineers with full heads of hair looking down a deep hole, shrugging.|1
+and built their own.|Engineers with hard hats rolling up their sleeves at a giant construction site.|1
+Step one, piles.|A huge drilling rig on a construction site, a big wooden block with the number "1".|0
+270 giant columns|Rows of round concrete columns sticking out of the ground seen from above.|0
+of concrete and steel.|A steel rebar cage being lowered by a crane into a hole.|0
+The longest go over 330 feet down.|A cut-away of a very long pile reaching deep underground.|0
+They grip the rock|A close-up cut-away of a pile with rough sides pressing into rock.|0
+along their whole length,|Arrows along the full side of an underground pile showing grip.|0
+like a nail in wood.|A big steel nail hammered into a wooden plank.|0
+But drilling wet coral|A drill bit spinning into wet crumbly coral.|0
+is like digging in a sponge.|A tiny shovel digging into a giant yellow kitchen sponge.|0
+The walls want to cave in.|A hole in the ground with its sides crumbling inward.|0
+So the holes were kept full|A deep round hole filled to the top with thick liquid.|0
+of a special fluid|A tanker truck pouring thick grey fluid into a drilled hole.|0
+that holds them open.|Arrows showing liquid pushing the hole walls outward, holding them.|0
+Step two, tie them together.|A big wooden block with the number "2" next to rows of piles.|0
+One giant slab of concrete|Concrete mixers pouring a huge thick concrete slab over the piles.|0
+about 16 feet thick,|A cut-away of a very thick concrete slab with a tape measure beside it.|0
+about as tall as a giraffe.|A giraffe standing next to the edge of an even thicker concrete slab.|0
+But here's the twist.|A twisty road sign on a construction site.|0
+This tower will sink.|A cut-away of a skyscraper with a down arrow beneath it.|0
+Every skyscraper does.|A row of skyscrapers each with a small down arrow under it.|0
+What you can't allow|A stern hard hat sign with a red stop hand.|0
+is one side sinking more.|A tower leaning to one side like the Leaning Tower, warning sign.|0
+So the piles aren't all equal.|A cut-away showing piles of different lengths under a tower.|0
+Under the heavy middle,|A cut-away with a heavy weight in the middle of the tower.|0
+they're over 330 feet long.|Very long piles under the middle of the tower, cut-away.|0
+Under the edges, just 150.|Shorter piles under the edges of the tower, cut-away.|0
+So the whole tower|A full cut-away of the tower above its piles.|0
+settles evenly.|The tower standing perfectly straight with a level bubble.|0
+Step three, fight the salt.|A wooden block with the number "3" beside salty seawater.|0
+Salty water slowly eats steel.|A rusty steel bar being nibbled by salty water droplets.|0
+So the steel carries|A steel rebar glowing with a faint blue electric current.|0
+a constant electric current|Small lightning arcs running along underground steel.|0
+that stops it rusting.|A shiny clean steel bar next to a crossed-out rusty one.|0
+Work stopped in 2018|A frozen half-built tower with silent cranes and a calendar.|0
+and restarted in 2025.|Cranes moving again on the tower, sparks and lights on.|0
+Now it climbs four floors a month,|The tower growing upward with floor levels stacking, arrows up.|0
+due in 2028.|A calendar on a wall at the construction office.|0
+No bedrock?|An empty underground cut-away with a question mark.|0
+So they built it|Workers with hard hats cheering on top of the foundation.|1
+from concrete, steel and friction.|Three icons: a concrete block, a steel beam and a gripping hand.|0
+# 2. How America overtook Britain
+Britain won two world wars|British soldiers with full heads of hair celebrating victory with a Union flag.|1
+and lost its crown|A golden crown sliding off a British lion's head.|0
+to its own ally.|A bald eagle wearing the crown, the lion looking surprised.|0
+In 1870,|An old Victorian street with smoking chimneys.|0
+this small island|The island of Great Britain on an old map, glowing.|0
+was the workshop of the world.|Huge Victorian factories with smoking chimneys and steam engines.|0
+Its empire would cover|An old world map with many territories coloured pink-red.|0
+a quarter of the planet.|A globe with one quarter highlighted red.|0
+But across the Atlantic,|A sailing ship crossing a wide grey ocean.|0
+a rival was growing.|A young bald eagle growing bigger on an American flag background.|0
+Britain could fit inside America|A small Britain shape placed inside a huge America shape on a map.|0
+more than 35 times.|Many small Britain shapes tiled across the USA map.|0
+It had its own coal,|A coal mine with carts full of black coal.|0
+iron and oil.|An iron mine and oil derricks pumping in a field.|0
+And millions of people|A crowded ship of immigrants with full heads of hair arriving.|1
+sailed in to work.|Immigrants with luggage walking off a ship toward factories.|1
+By 1900,|An American city skyline with smoke stacks, early 1900s.|0
+America made twice as much steel.|Two stacks of steel beams, the American one twice as tall.|0
+In 1913,|An old 1910s factory with brick walls.|0
+Henry Ford|A smart businessman with neat hair and a dark suit beside an early car.|1
+started the moving assembly line.|Workers with full heads of hair building black cars on a moving line.|1
+A car went from 12 hours|A clock showing 12 hours next to an unfinished car.|0
+to 93 minutes.|A stopwatch next to a finished shiny black car.|0
+America made a third|A pie chart with one third coloured blue.|0
+of the world's factory goods,|A world map with goods crates flowing from America.|0
+more than Britain and Germany combined.|A balance scale: a big American crate outweighing British and German crates.|0
+The factories had moved.|Smoking factories on the American side of the ocean, quiet ones on the British side.|0
+Then two wars moved the money.|Bags of money flying across the ocean between two flags.|0
+In World War One,|WWI soldiers in trenches with barbed wire.|1
+Britain borrowed over 4 billion dollars.|A British banker taking big bags of dollars from an American banker.|1
+That debt was never repaid.|A dusty IOU paper with cobwebs in a drawer.|0
+In World War Two,|WWII planes over a city.|0
+Britain ran out of cash.|An empty treasury vault with an empty safe.|0
+America sent $31 billion|Cargo ships loaded with crates sailing from America.|0
+of weapons, food and fuel.|Crates of rifles, food sacks and fuel barrels on a dock.|0
+In 1944,|A snowy mountain hotel with a red roof in the woods.|0
+44 nations met|Delegates with full heads of hair around a long conference table.|1
+in Bretton Woods, New Hampshire,|A grand white hotel with a red roof below green mountains.|0
+and tied their money to the dollar.|Many coins chained to one big glowing dollar coin.|0
+Britain won the war|British soldiers with full heads of hair cheering in a ruined city.|1
+but sank deep into debt.|A British lion sinking in a pile of bills.|0
+Its last American loan|An old loan document with a pen.|0
+was paid off in 2006.|A stamp marking a document as paid.|0
+And that's how the dollar|A giant glowing dollar coin on a throne.|0
+replaced the pound.|A pound coin stepping down from the throne.|0
+# 3. Kim Jong Un's plan for the strongest army
+North Korea wants|A North Korean flag waving over grey mountains.|0
+to build the strongest army|Huge rows of soldiers marching in a parade square.|1
+in the world.|A globe with a red star on North Korea.|0
+And its whole military|Tanks, missiles and soldiers lined up in a parade.|1
+is being rebuilt,|Cranes and scaffolding over a military base.|0
+even with AI.|A glowing AI chip on a military command desk.|0
+The plan came in February,|A calendar on a wall with a red circle.|0
+when the ruling party|A huge hall with a long party congress stage and red banners.|1
+set its goals|A big map with arrows and targets pinned to a board.|0
+for the next five years.|A row of five calendars side by side.|0
+Then Kim Jong Un|A stocky leader with a short black side-cut hairstyle and a dark suit at a desk.|1
+called in his top commanders|Generals with full heads of hair and many medals standing in a line.|1
+for the first time.|The leader shaking hands with generals in a big hall.|1
+His order:|A sealed red order paper on a desk.|0
+make the border with South Korea|A tense border with fences and two flags far apart.|0
+impossible to break.|Thick concrete walls and layered fences along a border.|0
+Then he went smaller.|A magnifying glass over a small group of soldiers on a map.|0
+Every company of soldiers|A small unit of soldiers with full heads of hair in a field.|1
+must build an elite team|Special forces with full heads of hair in black gear training.|1
+that can fight on its own.|A small team of soldiers moving alone through a forest at night.|1
+And the weapons are being tested.|A missile test site with a launcher and smoke.|0
+A hypersonic missile,|A missile streaking through the sky with flames.|0
+over five times the speed of sound.|A missile leaving sonic rings behind it, speed lines.|0
+And a new underwater weapon,|A sleek torpedo-like drone gliding underwater.|0
+built to strike from the sea.|A torpedo rushing toward a ship from below.|0
+But why prepare so hard?|A soldier with full hair looking out over a misty border.|1
+Because the Korean War|Old 1950s soldiers in a snowy war-torn valley.|1
+never really ended.|A broken peace sign with a crack across it.|0
+In 1953, they only signed a ceasefire,|Two officers with full heads of hair signing papers at a table at a border hut.|1
+not a peace treaty.|A peace treaty paper crossed out with a red X.|0
+So the two Koreas|Two maps of North and South Korea facing each other.|0
+are technically still at war.|Two flags facing each other with crossed swords between them.|0
+And the border stays tense,|Guards with full heads of hair staring across a border line.|1
+with landmines and clashes.|A warning sign with a landmine symbol in a grassy field.|0
+One spark there|A single spark falling toward a fuse.|0
+could start a much bigger war.|A huge explosion cloud over a mountain border at night.|0
+# 4. US sends a third aircraft carrier near Iran
+America has sent|An American flag over a naval port.|0
+a third aircraft carrier|A huge aircraft carrier with jets on deck sailing at sea.|0
+toward Iran.|A map of the Middle East with an arrow pointing to Iran.|0
+It's reportedly already|A radar screen with a ship blip.|0
+in the Arabian Sea.|A carrier in a blue sea near a desert coast.|0
+Its name,|A ship's hull up close with a big white number.|0
+the USS Theodore Roosevelt.|A carrier at sunset with jets taking off.|0
+Two other carriers|Two aircraft carriers sailing side by side.|0
+were already there,|Two carriers anchored near a desert coastline.|0
+reportedly launching strikes on Iran.|Jets taking off from a carrier deck at night.|0
+Now America has three carrier groups|Three carriers with escort ships in formation, seen from above.|0
+in one region.|A map with three carrier icons near the Gulf.|0
+And this group brings|A carrier group with smaller ships around it.|0
+two amphibious assault ships.|A big flat-decked assault ship with landing craft at its back.|0
+These ships carry troops|Marines with full heads of hair in boats heading to a beach.|1
+from the sea to the shore.|Landing craft hitting a sandy beach, ramps down.|0
+They can land tanks|Tanks rolling off a landing craft onto the beach.|0
+and heavy vehicles.|Armoured trucks driving out of a ship onto sand.|0
+In total, around 10,000 troops,|Rows of soldiers with full heads of hair on a ship deck.|1
+including 5,000 Marines|Marines with full heads of hair standing at attention in camouflage.|1
+trained for ground invasions.|Marines with full heads of hair running across a beach in training.|1
+Experts say a ground invasion|A map with a big arrow crossing into Iran, question mark.|0
+is still unlikely,|The same arrow crossed out in red.|0
+but a major strike|A wave of jets flying in formation over the sea.|0
+is possible.|A tense war room with screens and a map of Iran.|1
+Three carriers at once|Three carriers sailing together at sunset.|0
+point in that direction.|A compass needle pointing toward Iran on a map.|0
+Meanwhile, Iran launched|A missile launcher firing in a desert at night.|0
+missiles and drones at Bahrain.|Drones and missiles flying over a small island city.|0
+Iran's Revolutionary Guard claims|A military spokesman with full hair at a podium with microphones.|1
+it destroyed an American radar|A large radar dome on a desert base with smoke rising.|0
+at a base in Bahrain.|An air base on a small desert island from above.|0
+# 5. Why Paris roofs look like this
+Those romantic Paris rooftops?|Grey Paris rooftops with tiny windows at sunset.|0
+They're a loophole.|A magnifying glass over a rulebook with a gap in it.|0
+In the 1800s,|Old Paris streets with horse carriages.|0
+Paris limited buildings|A rule sign beside a row of Paris buildings.|0
+to about 65 feet tall,|A tape measure beside a Paris building with a hand-lettered label "65 FT".|0
+so streets would still get sunlight.|Sunbeams reaching a narrow Paris street between buildings.|0
+But read the law carefully.|An old book of laws under a magnifying glass.|0
+Height was measured|A tape measure running up a building wall.|0
+only up to the roof's edge.|The tape measure stopping at the edge where the roof begins.|0
+The roof itself had no limit.|A tall roof above the edge with an infinity sign.|0
+So builders got clever.|An architect with neat hair and a sly grin at a drawing board.|1
+Instead of a normal roof,|A plain triangular roof crossed out.|0
+they built a steep, almost vertical one,|A tall steep grey roof rising almost straight up.|0
+covered in zinc,|Grey zinc sheets being laid by roofers with full heads of hair.|1
+with windows cut right into it.|Small dormer windows set into a steep grey roof.|0
+Inside, they hid|A cut-away of the roof with rooms inside.|0
+up to two extra floors,|A cut-away showing two extra floors stacked inside the roof.|0
+completely legal.|A judge's stamp marked with a green tick.|0
+The lower one became fancy apartments,|A cosy apartment with a chandelier under a sloped roof.|0
+the top one, tiny artist studios.|A tiny attic studio with a painter with full hair at an easel.|1
+That's why Paris|An aerial view of Paris with grey rooftops.|0
+is full of these grey roofs|Rows and rows of grey zinc roofs with chimneys.|0
+with little windows.|Close-up of small windows in grey roofs at dusk.|0
+Everyone calls them romantic,|A couple with full heads of hair on a balcony looking at rooftops.|1
+but they started as|An old architect's plan on a table.|0
+a famous building loophole.|A rulebook with a big hole through its pages, roofs peeking through.|0
+# 6. How the B-2 stealth bomber works
+American B-2 bombers|A black flying-wing bomber flying above clouds.|0
+struck three of Iran's nuclear sites.|Three mountain sites with explosions on a map of Iran.|0
+It's one of the most expensive planes,|A B-2 bomber beside a giant pile of money.|0
+about 2 billion dollars each,|A price tag on the bomber's wing.|0
+and only 21 were ever built.|21 small bomber icons in neat rows.|0
+Its secret is the shape.|A B-2 seen from above, a smooth flying wing.|0
+It's a flying wing,|A flying wing outline glowing on a blueprint.|0
+with no tail sticking up.|A normal jet tail crossed out next to the flat bomber.|0
+Flat, smooth surfaces|A close-up of the bomber's smooth black skin.|0
+bounce radar away|Radar waves bouncing off the bomber in other directions.|0
+instead of back.|A radar dish receiving nothing, empty screen.|0
+The engines are buried|A cut-away showing engines hidden inside the wing.|0
+inside the wing,|Hidden air intakes on top of the wing.|0
+hiding their heat.|A heat camera view with almost no glow from the bomber.|0
+And its skin is coated|Technicians with full heads of hair spraying the bomber in a hangar.|1
+with radar-absorbing material,|Radar waves soaking into the black skin and fading.|0
+so a radar sees something|A radar screen with a tiny dot.|0
+about as small as a bird.|A small bird on a radar screen.|0
+But it's only a bomber.|The bomber alone with bomb bay doors open.|0
+No guns,|A crossed-out gun icon beside the bomber.|0
+no dogfighting.|Two fighter jets in a dogfight, crossed out.|0
+So it needs protection.|The bomber surrounded by a shield of escort jets.|0
+Fighters like the F-22 and F-35|Sleek grey fighter jets flying in formation.|0
+fly with it.|Fighter jets escorting the black bomber over the sea.|0
+In the Iran strike,|A night map of Iran with flight paths.|0
+over 125 aircraft took part.|Many aircraft filling the night sky in formation.|0
+But the B-2s|B-2 bombers lined up on a runway at night.|0
+carried the giant bunker busters|A huge long bomb being loaded into the bomber.|0
+that only they could drop.|A bunker-buster bomb falling toward a mountain.|0

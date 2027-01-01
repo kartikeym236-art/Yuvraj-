@@ -1,0 +1,69 @@
+scene,start,end,duration,line,image
+1,0.0,2.215,2.215,The Godfather Movie Explained.,g01_1.png
+2,2.215,4.075,1.86,"The movie begins in {1945,|nineteen forty five}",g01_2.png
+3,4.075,6.975,2.9,"at the wedding of Don Vito Corleone's daughter, Connie.",g01_3.png
+4,6.975,9.315,2.34,"Vito is the head of the Corleone crime family,",g01_4.png
+5,9.315,11.205,1.89,"and people come to him seeking favors,",g02_1.png
+6,11.205,14.015,2.81,knowing that refusing the Godfather is never easy.,g02_2.png
+7,14.015,16.735,2.72,"His youngest son, Michael, arrives with his girlfriend Kay",g02_3.png
+8,16.735,18.365,1.63,and makes one thing clear:,g02_4.png
+9,18.365,21.295,2.93,"unlike his father and brothers, he wants to live a normal life.",g03_1.png
+10,21.295,24.575,3.28,But everything changes when a drug lord named Sollozzo,g03_2.png
+11,24.575,26.845,2.27,approaches Vito with a business proposal.,g03_3.png
+12,26.845,30.225,3.38,He wants the Corleone family to support his narcotics operation.,g03_4.png
+13,30.225,31.275,1.05,"Vito refuses,",g04_1.png
+14,31.275,33.695,2.42,"and soon after, gunmen attempt to assassinate him.",g04_2.png
+15,33.695,34.735,1.04,"Vito survives,",g04_3.png
+16,34.735,37.685,2.95,but his eldest son Sonny takes control of the family.,g04_4.png
+17,37.685,40.405,2.72,"Meanwhile, Michael visits his father in the hospital",g05_1.png
+18,40.405,43.125,2.72,"and discovers that enemies have removed his bodyguards,",g05_2.png
+19,43.125,44.975,1.85,leaving him completely vulnerable.,g05_3.png
+20,44.975,47.195,2.22,"When a corrupt police captain attacks Michael,",g05_4.png
+21,47.195,51.295,4.1,he realizes that staying out of the family business is no longer an option.,g06_1.png
+22,51.295,54.475,3.18,He volunteers to eliminate Sollozzo and the police captain.,g06_2.png
+23,54.475,56.575,2.1,"During a carefully planned meeting at a restaurant,",g06_3.png
+24,56.575,58.215,1.64,Michael pulls out a hidden gun,g06_4.png
+25,58.215,59.405,1.19,and kills them both.,g07_1.png
+26,59.405,60.735,1.33,"Now a wanted man,",g07_2.png
+27,60.735,62.065,1.33,"Michael escapes to Sicily,",g07_3.png
+28,62.065,65.295,3.23,where he falls in love with a beautiful woman named Apollonia,g07_4.png
+29,65.295,66.175,0.88,and marries her.,g08_1.png
+30,66.175,69.745,3.57,"Back in America, the Mafia war becomes increasingly brutal.",g08_2.png
+31,69.745,72.675,2.93,"Sonny is betrayed by Connie's abusive husband, Carlo,",g08_3.png
+32,72.675,74.085,1.41,and murdered in an ambush.,g08_4.png
+33,74.085,75.945,1.86,"Soon after, Michael loses Apollonia",g09_1.png
+34,75.945,78.105,2.16,when a car bomb intended for him explodes.,g09_2.png
+35,78.105,80.335,2.23,"Heartbroken, Michael eventually returns to America",g09_3.png
+36,80.335,81.295,0.96,"and marries Kay,",g09_4.png
+37,81.295,84.125,2.83,promising to make the family business completely legitimate.,g10_1.png
+38,84.125,87.765,3.64,"Meanwhile, Vito negotiates peace between the rival Mafia families.",g10_2.png
+39,87.765,89.815,2.05,"But before dying, he reveals to Michael",g10_3.png
+40,89.815,92.505,2.69,that Barzini was secretly responsible for the war,g10_4.png
+41,92.505,94.975,2.47,and warns him that a traitor will eventually arrange,g11_1.png
+42,94.975,95.975,1.0,a meeting to kill him.,g11_2.png
+43,95.975,96.945,0.97,"After Vito dies,",g11_3.png
+44,96.945,98.495,1.55,Michael becomes the new Don.,g11_4.png
+45,98.495,102.065,3.57,He discovers that even his trusted associate Tessio has betrayed him.,g12_1.png
+46,102.065,104.515,2.45,"But instead of confronting his enemies immediately,",g12_2.png
+47,104.515,106.665,2.15,Michael waits for the perfect opportunity.,g12_3.png
+48,106.665,110.205,3.54,"During his nephew's baptism, Michael becomes the child's godfather",g12_4.png
+49,110.205,112.145,1.94,while his men simultaneously eliminate,g13_1.png
+50,112.145,114.165,2.02,the heads of the rival Mafia families.,g13_2.png
+51,114.165,115.575,1.41,"He then confronts Carlo,",g13_3.png
+52,115.575,117.815,2.24,"extracts a confession about Sonny's murder,",g13_4.png
+53,117.815,118.815,1.0,and has him killed.,g14_1.png
+54,118.815,121.745,2.93,"Finally, Connie accuses Michael of murdering her husband.",g14_2.png
+55,121.745,123.625,1.88,"Kay asks him directly whether it's true,",g14_3.png
+56,123.625,125.305,1.68,but Michael denies everything.,g14_4.png
+57,125.305,127.905,2.6,"In the final scene, Michael's associates approach him,",g15_1.png
+58,127.905,130.505,2.6,kiss his hand and address him as Don Corleone.,g15_2.png
+59,130.505,131.295,0.79,"As Kay watches,",g15_3.png
+60,131.295,133.495,2.2,the office door slowly closes in her face.,g15_4.png
+61,133.495,136.635,3.14,The man who once wanted nothing to do with his family's criminal empire,g16_1.png
+62,136.635,138.585,1.95,has become its most ruthless leader.,g16_2.png
+63,138.585,140.385,1.8,And that is how Michael Corleone,g16_3.png
+64,140.385,141.745,1.36,becomes the Godfather.,g16_4.png
+65,141.745,142.695,0.95,If you want the explanation,g17_1.png
+66,142.695,144.345,1.65,"of godfather Movie part {2,|two}",g17_2.png
+67,144.345,144.975,0.63,then follow,g17_3.png
+68,144.975,145.694989,0.72,and I'll make it,g17_4.png

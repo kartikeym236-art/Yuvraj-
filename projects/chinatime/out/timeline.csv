@@ -1,0 +1,32 @@
+scene,start,end,duration,line,image
+1,0.0,2.39,2.39,Imagine living in a country so wide,001_1.png
+2,2.39,5.91,3.52,that the sun rises several hours earlier in one part than another.,001_2.png
+3,5.91,9.14,3.23,But your government tells everyone to follow the same clock.,001_3.png
+4,9.14,10.42,1.28,Welcome to China.,001_4.png
+5,10.42,12.73,2.31,"Geographically, China is so large",002_1.png
+6,12.73,15.26,2.53,that it spans five theoretical time zones.,002_2.png
+7,15.26,18.36,3.1,"But officially, the entire country follows just one:",002_3.png
+8,18.36,19.24,0.88,Beijing Time.,002_4.png
+9,19.24,19.72,0.48,Why?,003_1.png
+10,19.72,21.25,1.53,"Before {1949|nineteen forty nine},",003_2.png
+11,21.25,23.48,2.23,China had five standard time zones.,003_3.png
+12,23.48,25.62,2.14,"But after the Communist Party came to power,",003_4.png
+13,25.62,28.34,2.72,the country adopted a single national time zone.,004_1.png
+14,28.34,30.77,2.43,And this creates some strange situations.,004_2.png
+15,30.77,33.76,2.99,"In eastern China, the sun rises relatively early.",004_3.png
+16,33.76,36.35,2.59,"But travel thousands of kilometres west to {Xinjiang|shin jang},",004_4.png
+17,36.35,40.02,3.67,and the sun can rise much later according to the official clock.,005_1.png
+18,40.02,41.24,1.22,Some people in {Xinjiang|shin jang},005_2.png
+19,41.24,43.26,2.02,even use an unofficial local time,005_3.png
+20,43.26,45.55,2.29,that's two hours behind Beijing Time.,005_4.png
+21,45.55,47.34,1.79,But why would a country do this?,006_1.png
+22,47.34,49.42,2.08,Because time isn't just about the sun.,006_2.png
+23,49.42,51.1,1.68,"It's also about administration,",006_3.png
+24,51.1,52.03,0.93,coordination,006_4.png
+25,52.03,53.74,1.71,and national standardisation.,007_1.png
+26,53.74,54.61,0.87,One country.,007_2.png
+27,54.61,55.76,1.15,One official clock.,007_3.png
+28,55.76,57.45,1.69,Even when the sun disagrees.,007_4.png
+29,57.45,59.47,2.02,"And if you want to understand geopolitics,",008_1.png
+30,59.47,61.06,1.59,then this page is for you.,008_2.png
+31,61.06,62.2,1.14,So follow along.,008_3.png

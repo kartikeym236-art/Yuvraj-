@@ -1,0 +1,29 @@
+scene,start,end,duration,line,image
+1,0.0,3.725,3.725,Imagine visiting an island in the Pacific Ocean,g01_1.png
+2,3.725,6.955,3.23,where most people have naturally dark hair and dark eyes.,g01_2.png
+3,6.955,8.925,1.97,But then you notice something unusual.,g01_3.png
+4,8.925,11.015,2.09,"Some people have naturally blond hair,",g01_4.png
+5,11.015,14.215,3.2,despite having no recent European ancestry to explain it.,g02_1.png
+6,14.215,15.965,1.75,This isn't a fictional mystery.,g02_2.png
+7,15.965,19.265,3.3,It actually happens among the indigenous Melanesian populations,g02_3.png
+8,19.265,20.485,1.22,of the Solomon Islands.,g02_4.png
+9,20.485,23.725,3.24,"For a long time, this unusual feature attracted attention",g03_1.png
+10,23.725,25.705,1.98,because people often assumed blond hair,g03_2.png
+11,25.705,29.215,3.51,was almost exclusively associated with European ancestry.,g03_3.png
+12,29.215,31.665,2.45,But researchers discovered something fascinating.,g03_4.png
+13,31.665,35.135,3.47,A genetic variant in a gene called {TYRP1|t y r p one},g04_1.png
+14,35.135,39.345,4.21,is responsible for much of the naturally blond hair found in these Solomon Islanders.,g04_2.png
+15,39.345,40.825,1.48,And here's the surprising part.,g04_3.png
+16,40.825,42.545,1.72,This genetic variant is different,g04_4.png
+17,42.545,45.845,3.3,from the variants commonly associated with blond hair in Europeans.,g05_1.png
+18,45.845,50.915,5.07,"In other words, two populations can develop remarkably similar physical characteristics",g05_2.png
+19,50.915,53.455,2.54,through completely different genetic pathways.,g05_3.png
+20,53.455,55.065,1.61,This is a fascinating example,g05_4.png
+21,55.065,58.335,3.27,of how evolution can produce similar results independently.,g06_1.png
+22,58.335,61.785,3.45,So the next time you assume someone must have a particular ancestry,g06_2.png
+23,61.785,63.565,1.78,"based on their appearance, remember:",g06_3.png
+24,63.565,67.175,3.61,Human genetics is far more complicated than appearances suggest.,g06_4.png
+25,67.175,69.105,1.93,"This page explains Everything,",g07_1.png
+26,69.105,71.415,2.31,so if you want to become dangerously educated,g07_2.png
+27,71.415,72.195,0.78,"while scrolling,",g07_3.png
+28,72.195,73.894989,1.7,then follow Things Explained.,g07_4.png

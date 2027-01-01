@@ -1,0 +1,67 @@
+STYLE=("Original fictional characters only, not real people. Flat 2D cartoon illustration, square 1:1, full-bleed. Thick clean black outlines, simple cel shading, slightly muted palette of teal-grey, slate blue and warm orange, cinematic lighting. Caricature characters with big heads, warm orange-tan skin, small black dot eyes, rosy cheeks, expressive eyebrows. Detailed illustrated backgrounds. NO text, letters, numbers or logos anywhere. Every man has a full head of hair: NO bald or balding men, no shaved heads.")
+NOP=" NO people unless described."
+A="\nTHE ANALYST: young South Asian man, neat black hair, thin beard, round glasses, navy blazer over white shirt."
+S=[
+("Not long ago,","A glowing currency scoreboard on a dark trading-floor wall, a row of coin icons from Asian countries, one bronze rupee-style coin at the very bottom glowing red and cracked.",0),
+("the Indian rupee","Close-up of a big shiny bronze coin with a stylised Indian lion-capital emblem (no text), spinning on a dark desk, spotlight on it.",0),
+("was the worst-performing currency","The bronze coin lying at the bottom of a deep pit while other shiny coins stand on a podium above, rain falling on it.",0),
+("in all of Asia.","Wide map of Asia drawn on a trading desk, coin icons on each country, the coin over India sinking into the map.",0),
+("Today,","A bright sunrise over a modern South Asian city skyline with glass towers and a domed government building, warm golden light.",0),
+("it's one of the best.","The bronze coin standing on the top step of a winners' podium, glowing gold, confetti falling, other coins below.",0),
+("So what changed","THE ANALYST scratching his head, staring at a big wall chart with a line suddenly turning upward."+A,1),
+("in just 15 days?","A desk calendar with pages flying off rapidly in a whirlwind, a small rupee coin sitting on top glowing brighter.",0),
+("Around this time last year,","A cosy winter street scene in an Indian city at dusk, warm shop lights, people in shawls and sweaters, slight nostalgic film grain.",1),
+("one dollar cost","A green US dollar bill on one pan of a big brass balance scale, a tall stack of bronze coins on the other pan.",0),
+("89 rupees.","THE ANALYST holding up a hand-lettered card that reads \"₹89\", calm face."+A,1),
+("By May,","A scorching summer street in an Indian city, heat haze, mango stalls, the sun blazing.",0),
+("it hit 97.","THE ANALYST holding up a hand-lettered card that reads \"₹97\", shocked face, sweat drop."+A,1),
+("That's the rupee losing","The bronze coin melting like ice cream in the sun, dripping onto the desk.",0),
+("about 9% of its value","A pie chart made of a bronze coin with a slice cut out and falling away, hand-lettered label \"-9%\" on the slice.",0),
+("in roughly five months.","Five calendar pages lined up like falling dominoes, each with a coin getting smaller on it.",0),
+("Now it's back to 92,","THE ANALYST holding up a hand-lettered card that reads \"₹92\", relieved smile."+A,1),
+("and it's been getting stronger","The bronze coin with cartoon arms lifting a heavy barbell, muscles bulging.",0),
+("every day for the last 15 days.","A stock-market screen with a line climbing steadily upward, green glow, a coin icon riding the line like a surfer.",0),
+("So what happened in 15 days","THE ANALYST in a detective trench coat over his blazer, holding a magnifying glass over a calendar."+A,1),
+("that didn't happen all year?","A whole year of calendar pages pinned on a corkboard with red string, one small 15-day section circled in glowing red.",0),
+("The biggest reason,","A huge glowing spotlight beam falling on a single envelope on a desk.",0),
+("many analysts say:","A row of three analysts in suits with full heads of hair at a TV studio desk, all nodding and pointing at a screen.",1),
+("Trump losing the election.","A US election night scene: a big screen showing a map of the United States turning blue state by state, balloons and a crowd in a hall.",1),
+("When Trump loses,","A white-domed US government building at night with storm clouds parting over it.",0),
+("foreign investors","A group of investors in suits with full heads of hair, carrying briefcases, walking out of a big American glass skyscraper.",1),
+("start coming to India.","A long line of cargo planes and investors with briefcases arriving at a modern Indian airport at sunrise.",1),
+("Because if the opposition gains power,","A US Congress-style chamber, one side of seats lighting up blue as new members walk in.",1),
+("American AI companies","A futuristic Silicon Valley campus with glass buildings and glowing server towers, robot-arm sculptures in the plaza.",0),
+("could face tougher rules.","A giant rulebook slamming down onto a glowing server rack, chains wrapping around the servers.",0),
+("And when AI stocks face trouble,","A stock-market screen showing chip-and-robot icons with red arrows crashing downward.",0),
+("that money looks for a new home,","A flock of flying dollar bills with little wings leaving a gloomy tech campus and flying across the ocean.",0),
+("like India.","The flock of winged dollar bills landing on a bright Indian stock-exchange building with a tall tower, golden sunrise.",0),
+("At the same time,","THE ANALYST holding two clocks, one in each hand, both ticking together."+A,1),
+("investors expect","A trader with thick wavy hair in a suit looking through a big telescope at the horizon, hopeful expression.",1),
+("the Iran war to cool down.","A desert battlefield at dusk with smoke clearing, a giant ice cube melting over a burning flame.",0),
+("So they sell crude oil,","Traders on a trading floor shouting and throwing oil-barrel tokens into a SELL bin (no text), papers flying.",1),
+("and oil prices start falling.","A giant oil barrel sliding down a steep red downward chart line like a slide.",0),
+("India imports most of its crude oil,","A huge oil tanker docking at a busy Indian port with cranes, palm trees and a warm coastline.",0),
+("and pays for it in dollars.","A big hand handing a thick stack of green dollar bills across a counter in exchange for an oil barrel.",1),
+("Cheaper oil","An oil barrel with a little price tag being snipped smaller by giant scissors.",0),
+("means fewer dollars going out.","A tap on a big water tank labelled with a dollar sign being turned down to a small trickle of dollar bills.",0),
+("And more dollars are coming in,","A bank vault door wide open with dollar bills pouring in like a waterfall.",0),
+("from those same foreign investors.","The investors with briefcases opening them inside the Indian stock exchange, money flowing out onto the trading floor.",1),
+("In just the last month,","A single calendar page for one month glowing on a wall.",0),
+("they've put around one lakh crore rupees,","A mountain of bronze rupee coins piled up to the ceiling of a big vault, hand-lettered label \"₹1 lakh crore\" on a tag.",0),
+("more than 10 billion dollars,","A giant pile of green dollar bills on a pallet next to the coin mountain, hand-lettered tag \"$10 billion+\".",0),
+("into Indian stocks.","A stock-exchange screen in an Indian trading hall with green arrows shooting up, traders cheering.",1),
+("That's why the rupee","The bronze coin wearing a tiny superhero cape, standing proudly on a desk.",0),
+("is getting stronger against the dollar","An arm-wrestling match between the bronze coin and a green dollar bill, the coin winning.",0),
+("every day,","A row of sunrises across a city skyline, each one brighter than the last.",0),
+("and today it stands at 92.","THE ANALYST pointing at a big glowing chart that ends at a hand-lettered \"₹92\" mark, smiling."+A,1),
+("If you want to understand finance and economics","THE ANALYST at his desk with stock charts on monitors behind him, smiling at the viewer, holding a coin."+A,1),
+("then this page is for you,","THE ANALYST holding a tablet showing a rising stock chart, giving a thumbs-up."+A,1),
+("so follow along.","THE ANALYST pointing at a big glowing round button with a plus icon floating in front of him, confetti around."+A,1),
+]
+out=["# Why the rupee is suddenly strong — image prompts (%d)\n\nGenerate each as a square (1:1) image. Save as `001.png`, `002.png`, ... in order.\n"%len(S)]
+for i,(l,sc,p) in enumerate(S,1):
+    st=STYLE if "\"" not in sc else STYLE.replace("NO text, letters, numbers or logos anywhere.","No other text or logos anywhere except the hand-lettered label described.")
+    out.append('## %03d  ·  "%s"\n\n```\n%s%s\n\nScene: %s\n```\n'%(i,l,st,"" if p else NOP,sc))
+open('image_prompts.md','w').write("\n".join(out))
+open('voiceover.txt','w').write(" ".join(l for l,_,_ in S)+"\n")
+print(len(S))

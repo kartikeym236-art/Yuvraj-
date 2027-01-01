@@ -1,0 +1,34 @@
+scene,start,end,duration,line,image
+1,0.0,1.42,1.42,Imagine living in a country,001_1.png
+2,1.42,3.57,2.15,where some of your land would be underwater,001_2.png
+3,3.57,5.67,2.1,if nobody maintained the walls around it.,001_3.png
+4,5.67,6.7,1.03,Sounds impossible?,001_4.png
+5,6.7,7.84,1.14,Not in the {Netherlands|neth er lands}.,002_1.png
+6,7.84,9.58,1.74,A significant part of this country,002_2.png
+7,9.58,11.99,2.41,"consists of land reclaimed from the sea,",002_3.png
+8,11.99,13.32,1.33,lakes and wetlands.,002_4.png
+9,13.32,14.75,1.43,But how did they do it?,003_1.png
+10,14.75,17.6,2.85,"First, people built {dikes|dykes} to hold back water.",003_2.png
+11,17.6,20.45,2.85,Then they created enclosed areas called {polders|pol ders}.,003_3.png
+12,20.45,22.36,1.91,"Water was drained out using canals,",003_4.png
+13,22.36,23.4,1.04,pumping stations,004_1.png
+14,23.4,25.17,1.77,and eventually modern pumps.,004_2.png
+15,25.17,27.62,2.45,"And suddenly, land that was once underwater",004_3.png
+16,27.62,28.95,1.33,"could be used for farming,",004_4.png
+17,28.95,29.47,0.52,housing,005_1.png
+18,29.47,30.85,1.38,and entire cities.,005_2.png
+19,30.85,32.21,1.36,But here's the interesting part.,005_3.png
+20,32.21,34.17,1.96,This wasn't just an engineering project.,005_4.png
+21,34.17,35.94,1.77,People had to cooperate.,006_1.png
+22,35.94,38.97,3.03,One farmer couldn't protect an entire region from the sea.,006_2.png
+23,38.97,42.12,3.15,Neighbouring communities had to maintain shared water systems.,006_3.png
+24,42.12,45.59,3.47,So the {Dutch|dutch} developed specialised water-management institutions,006_4.png
+25,45.59,46.89,1.3,to coordinate this work.,007_1.png
+26,46.89,49.7,2.81,And the same country that spent centuries fighting water,007_2.png
+27,49.7,52.69,2.99,eventually became famous for engineering solutions to it.,007_3.png
+28,52.69,55.47,2.78,Sometimes geography doesn't just shape a country.,007_4.png
+29,55.47,57.85,2.38,It shapes the institutions and cooperation,008_1.png
+30,57.85,59.42,1.57,that keep the country alive.,008_2.png
+31,59.42,61.43,2.01,"And if you want to understand geopolitics,",008_3.png
+32,61.43,62.97,1.54,then this page is for you.,008_4.png
+33,62.97,64.13,1.16,So follow along.,009_1.png

@@ -1,0 +1,29 @@
+scene,start,end,duration,line,image
+1,0.0,1.935,1.935,China has broken a law of physics,g01_1.png
+2,1.935,4.195,2.26,"that scientists thought could never be broken,",g01_2.png
+3,4.195,6.685,2.49,one that can boost energy output massively.,g01_3.png
+4,6.685,8.675,1.99,China has literally built a reactor,g01_4.png
+5,8.675,11.655,2.98,that contains the exact things inside the Sun.,g02_1.png
+6,11.655,12.535,0.88,"It's called EAST,",g02_2.png
+7,12.535,15.505,2.97,Experimental Advanced Superconducting Tokamak.,g02_3.png
+8,15.505,18.745,3.24,"It heats plasma to over {100|one hundred} million degrees,",g02_4.png
+9,18.745,21.815,3.07,which is {10|ten} times hotter than the core of our actual Sun.,g03_1.png
+10,21.815,24.265,2.45,"For decades, there's been a rule in fusion physics",g03_2.png
+11,24.265,25.625,1.36,called the Greenwald limit.,g03_3.png
+12,25.625,28.785,3.16,That's the limit on how much fuel you can pack into a reactor,g03_4.png
+13,28.785,31.765,2.98,before the plasma becomes unstable and collapses.,g04_1.png
+14,31.765,35.465,3.7,Every fusion experiment on Earth so far has stayed within this limit.,g04_2.png
+15,35.465,38.785,3.32,"In fact, scientists treat it like a wall you can't cross.",g04_3.png
+16,38.785,40.475,1.69,But China has broken it.,g04_4.png
+17,40.475,45.435,4.96,They claim they've pushed past this limit by {1.3|one point three} to {1.65|one point six five} times.,g05_1.png
+18,45.435,48.325,2.89,"And if you don't know what that means, let me explain it simply:",g05_2.png
+19,48.325,50.195,1.87,"in fusion, doubling the fuel",g05_3.png
+20,50.195,51.905,1.71,doesn't mean doubling the energy.,g05_4.png
+21,51.905,56.505,4.6,"Doubling the fuel in fusion means energy increases fourfold, quadrupling.",g06_1.png
+22,56.505,58.065,1.56,"That means smaller reactors,",g06_2.png
+23,58.065,58.885,0.82,"more power,",g06_3.png
+24,58.885,59.995,1.11,and cheaper builds.,g06_4.png
+25,59.995,62.885,2.89,"In other words, China has built a literal star",g07_1.png
+26,62.885,64.595,1.71,and broken the rules of physics.,g07_2.png
+27,64.595,68.765,4.17,"As for what happens next, I'll be the first to tell you as soon as any update comes out,",g07_3.png
+28,68.765,72.164989,3.4,"so follow me, because this story is going to get really interesting.",g07_4.png

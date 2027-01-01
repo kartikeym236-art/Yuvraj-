@@ -1,0 +1,57 @@
+scene,start,end,duration,line,image
+1,0.0,1.965,1.965,Avengers Doomsday Explained..,g01_1.png
+2,1.965,5.235,3.27,The movie opens with the X-Men universe facing destruction,g01_2.png
+3,5.235,7.625,2.39,as Deadpool and Wolverine attempt to stop,g01_3.png
+4,7.625,10.175,2.55,an incoming universe from colliding with theirs.,g01_4.png
+5,10.175,13.325,3.15,"But during the chaos, Tobey Maguire's Spider-Man is killed,",g02_1.png
+6,13.325,15.805,2.48,and an entire universe is destroyed.,g02_2.png
+7,15.805,19.575,3.77,"Meanwhile, Reed Richards discovers that multiple Earths are colliding,",g02_3.png
+8,19.575,21.405,1.83,an event known as an Incursion.,g02_4.png
+9,21.405,24.115,2.71,"Desperate to stop it, he approaches Doctor Doom,",g03_1.png
+10,24.115,26.025,1.91,his former scientific collaborator.,g03_2.png
+11,26.025,28.995,2.97,"But there's another surprise: Steve Rogers is alive,",g03_3.png
+12,28.995,31.985,2.99,"living peacefully with Peggy Carter and their son, James,",g03_4.png
+13,31.985,33.765,1.78,in the Fantastic Four's universe.,g04_1.png
+14,33.765,35.285,1.52,"Their arrival there, however,",g04_2.png
+15,35.285,37.005,1.72,unknowingly triggered the disaster,g04_3.png
+16,37.005,38.515,1.51,that killed Doom's family.,g04_4.png
+17,38.515,42.895,4.38,"Soon, Doom brings together the Avengers, Fantastic Four and X-Men,",g05_1.png
+18,42.895,45.435,2.54,proposing a plan to save the remaining universes,g05_2.png
+19,45.435,47.815,2.38,using three massive plasma cannons.,g05_3.png
+20,47.815,49.415,1.6,"But while the heroes work together,",g05_4.png
+21,49.415,52.125,2.71,Thor and Steve discover the horrifying truth:,g06_1.png
+22,52.125,53.475,1.35,Doom murdered Loki,g06_2.png
+23,53.475,54.925,1.45,"and stole the World Heart,",g06_3.png
+24,54.925,56.815,1.89,causing the multiverse to collapse.,g06_4.png
+25,56.815,59.415,2.6,And Doom has no intention of saving everyone.,g07_1.png
+26,59.415,60.955,1.54,He takes control of the cannons,g07_2.png
+27,60.955,62.945,1.99,and destroys the X-Men universe.,g07_3.png
+28,62.945,65.565,2.62,"Even worse, Scott Lang sacrifices himself",g07_4.png
+29,65.565,67.125,1.56,trying to stop the destruction.,g08_1.png
+30,67.125,68.635,1.51,The surviving heroes regroup,g08_2.png
+31,68.635,70.855,2.22,for one final battle in Latveria.,g08_3.png
+32,70.855,72.585,1.73,"Thor receives the Odin-Force,",g08_4.png
+33,72.585,75.075,2.49,"while Shang-Chi, Magneto and Sentry",g09_1.png
+34,75.075,77.405,2.33,attempt to hold the remaining universes apart.,g09_2.png
+35,77.405,79.485,2.08,But Doom is far too powerful.,g09_3.png
+36,79.485,80.645,1.16,"He defeats the heroes,",g09_4.png
+37,80.645,82.235,1.59,captures Reed Richards,g10_1.png
+38,82.235,85.475,3.24,"and reveals an entire collection of imprisoned superheroes,",g10_2.png
+39,85.475,86.895,1.42,including Scarlet Witch.,g10_3.png
+40,86.895,88.555,1.66,Then comes the biggest shock:,g10_4.png
+41,88.555,90.585,2.03,"when Thor removes Doom's mask,",g11_1.png
+42,90.585,93.165,2.58,he sees a face identical to Tony Stark.,g11_2.png
+43,93.165,95.305,2.14,"Distracted, Thor is killed.",g11_3.png
+44,95.305,98.375,3.07,"Doom then sacrifices Steve and Peggy's son, James,",g11_4.png
+45,98.375,99.575,1.2,to complete his spell.,g12_1.png
+46,99.575,101.385,1.81,"The two remaining universes collide,",g12_2.png
+47,101.385,105.445,4.06,"and Doom creates an entirely new reality called Battleworld,",g12_3.png
+48,105.445,107.625,2.18,where he rules as God Emperor.,g12_4.png
+49,107.625,110.095,2.47,"Reed and the Fantastic Four become his servants,",g13_1.png
+50,110.095,112.875,2.78,while Steve is forced into gladiatorial combat.,g13_2.png
+51,112.875,114.845,1.97,"But just when everything seems lost,",g13_3.png
+52,114.845,116.955,2.11,a spaceship crashes onto Battleworld.,g13_4.png
+53,116.955,117.745,0.79,And inside it?,g14_1.png
+54,117.745,119.505,1.76,Another version of Tony Stark.,g14_2.png
+55,119.505,121.885,2.38,"And that's where Avengers: Doomsday ends,",g14_3.png
+56,121.885,124.664989,2.78,setting the stage for Avengers: Secret Wars.,g14_4.png

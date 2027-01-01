@@ -1,0 +1,11 @@
+name = "predis-comment-dm"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+TARGET_MEDIA_ID = "18171672262489787"
+IG_API_VERSION = "v26.0"
+
+# Secrets, set once from this folder (do not commit values):
+#   npx wrangler secret put VERIFY_TOKEN
+#   npx wrangler secret put IG_ACCESS_TOKEN

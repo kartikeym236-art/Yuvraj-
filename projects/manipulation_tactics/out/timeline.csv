@@ -1,0 +1,33 @@
+scene,start,end,duration,line,image
+1,0.0,1.47,1.47,Four manipulation tactics,g01_1.png
+2,1.47,3.05,1.58,"that work on smart people,",g01_2.png
+3,3.05,5.91,2.86,and I'm already using the fourth one on you right now.,g01_3.png
+4,5.91,7.81,1.9,"Number one, the fake choice.",g01_4.png
+5,7.81,10.09,2.28,Do you want to do it today or tomorrow?,g02_1.png
+6,10.09,12.51,2.42,"You feel in control because you get to choose,",g02_2.png
+7,12.51,14.35,1.84,but you never get to choose no.,g02_3.png
+8,14.35,16.56,2.21,"Number two, the giant ask.",g02_4.png
+9,16.56,18.4,1.84,"They ask you for {$500|five hundred dollars},",g03_1.png
+10,18.4,19.26,0.86,"you say no,",g03_2.png
+11,19.26,20.79,1.53,"then they ask for {50|fifty},",g03_3.png
+12,20.79,21.98,1.19,"so you think you've won,",g03_4.png
+13,21.98,24.26,2.28,but {50|fifty} was their plan all along.,g04_1.png
+14,24.26,26.24,1.98,"Number three, the small favor.",g04_2.png
+15,26.24,27.72,1.48,Benjamin Franklin had a rival,g04_3.png
+16,27.72,29.11,1.39,that he couldn't stand.,g04_4.png
+17,29.11,30.89,1.78,"So he asked him to borrow a book,",g05_1.png
+18,30.89,32.68,1.79,"and they became friends for life,",g05_2.png
+19,32.68,33.89,1.21,"because your brain says,",g05_3.png
+20,33.89,35.9,2.01,"if I'm helping him, I must like him.",g05_4.png
+21,35.9,37.05,1.15,"And number four,",g06_1.png
+22,37.05,39.3,2.25,"the one I've been using on you this whole time,",g06_2.png
+23,39.3,40.15,0.85,flattery.,g06_3.png
+24,40.15,41.15,1.0,I told you at the beginning,g06_4.png
+25,41.15,43.14,1.99,"that this video was for smart people,",g07_1.png
+26,43.14,44.31,1.17,and you're still here.,g07_2.png
+27,44.31,46.48,2.17,"Because remember, nobody manipulates you",g07_3.png
+28,46.48,47.83,1.35,by being smarter than you.,g07_4.png
+29,47.83,50.1,2.27,They do it by making you feel smart.,g08_1.png
+30,50.1,51.31,1.21,So follow me,g08_2.png
+31,51.31,52.68,1.37,today or tomorrow.,g08_3.png
+32,52.68,53.64,0.96,Merry Christmas.,g08_4.png

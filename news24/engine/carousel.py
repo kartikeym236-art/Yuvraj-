@@ -157,6 +157,53 @@ def cta(c, n):
     return img
 
 
+# Bottom-of-last-slide CTA (from 1 Jan 2027 the default: no separate CTA slide).
+# The last content slide is shrunk and the CTA sentence + handle are set under it,
+# as in carousels/science19/slides/20.jpg. The user picks the wording each post.
+CTA_LINES = {
+    "dangerous": "Follow if you want to become dangerously educated, because we educate you everyday",
+    "explain": "Follow if you want me to explain these things",
+    "liked": "Liked this? Follow because we bring something interesting everyday",
+}
+
+
+def _wrap(d, text, font, maxw):
+    lines, cur = [], ""
+    for w in text.split():
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=font) <= maxw: cur = t
+        else: lines.append(cur); cur = w
+    return lines + [cur]
+
+
+def cta_band(slide, style="explain", text=None):
+    """Return a 1080x1350 copy of `slide` shrunk to the top with the CTA under it."""
+    slide = slide.convert("RGB").resize((W, H), Image.LANCZOS)
+    import numpy as np
+    a = np.asarray(slide).reshape(-1, 3)
+    edge = np.concatenate([np.asarray(slide)[:, :6].reshape(-1, 3), np.asarray(slide)[:, -6:].reshape(-1, 3),
+                           np.asarray(slide)[-6:].reshape(-1, 3)])
+    bg = tuple(int(v) for v in np.median(edge, 0))
+    fg = (20, 20, 20) if sum(bg) > 380 else WHITE
+    rule = tuple(int(v * 0.6 + (c * 0.4)) for v, c in zip(bg, fg))
+    f = F("Poppins-Medium.ttf", 40); fb = F("Poppins-SemiBold.ttf", 48)
+    d0 = ImageDraw.Draw(slide)
+    lines = _wrap(d0, (text or CTA_LINES[style]).upper(), f, 900)
+    band = 35 + 55 + len(lines) * 52 + 40 + 60
+    sc = (H - band) / H
+    bw, bh = int(W * sc), int(H * sc)
+    img = Image.new("RGB", (W, H), bg)
+    img.paste(slide.resize((bw, bh), Image.LANCZOS), ((W - bw) // 2, 0))
+    d = ImageDraw.Draw(img)
+    y = bh + 35
+    d.line((150, y, 930, y), fill=rule, width=2)
+    y += 55
+    for t in lines:
+        d.text((W // 2, y), t, font=f, fill=fg, anchor="mm"); y += 52
+    d.text((W // 2, y + 40), HANDLE.upper(), font=fb, fill=fg, anchor="mm")
+    return img
+
+
 def main(spec):
     c = json.load(open(spec)); os.chdir(os.path.dirname(os.path.abspath(spec)))
     out = c.get("out", "slides"); os.makedirs(out, exist_ok=True)

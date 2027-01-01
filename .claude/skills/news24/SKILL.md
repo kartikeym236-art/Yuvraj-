@@ -48,15 +48,17 @@ Never use another outlet's logo.
 
 ## Carousels / slider posts (Things Explained, from 27 Dec 2026)
 - Renderer: `python3 news24/engine/carousel.py <dir>/spec.json`, 1080x1350 slides, last slide is the follow CTA.
-- **Three saved CTAs** (samples in news24/assets/cta/): pick with `"cta": {"style": ..., "photo": ...}` or `C.cta({...}, n)`.
-  The user names which one per post; default is `educated`. Caption sign-off matches the chosen CTA.
-  - `educated`: "Follow us / If you want to become / dangerously educated" (navy over a blurred photo).
-    Caption: "Follow @things__explained if you want to become dangerously educated 🧠"
-  - `liked`: "Liked this? / Follow for getting / things explained" (same navy design).
-    Caption: "Liked this? Follow @things__explained for getting things explained 🧠"
-  - `explain`: plain white slide "FOLLOW IF YOU WANT ME / TO EXPLAIN ALL / THESE CONCEPTS / @THINGS__EXPLAINED" (no photo needed; see boredlearn, science19, laws6).
-    Caption: "Follow @things__explained if you want me to explain all these concepts 🧠"
-  - Instagram allows max 20 slides; if the CTA would be slide 21, put the CTA at the bottom of the last slide (see science19/slides/20.jpg).
+- **CTA placement (from 1 Jan 2027): NO separate CTA slide.** Shrink the LAST content slide to the top and set the
+  CTA sentence + @THINGS__EXPLAINED under it, exactly like news24/carousels/science19/slides/20.jpg:
+  `C.cta_band(last_slide_image, style)` (samples in news24/assets/cta/band_*.jpg). If the source has its own
+  follow/CTA slide, drop it and put the band on the last real content slide. The user names the style per post:
+  - "dangerous" -> "Follow if you want to become dangerously educated, because we educate you everyday"
+    Caption: "Follow @things__explained if you want to become dangerously educated, because we educate you everyday 🧠"
+  - "explain" -> "Follow if you want me to explain these things"
+    Caption: "Follow @things__explained if you want me to explain these things 🧠"
+  - "liked this" -> "Liked this? Follow because we bring something interesting everyday"
+    Caption: "Liked this? Follow @things__explained because we bring something interesting everyday 🧠"
+  (Old full-slide C.cta() styles remain in carousel.py but are no longer used unless the user asks.)
 - **Slide 1 is the hook: show the people the story is about.** If the story is about famous people,
   their faces go on the cover (e.g. RDJ + Chris Evans together, not just the car). Objects and details
   come on later slides. A cover without the recognisable faces gives people no reason to swipe.

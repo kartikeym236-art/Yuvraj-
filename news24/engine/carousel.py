@@ -116,9 +116,9 @@ def cta(c, n):
     d.text((cx, cy - 26), "THINGS", font=F("Poppins-ExtraBold.ttf", 52), fill=WHITE, anchor="mm")
     d.text((cx, cy + 34), "EXPLAINED", font=F("Poppins-ExtraBold.ttf", 36), fill=YEL, anchor="mm")
     y = 640
-    for txt, size, col in [(c.get("line1", "Liked this?"), 48, (210, 220, 235)),
-                           (c.get("line2", "Follow for getting"), 80, WHITE),
-                           (c.get("line3", "things explained"), 80, YEL)]:
+    for txt, size, col in [(c.get("line1", "Follow us"), 48, (210, 220, 235)),
+                           (c.get("line2", "If you want to become"), 72, WHITE),
+                           (c.get("line3", "dangerously educated"), 80, YEL)]:
         d.text((cx, y), txt, font=F("Poppins-ExtraBold.ttf", size), fill=col, anchor="mt"); y += int(size * 1.25)
     f = F("Poppins-Bold.ttf", 44); tw = d.textlength(HANDLE, font=f)
     y += 40

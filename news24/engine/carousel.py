@@ -105,7 +105,34 @@ def slide(s, i, n, first):
     return img
 
 
+# The three saved Things Explained CTAs. Pick one with "cta": {"style": "educated" | "liked" | "explain", ...}
+CTA_STYLES = {
+    "educated": ("Follow us", "If you want to become", "dangerously educated"),
+    "liked": ("Liked this?", "Follow for getting", "things explained"),
+    "explain": ("FOLLOW IF YOU WANT ME", "TO EXPLAIN ALL", "THESE CONCEPTS"),
+}
+
+
+def cta_explain(n, size=(W, H)):
+    """Plain white slide: FOLLOW IF YOU WANT ME / TO EXPLAIN ALL / THESE CONCEPTS / @THINGS__EXPLAINED."""
+    img = Image.new("RGB", size, WHITE); d = ImageDraw.Draw(img)
+    cx, y = size[0] // 2, size[1] // 2 - 110
+    for t in CTA_STYLES["explain"]:
+        d.text((cx, y), t, font=F("Poppins-Medium.ttf", 58), fill=(20, 20, 20), anchor="mm"); y += 70
+    d.text((cx, y + 4), "@THINGS__EXPLAINED", font=F("Poppins-Bold.ttf", 62), fill=(20, 20, 20), anchor="mm")
+    f = F("Poppins-SemiBold.ttf", 22); tw = d.textlength(HANDLE, font=f)
+    x0 = size[0] - 40 - tw - 48
+    d.rounded_rectangle((x0, 10, x0 + 36, 46), 9, fill=BLUE)
+    d.text((x0 + 18, 28), "TE", font=F("Poppins-ExtraBold.ttf", 17), fill=WHITE, anchor="mm")
+    d.text((x0 + 48, 28), HANDLE, font=f, fill=(20, 20, 20), anchor="lm")
+    return img
+
+
 def cta(c, n):
+    style = c.get("style", "educated")
+    if style == "explain":
+        return cta_explain(n)
+    l1, l2, l3 = CTA_STYLES[style]
     img = cover(Image.open(c["photo"]), W, H, *c.get("focus", [0.5, 0.5]))
     img = img.filter(ImageFilter.GaussianBlur(10))
     ov = Image.new("RGB", (W, H), NAVY); img = Image.blend(img, ov, 0.78)
@@ -116,9 +143,9 @@ def cta(c, n):
     d.text((cx, cy - 26), "THINGS", font=F("Poppins-ExtraBold.ttf", 52), fill=WHITE, anchor="mm")
     d.text((cx, cy + 34), "EXPLAINED", font=F("Poppins-ExtraBold.ttf", 36), fill=YEL, anchor="mm")
     y = 640
-    for txt, size, col in [(c.get("line1", "Follow us"), 48, (210, 220, 235)),
-                           (c.get("line2", "If you want to become"), 72, WHITE),
-                           (c.get("line3", "dangerously educated"), 80, YEL)]:
+    for txt, size, col in [(c.get("line1", l1), 48, (210, 220, 235)),
+                           (c.get("line2", l2), 72 if style == "educated" else 80, WHITE),
+                           (c.get("line3", l3), 80, YEL)]:
         d.text((cx, y), txt, font=F("Poppins-ExtraBold.ttf", size), fill=col, anchor="mt"); y += int(size * 1.25)
     f = F("Poppins-Bold.ttf", 44); tw = d.textlength(HANDLE, font=f)
     y += 40

@@ -48,6 +48,15 @@ Never use another outlet's logo.
 
 ## Carousels / slider posts (Things Explained, from 27 Dec 2026)
 - Renderer: `python3 news24/engine/carousel.py <dir>/spec.json`, 1080x1350 slides, last slide is the follow CTA.
+- **Three saved CTAs** (samples in news24/assets/cta/): pick with `"cta": {"style": ..., "photo": ...}` or `C.cta({...}, n)`.
+  The user names which one per post; default is `educated`. Caption sign-off matches the chosen CTA.
+  - `educated`: "Follow us / If you want to become / dangerously educated" (navy over a blurred photo).
+    Caption: "Follow @things__explained if you want to become dangerously educated 🧠"
+  - `liked`: "Liked this? / Follow for getting / things explained" (same navy design).
+    Caption: "Liked this? Follow @things__explained for getting things explained 🧠"
+  - `explain`: plain white slide "FOLLOW IF YOU WANT ME / TO EXPLAIN ALL / THESE CONCEPTS / @THINGS__EXPLAINED" (no photo needed; see boredlearn, science19, laws6).
+    Caption: "Follow @things__explained if you want me to explain all these concepts 🧠"
+  - Instagram allows max 20 slides; if the CTA would be slide 21, put the CTA at the bottom of the last slide (see science19/slides/20.jpg).
 - **Slide 1 is the hook: show the people the story is about.** If the story is about famous people,
   their faces go on the cover (e.g. RDJ + Chris Evans together, not just the car). Objects and details
   come on later slides. A cover without the recognisable faces gives people no reason to swipe.

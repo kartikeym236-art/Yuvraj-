@@ -176,14 +176,18 @@ def _wrap(d, text, font, maxw):
     return lines + [cur]
 
 
-def cta_band(slide, style="explain", text=None):
+def cta_band(slide, style="explain", text=None, bg=None):
     """Return a 1080x1350 copy of `slide` shrunk to the top with the CTA under it."""
     slide = slide.convert("RGB").resize((W, H), Image.LANCZOS)
     import numpy as np
     a = np.asarray(slide).reshape(-1, 3)
     edge = np.concatenate([np.asarray(slide)[:, :6].reshape(-1, 3), np.asarray(slide)[:, -6:].reshape(-1, 3),
                            np.asarray(slide)[-6:].reshape(-1, 3)])
-    bg = tuple(int(v) for v in np.median(edge, 0))
+    auto = tuple(int(v) for v in np.median(edge, 0))
+    if bg is not None: pass
+    elif edge.std(0).mean() > 22:  # photo edge, not a flat design colour: use black
+        bg = (0, 0, 0)
+    else: bg = auto
     fg = (20, 20, 20) if sum(bg) > 380 else WHITE
     rule = tuple(int(v * 0.6 + (c * 0.4)) for v, c in zip(bg, fg))
     f = F("Poppins-Medium.ttf", 40); fb = F("Poppins-SemiBold.ttf", 48)

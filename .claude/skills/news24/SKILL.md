@@ -58,6 +58,9 @@ Never use another outlet's logo.
     Caption: "Follow @things__explained if you want me to explain these things 🧠"
   - "liked this" -> "Liked this? Follow because we bring something interesting everyday"
     Caption: "Liked this? Follow @things__explained because we bring something interesting everyday 🧠"
+  - "image" (added 2 Jan 2027) -> NO band. Instead APPEND news24/assets/cta/image_cta.jpg (the user's
+    "You might never see our page again if you don't follow us" profile-card slide) as the final slide.
+    Caption: "You might never see our page again if you don't follow @things__explained 🧠"
   (Old full-slide C.cta() styles remain in carousel.py but are no longer used unless the user asks.)
 - **Slide 1 is the hook: show the people the story is about.** If the story is about famous people,
   their faces go on the cover (e.g. RDJ + Chris Evans together, not just the car). Objects and details
